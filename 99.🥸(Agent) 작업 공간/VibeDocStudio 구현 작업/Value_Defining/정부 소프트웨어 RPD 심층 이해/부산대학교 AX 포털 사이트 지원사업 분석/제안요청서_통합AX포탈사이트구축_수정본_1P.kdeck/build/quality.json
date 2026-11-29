@@ -1,0 +1,62 @@
+{
+ "gates": {
+  "coverage": {
+   "pass": true,
+   "value": "1.00",
+   "threshold": "0.97"
+  },
+  "segmentSize": {
+   "pass": true,
+   "value": "0.99",
+   "threshold": "0.95"
+  },
+  "anchors": {
+   "pass": true,
+   "value": "0",
+   "threshold": "0"
+  },
+  "brokenLinks": {
+   "pass": true,
+   "value": "0",
+   "threshold": "0"
+  },
+  "elementDensity": {
+   "pass": true,
+   "value": "5.72",
+   "threshold": "1.50"
+  },
+  "tableLabels": {
+   "pass": true,
+   "value": "1.00",
+   "threshold": "0.90"
+  },
+  "figureLabels": {
+   "pass": true,
+   "value": "1.00",
+   "threshold": "0.80"
+  }
+ },
+ "passed": true,
+ "metrics": {
+  "coverage": 1.0,
+  "segments": 69,
+  "cards": 69,
+  "enrichedCards": 0,
+  "elements": 395,
+  "elementsPerCard": 5.72,
+  "droppedLlmElements": 0,
+  "orphanCards": 67,
+  "brokenLinks": 0,
+  "badAnchors": 0,
+  "tables": 85,
+  "figures": 329,
+  "codeBlocks": 0,
+  "segmentChars": {
+   "min": 13,
+   "max": 6245,
+   "mean": 1591
+  }
+ },
+ "skipped": [],
+ "unindexedImages": []
+}
