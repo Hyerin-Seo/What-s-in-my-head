@@ -1,0 +1,791 @@
+{
+  "version": "1.0.0",
+  "docId": "vdoc-a4-mx1lmar3",
+  "title": "위원회 설치 및 운영 규정 (표준 에셋)",
+  "viewId": "a4",
+  "surface": {
+    "kind": "paged",
+    "width": 794
+  },
+  "genre": "document",
+  "schemaRef": {
+    "profileId": "a4",
+    "registryVersion": "1.0.0",
+    "elementIds": [
+      "table",
+      "section",
+      "resource"
+    ]
+  },
+  "styleRef": {
+    "packId": "doc-위원회-설치-및-운영-규정-표준-에셋",
+    "packPath": "vault://Value_Defining/스트럭쳐 추출/위원회 설치 및 운영 규정 (표준 에셋).vstyle",
+    "mode": "default",
+    "version": "1.0.0"
+  },
+  "outlineRef": {
+    "outlinePath": "vault://Value_Defining/스트럭쳐 추출/국제교류위원회 규정.outline",
+    "outlineId": "outline-1795935589028-0806",
+    "rootNodeId": "CA9fApiQ2SUP"
+  },
+  "status": "Draft",
+  "updatedAt": "2026-11-29T09:00:50.774Z",
+  "variables": {},
+  "pages": [
+    {
+      "pageId": "sec_1_opening",
+      "pageNumber": 1,
+      "pageLabel": "{{위원회명}} 규정",
+      "unitKind": "section",
+      "sectionRole": "opening",
+      "outlineDsl": [
+        "<<view:section:opening>> {{위원회명}} 규정",
+        "  <<view:title>> {{위원회명}} 규정",
+        "  제 1 조【 목  적 】",
+        "  이 규정은 {{기관명}}(이하 “본교”라 한다) {{위원회명}}(이하 “위원회”라 한다)의 조직과 운영에 관한 사항을 규정함을 목적으로 한다.",
+        "  제 2 조【 기  능 】",
+        "  위원회는 다음 각호 중 위원장이 부의하는 다음의 사항을 심의한다.",
+        "  1. {{심의사항_1}}",
+        "  2. {{심의사항_2}}",
+        "  3. {{심의사항_3}}",
+        "  4. {{심의사항_4}}",
+        "  제 3 조【 구  성 】",
+        "  1. 위원장은 {{위원장_보직}}이 되며 위원회를 대표하고 위원회의 업무를 총괄한다.",
+        "  2. 위원회는 위원장의 제청을 받아 총장이 위촉하는 {{위원_수}} 이하 위원으로 구성한다.",
+        "  제 4 조【 임  기 】",
+        "  위원 중 당연직 위원의 임기는 당해 보직 재임기간 중으로 하고 그외 위원의 임기는 {{임기}}으로 하며 연임할 수 있다.",
+        "  제 5 조【 회  의 】",
+        "  1. 위원장은 회의를 소집하고 그 의장이 된다.",
+        "  2. 위원회는 위원 과반수의 출석으로 개회하고 출석위원 과반수의 찬성으로 의결한다.",
+        "  제 6 조【 간  사 】",
+        "  위원회의 원활한 회의진행을 위하여 간사 1인을 두며 간사는 {{간사_보직}}이 된다.",
+        "  제 7 조【 회의록 작성 및 보고 】",
+        "  위원회의 간사는 회의록을 작성하여 위원장의 확인 후 총장에게 보고하여야 한다.",
+        "  제 8 조【 소관부서 】",
+        "  위원회의 소관부서는 {{소관부서}}으로 한다.",
+        "  제 9 조【 기밀유지의무 】",
+        "  위원회의 위원 및 참석자는 회의내용 및 제반 자료에 관하여 직무상 비밀을 유지하여야 한다.",
+        "  제10조【 운영세칙 】",
+        "  이 규정에서 정하지 아니한 사항은 위원회 설치 및 운영규정에서 정한 바에 따른다.",
+        "  부       칙",
+        "  제 1 조【 시행일 】",
+        "  본 규정은 {{시행일|20  년   월   일}}부터 시행한다."
+      ],
+      "sourceNodeId": "ai-ol-mx1lq2jx-1",
+      "headerSlotId": "slot_sec_1_opening_hdr",
+      "footerSlotId": "slot_sec_1_opening_ftr",
+      "hideHeaderFooter": true,
+      "blocks": [
+        {
+          "blockId": "blk_title_2",
+          "kind": "form-title",
+          "title": "{{위원회명}} 규정",
+          "slotId": "slot_blk_title_2",
+          "align": "center",
+          "sourceNodeId": "ai-ol-mx1lq2jx-2",
+          "styleKey": "docTitle"
+        },
+        {
+          "blockId": "blk_txt_3",
+          "kind": "text",
+          "title": "제 1 조【 목  적 】",
+          "slotId": "slot_blk_txt_3",
+          "sourceNodeId": "ai-ol-mx1lq2jx-3",
+          "styleKey": "articleHeading"
+        },
+        {
+          "blockId": "blk_txt_4",
+          "kind": "text",
+          "title": "이 규정은 {{기관명}}(이하 “본교”라 한다)",
+          "slotId": "slot_blk_txt_4",
+          "sourceNodeId": "ai-ol-mx1lq2jx-4"
+        },
+        {
+          "blockId": "blk_txt_5",
+          "kind": "text",
+          "title": "제 2 조【 기  능 】",
+          "slotId": "slot_blk_txt_5",
+          "sourceNodeId": "ai-ol-mx1lq2jx-5",
+          "styleKey": "articleHeading"
+        },
+        {
+          "blockId": "blk_txt_7",
+          "kind": "text",
+          "title": "위원회는 다음 각호 중 위원장이 부의하는 다음의",
+          "slotId": "slot_blk_txt_7",
+          "sourceNodeId": "ai-ol-mx1lq2jx-6"
+        },
+        {
+          "blockId": "blk_txt_8",
+          "kind": "text",
+          "title": "1. {{심의사항_1}}",
+          "slotId": "slot_blk_txt_8",
+          "sourceNodeId": "ai-ol-mx1lq2jx-7"
+        },
+        {
+          "blockId": "blk_txt_9",
+          "kind": "text",
+          "title": "2. {{심의사항_2}}",
+          "slotId": "slot_blk_txt_9",
+          "sourceNodeId": "ai-ol-mx1lq2jx-8"
+        },
+        {
+          "blockId": "blk_txt_10",
+          "kind": "text",
+          "title": "3. {{심의사항_3}}",
+          "slotId": "slot_blk_txt_10",
+          "sourceNodeId": "ai-ol-mx1lq2jx-9"
+        },
+        {
+          "blockId": "blk_txt_11",
+          "kind": "text",
+          "title": "4. {{심의사항_4}}",
+          "slotId": "slot_blk_txt_11",
+          "sourceNodeId": "ai-ol-mx1lq2jx-10"
+        },
+        {
+          "blockId": "blk_txt_13",
+          "kind": "text",
+          "title": "제 3 조【 구  성 】",
+          "slotId": "slot_blk_txt_13",
+          "sourceNodeId": "ai-ol-mx1lq2jx-11",
+          "styleKey": "articleHeading"
+        },
+        {
+          "blockId": "blk_txt_14",
+          "kind": "text",
+          "title": "1. 위원장은 {{위원장_보직}}이 되며 위원회",
+          "slotId": "slot_blk_txt_14",
+          "sourceNodeId": "ai-ol-mx1lq2jx-12"
+        },
+        {
+          "blockId": "blk_txt_17",
+          "kind": "text",
+          "title": "2. 위원회는 위원장의 제청을 받아 총장이 위촉",
+          "slotId": "slot_blk_txt_17",
+          "sourceNodeId": "ai-ol-mx1lq2jx-13"
+        },
+        {
+          "blockId": "blk_txt_18",
+          "kind": "text",
+          "title": "제 4 조【 임  기 】",
+          "slotId": "slot_blk_txt_18",
+          "sourceNodeId": "ai-ol-mx1lq2jx-14",
+          "styleKey": "articleHeading"
+        },
+        {
+          "blockId": "blk_txt_19",
+          "kind": "text",
+          "title": "위원 중 당연직 위원의 임기는 당해 보직 재임기",
+          "slotId": "slot_blk_txt_19",
+          "sourceNodeId": "ai-ol-mx1lq2jx-15"
+        },
+        {
+          "blockId": "blk_txt_21",
+          "kind": "text",
+          "title": "제 5 조【 회  의 】",
+          "slotId": "slot_blk_txt_21",
+          "sourceNodeId": "ai-ol-mx1lq2jx-16",
+          "styleKey": "articleHeading"
+        },
+        {
+          "blockId": "blk_txt_22",
+          "kind": "text",
+          "title": "1. 위원장은 회의를 소집하고 그 의장이 된다.",
+          "slotId": "slot_blk_txt_22",
+          "sourceNodeId": "ai-ol-mx1lq2jx-17"
+        },
+        {
+          "blockId": "blk_txt_23",
+          "kind": "text",
+          "title": "2. 위원회는 위원 과반수의 출석으로 개회하고 ",
+          "slotId": "slot_blk_txt_23",
+          "sourceNodeId": "ai-ol-mx1lq2jx-18"
+        },
+        {
+          "blockId": "blk_txt_25",
+          "kind": "text",
+          "title": "제 6 조【 간  사 】",
+          "slotId": "slot_blk_txt_25",
+          "sourceNodeId": "ai-ol-mx1lq2jx-19",
+          "styleKey": "articleHeading"
+        },
+        {
+          "blockId": "blk_txt_27",
+          "kind": "text",
+          "title": "위원회의 원활한 회의진행을 위하여 간사 1인을 ",
+          "slotId": "slot_blk_txt_27",
+          "sourceNodeId": "ai-ol-mx1lq2jx-20"
+        },
+        {
+          "blockId": "blk_txt_28",
+          "kind": "text",
+          "title": "제 7 조【 회의록 작성 및 보고 】",
+          "slotId": "slot_blk_txt_28",
+          "sourceNodeId": "ai-ol-mx1lq2jx-21",
+          "styleKey": "articleHeading"
+        },
+        {
+          "blockId": "blk_txt_29",
+          "kind": "text",
+          "title": "위원회의 간사는 회의록을 작성하여 위원장의 확인",
+          "slotId": "slot_blk_txt_29",
+          "sourceNodeId": "ai-ol-mx1lq2jx-22"
+        },
+        {
+          "blockId": "blk_txt_30",
+          "kind": "text",
+          "title": "제 8 조【 소관부서 】",
+          "slotId": "slot_blk_txt_30",
+          "sourceNodeId": "ai-ol-mx1lq2jx-23",
+          "styleKey": "articleHeading"
+        },
+        {
+          "blockId": "blk_txt_31",
+          "kind": "text",
+          "title": "위원회의 소관부서는 {{소관부서}}으로 한다.",
+          "slotId": "slot_blk_txt_31",
+          "sourceNodeId": "ai-ol-mx1lq2jx-24"
+        },
+        {
+          "blockId": "blk_txt_32",
+          "kind": "text",
+          "title": "제 9 조【 기밀유지의무 】",
+          "slotId": "slot_blk_txt_32",
+          "sourceNodeId": "ai-ol-mx1lq2jx-25",
+          "styleKey": "articleHeading"
+        },
+        {
+          "blockId": "blk_txt_33",
+          "kind": "text",
+          "title": "위원회의 위원 및 참석자는 회의내용 및 제반 자",
+          "slotId": "slot_blk_txt_33",
+          "sourceNodeId": "ai-ol-mx1lq2jx-26"
+        },
+        {
+          "blockId": "blk_txt_34",
+          "kind": "text",
+          "title": "제10조【 운영세칙 】",
+          "slotId": "slot_blk_txt_34",
+          "sourceNodeId": "ai-ol-mx1lq2jx-27",
+          "styleKey": "articleHeading"
+        },
+        {
+          "blockId": "blk_txt_35",
+          "kind": "text",
+          "title": "이 규정에서 정하지 아니한 사항은 위원회 설치 ",
+          "slotId": "slot_blk_txt_35",
+          "sourceNodeId": "ai-ol-mx1lq2jx-28"
+        },
+        {
+          "blockId": "blk_txt_36",
+          "kind": "text",
+          "title": "부       칙",
+          "slotId": "slot_blk_txt_36",
+          "sourceNodeId": "ai-ol-mx1lq2jx-29"
+        },
+        {
+          "blockId": "blk_txt_37",
+          "kind": "text",
+          "title": "제 1 조【 시행일 】",
+          "slotId": "slot_blk_txt_37",
+          "sourceNodeId": "ai-ol-mx1lq2jx-30",
+          "styleKey": "articleHeading"
+        },
+        {
+          "blockId": "asropn_b1",
+          "kind": "text",
+          "title": "note",
+          "slotId": "asropn_s2",
+          "sourceNodeId": "nd_1lmar3_1"
+        }
+      ],
+      "layout": {
+        "margin": {
+          "top": 40,
+          "right": 48,
+          "bottom": 40,
+          "left": 48
+        },
+        "blockGap": 8,
+        "fontSize": "13px",
+        "lineHeight": "1.6",
+        "color": "#1e293b"
+      },
+      "pageRect": {
+        "width": 794,
+        "height": 1123,
+        "unit": "px"
+      }
+    }
+  ],
+  "slots": {
+    "slot_sec_1_opening_hdr": {
+      "slotId": "slot_sec_1_opening_hdr",
+      "label": "Header",
+      "role": "editable-slot",
+      "content": "",
+      "backDataRefs": []
+    },
+    "slot_sec_1_opening_ftr": {
+      "slotId": "slot_sec_1_opening_ftr",
+      "label": "Footer",
+      "role": "editable-slot",
+      "content": "",
+      "backDataRefs": []
+    },
+    "slot_blk_title_2": {
+      "slotId": "slot_blk_title_2",
+      "label": "{{위원회명}} 규정",
+      "role": "editable-slot",
+      "content": "<p>과업범위심의위원회 규정<sup data-cite=\"1\"></sup></p>",
+      "backDataRefs": [],
+      "isEdited": true,
+      "originalContent": "<p style=\"text-align: center\"><strong>{{위원회명}} 규정</strong></p>",
+      "fill": {
+        "author": "ai",
+        "harnessId": "composer",
+        "runId": "c1",
+        "at": "2026-11-29T09:00:50.771Z"
+      }
+    },
+    "slot_blk_txt_3": {
+      "slotId": "slot_blk_txt_3",
+      "label": "제 1 조【 목  적 】",
+      "role": "editable-slot",
+      "content": "<p>제 1 조【 목  적 】</p>",
+      "backDataRefs": []
+    },
+    "slot_blk_txt_4": {
+      "slotId": "slot_blk_txt_4",
+      "label": "이 규정은 {{기관명}}(이하 “본교”라 한다)",
+      "role": "editable-slot",
+      "content": "<p>이 규정은 부산대학교(이하 “본교”라 한다) 과업범위심의위원회(이하 “위원회”라 한다)의 조직과 운영에 관한 사항을 규정함을 목적으로 한다.<sup data-cite=\"1\"></sup></p>",
+      "backDataRefs": [],
+      "isEdited": true,
+      "originalContent": "<p>이 규정은 {{기관명}}(이하 “본교”라 한다) {{위원회명}}(이하 “위원회”라 한다)의 조직과 운영에 관한 사항을 규정함을 목적으로 한다.</p>",
+      "fill": {
+        "author": "ai",
+        "harnessId": "composer",
+        "runId": "c1",
+        "at": "2026-11-29T09:00:50.772Z"
+      }
+    },
+    "slot_blk_txt_5": {
+      "slotId": "slot_blk_txt_5",
+      "label": "제 2 조【 기  능 】",
+      "role": "editable-slot",
+      "content": "<p>제 2 조【 기  능 】</p>",
+      "backDataRefs": []
+    },
+    "slot_blk_txt_7": {
+      "slotId": "slot_blk_txt_7",
+      "label": "위원회는 다음 각호 중 위원장이 부의하는 다음의",
+      "role": "editable-slot",
+      "content": "<p>위원회는 다음 각호 중 위원장이 부의하는 다음의 사항을 심의한다.</p>",
+      "backDataRefs": []
+    },
+    "slot_blk_txt_8": {
+      "slotId": "slot_blk_txt_8",
+      "label": "1. {{심의사항_1}}",
+      "role": "editable-slot",
+      "content": "<p>1. 「소프트웨어 진흥법」 제50조에 따른 과업내용 확정에 관한 사항<sup data-cite=\"1\"></sup></p>",
+      "backDataRefs": [],
+      "isEdited": true,
+      "originalContent": "<p>1. {{심의사항_1}}</p>",
+      "fill": {
+        "author": "ai",
+        "harnessId": "composer",
+        "runId": "c1",
+        "at": "2026-11-29T09:00:50.772Z"
+      }
+    },
+    "slot_blk_txt_9": {
+      "slotId": "slot_blk_txt_9",
+      "label": "2. {{심의사항_2}}",
+      "role": "editable-slot",
+      "content": "<p>2. 「소프트웨어 진흥법」 제50조, 같은 법 시행령 제47조제1항제2호·제3호에 따른 과업내용 변경 및 계약금액·계약기간 조정에 관한 사항<sup data-cite=\"1\"></sup></p>",
+      "backDataRefs": [],
+      "isEdited": true,
+      "originalContent": "<p>2. {{심의사항_2}}</p>",
+      "fill": {
+        "author": "ai",
+        "harnessId": "composer",
+        "runId": "c1",
+        "at": "2026-11-29T09:00:50.773Z"
+      }
+    },
+    "slot_blk_txt_10": {
+      "slotId": "slot_blk_txt_10",
+      "label": "3. {{심의사항_3}}",
+      "role": "editable-slot",
+      "content": "<p>3. 계약상대자의 소프트웨어사업 과업변경요청서(「소프트웨어사업계약및관리감독에관한지침」 별지 제13호서식) 제출에 따른 심의<sup data-cite=\"1\"></sup></p>",
+      "backDataRefs": [],
+      "isEdited": true,
+      "originalContent": "<p>3. {{심의사항_3}}</p>",
+      "fill": {
+        "author": "ai",
+        "harnessId": "composer",
+        "runId": "c1",
+        "at": "2026-11-29T09:00:50.773Z"
+      }
+    },
+    "slot_blk_txt_11": {
+      "slotId": "slot_blk_txt_11",
+      "label": "4. {{심의사항_4}}",
+      "role": "editable-slot",
+      "content": "<p>4. 기타 사업계약 전·수행 중 과업심의위원회 부의 사항<sup data-cite=\"1\"></sup></p>",
+      "backDataRefs": [],
+      "isEdited": true,
+      "originalContent": "<p>4. {{심의사항_4}}</p>",
+      "fill": {
+        "author": "ai",
+        "harnessId": "composer",
+        "runId": "c1",
+        "at": "2026-11-29T09:00:50.773Z"
+      }
+    },
+    "slot_blk_txt_13": {
+      "slotId": "slot_blk_txt_13",
+      "label": "제 3 조【 구  성 】",
+      "role": "editable-slot",
+      "content": "<p>제 3 조【 구  성 】</p>",
+      "backDataRefs": []
+    },
+    "slot_blk_txt_14": {
+      "slotId": "slot_blk_txt_14",
+      "label": "1. 위원장은 {{위원장_보직}}이 되며 위원회",
+      "role": "editable-slot",
+      "content": "<p>1. 위원장은 디지털혁신처장이 되며 위원회를 대표하고 위원회의 업무를 총괄한다.</p>",
+      "backDataRefs": [],
+      "isEdited": true,
+      "originalContent": "<p>1. 위원장은 {{위원장_보직}}이 되며 위원회를 대표하고 위원회의 업무를 총괄한다.</p>",
+      "fill": {
+        "author": "ai",
+        "harnessId": "composer",
+        "runId": "c1",
+        "at": "2026-11-29T08:57:54.506Z"
+      }
+    },
+    "slot_blk_txt_17": {
+      "slotId": "slot_blk_txt_17",
+      "label": "2. 위원회는 위원장의 제청을 받아 총장이 위촉",
+      "role": "editable-slot",
+      "content": "<p>2. 위원회는 위원장의 제청을 받아 총장이 위촉하는 9인 이하 위원으로 구성한다.</p>",
+      "backDataRefs": [],
+      "isEdited": true,
+      "originalContent": "<p>2. 위원회는 위원장의 제청을 받아 총장이 위촉하는 {{위원_수}} 이하 위원으로 구성한다.</p>",
+      "fill": {
+        "author": "ai",
+        "harnessId": "composer",
+        "runId": "c1",
+        "at": "2026-11-29T08:57:54.506Z"
+      }
+    },
+    "slot_blk_txt_18": {
+      "slotId": "slot_blk_txt_18",
+      "label": "제 4 조【 임  기 】",
+      "role": "editable-slot",
+      "content": "<p>제 4 조【 임  기 】</p>",
+      "backDataRefs": []
+    },
+    "slot_blk_txt_19": {
+      "slotId": "slot_blk_txt_19",
+      "label": "위원 중 당연직 위원의 임기는 당해 보직 재임기",
+      "role": "editable-slot",
+      "content": "<p>위원 중 당연직 위원의 임기는 당해 보직 재임기간 중으로 하고 그외 위원의 임기는 2년으로 하며 연임할 수 있다.</p>",
+      "backDataRefs": [],
+      "isEdited": true,
+      "originalContent": "<p>위원 중 당연직 위원의 임기는 당해 보직 재임기간 중으로 하고 그외 위원의 임기는 {{임기}}으로 하며 연임할 수 있다.</p>",
+      "fill": {
+        "author": "ai",
+        "harnessId": "composer",
+        "runId": "c1",
+        "at": "2026-11-29T08:57:54.507Z"
+      }
+    },
+    "slot_blk_txt_21": {
+      "slotId": "slot_blk_txt_21",
+      "label": "제 5 조【 회  의 】",
+      "role": "editable-slot",
+      "content": "<p>제 5 조【 회  의 】</p>",
+      "backDataRefs": []
+    },
+    "slot_blk_txt_22": {
+      "slotId": "slot_blk_txt_22",
+      "label": "1. 위원장은 회의를 소집하고 그 의장이 된다.",
+      "role": "editable-slot",
+      "content": "<p>1. 위원장은 회의를 소집하고 그 의장이 된다.</p>",
+      "backDataRefs": []
+    },
+    "slot_blk_txt_23": {
+      "slotId": "slot_blk_txt_23",
+      "label": "2. 위원회는 위원 과반수의 출석으로 개회하고 ",
+      "role": "editable-slot",
+      "content": "<p>2. 위원회는 위원 과반수의 출석으로 개회하고 출석위원 과반수의 찬성으로 의결한다.</p>",
+      "backDataRefs": []
+    },
+    "slot_blk_txt_25": {
+      "slotId": "slot_blk_txt_25",
+      "label": "제 6 조【 간  사 】",
+      "role": "editable-slot",
+      "content": "<p>제 6 조【 간  사 】</p>",
+      "backDataRefs": []
+    },
+    "slot_blk_txt_27": {
+      "slotId": "slot_blk_txt_27",
+      "label": "위원회의 원활한 회의진행을 위하여 간사 1인을 ",
+      "role": "editable-slot",
+      "content": "<p>위원회의 원활한 회의진행을 위하여 간사 1인을 두며 간사는 AI전략팀장이 된다.</p>",
+      "backDataRefs": [],
+      "isEdited": true,
+      "originalContent": "<p>위원회의 원활한 회의진행을 위하여 간사 1인을 두며 간사는 {{간사_보직}}이 된다.</p>",
+      "fill": {
+        "author": "ai",
+        "harnessId": "composer",
+        "runId": "c1",
+        "at": "2026-11-29T08:57:54.507Z"
+      }
+    },
+    "slot_blk_txt_28": {
+      "slotId": "slot_blk_txt_28",
+      "label": "제 7 조【 회의록 작성 및 보고 】",
+      "role": "editable-slot",
+      "content": "<p>제 7 조【 회의록 작성 및 보고 】</p>",
+      "backDataRefs": []
+    },
+    "slot_blk_txt_29": {
+      "slotId": "slot_blk_txt_29",
+      "label": "위원회의 간사는 회의록을 작성하여 위원장의 확인",
+      "role": "editable-slot",
+      "content": "<p>위원회의 간사는 회의록을 작성하여 위원장의 확인 후 총장에게 보고하여야 한다.</p>",
+      "backDataRefs": []
+    },
+    "slot_blk_txt_30": {
+      "slotId": "slot_blk_txt_30",
+      "label": "제 8 조【 소관부서 】",
+      "role": "editable-slot",
+      "content": "<p>제 8 조【 소관부서 】</p>",
+      "backDataRefs": []
+    },
+    "slot_blk_txt_31": {
+      "slotId": "slot_blk_txt_31",
+      "label": "위원회의 소관부서는 {{소관부서}}으로 한다.",
+      "role": "editable-slot",
+      "content": "<p>위원회의 소관부서는 부산대학교 AX·정보화혁신본부로 한다.<sup data-cite=\"1\"></sup></p>",
+      "backDataRefs": [],
+      "isEdited": true,
+      "originalContent": "<p>위원회의 소관부서는 {{소관부서}}으로 한다.</p>",
+      "fill": {
+        "author": "ai",
+        "harnessId": "composer",
+        "runId": "c1",
+        "at": "2026-11-29T09:00:50.774Z"
+      }
+    },
+    "slot_blk_txt_32": {
+      "slotId": "slot_blk_txt_32",
+      "label": "제 9 조【 기밀유지의무 】",
+      "role": "editable-slot",
+      "content": "<p>제 9 조【 기밀유지의무 】</p>",
+      "backDataRefs": []
+    },
+    "slot_blk_txt_33": {
+      "slotId": "slot_blk_txt_33",
+      "label": "위원회의 위원 및 참석자는 회의내용 및 제반 자",
+      "role": "editable-slot",
+      "content": "<p>위원회의 위원 및 참석자는 회의내용 및 제반 자료에 관하여 직무상 비밀을 유지하여야 한다.</p>",
+      "backDataRefs": []
+    },
+    "slot_blk_txt_34": {
+      "slotId": "slot_blk_txt_34",
+      "label": "제10조【 운영세칙 】",
+      "role": "editable-slot",
+      "content": "<p>제10조【 운영세칙 】</p>",
+      "backDataRefs": []
+    },
+    "slot_blk_txt_35": {
+      "slotId": "slot_blk_txt_35",
+      "label": "이 규정에서 정하지 아니한 사항은 위원회 설치 ",
+      "role": "editable-slot",
+      "content": "<p>이 규정에서 정하지 아니한 사항은 위원회 설치 및 운영규정에서 정한 바에 따른다.</p>",
+      "backDataRefs": []
+    },
+    "slot_blk_txt_36": {
+      "slotId": "slot_blk_txt_36",
+      "label": "부       칙",
+      "role": "editable-slot",
+      "content": "<p>부       칙</p>",
+      "backDataRefs": []
+    },
+    "slot_blk_txt_37": {
+      "slotId": "slot_blk_txt_37",
+      "label": "제 1 조【 시행일 】",
+      "role": "editable-slot",
+      "content": "<p>제 1 조【 시행일 】</p>",
+      "backDataRefs": []
+    },
+    "asropn_s2": {
+      "slotId": "asropn_s2",
+      "label": "label:note",
+      "role": "editable-slot",
+      "content": "<p>본 규정은 2026년 12월 1일부터 시행한다.</p>",
+      "backDataRefs": [],
+      "isEdited": true,
+      "originalContent": "<p>본 규정은 {{시행일}}부터 시행한다.</p>",
+      "fill": {
+        "author": "ai",
+        "harnessId": "composer",
+        "runId": "c1",
+        "at": "2026-11-29T08:57:54.508Z"
+      }
+    }
+  },
+  "backdata": {},
+  "evidenceLinks": [
+    {
+      "linkId": "ev-mx1m04ib-0",
+      "slotId": "slot_blk_title_2",
+      "locator": {
+        "kind": "resource",
+        "refId": "Value_Defining/정부 소프트웨어 RPD 심층 이해/부산대학교 AX 포털 사이트 지원사업 분석/제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
+        "label": "제안요청서 p.39 (자. 과업범위심의위원회)",
+        "sourcePath": "Value_Defining/정부 소프트웨어 RPD 심층 이해/부산대학교 AX 포털 사이트 지원사업 분석/제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
+        "page": 39,
+        "excerpt": "자. 과업범위심의위원회",
+        "presentation": "footnote"
+      },
+      "origin": "ai",
+      "harnessId": "composer",
+      "runId": "c1",
+      "createdAt": "2026-11-29T09:00:50.771Z",
+      "status": "ok",
+      "citationIds": [],
+      "presentation": "footnote"
+    },
+    {
+      "linkId": "ev-mx1m04ic-1",
+      "slotId": "slot_blk_txt_4",
+      "locator": {
+        "kind": "resource",
+        "refId": "Value_Defining/정부 소프트웨어 RPD 심층 이해/부산대학교 AX 포털 사이트 지원사업 분석/제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
+        "label": "제안요청서 p.1 (주관기관 부산대학교)",
+        "sourcePath": "Value_Defining/정부 소프트웨어 RPD 심층 이해/부산대학교 AX 포털 사이트 지원사업 분석/제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
+        "page": 1,
+        "excerpt": "주관기관 부산대학교 AX·정보화혁신본부",
+        "presentation": "footnote"
+      },
+      "origin": "ai",
+      "harnessId": "composer",
+      "runId": "c1",
+      "createdAt": "2026-11-29T09:00:50.772Z",
+      "status": "ok",
+      "citationIds": [],
+      "presentation": "footnote"
+    },
+    {
+      "linkId": "ev-mx1m04ic-2",
+      "slotId": "slot_blk_txt_8",
+      "locator": {
+        "kind": "resource",
+        "refId": "Value_Defining/정부 소프트웨어 RPD 심층 이해/부산대학교 AX 포털 사이트 지원사업 분석/제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
+        "label": "제안요청서 p.39 (과업내용 확정)",
+        "sourcePath": "Value_Defining/정부 소프트웨어 RPD 심층 이해/부산대학교 AX 포털 사이트 지원사업 분석/제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
+        "page": 39,
+        "excerpt": "본 사업은 「소프트웨어 진흥법」 제50조에 따른 과업내용 확정을 위하여 과업심의위원회를 ( )개최 또는 (✔)미개최한 사업임",
+        "presentation": "footnote"
+      },
+      "origin": "ai",
+      "harnessId": "composer",
+      "runId": "c1",
+      "createdAt": "2026-11-29T09:00:50.772Z",
+      "status": "ok",
+      "citationIds": [],
+      "presentation": "footnote"
+    },
+    {
+      "linkId": "ev-mx1m04id-3",
+      "slotId": "slot_blk_txt_9",
+      "locator": {
+        "kind": "resource",
+        "refId": "Value_Defining/정부 소프트웨어 RPD 심층 이해/부산대학교 AX 포털 사이트 지원사업 분석/제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
+        "label": "제안요청서 p.39 (과업내용 변경 및 조정)",
+        "sourcePath": "Value_Defining/정부 소프트웨어 RPD 심층 이해/부산대학교 AX 포털 사이트 지원사업 분석/제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
+        "page": 39,
+        "excerpt": "본 사업은 「소프트웨어 진흥법」 제50조, 같은 법 시행령 제47조제1항제2호, 제3호에 따른 과업내용 변경 및 그에 따른 계약금액·계약기간 조정이 필요한 경우",
+        "presentation": "footnote"
+      },
+      "origin": "ai",
+      "harnessId": "composer",
+      "runId": "c1",
+      "createdAt": "2026-11-29T09:00:50.773Z",
+      "status": "ok",
+      "citationIds": [],
+      "presentation": "footnote"
+    },
+    {
+      "linkId": "ev-mx1m04id-4",
+      "slotId": "slot_blk_txt_10",
+      "locator": {
+        "kind": "resource",
+        "refId": "Value_Defining/정부 소프트웨어 RPD 심층 이해/부산대학교 AX 포털 사이트 지원사업 분석/제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
+        "label": "제안요청서 p.40 (과업변경요청서 및 별지13호서식)",
+        "sourcePath": "Value_Defining/정부 소프트웨어 RPD 심층 이해/부산대학교 AX 포털 사이트 지원사업 분석/제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
+        "page": 40,
+        "excerpt": "소프트웨어사업 과업변경요청서*를 제출하여 과업심의위원회 개최를 요청할 수 있으며, 발주기관의 장은 과업심의위원회 개최요청에 대해서 특별한 사정이 없으면 수용해야 한다. * 「소프트웨어사업계약및관리감독에관한지침」별지13호서식참조",
+        "presentation": "footnote"
+      },
+      "origin": "ai",
+      "harnessId": "composer",
+      "runId": "c1",
+      "createdAt": "2026-11-29T09:00:50.773Z",
+      "status": "ok",
+      "citationIds": [],
+      "presentation": "footnote"
+    },
+    {
+      "linkId": "ev-mx1m04id-5",
+      "slotId": "slot_blk_txt_11",
+      "locator": {
+        "kind": "resource",
+        "refId": "Value_Defining/정부 소프트웨어 RPD 심층 이해/부산대학교 AX 포털 사이트 지원사업 분석/제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
+        "label": "제안요청서 p.39 (사업계약전 개최예정)",
+        "sourcePath": "Value_Defining/정부 소프트웨어 RPD 심층 이해/부산대학교 AX 포털 사이트 지원사업 분석/제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
+        "page": 39,
+        "excerpt": "※ 사업계약전과업심의위원회개최예정",
+        "presentation": "footnote"
+      },
+      "origin": "ai",
+      "harnessId": "composer",
+      "runId": "c1",
+      "createdAt": "2026-11-29T09:00:50.773Z",
+      "status": "ok",
+      "citationIds": [],
+      "presentation": "footnote"
+    },
+    {
+      "linkId": "ev-mx1m04ie-6",
+      "slotId": "slot_blk_txt_31",
+      "locator": {
+        "kind": "resource",
+        "refId": "Value_Defining/정부 소프트웨어 RPD 심층 이해/부산대학교 AX 포털 사이트 지원사업 분석/제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
+        "label": "제안요청서 p.1 (소속 AX·정보화혁신본부)",
+        "sourcePath": "Value_Defining/정부 소프트웨어 RPD 심층 이해/부산대학교 AX 포털 사이트 지원사업 분석/제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
+        "page": 1,
+        "excerpt": "부산대학교 AX·정보화혁신본부",
+        "presentation": "footnote"
+      },
+      "origin": "ai",
+      "harnessId": "composer",
+      "runId": "c1",
+      "createdAt": "2026-11-29T09:00:50.774Z",
+      "status": "ok",
+      "citationIds": [],
+      "presentation": "footnote"
+    }
+  ],
+  "origin": {
+    "createdBy": "import",
+    "createdAt": "2026-11-29T08:50:05.679Z"
+  }
+}

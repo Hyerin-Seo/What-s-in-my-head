@@ -4,41 +4,23 @@
   "kind": "table",
   "cardId": "C-01-01",
   "caption": "[표 p1-1]",
-  "summary": "사 업 명 | 통합 AX 포털 사이트 구축",
+  "summary": "담 | 소속 | 직위 | 성명 | 연락처",
   "anchor": {
    "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
    "lines": [
     23,
     25
    ],
-   "page": 1
+   "page": 1,
+   "bbox": [
+    759,
+    92,
+    844,
+    869
+   ]
   },
   "columns": [
-   "사 업 명",
-   "통합 AX 포털 사이트 구축"
-  ],
-  "rows": 1,
-  "target": "",
-  "rowKeys": [
-   "주관기관"
-  ]
- },
- {
-  "assetId": "T-01-01-2",
-  "kind": "table",
-  "cardId": "C-01-01",
-  "caption": "[표 p1-2]",
-  "summary": "담 당 | 소속 | 직위 | 성명 | 연락처",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    29,
-    31
-   ],
-   "page": 1
-  },
-  "columns": [
-   "담 당",
+   "담",
    "소속",
    "직위",
    "성명",
@@ -46,867 +28,320 @@
   ],
   "rows": 1,
   "target": "",
-  "rowKeys": []
+  "rowKeys": [
+   "당"
+  ],
+  "bbox": [
+   759,
+   92,
+   844,
+   869
+  ],
+  "nodeId": "D01"
  },
  {
   "assetId": "F-01-02-1",
   "kind": "figure",
   "cardId": "C-01-02",
   "caption": "p1 이미지 1",
-  "summary": "!p1 이미지 2",
+  "summary": "p1 이미지 1",
   "anchor": {
    "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
    "lines": [
-    33,
-    33
+    27,
+    27
    ],
-   "page": 1
+   "page": 1,
+   "bbox": [
+    484,
+    400,
+    601,
+    561
+   ],
+   "printedPage": 2
   },
   "columns": [],
   "rows": 0,
   "target": "pdf-image:p1-1",
-  "rowKeys": []
- },
- {
-  "assetId": "F-01-02-2",
-  "kind": "figure",
-  "cardId": "C-01-02",
-  "caption": "p1 이미지 2",
-  "summary": "!p1 이미지 1",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    34,
-    34
-   ],
-   "page": 1
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p1-2",
-  "rowKeys": []
- },
- {
-  "assetId": "F-01-04-1",
-  "kind": "figure",
-  "cardId": "C-01-04",
-  "caption": "p4 이미지 1",
-  "summary": "!p4 이미지 2",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    126,
-    126
-   ],
-   "page": 4
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p4-1",
-  "rowKeys": []
- },
- {
-  "assetId": "F-01-04-2",
-  "kind": "figure",
-  "cardId": "C-01-04",
-  "caption": "p4 이미지 2",
-  "summary": "!p4 이미지 1!p4 이미지 3",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    127,
-    127
-   ],
-   "page": 4
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p4-2",
-  "rowKeys": []
- },
- {
-  "assetId": "F-01-04-3",
-  "kind": "figure",
-  "cardId": "C-01-04",
-  "caption": "p4 이미지 3",
-  "summary": "!p4 이미지 2!p4 이미지 4",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    128,
-    128
-   ],
-   "page": 4
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p4-3",
-  "rowKeys": []
- },
- {
-  "assetId": "F-01-04-4",
-  "kind": "figure",
-  "cardId": "C-01-04",
-  "caption": "p4 이미지 4",
-  "summary": "!p4 이미지 3!p4 이미지 5",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    129,
-    129
-   ],
-   "page": 4
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p4-4",
-  "rowKeys": []
- },
- {
-  "assetId": "F-01-04-5",
-  "kind": "figure",
-  "cardId": "C-01-04",
-  "caption": "p4 이미지 5",
-  "summary": "!p4 이미지 4!p4 이미지 6",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    130,
-    130
-   ],
-   "page": 4
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p4-5",
-  "rowKeys": []
- },
- {
-  "assetId": "F-01-04-6",
-  "kind": "figure",
-  "cardId": "C-01-04",
-  "caption": "p4 이미지 6",
-  "summary": "!p4 이미지 5!p4 이미지 7",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    131,
-    131
-   ],
-   "page": 4
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p4-6",
-  "rowKeys": []
- },
- {
-  "assetId": "F-01-04-7",
-  "kind": "figure",
-  "cardId": "C-01-04",
-  "caption": "p4 이미지 7",
-  "summary": "!p4 이미지 6!p4 이미지 8",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    132,
-    132
-   ],
-   "page": 4
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p4-7",
-  "rowKeys": []
- },
- {
-  "assetId": "F-01-04-8",
-  "kind": "figure",
-  "cardId": "C-01-04",
-  "caption": "p4 이미지 8",
-  "summary": "!p4 이미지 7!p4 이미지 9",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    133,
-    133
-   ],
-   "page": 4
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p4-8",
-  "rowKeys": []
- },
- {
-  "assetId": "F-01-04-9",
-  "kind": "figure",
-  "cardId": "C-01-04",
-  "caption": "p4 이미지 9",
-  "summary": "!p4 이미지 8!p4 이미지 10",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    134,
-    134
-   ],
-   "page": 4
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p4-9",
-  "rowKeys": []
- },
- {
-  "assetId": "F-01-04-10",
-  "kind": "figure",
-  "cardId": "C-01-04",
-  "caption": "p4 이미지 10",
-  "summary": "!p4 이미지 9!p4 이미지 11",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    135,
-    135
-   ],
-   "page": 4
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p4-10",
-  "rowKeys": []
- },
- {
-  "assetId": "F-01-04-11",
-  "kind": "figure",
-  "cardId": "C-01-04",
-  "caption": "p4 이미지 11",
-  "summary": "!p4 이미지 10",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    136,
-    136
-   ],
-   "page": 4
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p4-11",
-  "rowKeys": []
- },
- {
-  "assetId": "F-01-06-1",
-  "kind": "figure",
-  "cardId": "C-01-06",
-  "caption": "p6 이미지 1",
-  "summary": "◦ (슬로건) Sync with AI, Arise PNU ※개발추진과정에서변경될수있음!p6 이미지 2",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    187,
-    187
-   ],
-   "page": 6
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p6-1",
-  "rowKeys": []
- },
- {
-  "assetId": "F-01-06-2",
-  "kind": "figure",
-  "cardId": "C-01-06",
-  "caption": "p6 이미지 2",
-  "summary": "!p6 이미지 1!p6 이미지 3",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    188,
-    188
-   ],
-   "page": 6
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p6-2",
-  "rowKeys": []
- },
- {
-  "assetId": "F-01-06-3",
-  "kind": "figure",
-  "cardId": "C-01-06",
-  "caption": "p6 이미지 3",
-  "summary": "!p6 이미지 2!p6 이미지 4",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    189,
-    189
-   ],
-   "page": 6
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p6-3",
-  "rowKeys": []
- },
- {
-  "assetId": "F-01-06-4",
-  "kind": "figure",
-  "cardId": "C-01-06",
-  "caption": "p6 이미지 4",
-  "summary": "!p6 이미지 3!p6 이미지 5",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    190,
-    190
-   ],
-   "page": 6
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p6-4",
-  "rowKeys": []
- },
- {
-  "assetId": "F-01-06-5",
-  "kind": "figure",
-  "cardId": "C-01-06",
-  "caption": "p6 이미지 5",
-  "summary": "!p6 이미지 4!p6 이미지 6",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    191,
-    191
-   ],
-   "page": 6
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p6-5",
-  "rowKeys": []
- },
- {
-  "assetId": "F-01-06-6",
-  "kind": "figure",
-  "cardId": "C-01-06",
-  "caption": "p6 이미지 6",
-  "summary": "!p6 이미지 5",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    192,
-    192
-   ],
-   "page": 6
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p6-6",
-  "rowKeys": []
- },
- {
-  "assetId": "T-01-07-1",
-  "kind": "table",
-  "cardId": "C-01-07",
-  "caption": "[표 p7-1]",
-  "summary": "Depth 1 (Main Menu) | Depth 2 (Sub Menu) | 내용 구성 (Key Contents) |  | ",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    272,
-    288
-   ],
-   "page": 7
-  },
-  "columns": [
-   "Depth 1 (Main Menu)",
-   "Depth 2 (Sub Menu)",
-   "내용 구성 (Key Contents)"
+  "rowKeys": [],
+  "bbox": [
+   484,
+   400,
+   601,
+   561
   ],
-  "rows": 15,
-  "target": "",
-  "rowKeys": [
-   "AX ARCHIVE 철학과 자산 #철학비전 #기준제시 #성과 모니터링 #통합 대시보드 #AI시대 대학 모델 설계",
-   "AI ENGINE AI 엔진 탑재 #소버린 AI #외부AI 도입 #데이터 허브 #AI 역량 진단 #증강 인재",
-   "AI EDUTECH AI@교육 #AI 리터러시 #AI+X 융합교육 #산지니 AI 도우미 #플라토 AI #학샘맞춤 진로설계 #커리어패스"
-  ]
+  "cropPath": "figures/F-01-02-1.png",
+  "visualSummary": "원형 테두리 상단에 '부산대학교', 하단에 'PUSAN NATIONAL UNIVERSITY' 문구가 배치된 부산대학교 공식 엠블럼 이미지다. 중앙에는 파란색 독수리 형상 아래 펼쳐진 초록색 책 아이콘이 위치하며, 책 내부에 교명 심볼과 개교 연도인 '1946' 수치가 표기되어 있다. 별도의 표나 수식·흐름도 없이 캡션 'p1 이미지 1'에 대응하여 제안요청서 표지(1페이지)의 발주 기관을 나타내는 시각 자료다.",
+  "nodeId": "D01"
  },
  {
-  "assetId": "F-01-07-1",
+  "assetId": "F-06-01-1",
   "kind": "figure",
-  "cardId": "C-01-07",
-  "caption": "p7 이미지 1",
-  "summary": "!p7 이미지 2",
+  "cardId": "C-06-01",
+  "caption": "혁신적으로 깨우고 대학의 위대한 학문적 도약을 견인 (Arise PNU)",
+  "summary": "· (학생맞춤) 교과 이수 경로 추천 및 설계 지원 [링크] 학생 맞춤 시스템!철학과 자산",
   "anchor": {
    "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
    "lines": [
-    290,
-    290
+    247,
+    247
    ],
-   "page": 7
+   "page": 7,
+   "bbox": [
+    172,
+    138,
+    376,
+    856
+   ],
+   "printedPage": 4
   },
   "columns": [],
   "rows": 0,
   "target": "pdf-image:p7-1",
-  "rowKeys": []
+  "rowKeys": [],
+  "bbox": [
+   172,
+   138,
+   376,
+   856
+  ],
+  "cropPath": "figures/F-06-01-1.png",
+  "visualSummary": "캡션: 혁신적으로 깨우고 대학의 위대한 학문적 도약을 견인 (Arise PNU)",
+  "nodeId": "D01.P02.C01.S01"
  },
  {
-  "assetId": "F-01-07-2",
+  "assetId": "F-06-01-2",
   "kind": "figure",
-  "cardId": "C-01-07",
-  "caption": "p7 이미지 2",
-  "summary": "!p7 이미지 1!p7 이미지 3",
+  "cardId": "C-06-01",
+  "caption": "철학과 자산",
+  "summary": "!혁신적으로 깨우고 대학의 위대한 학문적 도약을 견인 (Arise PNU)!AI 구글 레퍼런스 대학",
   "anchor": {
    "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
    "lines": [
-    291,
-    291
+    248,
+    248
    ],
-   "page": 7
+   "page": 7,
+   "bbox": [
+    490,
+    153,
+    527,
+    211
+   ],
+   "printedPage": 4
   },
   "columns": [],
   "rows": 0,
   "target": "pdf-image:p7-2",
-  "rowKeys": []
+  "rowKeys": [],
+  "bbox": [
+   490,
+   153,
+   527,
+   211
+  ],
+  "cropPath": "figures/F-06-01-2.png",
+  "visualSummary": "흑백 선화로 그려진 아이콘으로, 4단으로 적층된 서버 랙 우측에 아래쪽을 향하는 다운로드 화살표와 트레이, 그리고 우측 하단에 겹쳐진 두 장의 디스크(CD/DVD)가 배치되어 있습니다. 표나 수식, 별도의 수치 없이 서버 인프라와 저장 매체, 데이터 내려받기를 상징하는 단순 도식으로, 캡션 '철학과 자산'에서 지칭하는 시스템 및 데이터 자산의 축적과 활용 개념을 시각적으로 표현합니다.",
+  "nodeId": "D01.P02.C01.S01"
  },
  {
-  "assetId": "F-01-07-3",
+  "assetId": "F-06-01-3",
   "kind": "figure",
-  "cardId": "C-01-07",
-  "caption": "p7 이미지 3",
-  "summary": "!p7 이미지 2!p7 이미지 4",
+  "cardId": "C-06-01",
+  "caption": "AI 구글 레퍼런스 대학",
+  "summary": "!철학과 자산!AI EDUTECH",
   "anchor": {
    "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
    "lines": [
-    292,
-    292
+    249,
+    249
    ],
-   "page": 7
+   "page": 7,
+   "bbox": [
+    629,
+    155,
+    666,
+    209
+   ],
+   "printedPage": 4
   },
   "columns": [],
   "rows": 0,
   "target": "pdf-image:p7-3",
-  "rowKeys": []
+  "rowKeys": [],
+  "bbox": [
+   629,
+   155,
+   666,
+   209
+  ],
+  "cropPath": "figures/F-06-01-3.png",
+  "visualSummary": "중앙에 'AI' 문구가 표기된 엔진 도형 주위로 3개의 톱니바퀴, 우측 상단의 스패너, 하단의 번개 아이콘이 배치된 흑백 선형(라인 아트) 아이콘 이미지입니다. 별도의 표, 수식, 수치나 단계별 흐름도는 포함되어 있지 않습니다. 'AI 구글 레퍼런스 대학' 캡션과 연계하여 AI 핵심 엔진 및 기술 구동·유지보수 역량을 상징하는 시각 아이콘으로 활용됩니다.",
+  "nodeId": "D01.P02.C01.S01"
  },
  {
-  "assetId": "F-01-07-4",
+  "assetId": "F-06-01-4",
   "kind": "figure",
-  "cardId": "C-01-07",
-  "caption": "p7 이미지 4",
-  "summary": "!p7 이미지 3!p7 이미지 5",
+  "cardId": "C-06-01",
+  "caption": "AI EDUTECH",
+  "summary": "!AI 구글 레퍼런스 대학",
   "anchor": {
    "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
    "lines": [
-    293,
-    293
+    250,
+    250
    ],
-   "page": 7
+   "page": 7,
+   "bbox": [
+    770,
+    144,
+    825,
+    228
+   ],
+   "printedPage": 4
   },
   "columns": [],
   "rows": 0,
   "target": "pdf-image:p7-4",
-  "rowKeys": []
- },
- {
-  "assetId": "F-01-07-5",
-  "kind": "figure",
-  "cardId": "C-01-07",
-  "caption": "p7 이미지 5",
-  "summary": "!p7 이미지 4!p7 이미지 6",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    294,
-    294
-   ],
-   "page": 7
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p7-5",
-  "rowKeys": []
- },
- {
-  "assetId": "F-01-07-6",
-  "kind": "figure",
-  "cardId": "C-01-07",
-  "caption": "p7 이미지 6",
-  "summary": "!p7 이미지 5",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    295,
-    295
-   ],
-   "page": 7
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p7-6",
-  "rowKeys": []
- },
- {
-  "assetId": "T-01-08-1",
-  "kind": "table",
-  "cardId": "C-01-08",
-  "caption": "[표 p8-1]",
-  "summary": " | AI 역량 기반 커리어 패스 | · AIQ 진단 결과와 전공을 연계한 맞춤형 AI·융합 인재 커리어 로드맵 설계",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    379,
-    389
-   ],
-   "page": 8
-  },
-  "columns": [
-   "AI 역량 기반 커리어 패스",
-   "· AIQ 진단 결과와 전공을 연계한 맞춤형 AI·융합 인재 커리어 로드맵 설계"
+  "rowKeys": [],
+  "bbox": [
+   770,
+   144,
+   825,
+   228
   ],
-  "rows": 9,
-  "target": "",
-  "rowKeys": [
-   "AI RESEARCH AI@연구 #연구동향 #연구자 매칭 #AI+X 융합연구 #장영실AI융합연구원 #AI 인프라 #산학 매칭",
-   "AX ENVISIONING AX 샌드박스 #AI 놀이터 #AI 실험실 #AX Impact 아젠다 #AX 앙트 스튜디오 #AI 창업 #월간 AX 어워드"
-  ]
+  "cropPath": "figures/F-06-01-4.png",
+  "visualSummary": "이 그림은 별도의 표, 수식, 수치 없이 상단의 일부가 잘린 'AI@교육' 문구와 그 아래에 배치된 흑백 선화 아이콘으로 구성되어 있다. 아이콘은 상단의 네트워크 노드가 연결된 뇌 형상, 중앙의 펼쳐진 책, 우측 하단의 학사모가 결합된 형태를 띤다. 이러한 뇌(AI)와 책·학사모(교육)의 결합 도상은 'AI EDUTECH'라는 캡션의 개념을 시각적으로 상징한다.",
+  "nodeId": "D01.P02.C01.S01"
  },
  {
-  "assetId": "T-01-08-2",
-  "kind": "table",
-  "cardId": "C-01-08",
-  "caption": "[표 p8-2]",
-  "summary": "No | 기 능 | 내 용",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    393,
-    397
-   ],
-   "page": 8
-  },
-  "columns": [
-   "No",
-   "기 능",
-   "내 용"
-  ],
-  "rows": 3,
-  "target": "",
-  "rowKeys": [
-   "1",
-   "2",
-   "3"
-  ]
- },
- {
-  "assetId": "F-01-09-1",
+  "assetId": "F-06-02-1",
   "kind": "figure",
-  "cardId": "C-01-09",
-  "caption": "p8 이미지 1",
-  "summary": "!p8 이미지 2",
+  "cardId": "C-06-02",
+  "caption": "AI@연구",
+  "summary": "- 개인정보보호 관련 보고서 및 시스템 접근 로그 관리 기능 제공!AX 샌드박스",
   "anchor": {
    "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
    "lines": [
-    399,
-    399
+    330,
+    330
    ],
-   "page": 8
+   "page": 8,
+   "bbox": [
+    140,
+    150,
+    186,
+    214
+   ],
+   "printedPage": 5
   },
   "columns": [],
   "rows": 0,
   "target": "pdf-image:p8-1",
-  "rowKeys": []
+  "rowKeys": [],
+  "bbox": [
+   140,
+   150,
+   186,
+   214
+  ],
+  "cropPath": "figures/F-06-02-1.png",
+  "visualSummary": "캡션: AI@연구",
+  "nodeId": "D01.P02.C01.S02"
  },
  {
-  "assetId": "F-01-09-2",
+  "assetId": "F-06-02-2",
   "kind": "figure",
-  "cardId": "C-01-09",
-  "caption": "p8 이미지 2",
-  "summary": "!p8 이미지 1!p8 이미지 3",
+  "cardId": "C-06-02",
+  "caption": "AX 샌드박스",
+  "summary": "!AI@연구",
   "anchor": {
    "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
    "lines": [
-    400,
-    400
+    331,
+    331
    ],
-   "page": 8
+   "page": 8,
+   "bbox": [
+    326,
+    146,
+    375,
+    219
+   ],
+   "printedPage": 5
   },
   "columns": [],
   "rows": 0,
   "target": "pdf-image:p8-2",
-  "rowKeys": []
+  "rowKeys": [],
+  "bbox": [
+   326,
+   146,
+   375,
+   219
+  ],
+  "cropPath": "figures/F-06-02-2.png",
+  "visualSummary": "캡션: AX 샌드박스",
+  "nodeId": "D01.P02.C01.S02"
  },
  {
-  "assetId": "F-01-09-3",
-  "kind": "figure",
-  "cardId": "C-01-09",
-  "caption": "p8 이미지 3",
-  "summary": "!p8 이미지 2!p8 이미지 4",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    401,
-    401
-   ],
-   "page": 8
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p8-3",
-  "rowKeys": []
- },
- {
-  "assetId": "F-01-09-4",
-  "kind": "figure",
-  "cardId": "C-01-09",
-  "caption": "p8 이미지 4",
-  "summary": "!p8 이미지 3!p8 이미지 5",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    402,
-    402
-   ],
-   "page": 8
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p8-4",
-  "rowKeys": []
- },
- {
-  "assetId": "F-01-09-5",
-  "kind": "figure",
-  "cardId": "C-01-09",
-  "caption": "p8 이미지 5",
-  "summary": "!p8 이미지 4!p8 이미지 6",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    403,
-    403
-   ],
-   "page": 8
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p8-5",
-  "rowKeys": []
- },
- {
-  "assetId": "F-01-09-6",
-  "kind": "figure",
-  "cardId": "C-01-09",
-  "caption": "p8 이미지 6",
-  "summary": "!p8 이미지 5!p8 이미지 7",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    404,
-    404
-   ],
-   "page": 8
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p8-6",
-  "rowKeys": []
- },
- {
-  "assetId": "F-01-09-7",
-  "kind": "figure",
-  "cardId": "C-01-09",
-  "caption": "p8 이미지 7",
-  "summary": "!p8 이미지 6!p8 이미지 8",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    405,
-    405
-   ],
-   "page": 8
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p8-7",
-  "rowKeys": []
- },
- {
-  "assetId": "F-01-09-8",
-  "kind": "figure",
-  "cardId": "C-01-09",
-  "caption": "p8 이미지 8",
-  "summary": "!p8 이미지 7!p8 이미지 9",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    406,
-    406
-   ],
-   "page": 8
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p8-8",
-  "rowKeys": []
- },
- {
-  "assetId": "F-01-09-9",
-  "kind": "figure",
-  "cardId": "C-01-09",
-  "caption": "p8 이미지 9",
-  "summary": "!p8 이미지 8!p8 이미지 10",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    407,
-    407
-   ],
-   "page": 8
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p8-9",
-  "rowKeys": []
- },
- {
-  "assetId": "F-01-09-10",
-  "kind": "figure",
-  "cardId": "C-01-09",
-  "caption": "p8 이미지 10",
-  "summary": "!p8 이미지 9!p8 이미지 11",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    408,
-    408
-   ],
-   "page": 8
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p8-10",
-  "rowKeys": []
- },
- {
-  "assetId": "F-01-09-11",
-  "kind": "figure",
-  "cardId": "C-01-09",
-  "caption": "p8 이미지 11",
-  "summary": "!p8 이미지 10!p8 이미지 12",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    409,
-    409
-   ],
-   "page": 8
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p8-11",
-  "rowKeys": []
- },
- {
-  "assetId": "F-01-09-12",
-  "kind": "figure",
-  "cardId": "C-01-09",
-  "caption": "p8 이미지 12",
-  "summary": "!p8 이미지 11!p8 이미지 13",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    410,
-    410
-   ],
-   "page": 8
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p8-12",
-  "rowKeys": []
- },
- {
-  "assetId": "F-01-09-13",
-  "kind": "figure",
-  "cardId": "C-01-09",
-  "caption": "p8 이미지 13",
-  "summary": "!p8 이미지 12!p8 이미지 14",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    411,
-    411
-   ],
-   "page": 8
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p8-13",
-  "rowKeys": []
- },
- {
-  "assetId": "F-01-09-14",
-  "kind": "figure",
-  "cardId": "C-01-09",
-  "caption": "p8 이미지 14",
-  "summary": "!p8 이미지 13",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    412,
-    412
-   ],
-   "page": 8
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p8-14",
-  "rowKeys": []
- },
- {
-  "assetId": "T-01-10-1",
+  "assetId": "T-07-01-1",
   "kind": "table",
-  "cardId": "C-01-10",
+  "cardId": "C-07-01",
   "caption": "[표 p9-1]",
-  "summary": "추진 주체 | 주요 역할",
+  "summary": "사업수행자 | · AX 포털 사이트 구축 · 세부 기능 개발 및 UX/UI 디자인 개발",
   "anchor": {
    "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
    "lines": [
-    452,
-    456
+    372,
+    374
    ],
-   "page": 9
+   "page": 9,
+   "bbox": [
+    535,
+    80,
+    619,
+    881
+   ],
+   "printedPage": 6
   },
   "columns": [
-   "추진 주체",
-   "주요 역할"
+   "사업수행자",
+   "· AX 포털 사이트 구축 · 세부 기능 개발 및 UX/UI 디자인 개발"
   ],
-  "rows": 3,
+  "rows": 1,
   "target": "",
   "rowKeys": [
-   "AX혁신과",
-   "사업수행자",
    "협조부서"
-  ]
+  ],
+  "bbox": [
+   535,
+   80,
+   619,
+   881
+  ],
+  "nodeId": "D01.P02.C03"
  },
  {
-  "assetId": "T-01-10-2",
+  "assetId": "T-07-01-2",
   "kind": "table",
-  "cardId": "C-01-10",
+  "cardId": "C-07-01",
   "caption": "[표 p9-2]",
-  "summary": "추진 내용 | '26년 |  |  |  |  |  | 비고",
+  "summary": "추진 내용 |  |  | '26년 |  |  |  | 비고",
   "anchor": {
    "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
    "lines": [
-    460,
-    467
+    378,
+    385
    ],
-   "page": 9
+   "page": 9,
+   "bbox": [
+    709,
+    75,
+    902,
+    841
+   ],
+   "printedPage": 6
   },
   "columns": [
    "추진 내용",
@@ -921,89 +356,111 @@
    "사업 수행",
    "사업 완료 및 보고",
    "AX 통합 포털 사이트 서비스 전면 개시"
-  ]
+  ],
+  "bbox": [
+   709,
+   75,
+   902,
+   841
+  ],
+  "nodeId": "D01.P02.C03"
  },
  {
-  "assetId": "F-01-10-1",
+  "assetId": "F-07-01-1",
   "kind": "figure",
-  "cardId": "C-01-10",
+  "cardId": "C-07-01",
   "caption": "p9 이미지 1",
-  "summary": "!p9 이미지 2",
+  "summary": "p9 이미지 1",
   "anchor": {
    "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
    "lines": [
-    469,
-    469
+    387,
+    387
    ],
-   "page": 9
+   "page": 9,
+   "bbox": [
+    172,
+    251,
+    371,
+    710
+   ],
+   "printedPage": 6
   },
   "columns": [],
   "rows": 0,
   "target": "pdf-image:p9-1",
-  "rowKeys": []
+  "rowKeys": [],
+  "bbox": [
+   172,
+   251,
+   371,
+   710
+  ],
+  "cropPath": "figures/F-07-01-1.png",
+  "visualSummary": "캡션: p9 이미지 1",
+  "nodeId": "D01.P02.C03"
  },
  {
-  "assetId": "F-01-10-2",
-  "kind": "figure",
-  "cardId": "C-01-10",
-  "caption": "p9 이미지 2",
-  "summary": "!p9 이미지 1",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    470,
-    470
-   ],
-   "page": 9
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p9-2",
-  "rowKeys": []
- },
- {
-  "assetId": "T-01-12-1",
+  "assetId": "T-10-01-1",
   "kind": "table",
-  "cardId": "C-01-12",
+  "cardId": "C-10-01",
   "caption": "[표 p12-1]",
   "summary": "구 분 | 설 명 | 요구사항수",
   "anchor": {
    "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
    "lines": [
-    580,
-    587
+    497,
+    501
    ],
-   "page": 12
+   "page": 12,
+   "bbox": [
+    565,
+    78,
+    714,
+    883
+   ],
+   "printedPage": 9
   },
   "columns": [
    "구 분",
    "설 명",
    "요구사항수"
   ],
-  "rows": 6,
+  "rows": 3,
   "target": "",
   "rowKeys": [
    "시스템구성 (ECR)",
    "보안 (SER)",
-   "제약사항 (COR)",
-   "품질 (QUR)",
-   "프로젝트 관리 (PMR)",
-   "프로젝트 지원 (PSR)"
-  ]
+   "제약사항 (COR)"
+  ],
+  "bbox": [
+   565,
+   78,
+   714,
+   883
+  ],
+  "nodeId": "D01.P03.C01"
  },
  {
-  "assetId": "T-01-12-2",
+  "assetId": "T-10-02-1",
   "kind": "table",
-  "cardId": "C-01-12",
+  "cardId": "C-10-02",
   "caption": "[표 p13-1]",
   "summary": "순번 | 구분 | 요구사항 고유번호 | 요구사항 명",
   "anchor": {
    "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
    "lines": [
-    706,
-    741
+    619,
+    654
    ],
-   "page": 12
+   "page": 13,
+   "bbox": [
+    112,
+    80,
+    888,
+    884
+   ],
+   "printedPage": 10
   },
   "columns": [
    "순번",
@@ -1046,1436 +503,1519 @@
    "30",
    "31",
    "32"
-  ]
+  ],
+  "bbox": [
+   112,
+   80,
+   888,
+   884
+  ],
+  "nodeId": "D01.P03.C01"
  },
  {
-  "assetId": "T-01-13-1",
+  "assetId": "T-10-02-2",
   "kind": "table",
-  "cardId": "C-01-13",
+  "cardId": "C-10-02",
   "caption": "[표 p14-1]",
   "summary": "요구사항 분류 |  | 시스템 구성",
   "anchor": {
    "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
    "lines": [
-    796,
-    802
+    708,
+    712
    ],
-   "page": 14
+   "page": 14,
+   "bbox": [
+    147,
+    83,
+    213,
+    888
+   ],
+   "printedPage": 11
   },
   "columns": [
    "요구사항 분류",
    "시스템 구성"
   ],
-  "rows": 5,
+  "rows": 3,
   "target": "",
   "rowKeys": [
    "요구사항 고유번호",
-   "요구사항 명칭",
-   "요구사항 세부내용",
-   "산출정보"
-  ]
+   "요구사항 명칭"
+  ],
+  "bbox": [
+   147,
+   83,
+   213,
+   888
+  ],
+  "nodeId": "D01.P03.C01"
  },
  {
-  "assetId": "T-01-13-2",
+  "assetId": "T-10-02-3",
   "kind": "table",
-  "cardId": "C-01-13",
+  "cardId": "C-10-02",
   "caption": "[표 p14-2]",
-  "summary": "요구사항 분류 |  | 시스템 구성",
+  "summary": "산출정보 |  | 사업수행계획서",
   "anchor": {
    "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
    "lines": [
-    806,
-    812
+    716,
+    721
    ],
-   "page": 14
+   "page": 14,
+   "bbox": [
+    430,
+    83,
+    529,
+    888
+   ],
+   "printedPage": 11
   },
   "columns": [
-   "요구사항 분류",
-   "시스템 구성"
+   "산출정보",
+   "사업수행계획서"
   ],
-  "rows": 5,
+  "rows": 4,
   "target": "",
   "rowKeys": [
+   "요구사항 분류",
    "요구사항 고유번호",
-   "요구사항 명칭",
-   "요구사항 세부내용",
-   "산출정보"
-  ]
+   "요구사항 명칭"
+  ],
+  "bbox": [
+   430,
+   83,
+   529,
+   888
+  ],
+  "nodeId": "D01.P03.C01"
  },
  {
-  "assetId": "T-01-14-1",
+  "assetId": "T-10-03-1",
   "kind": "table",
-  "cardId": "C-01-14",
+  "cardId": "C-10-03",
   "caption": "[표 p15-1]",
   "summary": "요구사항 분류 |  | 시스템 구성",
   "anchor": {
    "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
    "lines": [
-    884,
-    890
+    791,
+    795
    ],
-   "page": 15
+   "page": 15,
+   "bbox": [
+    72,
+    83,
+    140,
+    888
+   ],
+   "printedPage": 12
   },
   "columns": [
    "요구사항 분류",
    "시스템 구성"
   ],
-  "rows": 5,
+  "rows": 3,
   "target": "",
   "rowKeys": [
    "요구사항 고유번호",
-   "요구사항 명칭",
-   "요구사항 세부내용",
-   "산출정보"
-  ]
+   "요구사항 명칭"
+  ],
+  "bbox": [
+   72,
+   83,
+   140,
+   888
+  ],
+  "nodeId": "D01.P03.C01"
  },
  {
-  "assetId": "T-01-14-2",
+  "assetId": "T-10-03-2",
   "kind": "table",
-  "cardId": "C-01-14",
+  "cardId": "C-10-03",
   "caption": "[표 p15-2]",
-  "summary": "요구사항 분류 |  | 시스템 구성",
+  "summary": "산출정보 |  | 사업수행계획서, 요구사항정의서, 기능명세서, IA, 화면설계서",
   "anchor": {
    "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
    "lines": [
-    894,
-    900
+    799,
+    804
    ],
-   "page": 15
+   "page": 15,
+   "bbox": [
+    289,
+    77,
+    389,
+    888
+   ],
+   "printedPage": 12
   },
   "columns": [
-   "요구사항 분류",
-   "시스템 구성"
+   "산출정보",
+   "사업수행계획서, 요구사항정의서, 기능명세서, IA, 화면설계서"
   ],
-  "rows": 5,
+  "rows": 4,
   "target": "",
   "rowKeys": [
+   "요구사항 분류",
    "요구사항 고유번호",
-   "요구사항 명칭",
-   "요구사항 세부내용",
-   "산출정보"
-  ]
+   "요구사항 명칭"
+  ],
+  "bbox": [
+   289,
+   77,
+   389,
+   888
+  ],
+  "nodeId": "D01.P03.C01"
  },
  {
-  "assetId": "T-01-14-3",
+  "assetId": "T-10-03-3",
   "kind": "table",
-  "cardId": "C-01-14",
+  "cardId": "C-10-03",
   "caption": "[표 p15-3]",
-  "summary": "요구사항 분류 |  | 시스템 구성",
+  "summary": "산출정보 |  | 시스템 아키텍처 설계서, 서버 구성도, 설치내역서",
   "anchor": {
    "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
    "lines": [
-    904,
-    910
+    808,
+    813
    ],
-   "page": 15
+   "page": 15,
+   "bbox": [
+    490,
+    77,
+    585,
+    882
+   ],
+   "printedPage": 12
   },
   "columns": [
-   "요구사항 분류",
-   "시스템 구성"
+   "산출정보",
+   "시스템 아키텍처 설계서, 서버 구성도, 설치내역서"
   ],
-  "rows": 5,
+  "rows": 4,
   "target": "",
   "rowKeys": [
+   "요구사항 분류",
    "요구사항 고유번호",
-   "요구사항 명칭",
-   "요구사항 세부내용",
-   "산출정보"
-  ]
+   "요구사항 명칭"
+  ],
+  "bbox": [
+   490,
+   77,
+   585,
+   882
+  ],
+  "nodeId": "D01.P03.C01"
  },
  {
-  "assetId": "T-01-15-1",
+  "assetId": "T-10-03-4",
   "kind": "table",
-  "cardId": "C-01-15",
+  "cardId": "C-10-03",
   "caption": "[표 p16-1]",
   "summary": "요구사항 분류 |  | DB 설계",
   "anchor": {
    "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
    "lines": [
-    995,
-    1001
+    896,
+    900
    ],
-   "page": 16
+   "page": 16,
+   "bbox": [
+    72,
+    77,
+    138,
+    882
+   ],
+   "printedPage": 13
   },
   "columns": [
    "요구사항 분류",
    "DB 설계"
   ],
-  "rows": 5,
+  "rows": 3,
   "target": "",
   "rowKeys": [
    "요구사항 고유번호",
-   "요구사항 명칭",
-   "요구사항 세부내용",
-   "산출정보"
-  ]
+   "요구사항 명칭"
+  ],
+  "bbox": [
+   72,
+   77,
+   138,
+   882
+  ],
+  "nodeId": "D01.P03.C01"
  },
  {
-  "assetId": "T-01-15-2",
+  "assetId": "T-10-04-1",
   "kind": "table",
-  "cardId": "C-01-15",
+  "cardId": "C-10-04",
   "caption": "[표 p16-2]",
-  "summary": "요구사항 분류 |  | S/W(시스템 소프트웨어)",
+  "summary": "산출정보 |  | 데이터 설계서, 테이블 명세서, ERD",
   "anchor": {
    "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
    "lines": [
-    1005,
-    1011
+    904,
+    909
    ],
-   "page": 16
+   "page": 16,
+   "bbox": [
+    206,
+    77,
+    301,
+    882
+   ],
+   "printedPage": 13
   },
   "columns": [
-   "요구사항 분류",
-   "S/W(시스템 소프트웨어)"
+   "산출정보",
+   "데이터 설계서, 테이블 명세서, ERD"
   ],
-  "rows": 5,
+  "rows": 4,
   "target": "",
   "rowKeys": [
+   "요구사항 분류",
    "요구사항 고유번호",
-   "요구사항 명칭",
-   "요구사항 세부내용",
-   "산출정보"
-  ]
+   "요구사항 명칭"
+  ],
+  "bbox": [
+   206,
+   77,
+   301,
+   882
+  ],
+  "nodeId": "D01.P03.C01"
  },
  {
-  "assetId": "T-01-15-3",
+  "assetId": "T-10-04-2",
   "kind": "table",
-  "cardId": "C-01-15",
+  "cardId": "C-10-04",
   "caption": "[표 p16-3]",
-  "summary": "요구사항 분류 |  | 보안",
+  "summary": "산출정보 |  | AI 서비스 연계 설계서, LLM/RAG 인터페이스 정의서",
   "anchor": {
    "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
    "lines": [
-    1015,
-    1021
+    913,
+    919
    ],
-   "page": 16
+   "page": 16,
+   "bbox": [
+    365,
+    77,
+    501,
+    882
+   ],
+   "printedPage": 13
   },
   "columns": [
-   "요구사항 분류",
-   "보안"
+   "산출정보",
+   "AI 서비스 연계 설계서, LLM/RAG 인터페이스 정의서"
   ],
   "rows": 5,
   "target": "",
   "rowKeys": [
+   "[보안]",
+   "요구사항 분류",
    "요구사항 고유번호",
-   "요구사항 명칭",
-   "요구사항 세부내용",
-   "산출정보"
-  ]
+   "요구사항 명칭"
+  ],
+  "bbox": [
+   365,
+   77,
+   501,
+   882
+  ],
+  "nodeId": "D01.P03.C01"
  },
  {
-  "assetId": "T-01-15-4",
+  "assetId": "T-10-04-3",
   "kind": "table",
-  "cardId": "C-01-15",
+  "cardId": "C-10-04",
   "caption": "[표 p16-4]",
-  "summary": "요구사항 분류 |  | 보안",
+  "summary": "산출정보 |  | 해당없음",
   "anchor": {
    "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
    "lines": [
-    1025,
-    1031
+    923,
+    936
    ],
-   "page": 16
+   "page": 16,
+   "bbox": [
+    576,
+    77,
+    861,
+    882
+   ],
+   "printedPage": 13
   },
   "columns": [
-   "요구사항 분류",
-   "보안"
+   "산출정보",
+   "해당없음"
   ],
-  "rows": 5,
+  "rows": 12,
   "target": "",
   "rowKeys": [
-   "요구사항 고유번호",
-   "요구사항 명칭",
-   "요구사항 세부내용",
-   "산출정보"
-  ]
- },
- {
-  "assetId": "T-01-15-5",
-  "kind": "table",
-  "cardId": "C-01-15",
-  "caption": "[표 p16-5]",
-  "summary": "요구사항 분류 |  | 보안",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    1035,
-    1041
-   ],
-   "page": 16
-  },
-  "columns": [
    "요구사항 분류",
-   "보안"
-  ],
-  "rows": 5,
-  "target": "",
-  "rowKeys": [
    "요구사항 고유번호",
    "요구사항 명칭",
-   "요구사항 세부내용",
+   "요구사항",
+   "세부내용",
+   "산출정보",
+   "요구사항 분류",
+   "요구사항 고유번호",
+   "요구사항 명칭",
+   "요구사항",
+   "세부내용",
    "산출정보"
-  ]
+  ],
+  "bbox": [
+   576,
+   77,
+   861,
+   882
+  ],
+  "nodeId": "D01.P03.C01"
  },
  {
-  "assetId": "T-01-16-1",
+  "assetId": "T-10-04-4",
   "kind": "table",
-  "cardId": "C-01-16",
+  "cardId": "C-10-04",
   "caption": "[표 p17-1]",
   "summary": "요구사항 분류 |  | 보안",
   "anchor": {
    "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
    "lines": [
-    1115,
-    1121
+    1008,
+    1012
    ],
-   "page": 17
+   "page": 17,
+   "bbox": [
+    72,
+    77,
+    156,
+    882
+   ],
+   "printedPage": 14
   },
   "columns": [
    "요구사항 분류",
    "보안"
   ],
-  "rows": 5,
+  "rows": 3,
   "target": "",
   "rowKeys": [
    "요구사항 고유번호",
-   "요구사항 명칭",
-   "요구사항 세부내용",
-   "산출정보"
-  ]
+   "요구사항 명칭"
+  ],
+  "bbox": [
+   72,
+   77,
+   156,
+   882
+  ],
+  "nodeId": "D01.P03.C01"
  },
  {
-  "assetId": "T-01-16-2",
+  "assetId": "T-10-04-5",
   "kind": "table",
-  "cardId": "C-01-16",
+  "cardId": "C-10-04",
   "caption": "[표 p17-2]",
-  "summary": "요구사항 분류 |  | 보안",
+  "summary": "산출정보 |  | 암호화 적용 내역서",
   "anchor": {
    "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
    "lines": [
-    1125,
-    1131
+    1016,
+    1027
    ],
-   "page": 17
+   "page": 17,
+   "bbox": [
+    312,
+    77,
+    589,
+    882
+   ],
+   "printedPage": 14
   },
   "columns": [
-   "요구사항 분류",
-   "보안"
+   "산출정보",
+   "암호화 적용 내역서"
   ],
-  "rows": 5,
+  "rows": 10,
   "target": "",
   "rowKeys": [
+   "요구사항 분류",
    "요구사항 고유번호",
    "요구사항 명칭",
-   "요구사항 세부내용",
-   "산출정보"
-  ]
+   "요구사항",
+   "세부내용",
+   "산출정보",
+   "요구사항 분류",
+   "요구사항 고유번호",
+   "요구사항 명칭"
+  ],
+  "bbox": [
+   312,
+   77,
+   589,
+   882
+  ],
+  "nodeId": "D01.P03.C01"
  },
  {
-  "assetId": "T-01-16-3",
+  "assetId": "T-10-04-6",
   "kind": "table",
-  "cardId": "C-01-16",
+  "cardId": "C-10-04",
   "caption": "[표 p17-3]",
-  "summary": "요구사항 분류 |  | 보안",
+  "summary": "산출정보 |  | 해당없음",
   "anchor": {
    "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
    "lines": [
-    1135,
-    1141
+    1031,
+    1036
    ],
-   "page": 17
+   "page": 17,
+   "bbox": [
+    653,
+    77,
+    773,
+    882
+   ],
+   "printedPage": 14
   },
   "columns": [
-   "요구사항 분류",
-   "보안"
+   "산출정보",
+   "해당없음"
   ],
-  "rows": 5,
+  "rows": 4,
   "target": "",
   "rowKeys": [
-   "요구사항 고유번호",
-   "요구사항 명칭",
-   "요구사항 세부내용",
-   "산출정보"
-  ]
- },
- {
-  "assetId": "T-01-16-4",
-  "kind": "table",
-  "cardId": "C-01-16",
-  "caption": "[표 p17-4]",
-  "summary": "요구사항 분류 |  | 보안",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    1145,
-    1151
-   ],
-   "page": 17
-  },
-  "columns": [
    "요구사항 분류",
-   "보안"
-  ],
-  "rows": 5,
-  "target": "",
-  "rowKeys": [
    "요구사항 고유번호",
-   "요구사항 명칭",
-   "요구사항 세부내용",
-   "산출정보"
-  ]
+   "요구사항 명칭"
+  ],
+  "bbox": [
+   653,
+   77,
+   773,
+   882
+  ],
+  "nodeId": "D01.P03.C01"
  },
  {
-  "assetId": "T-01-17-1",
+  "assetId": "T-10-05-1",
   "kind": "table",
-  "cardId": "C-01-17",
+  "cardId": "C-10-05",
   "caption": "[표 p18-1]",
   "summary": "요구사항 분류 |  | 제약사항",
   "anchor": {
    "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
    "lines": [
-    1218,
-    1224
+    1102,
+    1106
    ],
-   "page": 18
+   "page": 18,
+   "bbox": [
+    105,
+    77,
+    182,
+    882
+   ],
+   "printedPage": 15
   },
   "columns": [
    "요구사항 분류",
    "제약사항"
   ],
-  "rows": 5,
+  "rows": 3,
   "target": "",
   "rowKeys": [
    "요구사항 고유번호",
-   "요구사항 명칭",
-   "요구사항 세부내용",
-   "산출정보"
-  ]
+   "요구사항 명칭"
+  ],
+  "bbox": [
+   105,
+   77,
+   182,
+   882
+  ],
+  "nodeId": "D01.P03.C01"
  },
  {
-  "assetId": "T-01-17-2",
+  "assetId": "T-10-05-2",
   "kind": "table",
-  "cardId": "C-01-17",
+  "cardId": "C-10-05",
   "caption": "[표 p18-2]",
-  "summary": "요구사항 분류 |  | 제약사항",
+  "summary": "산출정보 |  | UI/UX 표준 가이드, 화면 표준 정의서",
   "anchor": {
    "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
    "lines": [
-    1228,
-    1234
+    1110,
+    1115
    ],
-   "page": 18
+   "page": 18,
+   "bbox": [
+    286,
+    77,
+    397,
+    882
+   ],
+   "printedPage": 15
   },
   "columns": [
-   "요구사항 분류",
-   "제약사항"
+   "산출정보",
+   "UI/UX 표준 가이드, 화면 표준 정의서"
   ],
-  "rows": 5,
+  "rows": 4,
   "target": "",
   "rowKeys": [
+   "요구사항 분류",
    "요구사항 고유번호",
-   "요구사항 명칭",
-   "요구사항 세부내용",
-   "산출정보"
-  ]
+   "요구사항 명칭"
+  ],
+  "bbox": [
+   286,
+   77,
+   397,
+   882
+  ],
+  "nodeId": "D01.P03.C01"
  },
  {
-  "assetId": "T-01-17-3",
+  "assetId": "T-10-05-3",
   "kind": "table",
-  "cardId": "C-01-17",
+  "cardId": "C-10-05",
   "caption": "[표 p18-3]",
-  "summary": "요구사항 분류 |  | 품질",
+  "summary": "산출정보 |  | 웹 취약점 점검표",
   "anchor": {
    "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
    "lines": [
-    1238,
-    1244
+    1119,
+    1125
    ],
-   "page": 18
+   "page": 18,
+   "bbox": [
+    574,
+    77,
+    720,
+    882
+   ],
+   "printedPage": 15
   },
   "columns": [
-   "요구사항 분류",
-   "품질"
+   "산출정보",
+   "웹 취약점 점검표"
   ],
   "rows": 5,
   "target": "",
   "rowKeys": [
+   "[품질]",
+   "요구사항 분류",
    "요구사항 고유번호",
-   "요구사항 명칭",
-   "요구사항 세부내용",
-   "산출정보"
-  ]
+   "요구사항 명칭"
+  ],
+  "bbox": [
+   574,
+   77,
+   720,
+   882
+  ],
+  "nodeId": "D01.P03.C01"
  },
  {
-  "assetId": "T-01-18-1",
+  "assetId": "T-10-05-4",
   "kind": "table",
-  "cardId": "C-01-18",
+  "cardId": "C-10-05",
   "caption": "[표 p19-1]",
   "summary": "요구사항 분류 |  | 품질",
   "anchor": {
    "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
    "lines": [
-    1313,
-    1319
+    1192,
+    1196
    ],
-   "page": 19
+   "page": 19,
+   "bbox": [
+    72,
+    77,
+    152,
+    882
+   ],
+   "printedPage": 16
   },
   "columns": [
    "요구사항 분류",
    "품질"
   ],
-  "rows": 5,
+  "rows": 3,
   "target": "",
   "rowKeys": [
    "요구사항 고유번호",
-   "요구사항 명칭",
-   "요구사항 세부내용",
-   "산출정보"
-  ]
+   "요구사항 명칭"
+  ],
+  "bbox": [
+   72,
+   77,
+   152,
+   882
+  ],
+  "nodeId": "D01.P03.C01"
  },
  {
-  "assetId": "T-01-18-2",
+  "assetId": "T-10-05-5",
   "kind": "table",
-  "cardId": "C-01-18",
+  "cardId": "C-10-05",
   "caption": "[표 p19-2]",
-  "summary": "요구사항 분류 |  | 프로젝트 관리",
+  "summary": "산출정보 |  | 사용자 매뉴얼, 관리자 매뉴얼, 운영자 매뉴얼",
   "anchor": {
    "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
    "lines": [
-    1323,
-    1329
+    1200,
+    1206
    ],
-   "page": 19
+   "page": 19,
+   "bbox": [
+    275,
+    77,
+    421,
+    882
+   ],
+   "printedPage": 16
   },
   "columns": [
-   "요구사항 분류",
-   "프로젝트 관리"
+   "산출정보",
+   "사용자 매뉴얼, 관리자 매뉴얼, 운영자 매뉴얼"
   ],
   "rows": 5,
   "target": "",
   "rowKeys": [
+   "[프로젝트 관리]",
+   "요구사항 분류",
    "요구사항 고유번호",
-   "요구사항 명칭",
-   "요구사항 세부내용",
-   "산출정보"
-  ]
+   "요구사항 명칭"
+  ],
+  "bbox": [
+   275,
+   77,
+   421,
+   882
+  ],
+  "nodeId": "D01.P03.C01"
  },
  {
-  "assetId": "T-01-18-3",
+  "assetId": "T-10-05-6",
   "kind": "table",
-  "cardId": "C-01-18",
+  "cardId": "C-10-05",
   "caption": "[표 p19-3]",
-  "summary": "요구사항 분류 |  | 프로젝트 관리",
+  "summary": "산출정보 |  | 해당없음",
   "anchor": {
    "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
    "lines": [
-    1333,
-    1339
+    1210,
+    1215
    ],
-   "page": 19
+   "page": 19,
+   "bbox": [
+    627,
+    77,
+    742,
+    882
+   ],
+   "printedPage": 16
   },
   "columns": [
-   "요구사항 분류",
-   "프로젝트 관리"
+   "산출정보",
+   "해당없음"
   ],
-  "rows": 5,
+  "rows": 4,
   "target": "",
   "rowKeys": [
+   "요구사항 분류",
    "요구사항 고유번호",
-   "요구사항 명칭",
-   "요구사항 세부내용",
-   "산출정보"
-  ]
+   "요구사항 명칭"
+  ],
+  "bbox": [
+   627,
+   77,
+   742,
+   882
+  ],
+  "nodeId": "D01.P03.C01"
  },
  {
-  "assetId": "T-01-19-1",
+  "assetId": "T-10-06-1",
   "kind": "table",
-  "cardId": "C-01-19",
+  "cardId": "C-10-06",
   "caption": "[표 p20-1]",
   "summary": "요구사항 분류 |  | 프로젝트 관리",
   "anchor": {
    "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
    "lines": [
-    1409,
-    1415
+    1283,
+    1287
    ],
-   "page": 20
+   "page": 20,
+   "bbox": [
+    72,
+    77,
+    153,
+    882
+   ],
+   "printedPage": 17
   },
   "columns": [
    "요구사항 분류",
    "프로젝트 관리"
   ],
-  "rows": 5,
+  "rows": 3,
   "target": "",
   "rowKeys": [
    "요구사항 고유번호",
-   "요구사항 명칭",
-   "요구사항 세부내용",
-   "산출정보"
-  ]
+   "요구사항 명칭"
+  ],
+  "bbox": [
+   72,
+   77,
+   153,
+   882
+  ],
+  "nodeId": "D01.P03.C01"
  },
  {
-  "assetId": "T-01-19-2",
+  "assetId": "T-10-06-2",
   "kind": "table",
-  "cardId": "C-01-19",
+  "cardId": "C-10-06",
   "caption": "[표 p20-2]",
-  "summary": "요구사항 분류 |  | 프로젝트 관리",
+  "summary": "산출정보 |  | 프로젝트 수행계획서, 산출물 목록, 단계별 실행계획서, 보고계획서",
   "anchor": {
    "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
    "lines": [
-    1419,
-    1425
+    1291,
+    1296
    ],
-   "page": 20
+   "page": 20,
+   "bbox": [
+    435,
+    77,
+    550,
+    882
+   ],
+   "printedPage": 17
   },
   "columns": [
-   "요구사항 분류",
-   "프로젝트 관리"
-  ],
-  "rows": 5,
-  "target": "",
-  "rowKeys": [
-   "요구사항 고유번호",
-   "요구사항 명칭",
-   "요구사항 세부내용",
-   "산출정보"
-  ]
- },
- {
-  "assetId": "T-01-19-3",
-  "kind": "table",
-  "cardId": "C-01-19",
-  "caption": "[표 p20-3]",
-  "summary": "요구사항 분류 |  | 프로젝트 관리",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    1429,
-    1434
-   ],
-   "page": 20
-  },
-  "columns": [
-   "요구사항 분류",
-   "프로젝트 관리"
+   "산출정보",
+   "프로젝트 수행계획서, 산출물 목록, 단계별 실행계획서, 보고계획서"
   ],
   "rows": 4,
   "target": "",
   "rowKeys": [
-   "요구사항 고유번호",
-   "요구사항 명칭",
-   "요구사항 세부내용"
-  ]
- },
- {
-  "assetId": "T-01-21-1",
-  "kind": "table",
-  "cardId": "C-01-21",
-  "caption": "[표 p21-1]",
-  "summary": " |  | - 업무 분석․평가 방법 및 개발 계획 - 사업추진 일정 및 사업단 구성현황(인력투입 계획, 사무실 등) - 사업추진 기간 중 실시할 기술이전 및 교육계획 - 사업추진에 필요한 관련기관과의 협조사항 및 기타 사항 - 보안 서약서 • 주간/월간 보고서 - 계약일로부터 사업완료일까지 매주(매월) 착수계획서에 제시된 사업수행 절차에 따른 현재의 구체적",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    1490,
-    1492
-   ],
-   "page": 21
-  },
-  "columns": [
-   "- 업무 분석․평가 방법 및 개발 계획 - 사업추진 일정 및 사업단 구성현황(인력투입 계획, 사무실 등) - 사업추진 기간 중 실시할 기술이전 및 교육계획 - 사업추진에 필요한 관련기관과의 협조사항 및 기타 사항 - 보안 서약서 • 주간/월간 보고서 - 계약일로부터 사업완료일까지 매주(매월) 착수계획서에 제시된 사업수행 절차에 따른 현재의 구체적인 공정 및 진행사항, 업무추진 상 문제점 및 대응방안 등이 포함된 주간․월간 진도보고서를 작성ㆍ제출 - 추진 계획 대비 추진실적 - 주요 추진내용 및 단계적 산출물 - 주요 의사결정 및 협조사항 등 ※ 보고서의 진척율은 부산대학교 담당자가 산출물을 직접 확인하여, 공동 검증 후 명시하기로 함 • 완료보고서 - 완료 검수 후 14일 이내에 완료보고를 하며, 단계별 산출물과 최종산출물을 포함한 최종완료보고서를 함께 제출하여야 함 - 이때 제안요청서, 제안서, 계약서 등 업무범위에 포함된 사항이 반드시 포함하여야 함 - 무상유지보수에 대한 계획서, 하자보증, 이행보증증권(계약금액의 100분의 2)도 최종완료보고서와 함께 제출하여야 함 - 사업단계별 산출물의 종류, 내용, 제출시기 등을 명확하게 명시 - 산출물을 문서화함에 있어서 향후 후속사업 및 유지보수 등을 수행하는데 가장 효과적으로 참조할 수 있도록 문서화하여 제출해야 함 • 기타보고서 - 기타 사업을 수행함에 있어 필요하다고 판단되는 산출물과 주간/월간 회의시 작성의 필요가 있다고 결정된 산출물을 제출해야 함 - 회의록 취합본, 기타 업무협의서 - DB 설계, 구축 전략, 시스템프로그램, 응용프로그램 등 설치내역 및 성능테스트 보고서 - 기타 중요사항에 대한 보고서"
-  ],
-  "rows": 1,
-  "target": "",
-  "rowKeys": [
-   "산출정보"
-  ]
- },
- {
-  "assetId": "T-01-21-2",
-  "kind": "table",
-  "cardId": "C-01-21",
-  "caption": "[표 p21-2]",
-  "summary": "요구사항 분류 |  | 프로젝트 관리",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    1496,
-    1502
-   ],
-   "page": 21
-  },
-  "columns": [
    "요구사항 분류",
-   "프로젝트 관리"
-  ],
-  "rows": 5,
-  "target": "",
-  "rowKeys": [
    "요구사항 고유번호",
-   "요구사항 명칭",
-   "요구사항 세부내용",
-   "산출정보"
-  ]
+   "요구사항 명칭"
+  ],
+  "bbox": [
+   435,
+   77,
+   550,
+   882
+  ],
+  "nodeId": "D01.P03.C01"
  },
  {
-  "assetId": "T-01-22-1",
+  "assetId": "T-10-06-3",
   "kind": "table",
-  "cardId": "C-01-22",
+  "cardId": "C-10-06",
+  "caption": "[표 p20-3]",
+  "summary": "산출정보 |  | WBS, 산출물 내역서, 산출물 검토 결과서",
+  "anchor": {
+   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
+   "lines": [
+    1300,
+    1305
+   ],
+   "page": 20,
+   "bbox": [
+    675,
+    77,
+    779,
+    882
+   ],
+   "printedPage": 17
+  },
+  "columns": [
+   "산출정보",
+   "WBS, 산출물 내역서, 산출물 검토 결과서"
+  ],
+  "rows": 4,
+  "target": "",
+  "rowKeys": [
+   "요구사항 분류",
+   "요구사항 고유번호",
+   "요구사항 명칭"
+  ],
+  "bbox": [
+   675,
+   77,
+   779,
+   882
+  ],
+  "nodeId": "D01.P03.C01"
+ },
+ {
+  "assetId": "T-10-06-4",
+  "kind": "table",
+  "cardId": "C-10-06",
+  "caption": "[표 p21-1]",
+  "summary": "산출정보 |  | 착수보고서, 주간보고서, 월간보고서, 완료보고서, 회의록",
+  "anchor": {
+   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
+   "lines": [
+    1360,
+    1365
+   ],
+   "page": 21,
+   "bbox": [
+    657,
+    77,
+    769,
+    882
+   ],
+   "printedPage": 18
+  },
+  "columns": [
+   "산출정보",
+   "착수보고서, 주간보고서, 월간보고서, 완료보고서, 회의록"
+  ],
+  "rows": 4,
+  "target": "",
+  "rowKeys": [
+   "요구사항 분류",
+   "요구사항 고유번호",
+   "요구사항 명칭"
+  ],
+  "bbox": [
+   657,
+   77,
+   769,
+   882
+  ],
+  "nodeId": "D01.P03.C01"
+ },
+ {
+  "assetId": "T-10-07-1",
+  "kind": "table",
+  "cardId": "C-10-07",
   "caption": "[표 p22-1]",
   "summary": "요구사항 분류 |  | 프로젝트 관리",
   "anchor": {
    "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
    "lines": [
-    1565,
-    1571
+    1426,
+    1430
    ],
-   "page": 22
+   "page": 22,
+   "bbox": [
+    72,
+    77,
+    155,
+    882
+   ],
+   "printedPage": 19
   },
   "columns": [
    "요구사항 분류",
    "프로젝트 관리"
   ],
-  "rows": 5,
+  "rows": 3,
   "target": "",
   "rowKeys": [
    "요구사항 고유번호",
-   "요구사항 명칭",
-   "요구사항 세부내용",
-   "산출정보"
-  ]
+   "요구사항 명칭"
+  ],
+  "bbox": [
+   72,
+   77,
+   155,
+   882
+  ],
+  "nodeId": "D01.P03.C01"
  },
  {
-  "assetId": "T-01-22-2",
+  "assetId": "T-10-07-2",
   "kind": "table",
-  "cardId": "C-01-22",
+  "cardId": "C-10-07",
   "caption": "[표 p22-2]",
-  "summary": "요구사항 분류 |  | 프로젝트 관리",
+  "summary": "산출정보 |  | 이슈관리대장, 위험관리대장, 리스크 대응계획서",
   "anchor": {
    "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
    "lines": [
-    1575,
-    1581
+    1434,
+    1439
    ],
-   "page": 22
+   "page": 22,
+   "bbox": [
+    304,
+    77,
+    424,
+    882
+   ],
+   "printedPage": 19
   },
   "columns": [
-   "요구사항 분류",
-   "프로젝트 관리"
+   "산출정보",
+   "이슈관리대장, 위험관리대장, 리스크 대응계획서"
   ],
-  "rows": 5,
+  "rows": 4,
   "target": "",
   "rowKeys": [
+   "요구사항 분류",
    "요구사항 고유번호",
-   "요구사항 명칭",
-   "요구사항 세부내용",
-   "산출정보"
-  ]
+   "요구사항 명칭"
+  ],
+  "bbox": [
+   304,
+   77,
+   424,
+   882
+  ],
+  "nodeId": "D01.P03.C01"
  },
  {
-  "assetId": "T-01-23-1",
+  "assetId": "T-10-07-3",
   "kind": "table",
-  "cardId": "C-01-23",
+  "cardId": "C-10-07",
   "caption": "[표 p23-1]",
   "summary": "요구사항 분류 |  | 프로젝트 지원",
   "anchor": {
    "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
    "lines": [
-    1643,
-    1649
+    1500,
+    1504
    ],
-   "page": 23
+   "page": 23,
+   "bbox": [
+    105,
+    77,
+    187,
+    882
+   ],
+   "printedPage": 20
   },
   "columns": [
    "요구사항 분류",
    "프로젝트 지원"
   ],
-  "rows": 5,
+  "rows": 3,
   "target": "",
   "rowKeys": [
    "요구사항 고유번호",
-   "요구사항 명칭",
-   "요구사항 세부내용",
-   "산출정보"
-  ]
+   "요구사항 명칭"
+  ],
+  "bbox": [
+   105,
+   77,
+   187,
+   882
+  ],
+  "nodeId": "D01.P03.C01"
  },
  {
-  "assetId": "T-01-23-2",
+  "assetId": "T-10-07-4",
   "kind": "table",
-  "cardId": "C-01-23",
+  "cardId": "C-10-07",
   "caption": "[표 p23-2]",
-  "summary": "요구사항 분류 |  | 프로젝트 지원",
+  "summary": "산출정보 |  | 하자보수계획서, 하자보수 지원체계도",
   "anchor": {
    "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
    "lines": [
-    1653,
-    1658
+    1508,
+    1513
    ],
-   "page": 23
+   "page": 23,
+   "bbox": [
+    526,
+    77,
+    653,
+    882
+   ],
+   "printedPage": 20
   },
   "columns": [
-   "요구사항 분류",
-   "프로젝트 지원"
+   "산출정보",
+   "하자보수계획서, 하자보수 지원체계도"
   ],
   "rows": 4,
   "target": "",
   "rowKeys": [
+   "요구사항 분류",
    "요구사항 고유번호",
-   "요구사항 명칭",
-   "요구사항 세부내용"
-  ]
+   "요구사항 명칭"
+  ],
+  "bbox": [
+   526,
+   77,
+   653,
+   882
+  ],
+  "nodeId": "D01.P03.C01"
  },
  {
-  "assetId": "T-01-23-3",
+  "assetId": "T-10-08-1",
   "kind": "table",
-  "cardId": "C-01-23",
+  "cardId": "C-10-08",
   "caption": "[표 p24-1]",
-  "summary": " |  | 시스템을 운영하는데 필요한 사항과 장애 대처 방법 등이 포함되어야 함 • 제안사는 필요한 경우 부산대학교와 협의하여 관리자/운영자에게 관련된 기술을 습득할 수 있도록 다른 교육기관을 활용하여 교육을 제시할 수 있음 • 사전에 대상자별(업무담당자, 시스템 관리자/운영자 등) 교육 일정 및 교재(매뉴얼)를 제공하여야 함 • 사용자 교육은 최소 2회 ",
+  "summary": "산출정보 |  | 교육계획서, 사용자/관리자 매뉴얼, 인수인계 확인서",
   "anchor": {
    "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
    "lines": [
-    1721,
-    1723
+    1575,
+    1580
    ],
-   "page": 23
+   "page": 24,
+   "bbox": [
+    284,
+    77,
+    402,
+    882
+   ],
+   "printedPage": 21
   },
   "columns": [
-   "시스템을 운영하는데 필요한 사항과 장애 대처 방법 등이 포함되어야 함 • 제안사는 필요한 경우 부산대학교와 협의하여 관리자/운영자에게 관련된 기술을 습득할 수 있도록 다른 교육기관을 활용하여 교육을 제시할 수 있음 • 사전에 대상자별(업무담당자, 시스템 관리자/운영자 등) 교육 일정 및 교재(매뉴얼)를 제공하여야 함 • 사용자 교육은 최소 2회 이상 실시하여야 하며, 관련 경비는 제안사가 부담하여야 함 • 구체적인 교육 대상과 일정은 부산대학교와 협의하여 결정함 • 기타 부산대학교가 시스템 개발, 운영, 활용을 위해 필요한 교육을 요청할 경우, 제안사는 이에 응해야 함"
+   "산출정보",
+   "교육계획서, 사용자/관리자 매뉴얼, 인수인계 확인서"
   ],
-  "rows": 1,
+  "rows": 4,
   "target": "",
   "rowKeys": [
-   "산출정보"
-  ]
+   "요구사항 분류",
+   "요구사항 고유번호",
+   "요구사항 명칭"
+  ],
+  "bbox": [
+   284,
+   77,
+   402,
+   882
+  ],
+  "nodeId": "D01.P03.C01"
  },
  {
-  "assetId": "T-01-24-1",
+  "assetId": "T-10-08-2",
   "kind": "table",
-  "cardId": "C-01-24",
+  "cardId": "C-10-08",
   "caption": "[표 p24-2]",
-  "summary": "요구사항 분류 |  | 프로젝트 지원",
+  "summary": "산출정보 |  | 운영 매뉴얼, 인수인계 확인서",
   "anchor": {
    "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
    "lines": [
-    1727,
-    1733
+    1584,
+    1589
    ],
-   "page": 24
+   "page": 24,
+   "bbox": [
+    627,
+    77,
+    747,
+    882
+   ],
+   "printedPage": 21
   },
   "columns": [
-   "요구사항 분류",
-   "프로젝트 지원"
+   "산출정보",
+   "운영 매뉴얼, 인수인계 확인서"
   ],
-  "rows": 5,
+  "rows": 4,
   "target": "",
   "rowKeys": [
-   "요구사항 고유번호",
-   "요구사항 명칭",
-   "요구사항 세부내용",
-   "산출정보"
-  ]
- },
- {
-  "assetId": "T-01-24-2",
-  "kind": "table",
-  "cardId": "C-01-24",
-  "caption": "[표 p24-3]",
-  "summary": "요구사항 분류 |  | 프로젝트 지원",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    1737,
-    1743
-   ],
-   "page": 24
-  },
-  "columns": [
    "요구사항 분류",
-   "프로젝트 지원"
-  ],
-  "rows": 5,
-  "target": "",
-  "rowKeys": [
    "요구사항 고유번호",
-   "요구사항 명칭",
-   "요구사항 세부내용",
-   "산출정보"
-  ]
+   "요구사항 명칭"
+  ],
+  "bbox": [
+   627,
+   77,
+   747,
+   882
+  ],
+  "nodeId": "D01.P03.C01"
  },
  {
-  "assetId": "T-01-24-3",
+  "assetId": "T-10-08-3",
   "kind": "table",
-  "cardId": "C-01-24",
+  "cardId": "C-10-08",
   "caption": "[표 p25-1]",
   "summary": "요구사항 분류 |  | 프로젝트 지원",
   "anchor": {
    "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
    "lines": [
-    1789,
-    1795
+    1633,
+    1637
    ],
-   "page": 24
+   "page": 25,
+   "bbox": [
+    72,
+    77,
+    160,
+    882
+   ],
+   "printedPage": 22
   },
   "columns": [
    "요구사항 분류",
    "프로젝트 지원"
   ],
-  "rows": 5,
+  "rows": 3,
   "target": "",
   "rowKeys": [
    "요구사항 고유번호",
-   "요구사항 명칭",
-   "요구사항 세부내용",
-   "산출정보"
-  ]
+   "요구사항 명칭"
+  ],
+  "bbox": [
+   72,
+   77,
+   160,
+   882
+  ],
+  "nodeId": "D01.P03.C01"
  },
  {
-  "assetId": "T-01-26-1",
+  "assetId": "T-11-01-1",
   "kind": "table",
-  "cardId": "C-01-26",
+  "cardId": "C-11-01",
   "caption": "[표 p26-1]",
   "summary": "요구사항 분류 |  | 프로젝트 지원",
   "anchor": {
    "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
    "lines": [
-    1858,
-    1864
+    1699,
+    1703
    ],
-   "page": 26
+   "page": 26,
+   "bbox": [
+    72,
+    77,
+    155,
+    882
+   ],
+   "printedPage": 23
   },
   "columns": [
    "요구사항 분류",
    "프로젝트 지원"
-  ],
-  "rows": 5,
-  "target": "",
-  "rowKeys": [
-   "요구사항 고유번호",
-   "요구사항 명칭",
-   "요구사항 세부내용",
-   "산출정보"
-  ]
- },
- {
-  "assetId": "T-01-26-2",
-  "kind": "table",
-  "cardId": "C-01-26",
-  "caption": "[표 p26-2]",
-  "summary": "요구사항 분류 |  | 프로젝트 지원",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    1868,
-    1874
-   ],
-   "page": 26
-  },
-  "columns": [
-   "요구사항 분류",
-   "프로젝트 지원"
-  ],
-  "rows": 5,
-  "target": "",
-  "rowKeys": [
-   "요구사항 고유번호",
-   "요구사항 명칭",
-   "요구사항 세부내용",
-   "산출정보"
-  ]
- },
- {
-  "assetId": "T-01-26-3",
-  "kind": "table",
-  "cardId": "C-01-26",
-  "caption": "[표 p26-3]",
-  "summary": "요구사항 분류 |  | 프로젝트 지원",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    1878,
-    1884
-   ],
-   "page": 26
-  },
-  "columns": [
-   "요구사항 분류",
-   "프로젝트 지원"
-  ],
-  "rows": 5,
-  "target": "",
-  "rowKeys": [
-   "요구사항 고유번호",
-   "요구사항 명칭",
-   "요구사항 세부내용",
-   "산출정보"
-  ]
- },
- {
-  "assetId": "T-01-30-1",
-  "kind": "table",
-  "cardId": "C-01-30",
-  "caption": "[표 p30-3]",
-  "summary": "1. 사업이해도 | 제안사는 해당사업의 제안요청 내용을 명확하게 이해하고 본 제안의 목적, 범위, 전제조건 및 제안의 특징 및 장점을 요약하여 기술하여야 한다. 목표시스템 구성도 및 구성 체계를 제시하여야 한다.",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2023,
-    2027
-   ],
-   "page": 30
-  },
-  "columns": [
-   "1. 사업이해도",
-   "제안사는 해당사업의 제안요청 내용을 명확하게 이해하고 본 제안의 목적, 범위, 전제조건 및 제안의 특징 및 장점을 요약하여 기술하여야 한다. 목표시스템 구성도 및 구성 체계를 제시하여야 한다."
   ],
   "rows": 3,
   "target": "",
   "rowKeys": [
-   "2. 추진전략",
-   "3. 적용기술",
-   "4. 개발방법론"
-  ]
+   "요구사항 고유번호",
+   "요구사항 명칭"
+  ],
+  "bbox": [
+   72,
+   77,
+   155,
+   882
+  ],
+  "nodeId": "D01.P03.C02"
  },
  {
-  "assetId": "F-01-30-1",
-  "kind": "figure",
-  "cardId": "C-01-30",
-  "caption": "p30 이미지 1",
-  "summary": "p30 이미지 1",
+  "assetId": "T-11-01-2",
+  "kind": "table",
+  "cardId": "C-11-01",
+  "caption": "[표 p26-2]",
+  "summary": "산출정보 |  | 보안서약서, 보안교육 계획서, 보안교육 결과보고서",
   "anchor": {
    "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
    "lines": [
-    2029,
-    2029
+    1707,
+    1712
    ],
-   "page": 30
+   "page": 26,
+   "bbox": [
+    265,
+    77,
+    385,
+    882
+   ],
+   "printedPage": 23
   },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p30-1",
-  "rowKeys": []
+  "columns": [
+   "산출정보",
+   "보안서약서, 보안교육 계획서, 보안교육 결과보고서"
+  ],
+  "rows": 4,
+  "target": "",
+  "rowKeys": [
+   "요구사항 분류",
+   "요구사항 고유번호",
+   "요구사항 명칭"
+  ],
+  "bbox": [
+   265,
+   77,
+   385,
+   882
+  ],
+  "nodeId": "D01.P03.C02"
  },
  {
-  "assetId": "T-01-33-1",
+  "assetId": "T-11-01-3",
   "kind": "table",
-  "cardId": "C-01-33",
+  "cardId": "C-11-01",
+  "caption": "[표 p26-3]",
+  "summary": "산출정보 |  | 표준용어사전, 데이터 명명규칙",
+  "anchor": {
+   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
+   "lines": [
+    1716,
+    1721
+   ],
+   "page": 26,
+   "bbox": [
+    489,
+    77,
+    609,
+    882
+   ],
+   "printedPage": 23
+  },
+  "columns": [
+   "산출정보",
+   "표준용어사전, 데이터 명명규칙"
+  ],
+  "rows": 4,
+  "target": "",
+  "rowKeys": [
+   "요구사항 분류",
+   "요구사항 고유번호",
+   "요구사항 명칭"
+  ],
+  "bbox": [
+   489,
+   77,
+   609,
+   882
+  ],
+  "nodeId": "D01.P03.C02"
+ },
+ {
+  "assetId": "T-14-02-1",
+  "kind": "table",
+  "cardId": "C-14-02",
+  "caption": "[표 p30-1]",
+  "summary": "항 목 | 작 성 방 법",
+  "anchor": {
+   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
+   "lines": [
+    1861,
+    1863
+   ],
+   "page": 30,
+   "bbox": [
+    455,
+    78,
+    503,
+    841
+   ],
+   "printedPage": 27
+  },
+  "columns": [
+   "항 목",
+   "작 성 방 법"
+  ],
+  "rows": 1,
+  "target": "",
+  "rowKeys": [
+   "Ⅰ. 일반현황"
+  ],
+  "bbox": [
+   455,
+   78,
+   503,
+   841
+  ],
+  "nodeId": "D01.P04.C04.S19"
+ },
+ {
+  "assetId": "T-14-02-2",
+  "kind": "table",
+  "cardId": "C-14-02",
+  "caption": "[표 p30-2]",
+  "summary": "Ⅲ. 기술 및 기능 | ",
+  "anchor": {
+   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
+   "lines": [
+    1867,
+    1869
+   ],
+   "page": 30,
+   "bbox": [
+    828,
+    78,
+    893,
+    841
+   ],
+   "printedPage": 27
+  },
+  "columns": [
+   "Ⅲ. 기술 및 기능"
+  ],
+  "rows": 1,
+  "target": "",
+  "rowKeys": [
+   "1. 기능 요구사항"
+  ],
+  "bbox": [
+   828,
+   78,
+   893,
+   841
+  ],
+  "nodeId": "D01.P04.C04.S19"
+ },
+ {
+  "assetId": "T-14-03-1",
+  "kind": "table",
+  "cardId": "C-14-03",
   "caption": "[표 p31-1]",
   "summary": "2. 보안 요구사항 | 보안요구사항 및 시스템과의 관련성을 분석하고 적용할 보안기술, 표준, 제안방안 등을 구체적으로 제시하여야 한다.",
   "anchor": {
    "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
    "lines": [
-    2094,
-    2098
+    1934,
+    1941
    ],
-   "page": 31
+   "page": 31,
+   "bbox": [
+    72,
+    78,
+    345,
+    841
+   ],
+   "printedPage": 28
   },
   "columns": [
    "2. 보안 요구사항",
    "보안요구사항 및 시스템과의 관련성을 분석하고 적용할 보안기술, 표준, 제안방안 등을 구체적으로 제시하여야 한다."
   ],
-  "rows": 3,
+  "rows": 6,
   "target": "",
   "rowKeys": [
    "3. 데이터 요구사항",
    "4. 시스템운영 요구사항",
-   "5. 제약사항"
-  ]
- },
- {
-  "assetId": "T-01-33-2",
-  "kind": "table",
-  "cardId": "C-01-33",
-  "caption": "[표 p31-2]",
-  "summary": "1. 성능 요구사항 | 구현하고자 하는 기능을 통해 요구 성능이 충족되도록 방법론 및 분석 도구, 구 현 및 테스트 방안을 구체적으로 제시하여야 함",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2102,
-    2105
-   ],
-   "page": 31
-  },
-  "columns": [
+   "5. 제약사항",
+   "Ⅳ. 성능 및 품질",
    "1. 성능 요구사항",
-   "구현하고자 하는 기능을 통해 요구 성능이 충족되도록 방법론 및 분석 도구, 구 현 및 테스트 방안을 구체적으로 제시하여야 함"
+   "2. 품질 요구사항"
   ],
-  "rows": 2,
-  "target": "",
-  "rowKeys": [
-   "2. 품질 요구사항",
-   "3. 인터페이스 요구사항"
-  ]
+  "bbox": [
+   72,
+   78,
+   345,
+   841
+  ],
+  "nodeId": "D01.P04.C04.S24"
  },
  {
-  "assetId": "T-01-33-3",
+  "assetId": "T-14-03-2",
   "kind": "table",
-  "cardId": "C-01-33",
-  "caption": "[표 p31-3]",
-  "summary": "1. 관리방법론 | 사업위험, 사업진도, 사업수행 시 보안을 관리하는 방법, 사업수행 성과물이나 산출 물의 형상 및 문서를 관리하는 방법 등을 구체적으로 제시하여야 함 또한, 문제 발생시 보고 체계 및 위험관리 방안을 구체적으로 제시하여야 함",
+  "cardId": "C-14-03",
+  "caption": "[표 p31-2]",
+  "summary": "2. 일정계획 | 사업수행에 필요한 활동을 도출하여 정확한 일정을 제시하여야 함",
   "anchor": {
    "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
    "lines": [
-    2109,
-    2111
+    1945,
+    1947
    ],
-   "page": 31
+   "page": 31,
+   "bbox": [
+    508,
+    78,
+    554,
+    841
+   ],
+   "printedPage": 28
   },
   "columns": [
-   "1. 관리방법론",
-   "사업위험, 사업진도, 사업수행 시 보안을 관리하는 방법, 사업수행 성과물이나 산출 물의 형상 및 문서를 관리하는 방법 등을 구체적으로 제시하여야 함 또한, 문제 발생시 보고 체계 및 위험관리 방안을 구체적으로 제시하여야 함"
+   "2. 일정계획",
+   "사업수행에 필요한 활동을 도출하여 정확한 일정을 제시하여야 함"
   ],
   "rows": 1,
   "target": "",
   "rowKeys": [
-   "2. 일정계획"
-  ]
+   "Ⅵ. 프로젝트 지원"
+  ],
+  "bbox": [
+   508,
+   78,
+   554,
+   841
+  ],
+  "nodeId": "D01.P04.C04.S24"
  },
  {
-  "assetId": "T-01-33-4",
+  "assetId": "T-14-03-3",
   "kind": "table",
-  "cardId": "C-01-33",
-  "caption": "[표 p31-4]",
-  "summary": "1. 품질보증 | 조직, 방법, 절차 등 해당 사업의 수행을 위한 품질보증 방안을 제시하여야 함 ※ ｢소프트웨어 진흥법」제21조(소프트웨어프로세스 품질인증) 등 대외적으로 인정받을 만한 품질보증 관련 인증",
+  "cardId": "C-14-03",
+  "caption": "[표 p31-3]",
+  "summary": "3. 교육훈련 | 사용자, 관리자 등 시스템의 이용대상자별로 구분하여 교육훈련 방법, 내용, 교 육일정, 교육훈련 조직 등을 상세히 제시하여야 함",
   "anchor": {
    "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
    "lines": [
-    2115,
-    2122
+    1951,
+    1956
    ],
-   "page": 31
+   "page": 31,
+   "bbox": [
+    685,
+    78,
+    874,
+    841
+   ],
+   "printedPage": 28
   },
   "columns": [
-   "1. 품질보증",
-   "조직, 방법, 절차 등 해당 사업의 수행을 위한 품질보증 방안을 제시하여야 함 ※ ｢소프트웨어 진흥법」제21조(소프트웨어프로세스 품질인증) 등 대외적으로 인정받을 만한 품질보증 관련 인증"
+   "3. 교육훈련",
+   "사용자, 관리자 등 시스템의 이용대상자별로 구분하여 교육훈련 방법, 내용, 교 육일정, 교육훈련 조직 등을 상세히 제시하여야 함"
   ],
-  "rows": 6,
+  "rows": 4,
   "target": "",
   "rowKeys": [
-   "2. 시험운영",
-   "3. 교육훈련",
    "4. 유지관리",
    "5. 하자보수",
    "6. 기밀보안",
    "7. 비상대책"
-  ]
+  ],
+  "bbox": [
+   685,
+   78,
+   874,
+   841
+  ],
+  "nodeId": "D01.P04.C04.S24"
  },
  {
-  "assetId": "F-01-33-1",
-  "kind": "figure",
-  "cardId": "C-01-33",
-  "caption": "p31 이미지 1",
-  "summary": "!p31 이미지 2",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2124,
-    2124
-   ],
-   "page": 31
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p31-1",
-  "rowKeys": []
- },
- {
-  "assetId": "F-01-33-2",
-  "kind": "figure",
-  "cardId": "C-01-33",
-  "caption": "p31 이미지 2",
-  "summary": "!p31 이미지 1!p31 이미지 3",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2125,
-    2125
-   ],
-   "page": 31
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p31-2",
-  "rowKeys": []
- },
- {
-  "assetId": "F-01-33-3",
-  "kind": "figure",
-  "cardId": "C-01-33",
-  "caption": "p31 이미지 3",
-  "summary": "!p31 이미지 2!p31 이미지 4",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2126,
-    2126
-   ],
-   "page": 31
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p31-3",
-  "rowKeys": []
- },
- {
-  "assetId": "F-01-33-4",
-  "kind": "figure",
-  "cardId": "C-01-33",
-  "caption": "p31 이미지 4",
-  "summary": "!p31 이미지 3!p31 이미지 5",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2127,
-    2127
-   ],
-   "page": 31
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p31-4",
-  "rowKeys": []
- },
- {
-  "assetId": "F-01-33-5",
-  "kind": "figure",
-  "cardId": "C-01-33",
-  "caption": "p31 이미지 5",
-  "summary": "!p31 이미지 4!p31 이미지 6",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2128,
-    2128
-   ],
-   "page": 31
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p31-5",
-  "rowKeys": []
- },
- {
-  "assetId": "F-01-33-6",
-  "kind": "figure",
-  "cardId": "C-01-33",
-  "caption": "p31 이미지 6",
-  "summary": "!p31 이미지 5!p31 이미지 7",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2129,
-    2129
-   ],
-   "page": 31
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p31-6",
-  "rowKeys": []
- },
- {
-  "assetId": "F-01-33-7",
-  "kind": "figure",
-  "cardId": "C-01-33",
-  "caption": "p31 이미지 7",
-  "summary": "!p31 이미지 6!p31 이미지 8",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2130,
-    2130
-   ],
-   "page": 31
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p31-7",
-  "rowKeys": []
- },
- {
-  "assetId": "F-01-33-8",
-  "kind": "figure",
-  "cardId": "C-01-33",
-  "caption": "p31 이미지 8",
-  "summary": "!p31 이미지 7!p31 이미지 9",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2131,
-    2131
-   ],
-   "page": 31
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p31-8",
-  "rowKeys": []
- },
- {
-  "assetId": "F-01-33-9",
-  "kind": "figure",
-  "cardId": "C-01-33",
-  "caption": "p31 이미지 9",
-  "summary": "!p31 이미지 8!p31 이미지 10",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2132,
-    2132
-   ],
-   "page": 31
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p31-9",
-  "rowKeys": []
- },
- {
-  "assetId": "F-01-33-10",
-  "kind": "figure",
-  "cardId": "C-01-33",
-  "caption": "p31 이미지 10",
-  "summary": "!p31 이미지 9",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2133,
-    2133
-   ],
-   "page": 31
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p31-10",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-01-1",
-  "kind": "figure",
-  "cardId": "C-02-01",
-  "caption": "p32 이미지 1",
-  "summary": "증명서를 소지한 업체에 한하여 입찰 참여 가능!p32 이미지 2",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2163,
-    2163
-   ],
-   "page": 32
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p32-1",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-01-2",
-  "kind": "figure",
-  "cardId": "C-02-01",
-  "caption": "p32 이미지 2",
-  "summary": "!p32 이미지 1!p32 이미지 3",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2164,
-    2164
-   ],
-   "page": 32
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p32-2",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-01-3",
-  "kind": "figure",
-  "cardId": "C-02-01",
-  "caption": "p32 이미지 3",
-  "summary": "!p32 이미지 2!p32 이미지 4",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2165,
-    2165
-   ],
-   "page": 32
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p32-3",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-01-4",
-  "kind": "figure",
-  "cardId": "C-02-01",
-  "caption": "p32 이미지 4",
-  "summary": "!p32 이미지 3!p32 이미지 5",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2166,
-    2166
-   ],
-   "page": 32
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p32-4",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-01-5",
-  "kind": "figure",
-  "cardId": "C-02-01",
-  "caption": "p32 이미지 5",
-  "summary": "!p32 이미지 4!p32 이미지 6",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2167,
-    2167
-   ],
-   "page": 32
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p32-5",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-01-6",
-  "kind": "figure",
-  "cardId": "C-02-01",
-  "caption": "p32 이미지 6",
-  "summary": "!p32 이미지 5",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2168,
-    2168
-   ],
-   "page": 32
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p32-6",
-  "rowKeys": []
- },
- {
-  "assetId": "T-02-03-1",
+  "assetId": "T-16-01-1",
   "kind": "table",
-  "cardId": "C-02-03",
+  "cardId": "C-16-01",
   "caption": "[표 p33-1]",
-  "summary": "평가부문 |  | 평가항목 | 평가기준 | 배점",
+  "summary": " | 평가부문 | 평가항목 | 평가기준 | 배점",
   "anchor": {
    "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
    "lines": [
-    2216,
-    2220
+    2036,
+    2040
    ],
-   "page": 33
+   "page": 33,
+   "bbox": [
+    798,
+    77,
+    900,
+    884
+   ],
+   "printedPage": 30
   },
   "columns": [
    "평가부문",
@@ -2486,155 +2026,37 @@
   "rows": 3,
   "target": "",
   "rowKeys": [
-   "정성적 기술 평가 (80)"
-  ]
+   "정성적 기술",
+   "평가 (80)"
+  ],
+  "bbox": [
+   798,
+   77,
+   900,
+   884
+  ],
+  "nodeId": "D01.P05.C03"
  },
  {
-  "assetId": "F-02-03-1",
-  "kind": "figure",
-  "cardId": "C-02-03",
-  "caption": "p33 이미지 1",
-  "summary": "!p33 이미지 2",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2222,
-    2222
-   ],
-   "page": 33
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p33-1",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-03-2",
-  "kind": "figure",
-  "cardId": "C-02-03",
-  "caption": "p33 이미지 2",
-  "summary": "!p33 이미지 1!p33 이미지 3",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2223,
-    2223
-   ],
-   "page": 33
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p33-2",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-03-3",
-  "kind": "figure",
-  "cardId": "C-02-03",
-  "caption": "p33 이미지 3",
-  "summary": "!p33 이미지 2!p33 이미지 4",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2224,
-    2224
-   ],
-   "page": 33
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p33-3",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-03-4",
-  "kind": "figure",
-  "cardId": "C-02-03",
-  "caption": "p33 이미지 4",
-  "summary": "!p33 이미지 3!p33 이미지 5",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2225,
-    2225
-   ],
-   "page": 33
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p33-4",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-03-5",
-  "kind": "figure",
-  "cardId": "C-02-03",
-  "caption": "p33 이미지 5",
-  "summary": "!p33 이미지 4!p33 이미지 6",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2226,
-    2226
-   ],
-   "page": 33
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p33-5",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-03-6",
-  "kind": "figure",
-  "cardId": "C-02-03",
-  "caption": "p33 이미지 6",
-  "summary": "!p33 이미지 5!p33 이미지 7",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2227,
-    2227
-   ],
-   "page": 33
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p33-6",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-03-7",
-  "kind": "figure",
-  "cardId": "C-02-03",
-  "caption": "p33 이미지 7",
-  "summary": "!p33 이미지 6",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2228,
-    2228
-   ],
-   "page": 33
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p33-7",
-  "rowKeys": []
- },
- {
-  "assetId": "T-02-04-1",
+  "assetId": "T-17-01-1",
   "kind": "table",
-  "cardId": "C-02-04",
+  "cardId": "C-17-01",
   "caption": "[표 p34-1]",
-  "summary": "평가부문 |  | 평가항목 | 평가기준 | 배점",
+  "summary": "평가부문 | 평가항목 | 평가기준 | 배점",
   "anchor": {
    "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
    "lines": [
-    2330,
-    2347
+    2142,
+    2149
    ],
-   "page": 34
+   "page": 34,
+   "bbox": [
+    72,
+    77,
+    289,
+    884
+   ],
+   "printedPage": 31
   },
   "columns": [
    "평가부문",
@@ -2642,58 +2064,160 @@
    "평가기준",
    "배점"
   ],
-  "rows": 16,
-  "target": "",
-  "rowKeys": []
- },
- {
-  "assetId": "T-02-06-1",
-  "kind": "table",
-  "cardId": "C-02-06",
-  "caption": "[표 p35-1]",
-  "summary": "평가부문 |  | 평가항목 | 평가기준 | 배점",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2451,
-    2462
-   ],
-   "page": 35
-  },
-  "columns": [
-   "평가부문",
-   "평가항목",
-   "평가기준",
-   "배점"
-  ],
-  "rows": 10,
+  "rows": 6,
   "target": "",
   "rowKeys": [
-   "정량적 기술 평가 (10)",
-   "기술평가 소개",
-   "가격 평가 (10)",
-   "합계"
-  ]
+   "기술 및"
+  ],
+  "bbox": [
+   72,
+   77,
+   289,
+   884
+  ],
+  "nodeId": "D01.P05.C03"
  },
  {
-  "assetId": "T-02-06-2",
+  "assetId": "T-17-01-2",
   "kind": "table",
-  "cardId": "C-02-06",
-  "caption": "[표 p35-2]",
-  "summary": "회사채에 대한 신용평가 등급 | 기업어음에 대한 신용평가 등급 | 기업신용평가등급 | 배 점",
+  "cardId": "C-17-01",
+  "caption": "[표 p34-2]",
+  "summary": " |  | 소계 | 20",
   "anchor": {
    "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
    "lines": [
-    2466,
-    2475
+    2153,
+    2156
    ],
-   "page": 35
+   "page": 34,
+   "bbox": [
+    427,
+    133,
+    544,
+    884
+   ],
+   "printedPage": 31
   },
   "columns": [
-   "회사채에 대한 신용평가 등급",
-   "기업어음에 대한 신용평가 등급",
+   "소계",
+   "20"
+  ],
+  "rows": 2,
+  "target": "",
+  "rowKeys": [
+   "성능 및 품질"
+  ],
+  "bbox": [
+   427,
+   133,
+   544,
+   884
+  ],
+  "nodeId": "D01.P05.C03"
+ },
+ {
+  "assetId": "T-17-01-3",
+  "kind": "table",
+  "cardId": "C-17-01",
+  "caption": "[표 p34-3]",
+  "summary": "(10) | 일정계획 | 사업수행에 필요한 수행기간과 세부일정이 구체적으로 제시되었는지 평가 한다. 또한 각 활동에 필요한 일정 계획이 적절히 수립되었는지를 평가한다. | 5",
+  "anchor": {
+   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
+   "lines": [
+    2160,
+    2162
+   ],
+   "page": 34,
+   "bbox": [
+    703,
+    133,
+    751,
+    884
+   ],
+   "printedPage": 31
+  },
+  "columns": [
+   "(10)",
+   "일정계획",
+   "사업수행에 필요한 수행기간과 세부일정이 구체적으로 제시되었는지 평가 한다. 또한 각 활동에 필요한 일정 계획이 적절히 수립되었는지를 평가한다.",
+   "5"
+  ],
+  "rows": 1,
+  "target": "",
+  "rowKeys": [],
+  "bbox": [
+   703,
+   133,
+   751,
+   884
+  ],
+  "nodeId": "D01.P05.C03"
+ },
+ {
+  "assetId": "T-17-03-1",
+  "kind": "table",
+  "cardId": "C-17-03",
+  "caption": "[표 p35-1]",
+  "summary": " |  |  | 소계 | 15",
+  "anchor": {
+   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
+   "lines": [
+    2265,
+    2271
+   ],
+   "page": 35,
+   "bbox": [
+    228,
+    77,
+    342,
+    884
+   ],
+   "printedPage": 32
+  },
+  "columns": [
+   "소계",
+   "15"
+  ],
+  "rows": 5,
+  "target": "",
+  "rowKeys": [
+   "정량적 기술",
+   "평가",
+   "(10)"
+  ],
+  "bbox": [
+   228,
+   77,
+   342,
+   884
+  ],
+  "nodeId": "D01.P05.C03.S03"
+ },
+ {
+  "assetId": "T-17-03-2",
+  "kind": "table",
+  "cardId": "C-17-03",
+  "caption": "[표 p35-2]",
+  "summary": "회사채에대한신용평가등급기업어음에대한신용평가등급 |  | 기업신용평가등급 | 배점",
+  "anchor": {
+   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
+   "lines": [
+    2275,
+    2284
+   ],
+   "page": 35,
+   "bbox": [
+    586,
+    77,
+    754,
+    879
+   ],
+   "printedPage": 32
+  },
+  "columns": [
+   "회사채에대한신용평가등급기업어음에대한신용평가등급",
    "기업신용평가등급",
-   "배 점"
+   "배점"
   ],
   "rows": 8,
   "target": "",
@@ -2706,2539 +2230,77 @@
    "BB-",
    "B+,B0,B-",
    "CCC+ 이하"
-  ]
- },
- {
-  "assetId": "F-02-07-1",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 1",
-  "summary": "!p35 이미지 2",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2477,
-    2477
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-1",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-2",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 2",
-  "summary": "!p35 이미지 1!p35 이미지 3",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2478,
-    2478
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-2",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-3",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 3",
-  "summary": "!p35 이미지 2!p35 이미지 4",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2479,
-    2479
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-3",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-4",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 4",
-  "summary": "!p35 이미지 3!p35 이미지 5",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2480,
-    2480
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-4",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-5",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 5",
-  "summary": "!p35 이미지 4!p35 이미지 6",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2481,
-    2481
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-5",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-6",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 6",
-  "summary": "!p35 이미지 5!p35 이미지 7",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2482,
-    2482
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-6",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-7",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 7",
-  "summary": "!p35 이미지 6!p35 이미지 8",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2483,
-    2483
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-7",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-8",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 8",
-  "summary": "!p35 이미지 7!p35 이미지 9",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2484,
-    2484
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-8",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-9",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 9",
-  "summary": "!p35 이미지 8!p35 이미지 10",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2485,
-    2485
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-9",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-10",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 10",
-  "summary": "!p35 이미지 9!p35 이미지 11",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2486,
-    2486
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-10",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-11",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 11",
-  "summary": "!p35 이미지 10!p35 이미지 12",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2487,
-    2487
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-11",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-12",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 12",
-  "summary": "!p35 이미지 11!p35 이미지 13",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2488,
-    2488
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-12",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-13",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 13",
-  "summary": "!p35 이미지 12!p35 이미지 14",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2489,
-    2489
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-13",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-14",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 14",
-  "summary": "!p35 이미지 13!p35 이미지 15",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2490,
-    2490
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-14",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-15",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 15",
-  "summary": "!p35 이미지 14!p35 이미지 16",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2491,
-    2491
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-15",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-16",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 16",
-  "summary": "!p35 이미지 15!p35 이미지 17",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2492,
-    2492
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-16",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-17",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 17",
-  "summary": "!p35 이미지 16!p35 이미지 18",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2493,
-    2493
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-17",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-18",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 18",
-  "summary": "!p35 이미지 17!p35 이미지 19",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2494,
-    2494
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-18",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-19",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 19",
-  "summary": "!p35 이미지 18!p35 이미지 20",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2495,
-    2495
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-19",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-20",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 20",
-  "summary": "!p35 이미지 19!p35 이미지 21",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2496,
-    2496
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-20",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-21",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 21",
-  "summary": "!p35 이미지 20!p35 이미지 22",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2497,
-    2497
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-21",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-22",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 22",
-  "summary": "!p35 이미지 21!p35 이미지 23",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2498,
-    2498
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-22",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-23",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 23",
-  "summary": "!p35 이미지 22!p35 이미지 24",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2499,
-    2499
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-23",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-24",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 24",
-  "summary": "!p35 이미지 23!p35 이미지 25",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2500,
-    2500
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-24",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-25",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 25",
-  "summary": "!p35 이미지 24!p35 이미지 26",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2501,
-    2501
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-25",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-26",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 26",
-  "summary": "!p35 이미지 25!p35 이미지 27",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2502,
-    2502
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-26",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-27",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 27",
-  "summary": "!p35 이미지 26!p35 이미지 28",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2503,
-    2503
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-27",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-28",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 28",
-  "summary": "!p35 이미지 27!p35 이미지 29",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2504,
-    2504
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-28",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-29",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 29",
-  "summary": "!p35 이미지 28!p35 이미지 30",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2505,
-    2505
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-29",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-30",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 30",
-  "summary": "!p35 이미지 29!p35 이미지 31",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2506,
-    2506
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-30",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-31",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 31",
-  "summary": "!p35 이미지 30!p35 이미지 32",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2507,
-    2507
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-31",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-32",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 32",
-  "summary": "!p35 이미지 31!p35 이미지 33",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2508,
-    2508
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-32",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-33",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 33",
-  "summary": "!p35 이미지 32!p35 이미지 34",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2509,
-    2509
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-33",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-34",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 34",
-  "summary": "!p35 이미지 33!p35 이미지 35",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2510,
-    2510
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-34",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-35",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 35",
-  "summary": "!p35 이미지 34!p35 이미지 36",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2511,
-    2511
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-35",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-36",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 36",
-  "summary": "!p35 이미지 35!p35 이미지 37",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2512,
-    2512
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-36",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-37",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 37",
-  "summary": "!p35 이미지 36!p35 이미지 38",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2513,
-    2513
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-37",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-38",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 38",
-  "summary": "!p35 이미지 37!p35 이미지 39",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2514,
-    2514
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-38",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-39",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 39",
-  "summary": "!p35 이미지 38!p35 이미지 40",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2515,
-    2515
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-39",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-40",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 40",
-  "summary": "!p35 이미지 39!p35 이미지 41",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2516,
-    2516
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-40",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-41",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 41",
-  "summary": "!p35 이미지 40!p35 이미지 42",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2517,
-    2517
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-41",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-42",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 42",
-  "summary": "!p35 이미지 41!p35 이미지 43",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2518,
-    2518
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-42",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-43",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 43",
-  "summary": "!p35 이미지 42!p35 이미지 44",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2519,
-    2519
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-43",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-44",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 44",
-  "summary": "!p35 이미지 43!p35 이미지 45",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2520,
-    2520
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-44",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-45",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 45",
-  "summary": "!p35 이미지 44!p35 이미지 46",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2521,
-    2521
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-45",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-46",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 46",
-  "summary": "!p35 이미지 45!p35 이미지 47",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2522,
-    2522
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-46",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-47",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 47",
-  "summary": "!p35 이미지 46!p35 이미지 48",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2523,
-    2523
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-47",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-48",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 48",
-  "summary": "!p35 이미지 47!p35 이미지 49",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2524,
-    2524
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-48",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-49",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 49",
-  "summary": "!p35 이미지 48!p35 이미지 50",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2525,
-    2525
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-49",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-50",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 50",
-  "summary": "!p35 이미지 49!p35 이미지 51",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2526,
-    2526
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-50",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-51",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 51",
-  "summary": "!p35 이미지 50!p35 이미지 52",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2527,
-    2527
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-51",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-52",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 52",
-  "summary": "!p35 이미지 51!p35 이미지 53",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2528,
-    2528
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-52",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-53",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 53",
-  "summary": "!p35 이미지 52!p35 이미지 54",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2529,
-    2529
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-53",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-54",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 54",
-  "summary": "!p35 이미지 53!p35 이미지 55",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2530,
-    2530
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-54",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-55",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 55",
-  "summary": "!p35 이미지 54!p35 이미지 56",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2531,
-    2531
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-55",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-56",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 56",
-  "summary": "!p35 이미지 55!p35 이미지 57",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2532,
-    2532
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-56",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-57",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 57",
-  "summary": "!p35 이미지 56!p35 이미지 58",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2533,
-    2533
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-57",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-58",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 58",
-  "summary": "!p35 이미지 57!p35 이미지 59",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2534,
-    2534
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-58",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-59",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 59",
-  "summary": "!p35 이미지 58!p35 이미지 60",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2535,
-    2535
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-59",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-60",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 60",
-  "summary": "!p35 이미지 59!p35 이미지 61",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2536,
-    2536
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-60",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-61",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 61",
-  "summary": "!p35 이미지 60!p35 이미지 62",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2537,
-    2537
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-61",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-62",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 62",
-  "summary": "!p35 이미지 61!p35 이미지 63",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2538,
-    2538
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-62",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-63",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 63",
-  "summary": "!p35 이미지 62!p35 이미지 64",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2539,
-    2539
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-63",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-64",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 64",
-  "summary": "!p35 이미지 63!p35 이미지 65",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2540,
-    2540
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-64",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-65",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 65",
-  "summary": "!p35 이미지 64!p35 이미지 66",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2541,
-    2541
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-65",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-66",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 66",
-  "summary": "!p35 이미지 65!p35 이미지 67",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2542,
-    2542
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-66",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-67",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 67",
-  "summary": "!p35 이미지 66!p35 이미지 68",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2543,
-    2543
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-67",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-68",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 68",
-  "summary": "!p35 이미지 67!p35 이미지 69",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2544,
-    2544
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-68",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-69",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 69",
-  "summary": "!p35 이미지 68!p35 이미지 70",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2545,
-    2545
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-69",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-70",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 70",
-  "summary": "!p35 이미지 69!p35 이미지 71",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2546,
-    2546
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-70",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-71",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 71",
-  "summary": "!p35 이미지 70!p35 이미지 72",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2547,
-    2547
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-71",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-72",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 72",
-  "summary": "!p35 이미지 71!p35 이미지 73",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2548,
-    2548
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-72",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-73",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 73",
-  "summary": "!p35 이미지 72!p35 이미지 74",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2549,
-    2549
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-73",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-74",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 74",
-  "summary": "!p35 이미지 73!p35 이미지 75",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2550,
-    2550
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-74",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-75",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 75",
-  "summary": "!p35 이미지 74!p35 이미지 76",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2551,
-    2551
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-75",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-76",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 76",
-  "summary": "!p35 이미지 75!p35 이미지 77",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2552,
-    2552
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-76",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-77",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 77",
-  "summary": "!p35 이미지 76!p35 이미지 78",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2553,
-    2553
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-77",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-78",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 78",
-  "summary": "!p35 이미지 77!p35 이미지 79",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2554,
-    2554
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-78",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-79",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 79",
-  "summary": "!p35 이미지 78!p35 이미지 80",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2555,
-    2555
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-79",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-80",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 80",
-  "summary": "!p35 이미지 79!p35 이미지 81",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2556,
-    2556
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-80",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-81",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 81",
-  "summary": "!p35 이미지 80!p35 이미지 82",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2557,
-    2557
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-81",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-82",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 82",
-  "summary": "!p35 이미지 81!p35 이미지 83",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2558,
-    2558
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-82",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-83",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 83",
-  "summary": "!p35 이미지 82!p35 이미지 84",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2559,
-    2559
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-83",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-84",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 84",
-  "summary": "!p35 이미지 83!p35 이미지 85",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2560,
-    2560
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-84",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-85",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 85",
-  "summary": "!p35 이미지 84!p35 이미지 86",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2561,
-    2561
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-85",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-86",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 86",
-  "summary": "!p35 이미지 85!p35 이미지 87",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2562,
-    2562
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-86",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-87",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 87",
-  "summary": "!p35 이미지 86!p35 이미지 88",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2563,
-    2563
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-87",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-88",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 88",
-  "summary": "!p35 이미지 87!p35 이미지 89",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2564,
-    2564
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-88",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-89",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 89",
-  "summary": "!p35 이미지 88!p35 이미지 90",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2565,
-    2565
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-89",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-90",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 90",
-  "summary": "!p35 이미지 89!p35 이미지 91",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2566,
-    2566
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-90",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-91",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 91",
-  "summary": "!p35 이미지 90!p35 이미지 92",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2567,
-    2567
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-91",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-92",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 92",
-  "summary": "!p35 이미지 91!p35 이미지 93",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2568,
-    2568
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-92",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-93",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 93",
-  "summary": "!p35 이미지 92!p35 이미지 94",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2569,
-    2569
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-93",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-94",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 94",
-  "summary": "!p35 이미지 93!p35 이미지 95",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2570,
-    2570
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-94",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-95",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 95",
-  "summary": "!p35 이미지 94!p35 이미지 96",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2571,
-    2571
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-95",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-96",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 96",
-  "summary": "!p35 이미지 95!p35 이미지 97",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2572,
-    2572
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-96",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-97",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 97",
-  "summary": "!p35 이미지 96!p35 이미지 98",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2573,
-    2573
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-97",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-98",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 98",
-  "summary": "!p35 이미지 97!p35 이미지 99",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2574,
-    2574
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-98",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-99",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 99",
-  "summary": "!p35 이미지 98!p35 이미지 100",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2575,
-    2575
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-99",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-100",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 100",
-  "summary": "!p35 이미지 99!p35 이미지 101",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2576,
-    2576
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-100",
-  "rowKeys": []
- },
- {
-  "assetId": "F-02-07-101",
-  "kind": "figure",
-  "cardId": "C-02-07",
-  "caption": "p35 이미지 101",
-  "summary": "!p35 이미지 100",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2577,
-    2577
-   ],
-   "page": 35
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p35-101",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-02-1",
-  "kind": "figure",
-  "cardId": "C-03-02",
-  "caption": "p36 이미지 1",
-  "summary": "아. 입찰시 유의사항!p36 이미지 2",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2605,
-    2605
-   ],
-   "page": 36
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p36-1",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-02-2",
-  "kind": "figure",
-  "cardId": "C-03-02",
-  "caption": "p36 이미지 2",
-  "summary": "!p36 이미지 1!p36 이미지 3",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2606,
-    2606
-   ],
-   "page": 36
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p36-2",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-02-3",
-  "kind": "figure",
-  "cardId": "C-03-02",
-  "caption": "p36 이미지 3",
-  "summary": "!p36 이미지 2!p36 이미지 4",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2607,
-    2607
-   ],
-   "page": 36
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p36-3",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-02-4",
-  "kind": "figure",
-  "cardId": "C-03-02",
-  "caption": "p36 이미지 4",
-  "summary": "!p36 이미지 3!p36 이미지 5",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2608,
-    2608
-   ],
-   "page": 36
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p36-4",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-02-5",
-  "kind": "figure",
-  "cardId": "C-03-02",
-  "caption": "p36 이미지 5",
-  "summary": "!p36 이미지 4!p36 이미지 6",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2609,
-    2609
-   ],
-   "page": 36
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p36-5",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-02-6",
-  "kind": "figure",
-  "cardId": "C-03-02",
-  "caption": "p36 이미지 6",
-  "summary": "!p36 이미지 5!p36 이미지 7",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2610,
-    2610
-   ],
-   "page": 36
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p36-6",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-02-7",
-  "kind": "figure",
-  "cardId": "C-03-02",
-  "caption": "p36 이미지 7",
-  "summary": "!p36 이미지 6!p36 이미지 8",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2611,
-    2611
-   ],
-   "page": 36
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p36-7",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-02-8",
-  "kind": "figure",
-  "cardId": "C-03-02",
-  "caption": "p36 이미지 8",
-  "summary": "!p36 이미지 7!p36 이미지 9",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2612,
-    2612
-   ],
-   "page": 36
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p36-8",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-02-9",
-  "kind": "figure",
-  "cardId": "C-03-02",
-  "caption": "p36 이미지 9",
-  "summary": "!p36 이미지 8",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2613,
-    2613
-   ],
-   "page": 36
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p36-9",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-06-1",
-  "kind": "figure",
-  "cardId": "C-03-06",
-  "caption": "p39 이미지 1",
-  "summary": "기간 조정이 필요한 경우, 계약상대자는 국가기관등의 장에게 소프트!p39 이미지 2",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2700,
-    2700
-   ],
-   "page": 39
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p39-1",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-06-2",
-  "kind": "figure",
-  "cardId": "C-03-06",
-  "caption": "p39 이미지 2",
-  "summary": "!p39 이미지 1!p39 이미지 3",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2701,
-    2701
-   ],
-   "page": 39
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p39-2",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-06-3",
-  "kind": "figure",
-  "cardId": "C-03-06",
-  "caption": "p39 이미지 3",
-  "summary": "!p39 이미지 2!p39 이미지 4",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2702,
-    2702
-   ],
-   "page": 39
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p39-3",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-06-4",
-  "kind": "figure",
-  "cardId": "C-03-06",
-  "caption": "p39 이미지 4",
-  "summary": "!p39 이미지 3!p39 이미지 5",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2703,
-    2703
-   ],
-   "page": 39
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p39-4",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-06-5",
-  "kind": "figure",
-  "cardId": "C-03-06",
-  "caption": "p39 이미지 5",
-  "summary": "!p39 이미지 4!p39 이미지 6",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2704,
-    2704
-   ],
-   "page": 39
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p39-5",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-06-6",
-  "kind": "figure",
-  "cardId": "C-03-06",
-  "caption": "p39 이미지 6",
-  "summary": "!p39 이미지 5",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2705,
-    2705
-   ],
-   "page": 39
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p39-6",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-09-1",
-  "kind": "figure",
-  "cardId": "C-03-09",
-  "caption": "p40 이미지 1",
-  "summary": "9. 그 밖에 해당 기관의 장이 공개가 불가하다고 판단한 자료!p40 이미지 2",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2728,
-    2728
-   ],
-   "page": 40
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p40-1",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-09-2",
-  "kind": "figure",
-  "cardId": "C-03-09",
-  "caption": "p40 이미지 2",
-  "summary": "!p40 이미지 1!p40 이미지 3",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2729,
-    2729
-   ],
-   "page": 40
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p40-2",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-09-3",
-  "kind": "figure",
-  "cardId": "C-03-09",
-  "caption": "p40 이미지 3",
-  "summary": "!p40 이미지 2!p40 이미지 4",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2730,
-    2730
-   ],
-   "page": 40
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p40-3",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-09-4",
-  "kind": "figure",
-  "cardId": "C-03-09",
-  "caption": "p40 이미지 4",
-  "summary": "!p40 이미지 3!p40 이미지 5",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2731,
-    2731
-   ],
-   "page": 40
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p40-4",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-09-5",
-  "kind": "figure",
-  "cardId": "C-03-09",
-  "caption": "p40 이미지 5",
-  "summary": "!p40 이미지 4!p40 이미지 6",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2732,
-    2732
-   ],
-   "page": 40
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p40-5",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-09-6",
-  "kind": "figure",
-  "cardId": "C-03-09",
-  "caption": "p40 이미지 6",
-  "summary": "!p40 이미지 5!p40 이미지 7",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2733,
-    2733
-   ],
-   "page": 40
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p40-6",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-09-7",
-  "kind": "figure",
-  "cardId": "C-03-09",
-  "caption": "p40 이미지 7",
-  "summary": "!p40 이미지 6!p40 이미지 8",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2734,
-    2734
-   ],
-   "page": 40
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p40-7",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-09-8",
-  "kind": "figure",
-  "cardId": "C-03-09",
-  "caption": "p40 이미지 8",
-  "summary": "!p40 이미지 7!p40 이미지 9",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2735,
-    2735
-   ],
-   "page": 40
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p40-8",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-09-9",
-  "kind": "figure",
-  "cardId": "C-03-09",
-  "caption": "p40 이미지 9",
-  "summary": "!p40 이미지 8",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2736,
-    2736
-   ],
-   "page": 40
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p40-9",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-09-10",
-  "kind": "figure",
-  "cardId": "C-03-09",
-  "caption": "p41 이미지 1",
-  "summary": "사업계약전과업심의위원회개최예정!p41 이미지 2",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2741,
-    2741
-   ],
-   "page": 40
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p41-1",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-09-11",
-  "kind": "figure",
-  "cardId": "C-03-09",
-  "caption": "p41 이미지 2",
-  "summary": "!p41 이미지 1!p41 이미지 3",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2742,
-    2742
-   ],
-   "page": 40
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p41-2",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-09-12",
-  "kind": "figure",
-  "cardId": "C-03-09",
-  "caption": "p41 이미지 3",
-  "summary": "!p41 이미지 2!p41 이미지 4",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2743,
-    2743
-   ],
-   "page": 40
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p41-3",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-09-13",
-  "kind": "figure",
-  "cardId": "C-03-09",
-  "caption": "p41 이미지 4",
-  "summary": "!p41 이미지 3!p41 이미지 5",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2744,
-    2744
-   ],
-   "page": 40
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p41-4",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-09-14",
-  "kind": "figure",
-  "cardId": "C-03-09",
-  "caption": "p41 이미지 5",
-  "summary": "!p41 이미지 4",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2745,
-    2745
-   ],
-   "page": 40
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p41-5",
-  "rowKeys": []
- },
- {
-  "assetId": "T-03-09-1",
+  ],
+  "bbox": [
+   586,
+   77,
+   754,
+   879
+  ],
+  "nodeId": "D01.P05.C03.S03"
+ },
+ {
+  "assetId": "T-23-02-1",
   "kind": "table",
-  "cardId": "C-03-09",
+  "cardId": "C-23-02",
   "caption": "[표 p42-1]",
-  "summary": "회 사 명 |  | 대 표 자 | ",
+  "summary": "회 사 명 |  | 대 표 자",
   "anchor": {
    "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
    "lines": [
-    2764,
-    2771
+    2456,
+    2462
    ],
-   "page": 40
+   "page": 42,
+   "bbox": [
+    173,
+    82,
+    387,
+    879
+   ],
+   "printedPage": 39
   },
   "columns": [
    "회 사 명",
    "대 표 자"
   ],
-  "rows": 6,
+  "rows": 5,
   "target": "",
   "rowKeys": [
    "사 업 분 야",
    "주 소",
    "전 화 번 호",
    "회 사 설 립 년 도",
-   "해당부문 종사기간",
-   "주요연혁"
-  ]
+   "해당부문 종사기간"
+  ],
+  "bbox": [
+   173,
+   82,
+   387,
+   879
+  ],
+  "nodeId": "D01.P06.C10.S06.U03"
  },
  {
-  "assetId": "F-03-09-15",
-  "kind": "figure",
-  "cardId": "C-03-09",
-  "caption": "p42 이미지 1",
-  "summary": "p42 이미지 1",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2773,
-    2773
-   ],
-   "page": 40
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p42-1",
-  "rowKeys": []
- },
- {
-  "assetId": "T-03-09-2",
+  "assetId": "T-23-03-1",
   "kind": "table",
-  "cardId": "C-03-09",
+  "cardId": "C-23-03",
   "caption": "[표 p43-1]",
-  "summary": "구 분 |  |  | M-2 년도 | M-1 년도 | M 년도",
+  "summary": "구 분 | M-2 년도 | M-1 년도 | M 년도",
   "anchor": {
    "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
    "lines": [
-    2793,
-    2800
+    2482,
+    2484
    ],
-   "page": 40
+   "page": 43,
+   "bbox": [
+    141,
+    75,
+    229,
+    881
+   ],
+   "printedPage": 40
   },
   "columns": [
    "구 분",
@@ -5246,3261 +2308,767 @@
    "M-1 년도",
    "M 년도"
   ],
-  "rows": 6,
+  "rows": 1,
   "target": "",
   "rowKeys": [
-   "자 본 금",
-   "매 출 액"
-  ]
+   "자 본 금"
+  ],
+  "bbox": [
+   141,
+   75,
+   229,
+   881
+  ],
+  "nodeId": "D01.P06.C10.S06.U04"
  },
  {
-  "assetId": "F-03-10-1",
-  "kind": "figure",
-  "cardId": "C-03-10",
-  "caption": "p43 이미지 1",
-  "summary": "!p43 이미지 2",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2802,
-    2802
-   ],
-   "page": 43
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p43-1",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-10-2",
-  "kind": "figure",
-  "cardId": "C-03-10",
-  "caption": "p43 이미지 2",
-  "summary": "!p43 이미지 1!p43 이미지 3",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2803,
-    2803
-   ],
-   "page": 43
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p43-2",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-10-3",
-  "kind": "figure",
-  "cardId": "C-03-10",
-  "caption": "p43 이미지 3",
-  "summary": "!p43 이미지 2!p43 이미지 4",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2804,
-    2804
-   ],
-   "page": 43
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p43-3",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-10-4",
-  "kind": "figure",
-  "cardId": "C-03-10",
-  "caption": "p43 이미지 4",
-  "summary": "!p43 이미지 3!p43 이미지 5",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2805,
-    2805
-   ],
-   "page": 43
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p43-4",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-10-5",
-  "kind": "figure",
-  "cardId": "C-03-10",
-  "caption": "p43 이미지 5",
-  "summary": "!p43 이미지 4!p43 이미지 6",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2806,
-    2806
-   ],
-   "page": 43
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p43-5",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-10-6",
-  "kind": "figure",
-  "cardId": "C-03-10",
-  "caption": "p43 이미지 6",
-  "summary": "!p43 이미지 5!p43 이미지 7",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2807,
-    2807
-   ],
-   "page": 43
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p43-6",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-10-7",
-  "kind": "figure",
-  "cardId": "C-03-10",
-  "caption": "p43 이미지 7",
-  "summary": "!p43 이미지 6!p43 이미지 8",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2808,
-    2808
-   ],
-   "page": 43
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p43-7",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-10-8",
-  "kind": "figure",
-  "cardId": "C-03-10",
-  "caption": "p43 이미지 8",
-  "summary": "!p43 이미지 7",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2809,
-    2809
-   ],
-   "page": 43
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p43-8",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-10-9",
-  "kind": "figure",
-  "cardId": "C-03-10",
-  "caption": "p44 이미지 1",
-  "summary": "페이지를표시하여야함!p44 이미지 2",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2827,
-    2827
-   ],
-   "page": 43
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p44-1",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-10-10",
-  "kind": "figure",
-  "cardId": "C-03-10",
-  "caption": "p44 이미지 2",
-  "summary": "!p44 이미지 1!p44 이미지 3",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2828,
-    2828
-   ],
-   "page": 43
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p44-2",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-10-11",
-  "kind": "figure",
-  "cardId": "C-03-10",
-  "caption": "p44 이미지 3",
-  "summary": "!p44 이미지 2!p44 이미지 4",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2829,
-    2829
-   ],
-   "page": 43
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p44-3",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-10-12",
-  "kind": "figure",
-  "cardId": "C-03-10",
-  "caption": "p44 이미지 4",
-  "summary": "!p44 이미지 3!p44 이미지 5",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2830,
-    2830
-   ],
-   "page": 43
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p44-4",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-10-13",
-  "kind": "figure",
-  "cardId": "C-03-10",
-  "caption": "p44 이미지 5",
-  "summary": "!p44 이미지 4!p44 이미지 6",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2831,
-    2831
-   ],
-   "page": 43
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p44-5",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-10-14",
-  "kind": "figure",
-  "cardId": "C-03-10",
-  "caption": "p44 이미지 6",
-  "summary": "!p44 이미지 5!p44 이미지 7",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2832,
-    2832
-   ],
-   "page": 43
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p44-6",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-10-15",
-  "kind": "figure",
-  "cardId": "C-03-10",
-  "caption": "p44 이미지 7",
-  "summary": "!p44 이미지 6!p44 이미지 8",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2833,
-    2833
-   ],
-   "page": 43
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p44-7",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-10-16",
-  "kind": "figure",
-  "cardId": "C-03-10",
-  "caption": "p44 이미지 8",
-  "summary": "!p44 이미지 7!p44 이미지 9",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2834,
-    2834
-   ],
-   "page": 43
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p44-8",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-10-17",
-  "kind": "figure",
-  "cardId": "C-03-10",
-  "caption": "p44 이미지 9",
-  "summary": "!p44 이미지 8!p44 이미지 10",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2835,
-    2835
-   ],
-   "page": 43
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p44-9",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-10-18",
-  "kind": "figure",
-  "cardId": "C-03-10",
-  "caption": "p44 이미지 10",
-  "summary": "!p44 이미지 9!p44 이미지 11",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2836,
-    2836
-   ],
-   "page": 43
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p44-10",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-10-19",
-  "kind": "figure",
-  "cardId": "C-03-10",
-  "caption": "p44 이미지 11",
-  "summary": "!p44 이미지 10!p44 이미지 12",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2837,
-    2837
-   ],
-   "page": 43
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p44-11",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-10-20",
-  "kind": "figure",
-  "cardId": "C-03-10",
-  "caption": "p44 이미지 12",
-  "summary": "!p44 이미지 11!p44 이미지 13",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2838,
-    2838
-   ],
-   "page": 43
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p44-12",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-10-21",
-  "kind": "figure",
-  "cardId": "C-03-10",
-  "caption": "p44 이미지 13",
-  "summary": "!p44 이미지 12!p44 이미지 14",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2839,
-    2839
-   ],
-   "page": 43
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p44-13",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-10-22",
-  "kind": "figure",
-  "cardId": "C-03-10",
-  "caption": "p44 이미지 14",
-  "summary": "!p44 이미지 13!p44 이미지 15",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2840,
-    2840
-   ],
-   "page": 43
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p44-14",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-10-23",
-  "kind": "figure",
-  "cardId": "C-03-10",
-  "caption": "p44 이미지 15",
-  "summary": "!p44 이미지 14!p44 이미지 16",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2841,
-    2841
-   ],
-   "page": 43
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p44-15",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-10-24",
-  "kind": "figure",
-  "cardId": "C-03-10",
-  "caption": "p44 이미지 16",
-  "summary": "!p44 이미지 15!p44 이미지 17",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2842,
-    2842
-   ],
-   "page": 43
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p44-16",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-10-25",
-  "kind": "figure",
-  "cardId": "C-03-10",
-  "caption": "p44 이미지 17",
-  "summary": "!p44 이미지 16!p44 이미지 18",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2843,
-    2843
-   ],
-   "page": 43
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p44-17",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-10-26",
-  "kind": "figure",
-  "cardId": "C-03-10",
-  "caption": "p44 이미지 18",
-  "summary": "!p44 이미지 17!p44 이미지 19",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2844,
-    2844
-   ],
-   "page": 43
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p44-18",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-10-27",
-  "kind": "figure",
-  "cardId": "C-03-10",
-  "caption": "p44 이미지 19",
-  "summary": "!p44 이미지 18!p44 이미지 20",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2845,
-    2845
-   ],
-   "page": 43
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p44-19",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-10-28",
-  "kind": "figure",
-  "cardId": "C-03-10",
-  "caption": "p44 이미지 20",
-  "summary": "!p44 이미지 19!p44 이미지 21",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2846,
-    2846
-   ],
-   "page": 43
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p44-20",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-10-29",
-  "kind": "figure",
-  "cardId": "C-03-10",
-  "caption": "p44 이미지 21",
-  "summary": "!p44 이미지 20!p44 이미지 22",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2847,
-    2847
-   ],
-   "page": 43
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p44-21",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-10-30",
-  "kind": "figure",
-  "cardId": "C-03-10",
-  "caption": "p44 이미지 22",
-  "summary": "!p44 이미지 21!p44 이미지 23",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2848,
-    2848
-   ],
-   "page": 43
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p44-22",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-10-31",
-  "kind": "figure",
-  "cardId": "C-03-10",
-  "caption": "p44 이미지 23",
-  "summary": "!p44 이미지 22!p44 이미지 24",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2849,
-    2849
-   ],
-   "page": 43
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p44-23",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-10-32",
-  "kind": "figure",
-  "cardId": "C-03-10",
-  "caption": "p44 이미지 24",
-  "summary": "!p44 이미지 23!p44 이미지 25",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2850,
-    2850
-   ],
-   "page": 43
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p44-24",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-10-33",
-  "kind": "figure",
-  "cardId": "C-03-10",
-  "caption": "p44 이미지 25",
-  "summary": "!p44 이미지 24!p44 이미지 26",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2851,
-    2851
-   ],
-   "page": 43
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p44-25",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-10-34",
-  "kind": "figure",
-  "cardId": "C-03-10",
-  "caption": "p44 이미지 26",
-  "summary": "!p44 이미지 25!p44 이미지 27",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2852,
-    2852
-   ],
-   "page": 43
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p44-26",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-10-35",
-  "kind": "figure",
-  "cardId": "C-03-10",
-  "caption": "p44 이미지 27",
-  "summary": "!p44 이미지 26!p44 이미지 28",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2853,
-    2853
-   ],
-   "page": 43
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p44-27",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-10-36",
-  "kind": "figure",
-  "cardId": "C-03-10",
-  "caption": "p44 이미지 28",
-  "summary": "!p44 이미지 27!p44 이미지 29",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2854,
-    2854
-   ],
-   "page": 43
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p44-28",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-10-37",
-  "kind": "figure",
-  "cardId": "C-03-10",
-  "caption": "p44 이미지 29",
-  "summary": "!p44 이미지 28!p44 이미지 30",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2855,
-    2855
-   ],
-   "page": 43
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p44-29",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-10-38",
-  "kind": "figure",
-  "cardId": "C-03-10",
-  "caption": "p44 이미지 30",
-  "summary": "!p44 이미지 29!p44 이미지 31",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2856,
-    2856
-   ],
-   "page": 43
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p44-30",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-10-39",
-  "kind": "figure",
-  "cardId": "C-03-10",
-  "caption": "p44 이미지 31",
-  "summary": "!p44 이미지 30!p44 이미지 32",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2857,
-    2857
-   ],
-   "page": 43
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p44-31",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-10-40",
-  "kind": "figure",
-  "cardId": "C-03-10",
-  "caption": "p44 이미지 32",
-  "summary": "!p44 이미지 31!p44 이미지 33",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2858,
-    2858
-   ],
-   "page": 43
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p44-32",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-10-41",
-  "kind": "figure",
-  "cardId": "C-03-10",
-  "caption": "p44 이미지 33",
-  "summary": "!p44 이미지 32!p44 이미지 34",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2859,
-    2859
-   ],
-   "page": 43
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p44-33",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-10-42",
-  "kind": "figure",
-  "cardId": "C-03-10",
-  "caption": "p44 이미지 34",
-  "summary": "!p44 이미지 33!p44 이미지 35",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2860,
-    2860
-   ],
-   "page": 43
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p44-34",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-10-43",
-  "kind": "figure",
-  "cardId": "C-03-10",
-  "caption": "p44 이미지 35",
-  "summary": "!p44 이미지 34!p44 이미지 36",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2861,
-    2861
-   ],
-   "page": 43
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p44-35",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-10-44",
-  "kind": "figure",
-  "cardId": "C-03-10",
-  "caption": "p44 이미지 36",
-  "summary": "!p44 이미지 35!p44 이미지 37",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2862,
-    2862
-   ],
-   "page": 43
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p44-36",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-10-45",
-  "kind": "figure",
-  "cardId": "C-03-10",
-  "caption": "p44 이미지 37",
-  "summary": "!p44 이미지 36!p44 이미지 38",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2863,
-    2863
-   ],
-   "page": 43
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p44-37",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-10-46",
-  "kind": "figure",
-  "cardId": "C-03-10",
-  "caption": "p44 이미지 38",
-  "summary": "!p44 이미지 37!p44 이미지 39",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2864,
-    2864
-   ],
-   "page": 43
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p44-38",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-10-47",
-  "kind": "figure",
-  "cardId": "C-03-10",
-  "caption": "p44 이미지 39",
-  "summary": "!p44 이미지 38!p44 이미지 40",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2865,
-    2865
-   ],
-   "page": 43
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p44-39",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-10-48",
-  "kind": "figure",
-  "cardId": "C-03-10",
-  "caption": "p44 이미지 40",
-  "summary": "!p44 이미지 39!p44 이미지 41",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2866,
-    2866
-   ],
-   "page": 43
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p44-40",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-10-49",
-  "kind": "figure",
-  "cardId": "C-03-10",
-  "caption": "p44 이미지 41",
-  "summary": "!p44 이미지 40!p44 이미지 42",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2867,
-    2867
-   ],
-   "page": 43
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p44-41",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-10-50",
-  "kind": "figure",
-  "cardId": "C-03-10",
-  "caption": "p44 이미지 42",
-  "summary": "!p44 이미지 41!p44 이미지 43",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2868,
-    2868
-   ],
-   "page": 43
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p44-42",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-10-51",
-  "kind": "figure",
-  "cardId": "C-03-10",
-  "caption": "p44 이미지 43",
-  "summary": "!p44 이미지 42!p44 이미지 44",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2869,
-    2869
-   ],
-   "page": 43
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p44-43",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-10-52",
-  "kind": "figure",
-  "cardId": "C-03-10",
-  "caption": "p44 이미지 44",
-  "summary": "!p44 이미지 43!p44 이미지 45",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2870,
-    2870
-   ],
-   "page": 43
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p44-44",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-10-53",
-  "kind": "figure",
-  "cardId": "C-03-10",
-  "caption": "p44 이미지 45",
-  "summary": "!p44 이미지 44!p44 이미지 46",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2871,
-    2871
-   ],
-   "page": 43
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p44-45",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-10-54",
-  "kind": "figure",
-  "cardId": "C-03-10",
-  "caption": "p44 이미지 46",
-  "summary": "!p44 이미지 45!p44 이미지 47",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2872,
-    2872
-   ],
-   "page": 43
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p44-46",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-10-55",
-  "kind": "figure",
-  "cardId": "C-03-10",
-  "caption": "p44 이미지 47",
-  "summary": "!p44 이미지 46!p44 이미지 48",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2873,
-    2873
-   ],
-   "page": 43
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p44-47",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-10-56",
-  "kind": "figure",
-  "cardId": "C-03-10",
-  "caption": "p44 이미지 48",
-  "summary": "!p44 이미지 47",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2874,
-    2874
-   ],
-   "page": 43
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p44-48",
-  "rowKeys": []
- },
- {
-  "assetId": "T-03-11-1",
+  "assetId": "T-23-04-1",
   "kind": "table",
-  "cardId": "C-03-11",
+  "cardId": "C-23-04",
   "caption": "[표 p45-1]",
-  "summary": "신청인 | 업체명(상호) |  |  |  |  | 대 표 자 |  | ",
+  "summary": " | 업체명(상호) |  | 대 표 자",
   "anchor": {
    "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
    "lines": [
-    2938,
-    2950
+    2563,
+    2567
    ],
-   "page": 45
+   "page": 45,
+   "bbox": [
+    129,
+    78,
+    262,
+    878
+   ],
+   "printedPage": 42
   },
   "columns": [
-   "신청인",
    "업체명(상호)",
    "대 표 자"
-  ],
-  "rows": 11,
-  "target": "",
-  "rowKeys": [
-   "사 업 이 행 실 적 내 용",
-   "증명서 발 급 기 관"
-  ]
- },
- {
-  "assetId": "F-03-11-1",
-  "kind": "figure",
-  "cardId": "C-03-11",
-  "caption": "p45 이미지 1",
-  "summary": "!p45 이미지 2",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2952,
-    2952
-   ],
-   "page": 45
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p45-1",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-11-2",
-  "kind": "figure",
-  "cardId": "C-03-11",
-  "caption": "p45 이미지 2",
-  "summary": "!p45 이미지 1!p45 이미지 3",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2953,
-    2953
-   ],
-   "page": 45
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p45-2",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-11-3",
-  "kind": "figure",
-  "cardId": "C-03-11",
-  "caption": "p45 이미지 3",
-  "summary": "!p45 이미지 2!p45 이미지 4",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2954,
-    2954
-   ],
-   "page": 45
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p45-3",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-11-4",
-  "kind": "figure",
-  "cardId": "C-03-11",
-  "caption": "p45 이미지 4",
-  "summary": "!p45 이미지 3!p45 이미지 5",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2955,
-    2955
-   ],
-   "page": 45
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p45-4",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-11-5",
-  "kind": "figure",
-  "cardId": "C-03-11",
-  "caption": "p45 이미지 5",
-  "summary": "!p45 이미지 4!p45 이미지 6",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2956,
-    2956
-   ],
-   "page": 45
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p45-5",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-11-6",
-  "kind": "figure",
-  "cardId": "C-03-11",
-  "caption": "p45 이미지 6",
-  "summary": "!p45 이미지 5!p45 이미지 7",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2957,
-    2957
-   ],
-   "page": 45
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p45-6",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-11-7",
-  "kind": "figure",
-  "cardId": "C-03-11",
-  "caption": "p45 이미지 7",
-  "summary": "!p45 이미지 6!p45 이미지 8",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2958,
-    2958
-   ],
-   "page": 45
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p45-7",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-11-8",
-  "kind": "figure",
-  "cardId": "C-03-11",
-  "caption": "p45 이미지 8",
-  "summary": "!p45 이미지 7!p45 이미지 9",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2959,
-    2959
-   ],
-   "page": 45
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p45-8",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-11-9",
-  "kind": "figure",
-  "cardId": "C-03-11",
-  "caption": "p45 이미지 9",
-  "summary": "!p45 이미지 8!p45 이미지 10",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2960,
-    2960
-   ],
-   "page": 45
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p45-9",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-11-10",
-  "kind": "figure",
-  "cardId": "C-03-11",
-  "caption": "p45 이미지 10",
-  "summary": "!p45 이미지 9!p45 이미지 11",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2961,
-    2961
-   ],
-   "page": 45
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p45-10",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-11-11",
-  "kind": "figure",
-  "cardId": "C-03-11",
-  "caption": "p45 이미지 11",
-  "summary": "!p45 이미지 10!p45 이미지 12",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2962,
-    2962
-   ],
-   "page": 45
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p45-11",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-11-12",
-  "kind": "figure",
-  "cardId": "C-03-11",
-  "caption": "p45 이미지 12",
-  "summary": "!p45 이미지 11!p45 이미지 13",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2963,
-    2963
-   ],
-   "page": 45
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p45-12",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-11-13",
-  "kind": "figure",
-  "cardId": "C-03-11",
-  "caption": "p45 이미지 13",
-  "summary": "!p45 이미지 12!p45 이미지 14",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2964,
-    2964
-   ],
-   "page": 45
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p45-13",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-11-14",
-  "kind": "figure",
-  "cardId": "C-03-11",
-  "caption": "p45 이미지 14",
-  "summary": "!p45 이미지 13!p45 이미지 15",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2965,
-    2965
-   ],
-   "page": 45
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p45-14",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-11-15",
-  "kind": "figure",
-  "cardId": "C-03-11",
-  "caption": "p45 이미지 15",
-  "summary": "!p45 이미지 14!p45 이미지 16",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2966,
-    2966
-   ],
-   "page": 45
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p45-15",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-11-16",
-  "kind": "figure",
-  "cardId": "C-03-11",
-  "caption": "p45 이미지 16",
-  "summary": "!p45 이미지 15!p45 이미지 17",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2967,
-    2967
-   ],
-   "page": 45
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p45-16",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-11-17",
-  "kind": "figure",
-  "cardId": "C-03-11",
-  "caption": "p45 이미지 17",
-  "summary": "!p45 이미지 16!p45 이미지 18",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2968,
-    2968
-   ],
-   "page": 45
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p45-17",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-11-18",
-  "kind": "figure",
-  "cardId": "C-03-11",
-  "caption": "p45 이미지 18",
-  "summary": "!p45 이미지 17!p45 이미지 19",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2969,
-    2969
-   ],
-   "page": 45
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p45-18",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-11-19",
-  "kind": "figure",
-  "cardId": "C-03-11",
-  "caption": "p45 이미지 19",
-  "summary": "!p45 이미지 18!p45 이미지 20",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2970,
-    2970
-   ],
-   "page": 45
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p45-19",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-11-20",
-  "kind": "figure",
-  "cardId": "C-03-11",
-  "caption": "p45 이미지 20",
-  "summary": "!p45 이미지 19!p45 이미지 21",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2971,
-    2971
-   ],
-   "page": 45
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p45-20",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-11-21",
-  "kind": "figure",
-  "cardId": "C-03-11",
-  "caption": "p45 이미지 21",
-  "summary": "!p45 이미지 20!p45 이미지 22",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2972,
-    2972
-   ],
-   "page": 45
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p45-21",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-11-22",
-  "kind": "figure",
-  "cardId": "C-03-11",
-  "caption": "p45 이미지 22",
-  "summary": "!p45 이미지 21!p45 이미지 23",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2973,
-    2973
-   ],
-   "page": 45
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p45-22",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-11-23",
-  "kind": "figure",
-  "cardId": "C-03-11",
-  "caption": "p45 이미지 23",
-  "summary": "!p45 이미지 22!p45 이미지 24",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2974,
-    2974
-   ],
-   "page": 45
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p45-23",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-11-24",
-  "kind": "figure",
-  "cardId": "C-03-11",
-  "caption": "p45 이미지 24",
-  "summary": "!p45 이미지 23!p45 이미지 25",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2975,
-    2975
-   ],
-   "page": 45
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p45-24",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-11-25",
-  "kind": "figure",
-  "cardId": "C-03-11",
-  "caption": "p45 이미지 25",
-  "summary": "!p45 이미지 24!p45 이미지 26",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2976,
-    2976
-   ],
-   "page": 45
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p45-25",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-11-26",
-  "kind": "figure",
-  "cardId": "C-03-11",
-  "caption": "p45 이미지 26",
-  "summary": "!p45 이미지 25!p45 이미지 27",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2977,
-    2977
-   ],
-   "page": 45
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p45-26",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-11-27",
-  "kind": "figure",
-  "cardId": "C-03-11",
-  "caption": "p45 이미지 27",
-  "summary": "!p45 이미지 26!p45 이미지 28",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2978,
-    2978
-   ],
-   "page": 45
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p45-27",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-11-28",
-  "kind": "figure",
-  "cardId": "C-03-11",
-  "caption": "p45 이미지 28",
-  "summary": "!p45 이미지 27!p45 이미지 29",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2979,
-    2979
-   ],
-   "page": 45
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p45-28",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-11-29",
-  "kind": "figure",
-  "cardId": "C-03-11",
-  "caption": "p45 이미지 29",
-  "summary": "!p45 이미지 28!p45 이미지 30",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2980,
-    2980
-   ],
-   "page": 45
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p45-29",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-11-30",
-  "kind": "figure",
-  "cardId": "C-03-11",
-  "caption": "p45 이미지 30",
-  "summary": "!p45 이미지 29!p45 이미지 31",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2981,
-    2981
-   ],
-   "page": 45
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p45-30",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-11-31",
-  "kind": "figure",
-  "cardId": "C-03-11",
-  "caption": "p45 이미지 31",
-  "summary": "!p45 이미지 30",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    2982,
-    2982
-   ],
-   "page": 45
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p45-31",
-  "rowKeys": []
- },
- {
-  "assetId": "T-03-12-1",
-  "kind": "table",
-  "cardId": "C-03-12",
-  "caption": "[표 p46-1]",
-  "summary": "사업명 | 통합 AX 포털 사이트 구축",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    3030,
-    3032
-   ],
-   "page": 46
-  },
-  "columns": [
-   "사업명",
-   "통합 AX 포털 사이트 구축"
-  ],
-  "rows": 1,
-  "target": "",
-  "rowKeys": [
-   "작성일"
-  ]
- },
- {
-  "assetId": "T-03-12-2",
-  "kind": "table",
-  "cardId": "C-03-12",
-  "caption": "[표 p46-3]",
-  "summary": "구분 | 항 목",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    3036,
-    3039
-   ],
-   "page": 46
-  },
-  "columns": [
-   "구분",
-   "항 목"
-  ],
-  "rows": 2,
-  "target": "",
-  "rowKeys": [
-   "법률",
-   "고시 등"
-  ]
- },
- {
-  "assetId": "T-03-12-3",
-  "kind": "table",
-  "cardId": "C-03-12",
-  "caption": "[표 p47-1]",
-  "summary": "구분 | 항 목",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    3071,
-    3073
-   ],
-   "page": 46
-  },
-  "columns": [
-   "구분",
-   "항 목"
-  ],
-  "rows": 1,
-  "target": "",
-  "rowKeys": []
- },
- {
-  "assetId": "T-03-13-1",
-  "kind": "table",
-  "cardId": "C-03-13",
-  "caption": "[표 p48-2]",
-  "summary": "구 분 | 항 목 | 적용계획/결과 |  |  |  | 부분적용/ 미적용시 사 유 및 대체 기술",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    3157,
-    3159
-   ],
-   "page": 48
-  },
-  "columns": [
-   "구 분",
-   "항 목",
-   "적용계획/결과",
-   "부분적용/ 미적용시 사 유 및 대체 기술"
-  ],
-  "rows": 1,
-  "target": "",
-  "rowKeys": []
- },
- {
-  "assetId": "T-03-13-2",
-  "kind": "table",
-  "cardId": "C-03-13",
-  "caption": "[표 p48-4]",
-  "summary": "관련규정 | ｏ 전자정부 웹사이트 품질관리 지침 ｏ 한국형 웹 콘텐츠 접근성 지침 2.2 | ○ |  |  |  | ",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    3163,
-    3178
-   ],
-   "page": 48
-  },
-  "columns": [
-   "관련규정",
-   "ｏ 전자정부 웹사이트 품질관리 지침 ｏ 한국형 웹 콘텐츠 접근성 지침 2.2",
-   "○"
-  ],
-  "rows": 14,
-  "target": "",
-  "rowKeys": [
-   "외부 접근 장치",
-   "서비스 요구사항",
-   "서비스 전달 프로토콜"
-  ]
- },
- {
-  "assetId": "T-03-13-3",
-  "kind": "table",
-  "cardId": "C-03-13",
-  "caption": "[표 p48-6]",
-  "summary": "구 분 | 항 목 | 적용계획/결과 |  |  |  | 부분적용/ 미적용시 사 유 및 대체 기술",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    3182,
-    3184
-   ],
-   "page": 48
-  },
-  "columns": [
-   "구 분",
-   "항 목",
-   "적용계획/결과",
-   "부분적용/ 미적용시 사 유 및 대체 기술"
-  ],
-  "rows": 1,
-  "target": "",
-  "rowKeys": []
- },
- {
-  "assetId": "T-03-13-4",
-  "kind": "table",
-  "cardId": "C-03-13",
-  "caption": "[표 p49-1]",
-  "summary": "구 분 | 항 목 | 적용계획/결과 |  |  |  | 부분적용/ 미적용시 사 유 및 대체 기술",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    3251,
-    3253
-   ],
-   "page": 48
-  },
-  "columns": [
-   "구 분",
-   "항 목",
-   "적용계획/결과",
-   "부분적용/ 미적용시 사 유 및 대체 기술"
-  ],
-  "rows": 1,
-  "target": "",
-  "rowKeys": []
- },
- {
-  "assetId": "T-03-13-5",
-  "kind": "table",
-  "cardId": "C-03-13",
-  "caption": "[표 p49-3]",
-  "summary": "서비스 통합 | ｏ 웹 서비스 |  |  |  |  | ",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    3257,
-    3265
-   ],
-   "page": 48
-  },
-  "columns": [
-   "서비스 통합",
-   "ｏ 웹 서비스"
-  ],
-  "rows": 7,
-  "target": "",
-  "rowKeys": [
-   "데이터 공유",
-   "인터페이스"
-  ]
- },
- {
-  "assetId": "T-03-14-1",
-  "kind": "table",
-  "cardId": "C-03-14",
-  "caption": "[표 p49-5]",
-  "summary": "구 분 | 항 목 | 적용계획/결과 |  |  |  | 부분적용/ 미적용시 사 유 및 대체 기술",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    3269,
-    3271
-   ],
-   "page": 49
-  },
-  "columns": [
-   "구 분",
-   "항 목",
-   "적용계획/결과",
-   "부분적용/ 미적용시 사 유 및 대체 기술"
-  ],
-  "rows": 1,
-  "target": "",
-  "rowKeys": []
- },
- {
-  "assetId": "T-03-14-2",
-  "kind": "table",
-  "cardId": "C-03-14",
-  "caption": "[표 p49-6]",
-  "summary": "ｏ 정보시스템 운영에 사용되는 통신장비는 IPv4와 IPv6가 동시 에 지원되는 장비를 채택하여야 한다. | ○ |  |  |  | ",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    3275,
-    3277
-   ],
-   "page": 49
-  },
-  "columns": [
-   "ｏ 정보시스템 운영에 사용되는 통신장비는 IPv4와 IPv6가 동시 에 지원되는 장비를 채택하여야 한다.",
-   "○"
-  ],
-  "rows": 1,
-  "target": "",
-  "rowKeys": [
-   "ｏ 하드웨어는 다른 기종 간 연계가 가능하여야 하며, 특정 기 능을 수행하는 임베디드 장치 및 주변 장치는 해당 장치가 설치되는 정보시스템과 호환성 및 확장성이 보장되어야 한 다."
-  ]
- },
- {
-  "assetId": "T-03-14-3",
-  "kind": "table",
-  "cardId": "C-03-14",
-  "caption": "[표 p49-7]",
-  "summary": "네트워크 | ｏ 화상회의 및 멀티미디어 통신: H.320~H.324, H.310 |  |  |  | ○ | ",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    3281,
-    3284
-   ],
-   "page": 49
-  },
-  "columns": [
-   "네트워크",
-   "ｏ 화상회의 및 멀티미디어 통신: H.320~H.324, H.310",
-   "○"
-  ],
-  "rows": 2,
-  "target": "",
-  "rowKeys": []
- },
- {
-  "assetId": "T-03-14-4",
-  "kind": "table",
-  "cardId": "C-03-14",
-  "caption": "[표 p50-1]",
-  "summary": "구 분 | 항 목 | 적용계획/결과 |  |  |  | 부분적용/ 미적용시 사 유 및 대체 기술",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    3358,
-    3381
-   ],
-   "page": 49
-  },
-  "columns": [
-   "구 분",
-   "항 목",
-   "적용계획/결과",
-   "부분적용/ 미적용시 사 유 및 대체 기술"
-  ],
-  "rows": 22,
-  "target": "",
-  "rowKeys": [
-   "운영체제 및 기반 환경",
-   "데이터베이스",
-   "시스템 관리",
-   "소프트웨어 공학",
-   "클라우드 컴퓨팅"
-  ]
- },
- {
-  "assetId": "T-03-14-5",
-  "kind": "table",
-  "cardId": "C-03-14",
-  "caption": "[표 p50-3]",
-  "summary": "구 분 | 항 목 | 적용계획/결과 |  |  |  | 부분적용/ 미적용시 사 유 및 대체 기술",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    3385,
-    3387
-   ],
-   "page": 49
-  },
-  "columns": [
-   "구 분",
-   "항 목",
-   "적용계획/결과",
-   "부분적용/ 미적용시 사 유 및 대체 기술"
-  ],
-  "rows": 1,
-  "target": "",
-  "rowKeys": []
- },
- {
-  "assetId": "T-03-14-6",
-  "kind": "table",
-  "cardId": "C-03-14",
-  "caption": "[표 p51-1]",
-  "summary": "구 분 | 항 목 | 적용계획/결과 |  |  |  | 부분적용/ 미적용시 사 유 및 대체 기술",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    3452,
-    3454
-   ],
-   "page": 49
-  },
-  "columns": [
-   "구 분",
-   "항 목",
-   "적용계획/결과",
-   "부분적용/ 미적용시 사 유 및 대체 기술"
-  ],
-  "rows": 1,
-  "target": "",
-  "rowKeys": []
- },
- {
-  "assetId": "T-03-15-1",
-  "kind": "table",
-  "cardId": "C-03-15",
-  "caption": "[표 p51-2]",
-  "summary": "ｏ 응용서비스는 컴포넌트화하여 개발하는 것을 원칙으로 한다. | ○ |  |  |  | ",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    3458,
-    3463
-   ],
-   "page": 51
-  },
-  "columns": [
-   "ｏ 응용서비스는 컴포넌트화하여 개발하는 것을 원칙으로 한다.",
-   "○"
-  ],
-  "rows": 4,
-  "target": "",
-  "rowKeys": [
-   "ｏ 데이터는 데이터 공유 및 재사용, 데이터 교환, 공공데이터 제 공,데이터 품질 향상, 데이터베이스 통합 등을 위하여 표준화 되어야 한다.",
-   "ｏ 데이터는 공공데이터(「전자정부법」 제2조제6호의 행정정 보를 말한다)로 제공하기 위하여 기계 판독이 가능한 형태 로 정비, ｢공공데이터의 제공 및 활성화에 관한 법률」상 제 공제외 대상의 별도 테이블 분리ㆍ설계, 품질확보 등이 수 행되어야 한다.",
-   "ｏ 행정정보의 공동활용에 필요한 행정코드는 행정표준코드를 준수하여야 하며, 그렇지 못한 경우에는 행정기관등의 장이 그 사유를 행정안전부장관에게 보고하고, 「행정기관의 코 드표준화 추진지침」에 따라 코드체계 및 코드를 생성하여 행정안전부장관에게 표준 등록을 요청하여야 한다.",
-   "ｏ 패키지소프트웨어는 다른 패키지소프트웨어 또는 다른 정보시 스템과의 연계를 위해 데이터베이스 사용이 투명해야 하며 다양한 유형의 인터페이스를 지원하여야 한다."
-  ]
- },
- {
-  "assetId": "T-03-15-2",
-  "kind": "table",
-  "cardId": "C-03-15",
-  "caption": "[표 p51-3]",
-  "summary": "관련규정 | ｏ 공공기관의 데이터베이스 표준화 지침 ｏ 공공데이터 관리지침 ｏ 공공데이터 제공ㆍ관리 매뉴얼 | ○ |  |  |  | ",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    3467,
-    3478
-   ],
-   "page": 51
-  },
-  "columns": [
-   "관련규정",
-   "ｏ 공공기관의 데이터베이스 표준화 지침 ｏ 공공데이터 관리지침 ｏ 공공데이터 제공ㆍ관리 매뉴얼",
-   "○"
-  ],
-  "rows": 10,
-  "target": "",
-  "rowKeys": [
-   "데이터 표현",
-   "프로그래밍"
-  ]
- },
- {
-  "assetId": "T-03-15-3",
-  "kind": "table",
-  "cardId": "C-03-15",
-  "caption": "[표 p52-1]",
-  "summary": "구 분 | 항 목 | 적용계획/결과 |  |  |  | 부분적용/ 미적용시 사 유 및 대체 기술",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    3550,
-    3561
-   ],
-   "page": 51
-  },
-  "columns": [
-   "구 분",
-   "항 목",
-   "적용계획/결과",
-   "부분적용/ 미적용시 사 유 및 대체 기술"
-  ],
-  "rows": 10,
-  "target": "",
-  "rowKeys": [
-   "데이터 교환"
-  ]
- },
- {
-  "assetId": "T-03-15-4",
-  "kind": "table",
-  "cardId": "C-03-15",
-  "caption": "[표 p52-3]",
-  "summary": "구 분 | 항 목 | 적용계획/결과 |  |  |  | 부분적용/ 미적용시 사유 및 대 체기술",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    3565,
-    3567
-   ],
-   "page": 51
-  },
-  "columns": [
-   "구 분",
-   "항 목",
-   "적용계획/결과",
-   "부분적용/ 미적용시 사유 및 대 체기술"
-  ],
-  "rows": 1,
-  "target": "",
-  "rowKeys": []
- },
- {
-  "assetId": "T-03-15-5",
-  "kind": "table",
-  "cardId": "C-03-15",
-  "caption": "[표 p52-4]",
-  "summary": "ｏ 정보시스템의 보안을 위하여 위험분석을 통한 보안 계획을 수립 하고 이를 적용하여야 한다. 이는 정보시스템의 구축 운영과 관련된 “서비스 접근 및 전달”, “플랫폼 및 기반구조”, “요소기술” 및 “인터페이스 및 통합” 분야를 모두 포함하여야 한다. | ○ |  |  |  | ",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    3571,
-    3574
-   ],
-   "page": 51
-  },
-  "columns": [
-   "ｏ 정보시스템의 보안을 위하여 위험분석을 통한 보안 계획을 수립 하고 이를 적용하여야 한다. 이는 정보시스템의 구축 운영과 관련된 “서비스 접근 및 전달”, “플랫폼 및 기반구조”, “요소기술” 및 “인터페이스 및 통합” 분야를 모두 포함하여야 한다.",
-   "○"
-  ],
-  "rows": 2,
-  "target": "",
-  "rowKeys": [
-   "ｏ 보안이 중요한 서비스 및 데이터의 접근에 관련된 사용자 인 증은 전자서명 또는 행정전자서명을 기반으로 하여야 한다.",
-   "ｏ 네트워크 장비 및 네트워크 보안장비에 임의 접속이 가능한 악의 적인 기능 등 설치된 백도어가 없도록 하여야 하고 보안기능 취약점 발견 시 개선ㆍ조치하여야 한다."
-  ]
- },
- {
-  "assetId": "T-03-15-6",
-  "kind": "table",
-  "cardId": "C-03-15",
-  "caption": "[표 p52-5]",
-  "summary": "관련 규정 | ｏ 전자정부법 | ○ |  |  |  | ",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    3578,
-    3583
-   ],
-   "page": 51
-  },
-  "columns": [
-   "관련 규정",
-   "ｏ 전자정부법",
-   "○"
-  ],
-  "rows": 4,
-  "target": "",
-  "rowKeys": [
-   "제품별 도입 요건"
-  ]
- },
- {
-  "assetId": "T-03-16-1",
-  "kind": "table",
-  "cardId": "C-03-16",
-  "caption": "[표 p53-1]",
-  "summary": "구 분 | 항 목 | 적용계획/결과 |  |  |  | 부분적용/ 미적용시 사유 및 대 체기술",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    3658,
-    3687
-   ],
-   "page": 53
-  },
-  "columns": [
-   "구 분",
-   "항 목",
-   "적용계획/결과",
-   "부분적용/ 미적용시 사유 및 대 체기술"
-  ],
-  "rows": 28,
-  "target": "",
-  "rowKeys": [
-   "및 보안 기준 준수"
-  ]
- },
- {
-  "assetId": "T-03-17-1",
-  "kind": "table",
-  "cardId": "C-03-17",
-  "caption": "[표 p54-1]",
-  "summary": "구 분 | 항 목 | 적용계획/결과 |  |  |  | 부분적용/ 미적용시 사유 및 대 체기술",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    3762,
-    3789
-   ],
-   "page": 54
-  },
-  "columns": [
-   "구 분",
-   "항 목",
-   "적용계획/결과",
-   "부분적용/ 미적용시 사유 및 대 체기술"
-  ],
-  "rows": 26,
-  "target": "",
-  "rowKeys": [
-   "백도어 방지 기술적 확인 사항"
-  ]
- },
- {
-  "assetId": "T-03-17-2",
-  "kind": "table",
-  "cardId": "C-03-17",
-  "caption": "[표 p55-1]",
-  "summary": "구 분 | 항 목 | 적용계획/결과 |  |  |  | 부분적용/ 미적용시 사유 및 대 체기술",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    3824,
-    3831
-   ],
-   "page": 54
-  },
-  "columns": [
-   "구 분",
-   "항 목",
-   "적용계획/결과",
-   "부분적용/ 미적용시 사유 및 대 체기술"
-  ],
-  "rows": 6,
-  "target": "",
-  "rowKeys": []
- },
- {
-  "assetId": "T-03-17-3",
-  "kind": "table",
-  "cardId": "C-03-17",
-  "caption": "[표 p55-2]",
-  "summary": "- 보안기능별 명령어 등 시험 및 운영방법 제공 | ○ |  |  | ",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    3835,
-    3839
-   ],
-   "page": 54
-  },
-  "columns": [
-   "- 보안기능별 명령어 등 시험 및 운영방법 제공",
-   "○"
   ],
   "rows": 3,
   "target": "",
   "rowKeys": [
-   "- 취약점 개선(취약점이 없는 펌웨어 및 패치 적용)",
-   "- 백도어 제거(비공개 원격 관리 및 접속 기능)",
-   "- 오픈소스 적용 기능 및 리스트 제공"
-  ]
+   "신청인"
+  ],
+  "bbox": [
+   129,
+   78,
+   262,
+   878
+  ],
+  "nodeId": "D01.P06.C10.S06.U05"
  },
  {
-  "assetId": "F-03-20-1",
+  "assetId": "T-23-04-2",
+  "kind": "table",
+  "cardId": "C-23-04",
+  "caption": "[표 p45-2]",
+  "summary": "이 행 실 적 내 용 | 사 업 개 요 |  |  |  |  |  |  | ",
+  "anchor": {
+   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
+   "lines": [
+    2571,
+    2578
+   ],
+   "page": 45,
+   "bbox": [
+    393,
+    78,
+    716,
+    878
+   ],
+   "printedPage": 42
+  },
+  "columns": [
+   "이 행 실 적 내 용",
+   "사 업 개 요"
+  ],
+  "rows": 6,
+  "target": "",
+  "rowKeys": [
+   "증명서 발 급",
+   "기 관"
+  ],
+  "bbox": [
+   393,
+   78,
+   716,
+   878
+  ],
+  "nodeId": "D01.P06.C10.S06.U05"
+ },
+ {
+  "assetId": "T-23-05-1",
+  "kind": "table",
+  "cardId": "C-23-05",
+  "caption": "[표 p46-1]",
+  "summary": " | [ | ]기술적용계획표",
+  "anchor": {
+   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
+   "lines": [
+    2626,
+    2631
+   ],
+   "page": 46,
+   "bbox": [
+    115,
+    76,
+    307,
+    842
+   ],
+   "printedPage": 43
+  },
+  "columns": [
+   "[",
+   "]기술적용계획표"
+  ],
+  "rows": 4,
+  "target": "",
+  "rowKeys": [
+   "사업명",
+   "작성일",
+   "◇ 법률 및 고시 등",
+   "구분"
+  ],
+  "bbox": [
+   115,
+   76,
+   307,
+   842
+  ],
+  "nodeId": "D01.P06.C10.S06.U06"
+ },
+ {
+  "assetId": "T-23-05-2",
+  "kind": "table",
+  "cardId": "C-23-05",
+  "caption": "[표 p48-1]",
+  "summary": " | ◇ 서비스 접근 및 전달 분야 |  |  |  |  |  | ",
+  "anchor": {
+   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
+   "lines": [
+    2741,
+    2745
+   ],
+   "page": 48,
+   "bbox": [
+    70,
+    76,
+    207,
+    836
+   ],
+   "printedPage": 45
+  },
+  "columns": [
+   "◇ 서비스 접근 및 전달 분야"
+  ],
+  "rows": 3,
+  "target": "",
+  "rowKeys": [
+   "구 분"
+  ],
+  "bbox": [
+   70,
+   76,
+   207,
+   836
+  ],
+  "nodeId": "D01.P06.C10.S06.U06"
+ },
+ {
+  "assetId": "T-23-06-1",
+  "kind": "table",
+  "cardId": "C-23-06",
+  "caption": "[표 p48-2]",
+  "summary": " |  | 세부 기술 지침 |  |  |  |  | ",
+  "anchor": {
+   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
+   "lines": [
+    2749,
+    2768
+   ],
+   "page": 48,
+   "bbox": [
+    284,
+    76,
+    893,
+    838
+   ],
+   "printedPage": 45
+  },
+  "columns": [
+   "세부 기술 지침"
+  ],
+  "rows": 18,
+  "target": "",
+  "rowKeys": [
+   "관련규정",
+   "외부 접근",
+   "장치",
+   "서비스 요구사항",
+   "서비스 전달",
+   "프로토콜",
+   "구 분"
+  ],
+  "bbox": [
+   284,
+   76,
+   893,
+   838
+  ],
+  "nodeId": "D01.P06.C10.S06.U06"
+ },
+ {
+  "assetId": "T-23-06-2",
+  "kind": "table",
+  "cardId": "C-23-06",
+  "caption": "[표 p49-1]",
+  "summary": " |  |  | 적용계획/결과 |  |  | 부분적용/ 미적용시 사",
+  "anchor": {
+   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
+   "lines": [
+    2832,
+    2835
+   ],
+   "page": 49,
+   "bbox": [
+    72,
+    78,
+    165,
+    838
+   ],
+   "printedPage": 46
+  },
+  "columns": [
+   "적용계획/결과",
+   "부분적용/ 미적용시 사"
+  ],
+  "rows": 2,
+  "target": "",
+  "rowKeys": [
+   "구 분"
+  ],
+  "bbox": [
+   72,
+   78,
+   165,
+   838
+  ],
+  "nodeId": "D01.P06.C10.S06.U06"
+ },
+ {
+  "assetId": "T-23-06-3",
+  "kind": "table",
+  "cardId": "C-23-06",
+  "caption": "[표 p49-2]",
+  "summary": " |  | 세부 기술 지침 |  |  |  |  | ",
+  "anchor": {
+   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
+   "lines": [
+    2839,
+    2853
+   ],
+   "page": 49,
+   "bbox": [
+    239,
+    76,
+    708,
+    838
+   ],
+   "printedPage": 46
+  },
+  "columns": [
+   "세부 기술 지침"
+  ],
+  "rows": 13,
+  "target": "",
+  "rowKeys": [
+   "서비스 통합",
+   "데이터 공유",
+   "인터페이스",
+   "구 분"
+  ],
+  "bbox": [
+   239,
+   76,
+   708,
+   838
+  ],
+  "nodeId": "D01.P06.C10.S06.U06"
+ },
+ {
+  "assetId": "T-23-06-4",
+  "kind": "table",
+  "cardId": "C-23-06",
+  "caption": "[표 p49-3]",
+  "summary": " | 세부 기술 지침 | ",
+  "anchor": {
+   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
+   "lines": [
+    2857,
+    2861
+   ],
+   "page": 49,
+   "bbox": [
+    784,
+    78,
+    900,
+    836
+   ],
+   "printedPage": 46
+  },
+  "columns": [
+   "세부 기술 지침"
+  ],
+  "rows": 3,
+  "target": "",
+  "rowKeys": [
+   "네트워크"
+  ],
+  "bbox": [
+   784,
+   78,
+   900,
+   836
+  ],
+  "nodeId": "D01.P06.C10.S06.U06"
+ },
+ {
+  "assetId": "T-23-07-1",
+  "kind": "table",
+  "cardId": "C-23-07",
+  "caption": "[표 p50-1]",
+  "summary": " |  |  |  | 적용계획/결과 |  |  | 부분적용/ 미적용시 사",
+  "anchor": {
+   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
+   "lines": [
+    2932,
+    2958
+   ],
+   "page": 50,
+   "bbox": [
+    72,
+    76,
+    896,
+    838
+   ],
+   "printedPage": 47
+  },
+  "columns": [
+   "적용계획/결과",
+   "부분적용/ 미적용시 사"
+  ],
+  "rows": 25,
+  "target": "",
+  "rowKeys": [
+   "구 분",
+   "운영체제 및",
+   "기반 환경",
+   "데이터베이스",
+   "시스템 관리",
+   "소프트웨어 공학",
+   "클라우드 컴퓨팅",
+   "◇ 요소기술 분야",
+   "구 분"
+  ],
+  "bbox": [
+   72,
+   76,
+   896,
+   838
+  ],
+  "nodeId": "D01.P06.C10.S06.U06"
+ },
+ {
+  "assetId": "T-23-07-2",
+  "kind": "table",
+  "cardId": "C-23-07",
+  "caption": "[표 p51-1]",
+  "summary": "구 분 | 항 목 |  | 적용계획/결과 |  |  | 부분적용/ 미적용시 사",
+  "anchor": {
+   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
+   "lines": [
+    3020,
+    3025
+   ],
+   "page": 51,
+   "bbox": [
+    72,
+    78,
+    250,
+    838
+   ],
+   "printedPage": 48
+  },
+  "columns": [
+   "구 분",
+   "항 목",
+   "적용계획/결과",
+   "부분적용/ 미적용시 사"
+  ],
+  "rows": 4,
+  "target": "",
+  "rowKeys": [
+   "되어야 한다."
+  ],
+  "bbox": [
+   72,
+   78,
+   250,
+   838
+  ],
+  "nodeId": "D01.P06.C10.S06.U06"
+ },
+ {
+  "assetId": "T-23-07-3",
+  "kind": "table",
+  "cardId": "C-23-07",
+  "caption": "[표 p51-2]",
+  "summary": "ｏ 패키지소프트웨어는 다른 패키지소프트웨어 또는 다른 정보시 스템과의 연계를 위해 데이터베이스 사용이 투명해야 하며 다양한 유형의 인터페이스를 지원하여야 한다. | ○",
+  "anchor": {
+   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
+   "lines": [
+    3029,
+    3031
+   ],
+   "page": 51,
+   "bbox": [
+    433,
+    78,
+    524,
+    838
+   ],
+   "printedPage": 48
+  },
+  "columns": [
+   "ｏ 패키지소프트웨어는 다른 패키지소프트웨어 또는 다른 정보시 스템과의 연계를 위해 데이터베이스 사용이 투명해야 하며 다양한 유형의 인터페이스를 지원하여야 한다.",
+   "○"
+  ],
+  "rows": 1,
+  "target": "",
+  "rowKeys": [
+   "세부 기술 지침"
+  ],
+  "bbox": [
+   433,
+   78,
+   524,
+   838
+  ],
+  "nodeId": "D01.P06.C10.S06.U06"
+ },
+ {
+  "assetId": "T-23-07-4",
+  "kind": "table",
+  "cardId": "C-23-07",
+  "caption": "[표 p51-3]",
+  "summary": " | ｏ 정적표현: HTML 4.01 / HTML 5 | ○ | ",
+  "anchor": {
+   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
+   "lines": [
+    3035,
+    3045
+   ],
+   "page": 51,
+   "bbox": [
+    584,
+    78,
+    900,
+    838
+   ],
+   "printedPage": 48
+  },
+  "columns": [
+   "ｏ 정적표현: HTML 4.01 / HTML 5",
+   "○"
+  ],
+  "rows": 9,
+  "target": "",
+  "rowKeys": [
+   "데이터 표현",
+   "프로그래밍"
+  ],
+  "bbox": [
+   584,
+   78,
+   900,
+   838
+  ],
+  "nodeId": "D01.P06.C10.S06.U06"
+ },
+ {
+  "assetId": "T-23-08-1",
+  "kind": "table",
+  "cardId": "C-23-08",
+  "caption": "[표 p52-1]",
+  "summary": "구 분 | 항 목 |  |  | 적용계획/결과 |  |  |  | 부분적용/ 미적용시 사",
+  "anchor": {
+   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
+   "lines": [
+    3114,
+    3129
+   ],
+   "page": 52,
+   "bbox": [
+    72,
+    76,
+    550,
+    838
+   ],
+   "printedPage": 49
+  },
+  "columns": [
+   "구 분",
+   "항 목",
+   "적용계획/결과",
+   "부분적용/ 미적용시 사"
+  ],
+  "rows": 14,
+  "target": "",
+  "rowKeys": [
+   "데이터 교환",
+   "◇ 보안 분야",
+   "구 분"
+  ],
+  "bbox": [
+   72,
+   76,
+   550,
+   838
+  ],
+  "nodeId": "D01.P06.C10.S06.U06"
+ },
+ {
+  "assetId": "T-23-08-2",
+  "kind": "table",
+  "cardId": "C-23-08",
+  "caption": "[표 p52-2]",
+  "summary": " | ｏ 보안이 중요한 서비스 및 데이터의 접근에 관련된 사용자 인 증은 전자서명 또는 행정전자서명을 기반으로 하여야 한다. | ○ | ",
+  "anchor": {
+   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
+   "lines": [
+    3133,
+    3141
+   ],
+   "page": 52,
+   "bbox": [
+    623,
+    78,
+    900,
+    838
+   ],
+   "printedPage": 49
+  },
+  "columns": [
+   "ｏ 보안이 중요한 서비스 및 데이터의 접근에 관련된 사용자 인 증은 전자서명 또는 행정전자서명을 기반으로 하여야 한다.",
+   "○"
+  ],
+  "rows": 7,
+  "target": "",
+  "rowKeys": [
+   "관련 규정",
+   "제품별 도입",
+   "요건"
+  ],
+  "bbox": [
+   623,
+   78,
+   900,
+   838
+  ],
+  "nodeId": "D01.P06.C10.S06.U06"
+ },
+ {
+  "assetId": "T-23-09-1",
+  "kind": "table",
+  "cardId": "C-23-09",
+  "caption": "[표 p53-1]",
+  "summary": " |  |  | 적용계획/결과 |  |  | 부분적용/ 미적용시",
+  "anchor": {
+   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
+   "lines": [
+    3213,
+    3242
+   ],
+   "page": 53,
+   "bbox": [
+    72,
+    78,
+    900,
+    838
+   ],
+   "printedPage": 50
+  },
+  "columns": [
+   "적용계획/결과",
+   "부분적용/ 미적용시"
+  ],
+  "rows": 28,
+  "target": "",
+  "rowKeys": [
+   "구 분",
+   "및 보안",
+   "기준 준수"
+  ],
+  "bbox": [
+   72,
+   78,
+   900,
+   838
+  ],
+  "nodeId": "D01.P06.C10.S06.U06"
+ },
+ {
+  "assetId": "T-23-10-1",
+  "kind": "table",
+  "cardId": "C-23-10",
+  "caption": "[표 p54-1]",
+  "summary": " |  |  | 적용계획/결과 |  |  | 부분적용/ 미적용시",
+  "anchor": {
+   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
+   "lines": [
+    3314,
+    3341
+   ],
+   "page": 54,
+   "bbox": [
+    72,
+    78,
+    900,
+    838
+   ],
+   "printedPage": 51
+  },
+  "columns": [
+   "적용계획/결과",
+   "부분적용/ 미적용시"
+  ],
+  "rows": 26,
+  "target": "",
+  "rowKeys": [
+   "구 분",
+   "백도어 방지",
+   "기술적",
+   "확인 사항"
+  ],
+  "bbox": [
+   72,
+   78,
+   900,
+   838
+  ],
+  "nodeId": "D01.P06.C10.S06.U06"
+ },
+ {
+  "assetId": "T-23-10-2",
+  "kind": "table",
+  "cardId": "C-23-10",
+  "caption": "[표 p55-1]",
+  "summary": " |  |  | 적용계획/결과 |  |  | 부분적용/ 미적용시",
+  "anchor": {
+   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
+   "lines": [
+    3373,
+    3385
+   ],
+   "page": 55,
+   "bbox": [
+    72,
+    78,
+    416,
+    838
+   ],
+   "printedPage": 52
+  },
+  "columns": [
+   "적용계획/결과",
+   "부분적용/ 미적용시"
+  ],
+  "rows": 11,
+  "target": "",
+  "rowKeys": [
+   "구 분"
+  ],
+  "bbox": [
+   72,
+   78,
+   416,
+   838
+  ],
+  "nodeId": "D01.P06.C10.S06.U06"
+ },
+ {
+  "assetId": "F-23-15-1",
   "kind": "figure",
-  "cardId": "C-03-20",
+  "cardId": "C-23-15",
   "caption": "p61 이미지 1",
   "summary": "[붙임 12호]",
   "anchor": {
    "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
    "lines": [
-    3960,
-    3960
+    3501,
+    3501
    ],
-   "page": 60
+   "page": 61,
+   "bbox": [
+    44,
+    65,
+    888,
+    905
+   ],
+   "printedPage": 58
   },
   "columns": [],
   "rows": 0,
   "target": "pdf-image:p61-1",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-21-1",
-  "kind": "figure",
-  "cardId": "C-03-21",
-  "caption": "p62 이미지 1",
-  "summary": "※ 보안위약금부과기준이명시되는경우해당금액[별첨3호]을주관기관에납부한다.!p62 이미지 2",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    3989,
-    3989
-   ],
-   "page": 62
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p62-1",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-21-2",
-  "kind": "figure",
-  "cardId": "C-03-21",
-  "caption": "p62 이미지 2",
-  "summary": "!p62 이미지 1!p62 이미지 3",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    3990,
-    3990
-   ],
-   "page": 62
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p62-2",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-21-3",
-  "kind": "figure",
-  "cardId": "C-03-21",
-  "caption": "p62 이미지 3",
-  "summary": "!p62 이미지 2!p62 이미지 4",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    3991,
-    3991
-   ],
-   "page": 62
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p62-3",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-21-4",
-  "kind": "figure",
-  "cardId": "C-03-21",
-  "caption": "p62 이미지 4",
-  "summary": "!p62 이미지 3!p62 이미지 5",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    3992,
-    3992
-   ],
-   "page": 62
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p62-4",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-21-5",
-  "kind": "figure",
-  "cardId": "C-03-21",
-  "caption": "p62 이미지 5",
-  "summary": "!p62 이미지 4!p62 이미지 6",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    3993,
-    3993
-   ],
-   "page": 62
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p62-5",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-21-6",
-  "kind": "figure",
-  "cardId": "C-03-21",
-  "caption": "p62 이미지 6",
-  "summary": "!p62 이미지 5!p62 이미지 7",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    3994,
-    3994
-   ],
-   "page": 62
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p62-6",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-21-7",
-  "kind": "figure",
-  "cardId": "C-03-21",
-  "caption": "p62 이미지 7",
-  "summary": "!p62 이미지 6!p62 이미지 8",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    3995,
-    3995
-   ],
-   "page": 62
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p62-7",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-21-8",
-  "kind": "figure",
-  "cardId": "C-03-21",
-  "caption": "p62 이미지 8",
-  "summary": "!p62 이미지 7!p62 이미지 9",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    3996,
-    3996
-   ],
-   "page": 62
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p62-8",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-21-9",
-  "kind": "figure",
-  "cardId": "C-03-21",
-  "caption": "p62 이미지 9",
-  "summary": "!p62 이미지 8",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    3997,
-    3997
-   ],
-   "page": 62
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p62-9",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-24-1",
-  "kind": "figure",
-  "cardId": "C-03-24",
-  "caption": "p65 이미지 1",
-  "summary": "지침」,「국가정보보안 기본치침」등 관계법령 및 규정 적용!p65 이미지 2",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    4078,
-    4078
-   ],
-   "page": 64
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p65-1",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-24-2",
-  "kind": "figure",
-  "cardId": "C-03-24",
-  "caption": "p65 이미지 2",
-  "summary": "!p65 이미지 1!p65 이미지 3",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    4079,
-    4079
-   ],
-   "page": 64
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p65-2",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-24-3",
-  "kind": "figure",
-  "cardId": "C-03-24",
-  "caption": "p65 이미지 3",
-  "summary": "!p65 이미지 2!p65 이미지 4",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    4080,
-    4080
-   ],
-   "page": 64
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p65-3",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-24-4",
-  "kind": "figure",
-  "cardId": "C-03-24",
-  "caption": "p65 이미지 4",
-  "summary": "!p65 이미지 3!p65 이미지 5",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    4081,
-    4081
-   ],
-   "page": 64
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p65-4",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-24-5",
-  "kind": "figure",
-  "cardId": "C-03-24",
-  "caption": "p65 이미지 5",
-  "summary": "!p65 이미지 4!p65 이미지 6",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    4082,
-    4082
-   ],
-   "page": 64
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p65-5",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-24-6",
-  "kind": "figure",
-  "cardId": "C-03-24",
-  "caption": "p65 이미지 6",
-  "summary": "!p65 이미지 5!p65 이미지 7",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    4083,
-    4083
-   ],
-   "page": 64
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p65-6",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-24-7",
-  "kind": "figure",
-  "cardId": "C-03-24",
-  "caption": "p65 이미지 7",
-  "summary": "!p65 이미지 6!p65 이미지 8",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    4084,
-    4084
-   ],
-   "page": 64
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p65-7",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-24-8",
-  "kind": "figure",
-  "cardId": "C-03-24",
-  "caption": "p65 이미지 8",
-  "summary": "!p65 이미지 7!p65 이미지 9",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    4085,
-    4085
-   ],
-   "page": 64
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p65-8",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-24-9",
-  "kind": "figure",
-  "cardId": "C-03-24",
-  "caption": "p65 이미지 9",
-  "summary": "!p65 이미지 8!p65 이미지 10",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    4086,
-    4086
-   ],
-   "page": 64
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p65-9",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-24-10",
-  "kind": "figure",
-  "cardId": "C-03-24",
-  "caption": "p65 이미지 10",
-  "summary": "!p65 이미지 9!p65 이미지 11",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    4087,
-    4087
-   ],
-   "page": 64
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p65-10",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-24-11",
-  "kind": "figure",
-  "cardId": "C-03-24",
-  "caption": "p65 이미지 11",
-  "summary": "!p65 이미지 10!p65 이미지 12",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    4088,
-    4088
-   ],
-   "page": 64
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p65-11",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-24-12",
-  "kind": "figure",
-  "cardId": "C-03-24",
-  "caption": "p65 이미지 12",
-  "summary": "!p65 이미지 11!p65 이미지 13",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    4089,
-    4089
-   ],
-   "page": 64
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p65-12",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-24-13",
-  "kind": "figure",
-  "cardId": "C-03-24",
-  "caption": "p65 이미지 13",
-  "summary": "!p65 이미지 12!p65 이미지 14",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    4090,
-    4090
-   ],
-   "page": 64
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p65-13",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-24-14",
-  "kind": "figure",
-  "cardId": "C-03-24",
-  "caption": "p65 이미지 14",
-  "summary": "!p65 이미지 13!p65 이미지 15",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    4091,
-    4091
-   ],
-   "page": 64
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p65-14",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-24-15",
-  "kind": "figure",
-  "cardId": "C-03-24",
-  "caption": "p65 이미지 15",
-  "summary": "!p65 이미지 14!p65 이미지 16",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    4092,
-    4092
-   ],
-   "page": 64
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p65-15",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-24-16",
-  "kind": "figure",
-  "cardId": "C-03-24",
-  "caption": "p65 이미지 16",
-  "summary": "!p65 이미지 15!p65 이미지 17",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    4093,
-    4093
-   ],
-   "page": 64
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p65-16",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-24-17",
-  "kind": "figure",
-  "cardId": "C-03-24",
-  "caption": "p65 이미지 17",
-  "summary": "!p65 이미지 16",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    4094,
-    4094
-   ],
-   "page": 64
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p65-17",
-  "rowKeys": []
- },
- {
-  "assetId": "T-03-25-1",
-  "kind": "table",
-  "cardId": "C-03-25",
-  "caption": "[표 p66-1]",
-  "summary": "구 분 | 위 규 사 항 | 처 리 기 준",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    4119,
-    4121
-   ],
-   "page": 66
-  },
-  "columns": [
-   "구 분",
-   "위 규 사 항",
-   "처 리 기 준"
+  "rowKeys": [],
+  "bbox": [
+   44,
+   65,
+   888,
+   905
   ],
-  "rows": 1,
-  "target": "",
-  "rowKeys": [
-   "심 각"
-  ]
+  "cropPath": "figures/F-23-15-1.png",
+  "visualSummary": "캡션: p61 이미지 1",
+  "nodeId": "D01.P06.C10.S20.U01"
  },
  {
-  "assetId": "F-03-25-1",
-  "kind": "figure",
-  "cardId": "C-03-25",
-  "caption": "p66 이미지 1",
-  "summary": "p66 이미지 1",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    4123,
-    4123
-   ],
-   "page": 66
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p66-1",
-  "rowKeys": []
- },
- {
-  "assetId": "T-03-26-1",
+  "assetId": "T-23-26-1",
   "kind": "table",
-  "cardId": "C-03-26",
-  "caption": "[표 p67-1]",
-  "summary": "구 분 | 위 규 사 항 | 처 리 기 준",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    4156,
-    4158
-   ],
-   "page": 67
-  },
-  "columns": [
-   "구 분",
-   "위 규 사 항",
-   "처 리 기 준"
-  ],
-  "rows": 1,
-  "target": "",
-  "rowKeys": [
-   "중 대"
-  ]
- },
- {
-  "assetId": "F-03-26-1",
-  "kind": "figure",
-  "cardId": "C-03-26",
-  "caption": "p67 이미지 1",
-  "summary": "p67 이미지 1",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    4160,
-    4160
-   ],
-   "page": 67
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p67-1",
-  "rowKeys": []
- },
- {
-  "assetId": "T-03-28-1",
-  "kind": "table",
-  "cardId": "C-03-28",
-  "caption": "[표 p68-1]",
-  "summary": "구 분 | 위 규 사 항 | 처 리 기 준",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    4205,
-    4208
-   ],
-   "page": 68
-  },
-  "columns": [
-   "구 분",
-   "위 규 사 항",
-   "처 리 기 준"
-  ],
-  "rows": 2,
-  "target": "",
-  "rowKeys": [
-   "보 통",
-   "경 미"
-  ]
- },
- {
-  "assetId": "F-03-28-1",
-  "kind": "figure",
-  "cardId": "C-03-28",
-  "caption": "p68 이미지 1",
-  "summary": "p68 이미지 1",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    4210,
-    4210
-   ],
-   "page": 68
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p68-1",
-  "rowKeys": []
- },
- {
-  "assetId": "T-03-29-1",
-  "kind": "table",
-  "cardId": "C-03-29",
+  "cardId": "C-23-26",
   "caption": "[표 p69-1]",
-  "summary": "구분 | 위규 수준 |  |  | ",
+  "summary": "구분 |  | 위규 수준 |  | ",
   "anchor": {
    "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
    "lines": [
-    4240,
-    4244
+    3728,
+    3731
    ],
-   "page": 69
+   "page": 69,
+   "bbox": [
+    186,
+    79,
+    293,
+    881
+   ],
+   "printedPage": 66
   },
   "columns": [
    "구분",
    "위규 수준"
   ],
-  "rows": 3,
+  "rows": 2,
   "target": "",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-29-1",
-  "kind": "figure",
-  "cardId": "C-03-29",
-  "caption": "p69 이미지 1",
-  "summary": "!p69 이미지 2",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    4246,
-    4246
-   ],
-   "page": 69
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p69-1",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-29-2",
-  "kind": "figure",
-  "cardId": "C-03-29",
-  "caption": "p69 이미지 2",
-  "summary": "!p69 이미지 1!p69 이미지 3",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    4247,
-    4247
-   ],
-   "page": 69
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p69-2",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-29-3",
-  "kind": "figure",
-  "cardId": "C-03-29",
-  "caption": "p69 이미지 3",
-  "summary": "!p69 이미지 2!p69 이미지 4",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    4248,
-    4248
-   ],
-   "page": 69
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p69-3",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-29-4",
-  "kind": "figure",
-  "cardId": "C-03-29",
-  "caption": "p69 이미지 4",
-  "summary": "!p69 이미지 3!p69 이미지 5",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    4249,
-    4249
-   ],
-   "page": 69
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p69-4",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-29-5",
-  "kind": "figure",
-  "cardId": "C-03-29",
-  "caption": "p69 이미지 5",
-  "summary": "!p69 이미지 4!p69 이미지 6",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    4250,
-    4250
-   ],
-   "page": 69
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p69-5",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-29-6",
-  "kind": "figure",
-  "cardId": "C-03-29",
-  "caption": "p69 이미지 6",
-  "summary": "!p69 이미지 5!p69 이미지 7",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    4251,
-    4251
-   ],
-   "page": 69
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p69-6",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-29-7",
-  "kind": "figure",
-  "cardId": "C-03-29",
-  "caption": "p69 이미지 7",
-  "summary": "!p69 이미지 6!p69 이미지 8",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    4252,
-    4252
-   ],
-   "page": 69
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p69-7",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-29-8",
-  "kind": "figure",
-  "cardId": "C-03-29",
-  "caption": "p69 이미지 8",
-  "summary": "!p69 이미지 7!p69 이미지 9",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    4253,
-    4253
-   ],
-   "page": 69
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p69-8",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-29-9",
-  "kind": "figure",
-  "cardId": "C-03-29",
-  "caption": "p69 이미지 9",
-  "summary": "!p69 이미지 8!p69 이미지 10",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    4254,
-    4254
-   ],
-   "page": 69
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p69-9",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-29-10",
-  "kind": "figure",
-  "cardId": "C-03-29",
-  "caption": "p69 이미지 10",
-  "summary": "!p69 이미지 9!p69 이미지 11",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    4255,
-    4255
-   ],
-   "page": 69
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p69-10",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-29-11",
-  "kind": "figure",
-  "cardId": "C-03-29",
-  "caption": "p69 이미지 11",
-  "summary": "!p69 이미지 10!p69 이미지 12",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    4256,
-    4256
-   ],
-   "page": 69
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p69-11",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-29-12",
-  "kind": "figure",
-  "cardId": "C-03-29",
-  "caption": "p69 이미지 12",
-  "summary": "!p69 이미지 11!p69 이미지 13",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    4257,
-    4257
-   ],
-   "page": 69
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p69-12",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-29-13",
-  "kind": "figure",
-  "cardId": "C-03-29",
-  "caption": "p69 이미지 13",
-  "summary": "!p69 이미지 12!p69 이미지 14",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    4258,
-    4258
-   ],
-   "page": 69
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p69-13",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-29-14",
-  "kind": "figure",
-  "cardId": "C-03-29",
-  "caption": "p69 이미지 14",
-  "summary": "!p69 이미지 13!p69 이미지 15",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    4259,
-    4259
-   ],
-   "page": 69
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p69-14",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-29-15",
-  "kind": "figure",
-  "cardId": "C-03-29",
-  "caption": "p69 이미지 15",
-  "summary": "!p69 이미지 14!p69 이미지 16",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    4260,
-    4260
-   ],
-   "page": 69
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p69-15",
-  "rowKeys": []
- },
- {
-  "assetId": "F-03-29-16",
-  "kind": "figure",
-  "cardId": "C-03-29",
-  "caption": "p69 이미지 16",
-  "summary": "!p69 이미지 15",
-  "anchor": {
-   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
-   "lines": [
-    4261,
-    4261
-   ],
-   "page": 69
-  },
-  "columns": [],
-  "rows": 0,
-  "target": "pdf-image:p69-16",
-  "rowKeys": []
+  "rowKeys": [
+   "위규"
+  ],
+  "bbox": [
+   186,
+   79,
+   293,
+   881
+  ],
+  "nodeId": "D01.P06.C10.S50"
  }
 ]

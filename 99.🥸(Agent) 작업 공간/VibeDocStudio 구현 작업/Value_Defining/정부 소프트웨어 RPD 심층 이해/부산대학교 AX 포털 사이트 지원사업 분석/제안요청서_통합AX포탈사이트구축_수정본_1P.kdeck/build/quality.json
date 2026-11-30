@@ -7,7 +7,7 @@
   },
   "segmentSize": {
    "pass": true,
-   "value": "0.99",
+   "value": "0.98",
    "threshold": "0.95"
   },
   "anchors": {
@@ -22,8 +22,28 @@
   },
   "elementDensity": {
    "pass": true,
-   "value": "5.72",
+   "value": "6.52",
    "threshold": "1.50"
+  },
+  "orphanBlocks": {
+   "pass": true,
+   "value": "0",
+   "threshold": "0"
+  },
+  "hierarchyCoverage": {
+   "pass": true,
+   "value": "1.00",
+   "threshold": "0.85"
+  },
+  "spatialBbox": {
+   "pass": true,
+   "value": "0.94",
+   "threshold": "0.85"
+  },
+  "bboxGrounding": {
+   "pass": true,
+   "value": "1.00",
+   "threshold": "0.70"
   },
   "tableLabels": {
    "pass": true,
@@ -34,27 +54,43 @@
    "pass": true,
    "value": "1.00",
    "threshold": "0.80"
+  },
+  "grounding": {
+   "pass": true,
+   "value": "0.98",
+   "threshold": "0.85"
   }
  },
  "passed": true,
  "metrics": {
   "coverage": 1.0,
-  "segments": 69,
-  "cards": 69,
-  "enrichedCards": 0,
-  "elements": 395,
-  "elementsPerCard": 5.72,
-  "droppedLlmElements": 0,
-  "orphanCards": 67,
+  "segments": 62,
+  "cards": 62,
+  "enrichedCards": 8,
+  "elements": 404,
+  "elementsPerCard": 6.52,
+  "droppedLlmElements": 1,
+  "orphanCards": 13,
   "brokenLinks": 0,
   "badAnchors": 0,
-  "tables": 85,
-  "figures": 329,
+  "tables": 68,
+  "figures": 9,
   "codeBlocks": 0,
+  "hierarchyNodes": 152,
+  "blocks": 198,
+  "orphanBlocks": 0,
+  "hierarchyCoverage": 1.0,
+  "spatialBboxRatio": 0.935,
+  "bboxGrounding": 1.0,
+  "bboxSampled": 12,
+  "bboxMatched": 12,
+  "crossCuttingAxes": 12,
+  "crossLinks": 44,
+  "defectsAndConflicts": 1,
   "segmentChars": {
-   "min": 13,
-   "max": 6245,
-   "mean": 1591
+   "min": 11,
+   "max": 6191,
+   "mean": 1281
   }
  },
  "skipped": [],

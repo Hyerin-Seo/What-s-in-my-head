@@ -1,0 +1,57 @@
+{
+ "schema": "kdeck/2",
+ "rules": "cards/4",
+ "deckId": "deck_33768d09",
+ "title": "2.공공SW사업-제안요청서-작성을-위한-요구사항-가이드-20210219",
+ "sourcePaths": [
+  "C:\\망고독 관련 자료\\프로젝트_매니지먼트\\What-s-in-my-head\\99.🥸(Agent) 작업 공간\\VibeDocStudio 구현 작업\\Value_Defining\\정부 소프트웨어 RPD 심층 이해\\소프트웨어 지원사업 산출물 가이드\\2.공공SW사업-제안요청서-작성을-위한-요구사항-가이드-20210219.pdf"
+ ],
+ "depth": "enriched",
+ "language": "ko",
+ "model": "gemini-4-hydrogen-medium",
+ "profile": {
+  "include": [],
+  "exclude": [],
+  "maxFileBytes": 16777216,
+  "minSegmentChars": 500,
+  "maxSegmentChars": 3200
+ },
+ "stats": {
+  "files": 1,
+  "skipped": 0,
+  "segments": 357,
+  "sections": 81,
+  "cards": 357,
+  "enrichedCards": 357,
+  "tables": 619,
+  "figures": 77,
+  "codeBlocks": 0,
+  "hierarchyNodes": 715,
+  "blocks": 1739,
+  "crossCuttingAxes": 12,
+  "crossLinks": 593,
+  "chars": 553417,
+  "croppedFigures": 77,
+  "visionSummarizedFigures": 8
+ },
+ "sources": [
+  {
+   "path": "2.공공SW사업-제안요청서-작성을-위한-요구사항-가이드-20210219.pdf",
+   "kind": "pdf",
+   "sha": "590e792fb2ffc70ad68e8c4696b84926869490bc",
+   "title": "Part Ⅰ 가이드 목적 및 개요",
+   "pageOffset": 8
+  }
+ ],
+ "builtAt": "2026-11-29T08:41:19+00:00",
+ "buildSeconds": 1239.09,
+ "usage": {
+  "llmCalls": 110,
+  "cacheHits": 0,
+  "inputTokens": 2309310,
+  "outputTokens": 532389,
+  "totalTokens": 2841699,
+  "llmSeconds": 3577.31,
+  "failedBatches": 0
+ }
+}
