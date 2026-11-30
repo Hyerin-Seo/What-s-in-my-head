@@ -158,9 +158,24 @@
           "historyIndex": 0,
           "dirty": false,
           "tabGroupId": "tgrp-mx1hsjco-2"
+        },
+        {
+          "id": "tab-mx2pjmoe-1",
+          "resourceId": null,
+          "title": "New tab",
+          "viewType": "empty",
+          "pinned": false,
+          "history": [
+            {
+              "resourceId": null,
+              "title": "New tab",
+              "viewType": "empty"
+            }
+          ],
+          "historyIndex": 0
         }
       ],
-      "activeTabId": "tab-mwydm8yi-1"
+      "activeTabId": "tab-mwye81vt-1"
     },
     "activeGroupId": "grp-mwydm8yi-2",
     "tabGroups": {
@@ -168,7 +183,7 @@
         "id": "tgrp-mwye81vu-2",
         "title": "Group 1",
         "color": "purple",
-        "collapsed": true,
+        "collapsed": false,
         "stacked": false,
         "pair": null
       },
@@ -176,13 +191,13 @@
         "id": "tgrp-mx1hsjco-2",
         "title": "Group 2",
         "color": "blue",
-        "collapsed": false,
+        "collapsed": true,
         "stacked": false,
         "pair": {
           "leftTabId": "tab-mwydm8yi-1",
           "rightTabId": "tab-mx1lmar5-1",
           "splitRatio": 50,
-          "activeSide": "left"
+          "activeSide": "right"
         }
       }
     },
@@ -196,17 +211,15 @@
       "Value_Defining/정부 소프트웨어 RPD 심층 이해",
       "Value_Defining/정부 소프트웨어 RPD 심층 이해/소프트웨어 지원사업 산출물 가이드/2.공공SW사업-제안요청서-작성을-위한-요구사항-가이드-20210219.kdeck/build.building",
       "Value_Defining/정부 소프트웨어 RPD 심층 이해/소프트웨어 지원사업 산출물 가이드",
-      "Value_Defining/정부 소프트웨어 RPD 심층 이해/소프트웨어 지원사업 산출물 가이드/2.공공SW사업-제안요청서-작성을-위한-요구사항-가이드-20210219.kdeck",
       "Value_Defining/스트럭쳐 추출",
       ".vibedoc",
       ".vibedoc/assets",
       ".vibedoc/assets/v3",
       "Value_Defining/스트럭쳐 추출/원본 모음",
-      "_attachments",
-      "Value_Defining/정부 소프트웨어 RPD 심층 이해/부산대학교 AX 포털 사이트 지원사업 분석"
+      "_attachments"
     ],
     "sortOrder": "name-asc",
     "autoReveal": true
   },
-  "updatedAt": 1796008683098
+  "updatedAt": 1796009751766
 }
