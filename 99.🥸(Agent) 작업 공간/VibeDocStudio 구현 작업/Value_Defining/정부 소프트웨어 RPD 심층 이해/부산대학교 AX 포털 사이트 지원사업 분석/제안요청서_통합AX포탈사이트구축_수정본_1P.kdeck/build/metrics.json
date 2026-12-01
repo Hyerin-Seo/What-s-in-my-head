@@ -1,0 +1,226 @@
+{
+ "deckId": "deck_609a2900",
+ "title": "제안요청서_통합AX포탈사이트구축_수정본_1P",
+ "totalMs": 600078.44,
+ "stageMs": {
+  "ingest": 1766.47,
+  "segment": 19.26,
+  "enrich": 384644.47,
+  "assemble": 222.1,
+  "synthesize": 43467.65,
+  "quality": 107.08
+ },
+ "stages": {
+  "hierarchy": {
+   "docNo": 1,
+   "source": "제안요청서_통합AX포탈사이트구축_수정본_1P.pdf",
+   "pages": 69,
+   "bodyFontSize": 11.0,
+   "stage0": {
+    "headerTemplates": 4,
+    "footerTemplates": 1,
+    "offset": 3,
+    "offsetConfidence": 0.971,
+    "printedPagesDetected": 68,
+    "headersStripped": 31,
+    "footersStripped": 68
+   },
+   "stage1": {
+    "declaredSource": "printed_toc",
+    "tocPages": [
+     2,
+     3
+    ],
+    "declaredCount": 55,
+    "declaredMatched": 55,
+    "declaredCoverage": 1.0
+   },
+   "stage2": {
+    "styleClusters": 25,
+    "topStyles": [
+     {
+      "size": 27.2,
+      "bold": false,
+      "font": "H2hdrM",
+      "count": 1,
+      "avgX": 329,
+      "avgWidth": 302,
+      "role": "L1",
+      "samples": [
+       "p1: 제 안 요 청 서"
+      ]
+     },
+     {
+      "size": 24.0,
+      "bold": false,
+      "font": "Batang",
+      "count": 10,
+      "avgX": 273,
+      "avgWidth": 414,
+      "role": "L2",
+      "samples": [
+       "p56: 서 약 서",
+       "p56: 부산대학교총장귀하",
+       "p57: 보안서약서(사업대표자)"
+      ]
+     },
+     {
+      "size": 24.0,
+      "bold": false,
+      "font": "H2hdrM",
+      "count": 1,
+      "avgX": 430,
+      "avgWidth": 114,
+      "role": "L2",
+      "samples": [
+       "p2: 목 차"
+      ]
+     },
+     {
+      "size": 20.0,
+      "bold": false,
+      "font": "H2hdrM",
+      "count": 4,
+      "avgX": 215,
+      "avgWidth": 292,
+      "role": "body",
+      "samples": [
+       "p1: 사 업 명",
+       "p1: 통합 AX 포털 사이트 구축",
+       "p1: 주관기관"
+      ]
+     },
+     {
+      "size": 18.0,
+      "bold": false,
+      "font": "Batang",
+      "count": 3,
+      "avgX": 317,
+      "avgWidth": 328,
+      "role": "body",
+      "samples": [
+       "p62: 사업자 보안 준수사항",
+       "p66: 사업자 보안위규 처리기준",
+       "p69: 보안 위약금 부과 기준"
+      ]
+     },
+     {
+      "size": 18.0,
+      "bold": false,
+      "font": "ÈÞ¸Õ¸íÁ¶",
+      "count": 1,
+      "avgX": 427,
+      "avgWidth": 107,
+      "role": "body",
+      "samples": [
+       "p1: 2026. 8."
+      ]
+     },
+     {
+      "size": 16.0,
+      "bold": false,
+      "font": "Batang",
+      "count": 13,
+      "avgX": 164,
+      "avgWidth": 390,
+      "role": "body",
+      "samples": [
+       "p42: 일반현황 및 연혁",
+       "p43: 자본금 및 매출액 (최근 3년)",
+       "p44: 주요사업실적"
+      ]
+     },
+     {
+      "size": 16.0,
+      "bold": false,
+      "font": "T5",
+      "count": 6,
+      "avgX": 86,
+      "avgWidth": 27,
+      "role": "body",
+      "samples": [
+       "p4: Ⅰ",
+       "p6: Ⅱ",
+       "p10: Ⅲ"
+      ]
+     }
+    ],
+    "blocksByRole": {
+     "paragraph": 121,
+     "table": 68,
+     "figure": 9
+    },
+    "blocksWithBbox": 198
+   },
+   "stage4": {
+    "nodesByLevel": {
+     "L0": 1,
+     "L1": 6,
+     "L2": 34,
+     "L3": 95,
+     "L4": 16
+    },
+    "levelJumps": 0,
+    "orphanBlocks": 0,
+    "oversizedLeaves": 0,
+    "oversizedSamples": [],
+    "linterPassed": true
+   }
+  },
+  "ingest": {
+   "docs": 1,
+   "skipped": 0,
+   "rawPdfImages": 350,
+   "filteredNoiseImages": 341
+  },
+  "segment": {
+   "segments": 62,
+   "segmentsWithNodeId": 62,
+   "segmentsWithBbox": 58
+  },
+  "enrich": {
+   "enriched": 8,
+   "llmCalls": 17,
+   "cacheHits": 0
+  },
+  "assemble": {
+   "sections": 23,
+   "cards": 62,
+   "assets": 77,
+   "hierarchyNodes": 152,
+   "blocks": 198
+  },
+  "synthesize": {
+   "crossLinks": 44,
+   "crossCuttingAxes": 12,
+   "defectsAndConflicts": 1,
+   "routingEntries": 6,
+   "llmUpgraded": false,
+   "routingGuide": 6
+  },
+  "quality": {
+   "passed": true,
+   "gates": {
+    "coverage": true,
+    "segmentSize": true,
+    "anchors": true,
+    "brokenLinks": true,
+    "elementDensity": true,
+    "orphanBlocks": true,
+    "hierarchyCoverage": true,
+    "spatialBbox": true,
+    "bboxGrounding": true,
+    "tableLabels": true,
+    "figureLabels": true,
+    "grounding": true
+   }
+  },
+  "vision": {
+   "deterministicFilled": 9,
+   "visionFilled": 4,
+   "visionCacheHits": 0
+  }
+ },
+ "warnings": [],
+ "eventCount": 16
+}

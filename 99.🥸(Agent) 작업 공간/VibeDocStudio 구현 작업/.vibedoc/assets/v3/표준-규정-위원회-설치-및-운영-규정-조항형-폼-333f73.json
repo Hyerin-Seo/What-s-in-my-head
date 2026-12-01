@@ -1,0 +1,422 @@
+{
+ "asset": {
+  "schema": "vibe-asset/3",
+  "assetId": "표준-규정-위원회-설치-및-운영-규정-조항형-폼-333f73",
+  "title": "[표준 규정] 위원회 설치 및 운영 규정 (조항형 폼)",
+  "scope": "page",
+  "summary": "3개 위원회 규정에서 추출한 9개 변수 및 제1조~제10조·부칙 공통 스키마 에셋",
+  "dsl": [
+   "<<view:section:opening>> {{committee_name:text|위원회명}} 규정",
+   "  <<view:title>> {{committee_name:text|위원회명}} 규정",
+   "  > 규정 기본 정보",
+   "    기관명 :: {{org_name:text|기관명}}",
+   "    위원회명 :: {{committee_name:text|위원회명}}",
+   "    심의사항 :: {{deliberation_items:list|심의사항 목록}}",
+   "    위원장 보직 :: {{chair_title:text|위원장 보직}}",
+   "    위원 수 :: {{member_limit:text|위원 수}}",
+   "    임기 :: {{term_period:text|임기}}",
+   "    간사 보직 :: {{secretary_title:text|간사 보직}}",
+   "    소관부서 :: {{department_name:text|소관부서}}",
+   "    시행일 :: {{effective_date:date|시행일}}",
+   "<<view:section:body>> 본칙 (제1조 ~ 제10조)",
+   "  <<view:title:h2>> 제1조 (목적)",
+   "  {{org_name:text|기관명}}(이하 “본교”) {{committee_name:text|위원회명}}(이하 “위원회”)의 조직과 운영에 관한 사항을 규정함",
+   "  <<view:title:h2>> 제2조 (기능)",
+   "  위원회는 다음 각호의 사항을 심의함",
+   "  <<view:list>> 심의사항 목록",
+   "    * {{deliberation_items:list|심의사항}}",
+   "  <<view:title:h2>> 제3조 (구성)",
+   "  1. 위원장: {{chair_title:text|위원장 보직}} (위원회 대표 및 업무 총괄)",
+   "  2. 위원: {{chair_title:text|위원장 보직}} 제청을 받아 총장이 위촉하는 {{member_limit:text|위원 수}} 이하 위원",
+   "  <<view:title:h2>> 제4조 (임기)",
+   "  당연직 위원: 당해 보직 재임기간 중",
+   "  그 외 위원: {{term_period:text|임기}} (연임 가능)",
+   "  <<view:title:h2>> 제5조 (회의)",
+   "  1. 소집 및 의장: 위원장이 회의를 소집하고 의장이 됨",
+   "  2. 의결 정족수: 위원 과반수 출석으로 개회, 출석위원 과반수 찬성으로 의결",
+   "  <<view:title:h2>> 제6조 (간사)",
+   "  원활한 회의진행을 위하여 간사 1인을 두며 {{secretary_title:text|간사 보직}}이 됨",
+   "  <<view:title:h2>> 제7조 (회의록 작성 및 보고)",
+   "  간사는 회의록을 작성하여 위원장의 확인 후 총장에게 보고하여야 함",
+   "  <<view:title:h2>> 제8조 (소관부서)",
+   "  위원회의 소관부서는 {{department_name:text|소관부서}}으로 함",
+   "  <<view:title:h2>> 제9조 (기밀유지의무)",
+   "  위원 및 참석자는 회의내용 및 제반 자료에 관하여 직무상 비밀을 유지하여야 함",
+   "  <<view:title:h2>> 제10조 (운영세칙)",
+   "  이 규정에서 정하지 아니한 사항은 위원회 설치 및 운영규정에서 정한 바에 따름",
+   "<<view:section:appendix>> 부칙",
+   "  <<view:title:h2>> 제1조 (시행일)",
+   "  본 규정은 {{effective_date:date|시행일}}부터 시행한다."
+  ],
+  "nodes": [
+   {
+    "t": "container",
+    "component": "section",
+    "variant": "opening",
+    "children": [
+     {
+      "t": "label",
+      "role": "title",
+      "text": "{{committee_name:text|위원회명}} 규정",
+      "variant": "h2"
+     },
+     {
+      "t": "label",
+      "role": "title",
+      "text": "{{committee_name:text|위원회명}} 규정",
+      "variant": "h1"
+     },
+     {
+      "t": "container",
+      "component": "frame",
+      "children": [
+       {
+        "t": "label",
+        "role": "note",
+        "text": "규정 기본 정보"
+       },
+       {
+        "t": "grid",
+        "component": "kv",
+        "rows": [
+         {
+          "cells": [
+           {
+            "role": "meta-key",
+            "text": "기관명"
+           },
+           {
+            "role": "meta-value",
+            "field": {
+             "id": "org_name",
+             "type": "text",
+             "hint": "기관명"
+            }
+           }
+          ]
+         },
+         {
+          "cells": [
+           {
+            "role": "meta-key",
+            "text": "위원회명"
+           },
+           {
+            "role": "meta-value",
+            "field": {
+             "id": "committee_name",
+             "type": "text",
+             "hint": "위원회명"
+            }
+           }
+          ]
+         },
+         {
+          "cells": [
+           {
+            "role": "meta-key",
+            "text": "심의사항"
+           },
+           {
+            "role": "meta-value",
+            "field": {
+             "id": "deliberation_items",
+             "type": "list",
+             "hint": "심의사항 목록"
+            }
+           }
+          ]
+         },
+         {
+          "cells": [
+           {
+            "role": "meta-key",
+            "text": "위원장 보직"
+           },
+           {
+            "role": "meta-value",
+            "field": {
+             "id": "chair_title",
+             "type": "text",
+             "hint": "위원장 보직"
+            }
+           }
+          ]
+         },
+         {
+          "cells": [
+           {
+            "role": "meta-key",
+            "text": "위원 수"
+           },
+           {
+            "role": "meta-value",
+            "field": {
+             "id": "member_limit",
+             "type": "text",
+             "hint": "위원 수"
+            }
+           }
+          ]
+         },
+         {
+          "cells": [
+           {
+            "role": "meta-key",
+            "text": "임기"
+           },
+           {
+            "role": "meta-value",
+            "field": {
+             "id": "term_period",
+             "type": "text",
+             "hint": "임기"
+            }
+           }
+          ]
+         },
+         {
+          "cells": [
+           {
+            "role": "meta-key",
+            "text": "간사 보직"
+           },
+           {
+            "role": "meta-value",
+            "field": {
+             "id": "secretary_title",
+             "type": "text",
+             "hint": "간사 보직"
+            }
+           }
+          ]
+         },
+         {
+          "cells": [
+           {
+            "role": "meta-key",
+            "text": "소관부서"
+           },
+           {
+            "role": "meta-value",
+            "field": {
+             "id": "department_name",
+             "type": "text",
+             "hint": "소관부서"
+            }
+           }
+          ]
+         },
+         {
+          "cells": [
+           {
+            "role": "meta-key",
+            "text": "시행일"
+           },
+           {
+            "role": "meta-value",
+            "field": {
+             "id": "effective_date",
+             "type": "date",
+             "hint": "시행일"
+            }
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "container",
+    "component": "section",
+    "variant": "body",
+    "children": [
+     {
+      "t": "label",
+      "role": "title",
+      "text": "본칙 (제1조 ~ 제10조)",
+      "variant": "h2"
+     },
+     {
+      "t": "label",
+      "role": "title",
+      "text": "제1조 (목적)",
+      "variant": "h2"
+     },
+     {
+      "t": "label",
+      "role": "note",
+      "text": "{{org_name:text|기관명}}(이하 “본교”) {{committee_name:text|위원회명}}(이하 “위원회”)의 조직과 운영에 관한 사항을 규정함"
+     },
+     {
+      "t": "label",
+      "role": "title",
+      "text": "제2조 (기능)",
+      "variant": "h2"
+     },
+     {
+      "t": "label",
+      "role": "note",
+      "text": "위원회는 다음 각호의 사항을 심의함"
+     },
+     {
+      "t": "label",
+      "role": "note",
+      "text": "<<view:list>> 심의사항 목록"
+     },
+     {
+      "t": "label",
+      "role": "title",
+      "text": "제3조 (구성)",
+      "variant": "h2"
+     },
+     {
+      "t": "label",
+      "role": "note",
+      "text": "1. 위원장: {{chair_title:text|위원장 보직}} (위원회 대표 및 업무 총괄)"
+     },
+     {
+      "t": "label",
+      "role": "note",
+      "text": "2. 위원: {{chair_title:text|위원장 보직}} 제청을 받아 총장이 위촉하는 {{member_limit:text|위원 수}} 이하 위원"
+     },
+     {
+      "t": "label",
+      "role": "title",
+      "text": "제4조 (임기)",
+      "variant": "h2"
+     },
+     {
+      "t": "label",
+      "role": "note",
+      "text": "당연직 위원: 당해 보직 재임기간 중"
+     },
+     {
+      "t": "label",
+      "role": "note",
+      "text": "그 외 위원: {{term_period:text|임기}} (연임 가능)"
+     },
+     {
+      "t": "label",
+      "role": "title",
+      "text": "제5조 (회의)",
+      "variant": "h2"
+     },
+     {
+      "t": "label",
+      "role": "note",
+      "text": "1. 소집 및 의장: 위원장이 회의를 소집하고 의장이 됨"
+     },
+     {
+      "t": "label",
+      "role": "note",
+      "text": "2. 의결 정족수: 위원 과반수 출석으로 개회, 출석위원 과반수 찬성으로 의결"
+     },
+     {
+      "t": "label",
+      "role": "title",
+      "text": "제6조 (간사)",
+      "variant": "h2"
+     },
+     {
+      "t": "label",
+      "role": "note",
+      "text": "원활한 회의진행을 위하여 간사 1인을 두며 {{secretary_title:text|간사 보직}}이 됨"
+     },
+     {
+      "t": "label",
+      "role": "title",
+      "text": "제7조 (회의록 작성 및 보고)",
+      "variant": "h2"
+     },
+     {
+      "t": "label",
+      "role": "note",
+      "text": "간사는 회의록을 작성하여 위원장의 확인 후 총장에게 보고하여야 함"
+     },
+     {
+      "t": "label",
+      "role": "title",
+      "text": "제8조 (소관부서)",
+      "variant": "h2"
+     },
+     {
+      "t": "label",
+      "role": "note",
+      "text": "위원회의 소관부서는 {{department_name:text|소관부서}}으로 함"
+     },
+     {
+      "t": "label",
+      "role": "title",
+      "text": "제9조 (기밀유지의무)",
+      "variant": "h2"
+     },
+     {
+      "t": "label",
+      "role": "note",
+      "text": "위원 및 참석자는 회의내용 및 제반 자료에 관하여 직무상 비밀을 유지하여야 함"
+     },
+     {
+      "t": "label",
+      "role": "title",
+      "text": "제10조 (운영세칙)",
+      "variant": "h2"
+     },
+     {
+      "t": "label",
+      "role": "note",
+      "text": "이 규정에서 정하지 아니한 사항은 위원회 설치 및 운영규정에서 정한 바에 따름"
+     }
+    ]
+   },
+   {
+    "t": "container",
+    "component": "section",
+    "variant": "appendix",
+    "children": [
+     {
+      "t": "label",
+      "role": "title",
+      "text": "부칙",
+      "variant": "h2"
+     },
+     {
+      "t": "label",
+      "role": "title",
+      "text": "제1조 (시행일)",
+      "variant": "h2"
+     },
+     {
+      "t": "label",
+      "role": "note",
+      "text": "본 규정은 {{effective_date:date|시행일}}부터 시행한다."
+     }
+    ]
+   }
+  ],
+  "style": {
+   "selectors": [
+    "frame",
+    "heading.h1",
+    "heading.h2",
+    "kv",
+    "kv.meta-key",
+    "kv.meta-value",
+    "section.appendix",
+    "section.body",
+    "section.opening",
+    "text"
+   ]
+  },
+  "origin": {
+   "sourceType": "attachment",
+   "createdAt": "2026-11-29T08:47:33.103Z"
+  }
+ },
+ "fingerprint": "a19b1155",
+ "lifecycle": "session",
+ "createdAt": "2026-11-29T08:47:33.103Z"
+}

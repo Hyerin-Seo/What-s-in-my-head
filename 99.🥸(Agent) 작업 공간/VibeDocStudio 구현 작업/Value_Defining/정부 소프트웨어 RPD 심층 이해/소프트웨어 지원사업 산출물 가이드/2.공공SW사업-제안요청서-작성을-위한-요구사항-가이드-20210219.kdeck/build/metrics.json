@@ -1,0 +1,230 @@
+{
+ "deckId": "deck_33768d09",
+ "title": "2.공공SW사업-제안요청서-작성을-위한-요구사항-가이드-20210219",
+ "totalMs": 1375591.14,
+ "stageMs": {
+  "ingest": 6941.15,
+  "segment": 98.74,
+  "enrich": 1191974.77,
+  "assemble": 2273.85,
+  "synthesize": 36758.53,
+  "quality": 877.79
+ },
+ "stages": {
+  "hierarchy": {
+   "docNo": 1,
+   "source": "2.공공SW사업-제안요청서-작성을-위한-요구사항-가이드-20210219.pdf",
+   "pages": 486,
+   "bodyFontSize": 9.7,
+   "stage0": {
+    "headerTemplates": 5,
+    "footerTemplates": 1,
+    "offset": 8,
+    "offsetConfidence": 1.0,
+    "printedPagesDetected": 473,
+    "headersStripped": 473,
+    "footersStripped": 473
+   },
+   "stage1": {
+    "declaredSource": "printed_toc",
+    "tocPages": [
+     2
+    ],
+    "declaredCount": 22,
+    "declaredMatched": 22,
+    "declaredCoverage": 1.0
+   },
+   "stage2": {
+    "styleClusters": 25,
+    "topStyles": [
+     {
+      "size": 90.0,
+      "bold": true,
+      "font": "KoPubWorldBatangBold",
+      "count": 3,
+      "avgX": 144,
+      "avgWidth": 136,
+      "role": "L1",
+      "samples": [
+       "p9: Ⅰ",
+       "p24: Ⅱ",
+       "p240: Ⅲ"
+      ]
+     },
+     {
+      "size": 48.2,
+      "bold": true,
+      "font": "GGotDin-B",
+      "count": 2,
+      "avgX": 107,
+      "avgWidth": 445,
+      "role": "L1",
+      "samples": [
+       "p1: 요구사항 상세화",
+       "p1: 실무 가이드"
+      ]
+     },
+     {
+      "size": 40.0,
+      "bold": true,
+      "font": "KoPubWorldBatangBold",
+      "count": 3,
+      "avgX": 280,
+      "avgWidth": 440,
+      "role": "L1",
+      "samples": [
+       "p291: 과  업  제  안  서",
+       "p366: 제    안    서",
+       "p437: 과  업  제  안  서"
+      ]
+     },
+     {
+      "size": 37.0,
+      "bold": true,
+      "font": "GGotDin-B",
+      "count": 6,
+      "avgX": 376,
+      "avgWidth": 255,
+      "role": "L1",
+      "samples": [
+       "p9: 가이드",
+       "p9: 목적 및 개요",
+       "p24: 소프트웨어"
+      ]
+     },
+     {
+      "size": 36.0,
+      "bold": false,
+      "font": "H2hdrM",
+      "count": 3,
+      "avgX": 309,
+      "avgWidth": 382,
+      "role": "L1",
+      "samples": [
+       "p243: 제 안 요 청 서",
+       "p321: 제 안 요 청 서",
+       "p395: 제 안 요 청 서"
+      ]
+     },
+     {
+      "size": 31.8,
+      "bold": true,
+      "font": "GGotDin-B",
+      "count": 1,
+      "avgX": 107,
+      "avgWidth": 114,
+      "role": "L1",
+      "samples": [
+       "p1: 2021"
+      ]
+     },
+     {
+      "size": 29.0,
+      "bold": true,
+      "font": "KoPubDotumBold",
+      "count": 17,
+      "avgX": 227,
+      "avgWidth": 53,
+      "role": "L1",
+      "samples": [
+       "p10: 01",
+       "p25: 02",
+       "p41: 03"
+      ]
+     },
+     {
+      "size": 25.0,
+      "bold": true,
+      "font": "KoPubWorldBatangBold",
+      "count": 1,
+      "avgX": 402,
+      "avgWidth": 197,
+      "role": "L1",
+      "samples": [
+       "p366: 제안업체명"
+      ]
+     }
+    ],
+    "blocksByRole": {
+     "paragraph": 759,
+     "figure": 77,
+     "example": 53,
+     "table": 619,
+     "callout": 212,
+     "warning": 19
+    },
+    "blocksWithBbox": 1739
+   },
+   "stage4": {
+    "nodesByLevel": {
+     "L0": 1,
+     "L3": 592,
+     "L1": 5,
+     "L2": 94,
+     "L4": 23
+    },
+    "levelJumps": 31,
+    "orphanBlocks": 0,
+    "oversizedLeaves": 0,
+    "oversizedSamples": [],
+    "linterPassed": true
+   }
+  },
+  "ingest": {
+   "docs": 1,
+   "skipped": 0,
+   "rawPdfImages": 98,
+   "filteredNoiseImages": 21
+  },
+  "segment": {
+   "segments": 357,
+   "segmentsWithNodeId": 357,
+   "segmentsWithBbox": 344
+  },
+  "enrich": {
+   "enriched": 357,
+   "llmCalls": 109,
+   "cacheHits": 0
+  },
+  "assemble": {
+   "sections": 81,
+   "cards": 357,
+   "assets": 696,
+   "hierarchyNodes": 715,
+   "blocks": 1739
+  },
+  "synthesize": {
+   "crossLinks": 593,
+   "crossCuttingAxes": 12,
+   "defectsAndConflicts": 1,
+   "routingEntries": 9,
+   "llmUpgraded": true,
+   "routingGuide": 9
+  },
+  "quality": {
+   "passed": true,
+   "gates": {
+    "coverage": true,
+    "segmentSize": true,
+    "anchors": true,
+    "brokenLinks": true,
+    "elementDensity": true,
+    "orphanBlocks": true,
+    "hierarchyCoverage": true,
+    "spatialBbox": true,
+    "bboxGrounding": true,
+    "tableLabels": true,
+    "figureLabels": true,
+    "grounding": true
+   }
+  },
+  "vision": {
+   "deterministicFilled": 77,
+   "visionFilled": 8,
+   "visionCacheHits": 0,
+   "visionSkippedSmall": 33
+  }
+ },
+ "warnings": [],
+ "eventCount": 16
+}
