@@ -480,7 +480,7 @@ function resolveGit(setting) {
 }
 
 function gitRun(args, { cwd, git, buffer = false, okCodes = [0] }) {
-  const r = require("child_process").spawnSync(git || "git", ["-c", "core.quotepath=false"].concat(args),
+  const r = require("child_process").spawnSync(git || "git", ["-c", "core.quotepath=false", "-c", "core.longpaths=true"].concat(args),
     { cwd, encoding: buffer ? "buffer" : "utf8", maxBuffer: 1024 * 1024 * 1024, windowsHide: true });
   if (r.error) throw r.error;
   if (!okCodes.includes(r.status)) throw new Error("git " + args.join(" ") + " → " + r.status + "\n" + r.stderr);
@@ -741,7 +741,7 @@ function gitAsync(args, { cwd, git, input, env, timeoutMs = 120000, okCodes = [0
     const out = () => Buffer.concat(outB).toString("utf8"), err = () => Buffer.concat(errB).toString("utf8");
     const finish = (fn) => { if (!done) { done = true; clearTimeout(timer); fn(); } };
     try {
-      p = cp.spawn(git || "git", ["-c", "core.quotepath=false"].concat(args), {
+      p = cp.spawn(git || "git", ["-c", "core.quotepath=false", "-c", "core.longpaths=true"].concat(args), {
         cwd, windowsHide: true,
         env: Object.assign({}, process.env, { GIT_TERMINAL_PROMPT: "0" }, env || {}),
       });
