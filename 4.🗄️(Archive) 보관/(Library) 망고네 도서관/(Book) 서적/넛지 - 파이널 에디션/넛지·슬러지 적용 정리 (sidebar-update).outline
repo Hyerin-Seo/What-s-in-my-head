@@ -1,0 +1,1535 @@
+{
+  "version": "1.0.0",
+  "id": "Ai2qLtqPE9li",
+  "title": "넛지·슬러지 적용 정리 (sidebar-update)",
+  "defaultView": "bullets",
+  "createdAt": 1795684860029,
+  "updatedAt": 1795684860029,
+  "rootNodes": [
+    {
+      "id": "fc660vz1brC6",
+      "text": "0. 이 정리는 무엇인가",
+      "children": [
+        {
+          "id": "fQtkw3qyK14V",
+          "text": "브랜치: VibeDocStudio feat/sidebar-update (기준 커밋 9788b47, 아직 커밋 안 함)",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1795684860029,
+          "updatedAt": 1795684860029
+        },
+        {
+          "id": "4sIuNMpElkCC",
+          "text": "처음엔 feat/kitchen-ux-experiment(주방 비유 용어)에서 만들었고, 확인을 마친 뒤 비유 용어를 빼고 일반 용어로 이식함",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1795684860029,
+          "updatedAt": 1795684860029
+        },
+        {
+          "id": "p1JD0AHhjpdJ",
+          "text": "주방 용어 버전 전체는 git stash 에 백업: \"kitchen-ux-experiment 백업: 넛지·슬러지 15개 + 주방 용어\"",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1795684860029,
+          "updatedAt": 1795684860029
+        },
+        {
+          "id": "ImPjXtOJAIaO",
+          "text": "출처: 📖 넛지 파이널 에디션 독서 메모 + 탈러·선스타인 페르소나 진단 (넛지 N1~N8, 슬러지 S1~S8)",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1795684860029,
+          "updatedAt": 1795684860029
+        },
+        {
+          "id": "QKK8nEbJjelJ",
+          "text": "범례",
+          "children": [
+            {
+              "id": "3ZQBAnRNjtY9",
+              "text": "[N숫자] = 넛지를 새로 만들거나 키운 것",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            },
+            {
+              "id": "UkmC6qh1c83O",
+              "text": "[S숫자] = 슬러지를 없앤 것",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            },
+            {
+              "id": "dzCRrBjdxRi9",
+              "text": "S8(시작 경로 없음)은 N1(시작점 3개)과 같은 처방이라 15개 항목 = 넛지 8 + 슬러지 7",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1795684860029,
+          "updatedAt": 1795684860029
+        },
+        {
+          "id": "vl1z2eVgRDud",
+          "text": "검증",
+          "children": [
+            {
+              "id": "B9CGKLmTAArr",
+              "text": "타입 검사(tsc) 통과 · 기존 단위 테스트 61개 모두 통과",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            },
+            {
+              "id": "yGa8s8Fvpip5",
+              "text": "브라우저에서 직접 확인: 시작 도우미 · 추천 유형 · AI 도우미 지시문 미리 쓰기 · 문서 삭제→되돌리기(서버까지 복구) · 내보내기 점검(체크 전 잠금) · 완성 알림 · 단계 미리보기 · 다음 빈칸 이동 · 쪽별 빈칸 표시 · 근거 없음 칩 · 서식 툴바 숨김 · 엔진 선택 접기 · 주방 용어를 뺀 sidebar-update 화면에서도 다시 확인 (화면 글자에 주방 단어 0개)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            },
+            {
+              "id": "154oXUASSWDy",
+              "text": "직접 못 본 것: AI 제안이 실제로 쌓인 상태의 거절→되돌리기 · 영향 범위 문구 · 실험실 7일 지난 초안(데이터가 없어서) — 코드와 타입 검사로만 확인",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1795684860029,
+          "updatedAt": 1795684860029
+        }
+      ],
+      "isFolded": false,
+      "createdAt": 1795684860029,
+      "updatedAt": 1795684860029
+    },
+    {
+      "id": "dEC85Q6UiknK",
+      "text": "1. 상단 (리본 · 단계 버튼 · 메뉴)",
+      "children": [
+        {
+          "id": "qG0MZ4DDOH0T",
+          "text": "[S2] 단계 이름을 업무 이름 그대로: 1. 기획 · 2. 서식 · 3. 집필 (예전 Phase 1 · 2 · 3)",
+          "children": [
+            {
+              "id": "DQUiFTHKfaWv",
+              "text": "파일: widgets/studio-top-ribbon/ui/StudioTopRibbon.tsx (PHASE_STEPS)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1795684860029,
+          "updatedAt": 1795684860029
+        },
+        {
+          "id": "fEY6tIsHt1Ar",
+          "text": "[N3] 단계 버튼에 마우스를 올리면 그 단계 화면 배치를 바로 그림으로 보여 줌",
+          "children": [
+            {
+              "id": "UtHpfLbqfR89",
+              "text": "왼쪽 · 가운데 · 오른쪽에 무엇이 뜨는지 + \"눌러서 바꿔도 쓴 내용은 그대로예요\"",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            },
+            {
+              "id": "PIGPprpfYh05",
+              "text": "책: 5장 매핑 이해시키기 — 누르기 전에 결과를 안다",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            },
+            {
+              "id": "6Agm3mNwQvIr",
+              "text": "파일: StudioTopRibbon.tsx (PhaseLayoutPreview)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1795684860029,
+          "updatedAt": 1795684860029
+        },
+        {
+          "id": "MLqdmfhPgN0W",
+          "text": "[S5] 늦게 뜨는 브라우저 툴팁(title)에 숨어 있던 단계 설명을 즉시 뜨는 카드로 꺼냄",
+          "children": [
+            {
+              "id": "XnEkgEg3mCoV",
+              "text": "같은 위치: PhaseLayoutPreview",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1795684860029,
+          "updatedAt": 1795684860029
+        },
+        {
+          "id": "0YzCHuNea3xH",
+          "text": "[S2] 영어 메뉴와 개발자 말을 사람 말로",
+          "children": [
+            {
+              "id": "c9YCeI7l6tER",
+              "text": "File · Edit · View → 파일 · 편집 · 보기",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            },
+            {
+              "id": "YPOFjmJD6rJj",
+              "text": "실행 취소 (Undo) → 되돌리기 / 좌측 아웃라이너 토글 → 왼쪽 패널 열기 · 닫기",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            },
+            {
+              "id": "Y3Xm4K2u5Ft8",
+              "text": "AI 생성 작업을 즉시 중단합니다 → AI 도우미가 쓰는 중인 작업을 바로 멈춰요",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            },
+            {
+              "id": "Ww6boGk5WWJG",
+              "text": "파일: StudioTopRibbon.tsx · ExecutionPhaseStepper.tsx(예전 단계 버튼도 같은 말로)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1795684860029,
+          "updatedAt": 1795684860029
+        },
+        {
+          "id": "a2KPn7MCy2Fh",
+          "text": "[N1] 파일 메뉴 맨 위에 \"무엇을 만들까요? (시작 도우미)\" 추가, \"새 문서\"는 \"빈 문서\"로",
+          "children": [
+            {
+              "id": "2SU4QpBh7iXi",
+              "text": "파일: features/manage-documents/ui/DocumentLifecycleMenuItems.tsx",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1795684860029,
+          "updatedAt": 1795684860029
+        },
+        {
+          "id": "jrWonhrLLEDs",
+          "text": "[N5] 파일 메뉴 \"내보내기\"가 바로 받지 않고 직전 점검을 거침 (6장 참고)",
+          "children": [
+            {
+              "id": "pB71Ctb8Vzts",
+              "text": "파일: features/export-import-vdoc/ui/VDocFileActionButtons.tsx (useGuardedExport)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1795684860029,
+          "updatedAt": 1795684860029
+        },
+        {
+          "id": "saoqhYY3Ep72",
+          "text": "[S7] 파일 메뉴 \"문서 삭제\"의 \"되돌릴 수 없습니다\" 확인창 제거 → 되돌리기로 대체 (6장 참고)",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1795684860029,
+          "updatedAt": 1795684860029
+        }
+      ],
+      "isFolded": false,
+      "createdAt": 1795684860029,
+      "updatedAt": 1795684860029
+    },
+    {
+      "id": "tloFZbrPSWpi",
+      "text": "2. 좌측 (액티비티 바 · 사이드바)",
+      "children": [
+        {
+          "id": "6X16fjhPGU2F",
+          "text": "2-1. 내 문서 트리",
+          "children": [
+            {
+              "id": "oh6IUmG1niO9",
+              "text": "[N2] 쪽마다 진행 표시: 남은 칸은 \"빈칸 n\", 다 채운 쪽은 ✓ + 줄을 흐리게",
+              "children": [
+                {
+                  "id": "qeS8Ri1UP0FX",
+                  "text": "책: 4장 피드백 · 2장 끝내게 돕기 / 레퍼런스 조사 #33 GOV.UK · #37 Workflowy",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1795684860029,
+                  "updatedAt": 1795684860029
+                },
+                {
+                  "id": "ZjaSgNrRLV43",
+                  "text": "칸이 하나도 없는 빈 문서에는 표시하지 않음 (\"빈칸 없음\" 오해 방지)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1795684860029,
+                  "updatedAt": 1795684860029
+                },
+                {
+                  "id": "8xpDXmYXnMEJ",
+                  "text": "파일: widgets/outline-preview-sidebar/ui/OutlineNodeRow.tsx (blankCount) · OutlineDocumentsPagesSection.tsx",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1795684860029,
+                  "updatedAt": 1795684860029
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            },
+            {
+              "id": "hqVMpjaVABjE",
+              "text": "[S1] 빈 상태 안내 \"Assets 탭을 확인하세요\" → \"왼쪽 [템플릿] 탭에서 골라 넣으세요\"",
+              "children": [
+                {
+                  "id": "lnaeU9icUdl8",
+                  "text": "파일: OutlineElementsSection.tsx",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1795684860029,
+                  "updatedAt": 1795684860029
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1795684860029,
+          "updatedAt": 1795684860029
+        },
+        {
+          "id": "6xII8Qe3DtMd",
+          "text": "2-2. 템플릿(에셋) 패널",
+          "children": [
+            {
+              "id": "5qire1k4czzY",
+              "text": "[N6] 템플릿마다 실제 사용 횟수 \"n번 씀\", 가장 많이 쓴 템플릿은 \"가장 많이 씀 · n번\"",
+              "children": [
+                {
+                  "id": "8bWhJGf7evcJ",
+                  "text": "지어낸 숫자 없이 이 작업 공간에서 실제로 넣은 횟수만 셈 (빠른 삽입 · 세부 정보 삽입 · 끌어다 놓기 성공 시)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1795684860029,
+                  "updatedAt": 1795684860029
+                },
+                {
+                  "id": "QDfLdwO1cgO3",
+                  "text": "책: 3장 사회적 규범 (세금 편지 \"90%가 이미 냈다\") + 선스타인의 조건 \"가짜 숫자는 조작\"",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1795684860029,
+                  "updatedAt": 1795684860029
+                },
+                {
+                  "id": "6jkJZNZMfcyZ",
+                  "text": "파일: entities/asset-library/model/assetUsage.ts · FigmaAssetsSidebarPanel.tsx · asset-insert/insertAssetVariant.ts",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1795684860029,
+                  "updatedAt": 1795684860029
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            },
+            {
+              "id": "uyjWBsaqqnqW",
+              "text": "[S1] 에셋 → 템플릿 (패널 제목 · 등록 · 검색 결과 · 라이브러리 창)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1795684860029,
+          "updatedAt": 1795684860029
+        },
+        {
+          "id": "EvoNAEGG2uWx",
+          "text": "2-3. 실험실(예전 플레이그라운드 · 실험실 혼용)",
+          "children": [
+            {
+              "id": "fHdOWj7IlnPX",
+              "text": "[N8] 7일 넘게 안 고친 초안은 흐리게 + 줄 안에 \"이어서 쓰기 / 보관\" 버튼",
+              "children": [
+                {
+                  "id": "a14tJI0ybjrx",
+                  "text": "목록 위 안내 \"7일 넘게 안 고친 초안 n개 — 정리할까요? [모두 보관]\"",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1795684860029,
+                  "updatedAt": 1795684860029
+                },
+                {
+                  "id": "FKhGOKO6am8o",
+                  "text": "기본값은 삭제가 아니라 보관 → 아래 \"보관함\"에서 언제든 꺼내기, 보관도 Ctrl+Z로 되돌림",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1795684860029,
+                  "updatedAt": 1795684860029
+                },
+                {
+                  "id": "R98KxTit8YYi",
+                  "text": "원하는 사람만 \"마감 정하기 (선택)\" → \"마감 D-3\" · \"2일 지남\" 칩 (자기 결박, 강요 없음)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1795684860029,
+                  "updatedAt": 1795684860029
+                },
+                {
+                  "id": "RNNnmLymDR8i",
+                  "text": "책: 2장 계획하는 자아 · 율리시스의 돛대 / 손실 회피를 건드리지 않는 기본값",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1795684860029,
+                  "updatedAt": 1795684860029
+                },
+                {
+                  "id": "pSsB2DcD6Gyy",
+                  "text": "파일: features/playground/model/draftTidy.ts · widgets/outline-preview-sidebar/ui/PlaygroundSidebarPanel.tsx",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1795684860029,
+                  "updatedAt": 1795684860029
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            },
+            {
+              "id": "ClNCYSVETBo7",
+              "text": "[S1] \"플레이그라운드\" · \"실험실\" 두 이름을 \"실험실\" 하나로 (안내문 · 버튼 · 삭제 확인창 · 상단 제목)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1795684860029,
+          "updatedAt": 1795684860029
+        },
+        {
+          "id": "eqK3uAXiyiqx",
+          "text": "2-4. 액티비티 바",
+          "children": [
+            {
+              "id": "DvGjpZBKGaL7",
+              "text": "[S5] 아이콘만 있던 메뉴에 한 단어 이름을 늘 표시 — 내 문서 · 레퍼런스 · 템플릿 · 실험실 · 기록 (호버 없이 바로 알아봄)",
+              "children": [
+                {
+                  "id": "NAd01amMCI7n",
+                  "text": "파일: widgets/studio-activity-bar/ui/StudioActivityBar.tsx",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1795684860029,
+                  "updatedAt": 1795684860029
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1795684860029,
+          "updatedAt": 1795684860029
+        }
+      ],
+      "isFolded": false,
+      "createdAt": 1795684860029,
+      "updatedAt": 1795684860029
+    },
+    {
+      "id": "Hl9L39V5Kupk",
+      "text": "3. 에디터 (가운데 캔버스)",
+      "children": [
+        {
+          "id": "fV2eIoA8K3Eu",
+          "text": "[S4] 서식 툴바는 글자를 누르기 전에는 숨김 → 첫 화면 막대 한 줄 줄임",
+          "children": [
+            {
+              "id": "aw45IS1W41Q3",
+              "text": "칸을 눌러 편집을 시작하면 나타남",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            },
+            {
+              "id": "NgFZi6LG4dUN",
+              "text": "파일: pages/studio-page/ui/StudioPage.tsx (editingText)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1795684860029,
+          "updatedAt": 1795684860029
+        },
+        {
+          "id": "2iQAROPRA0O2",
+          "text": "[N2] 캔버스 오른쪽 위에 떠 있는 \"빈칸 n개 | 다음 빈칸 →\" 알약",
+          "children": [
+            {
+              "id": "w5fEpx0i7XP2",
+              "text": "누르면 다음 빈 칸이 있는 쪽으로 가서 그 칸을 고르고 잠깐 강조 / 다 채우면 \"빈칸 없음\"",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            },
+            {
+              "id": "0c4g60z6Y4Ut",
+              "text": "막대를 늘리지 않으려고(S4) 떠 있는 알약으로 둠, 실험실 문서 · 비교 화면에서는 숨김",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            },
+            {
+              "id": "1XUKlo94EBtk",
+              "text": "책: 5장 Make it Easy — \"문서를 완성해\"가 아니라 \"이 칸 하나만\" / 레퍼런스 #34·35 PandaDoc Next 버튼",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            },
+            {
+              "id": "tphOuYSNHROW",
+              "text": "파일: features/fill-progress/ (blankSlots.ts · useBlankSlots.ts · NextBlankPill.tsx)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1795684860029,
+          "updatedAt": 1795684860029
+        },
+        {
+          "id": "T9AI211zofKD",
+          "text": "[N4] AI가 쓰고 아직 사람이 확인 안 한 칸에 근거 칩을 늘 보여 줌",
+          "children": [
+            {
+              "id": "6qMfjDcWtYpm",
+              "text": "\"근거 2\" (초록) / \"근거 없음\" (주황 — 사실 · 수치를 한 번 더 확인)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            },
+            {
+              "id": "Qo7gw7jPD0Ku",
+              "text": "책: 7장 스마트 공개 — 눌러야 보이던 근거를 기본으로 노출 / 논문 쓰는 사람 사례",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            },
+            {
+              "id": "KrQybTvWkPio",
+              "text": "파일: widgets/vdoc-page-canvas/ui/SlotFrame.tsx",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1795684860029,
+          "updatedAt": 1795684860029
+        },
+        {
+          "id": "PjQ0R0z4u2bi",
+          "text": "[S2] 1 · 2단계 작업대 문구",
+          "children": [
+            {
+              "id": "4hutruyIRUXi",
+              "text": "\"Phase 1 · 스토리라인 기획 & 레퍼런스 목차 대조\" → \"1단계 기획 · 레퍼런스 목차를 보며 내 목차 짜기\"",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            },
+            {
+              "id": "Kb8p5p7QHVgQ",
+              "text": "\"AI 스토리라인 자동 스캐폴딩 (Staged)\" → \"AI 도우미에게 목차 초안 받기 (제안으로)\"",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            },
+            {
+              "id": "sUYdLze4ZxVa",
+              "text": "\"Phase 3: 슬롯 본문 집필로 이동\" → \"3단계 집필(본문 쓰기)로 이동\"",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            },
+            {
+              "id": "iLV8qFfEbkDS",
+              "text": "파일: Phase1StorylineWorkbench.tsx · Phase2TemplateWorkbench.tsx",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1795684860029,
+          "updatedAt": 1795684860029
+        }
+      ],
+      "isFolded": false,
+      "createdAt": 1795684860029,
+      "updatedAt": 1795684860029
+    },
+    {
+      "id": "lQx5VNSvU610",
+      "text": "4. 하단 (떠 있는 툴바 · AI 제안 막대)",
+      "children": [
+        {
+          "id": "HDyAAhd9lIzH",
+          "text": "[S6] \"모두 거절\" · \"거절\"도 되돌릴 수 있게 — 예전엔 \"모두 승인\"만 Undo가 되고 \"모두 거절\"은 서버에서 영구 삭제되던 비대칭",
+          "children": [
+            {
+              "id": "btUnYWcGakfm",
+              "text": "거절하면 되돌리기 안내가 뜨고 Ctrl+Z로 제안이 그대로 살아남",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            },
+            {
+              "id": "lhQVG29ZHW8v",
+              "text": "버튼 설명: \"실수했다면 되돌리기(Ctrl+Z)로 다시 살릴 수 있어요\"",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            },
+            {
+              "id": "PQXdRUqZgkBZ",
+              "text": "책: 5장 오류를 예상하라 / 선스타인 \"좋은 마찰이 있어야 할 곳에 없던 경우\"",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            },
+            {
+              "id": "LtpXGryofPdk",
+              "text": "파일: entities/ai-staging/model/useAiStagingStore.ts (restore) · features/stage-ai-changes/model/useStageAiChanges.ts (rejectWithUndo)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1795684860029,
+          "updatedAt": 1795684860029
+        },
+        {
+          "id": "ebxjghREe2ex",
+          "text": "[S1] 같은 행동은 한 단어",
+          "children": [
+            {
+              "id": "79atQ1hUuCSq",
+              "text": "받아들이기: 승인 · 적용 · 반영 → 모두 \"반영\" (막대 · 칸 위 미니 버튼 · 기록 패널 · 범위 AI 막대)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            },
+            {
+              "id": "y2S92iMmC5D9",
+              "text": "버리기: 버리기 · 반려 → 모두 \"거절\"",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            },
+            {
+              "id": "r9ZmAB0vRZZs",
+              "text": "파일: AiStagingDrawer.tsx · SlotChangeReview.tsx · StagedChangesSection.tsx · SlotRangeAiBar.tsx",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1795684860029,
+          "updatedAt": 1795684860029
+        },
+        {
+          "id": "9tIkEsFlblKj",
+          "text": "[N3] 반영하기 전에 영향 범위를 한 줄로",
+          "children": [
+            {
+              "id": "aF5oLyOalI9e",
+              "text": "일괄처리 머리: \"제안 4건 · 반영하면 칸 3개 · 2쪽 바뀜\"",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            },
+            {
+              "id": "ZqnXwxO0zdGp",
+              "text": "지금 보는 제안 옆: \"칸 1개 · 1쪽\"",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            },
+            {
+              "id": "oac8BMt0nLtT",
+              "text": "책: 5장 매핑 — 타이어 4등급처럼 숫자만 던지지 않기",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            },
+            {
+              "id": "VOAa7DO4bRkA",
+              "text": "파일: features/stage-ai-changes/lib/impact.ts · AiStagingDrawer.tsx",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1795684860029,
+          "updatedAt": 1795684860029
+        },
+        {
+          "id": "P6mhJr4KHx6w",
+          "text": "[N4] 제안마다 근거 칩 (\"근거 n\" / 주황 \"근거 없음\") — 목록과 막대 모두",
+          "children": [
+            {
+              "id": "uZzzHfFe2MZ5",
+              "text": "파일: AiStagingDrawer.tsx (EvidenceChip)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1795684860029,
+          "updatedAt": 1795684860029
+        },
+        {
+          "id": "vzJTvYOuohp8",
+          "text": "[S1] \"Staged 로\" → \"제안함으로\", \"n건을 Staged 대기열에 올렸습니다\" → \"n건을 제안으로 올렸어요 — 아래 막대에서 반영하세요\"",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1795684860029,
+          "updatedAt": 1795684860029
+        }
+      ],
+      "isFolded": false,
+      "createdAt": 1795684860029,
+      "updatedAt": 1795684860029
+    },
+    {
+      "id": "bkF8Y8hC7Gii",
+      "text": "5. 우측 (AI 도우미 · 자료 · 속성)",
+      "children": [
+        {
+          "id": "K4gCvFeCO1qv",
+          "text": "5-1. AI 도우미 (예전 AI Composer)",
+          "children": [
+            {
+              "id": "A6rhocgOhW2X",
+              "text": "[S4] 엔진 · 모델 · 반영 방식 고르기를 기본으로 접음",
+              "children": [
+                {
+                  "id": "75WKS3VNFcGn",
+                  "text": "한 줄 요약 \"자동 제출 · Gemini 3.8 Flash   바꾸기 ▾\" 만 보이고 바꿀 사람만 펼침 / 연결 오류가 나면 저절로 펼침",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1795684860029,
+                  "updatedAt": 1795684860029
+                },
+                {
+                  "id": "9lGiipFsZbJK",
+                  "text": "책: 5장 똑똑한 기본값 — 기본값이 이미 안전하면 선택지를 앞에 늘어놓지 않기",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1795684860029,
+                  "updatedAt": 1795684860029
+                },
+                {
+                  "id": "kYmb4RwcZG4C",
+                  "text": "파일: packages/ai-composer/src/ComposerPanel.tsx (ComposerHeader)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1795684860029,
+                  "updatedAt": 1795684860029
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            },
+            {
+              "id": "nxYrkSzUQAbp",
+              "text": "[S1 · S2] 추천 질문 라벨을 사람 말로 (AI에게 보내는 실제 지시문은 그대로)",
+              "children": [
+                {
+                  "id": "46yYMs4YJLlh",
+                  "text": "\"이 문서 구조를 요약하고 비어 있는 슬롯을 찾아줘\" → \"이 문서를 요약하고 비어 있는 칸을 찾아줘\"",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1795684860029,
+                  "updatedAt": 1795684860029
+                },
+                {
+                  "id": "gejoV2bvf0UU",
+                  "text": "\"선택한 슬롯을 백데이터 근거로 다시 써서 변경안으로 올려줘\" → \"고른 칸을 근거 자료로 다시 써서 제안해줘\"",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1795684860029,
+                  "updatedAt": 1795684860029
+                },
+                {
+                  "id": "WhhXQMbvQwgk",
+                  "text": "파일: features/ai-composer/ui/AiComposerView.tsx",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1795684860029,
+                  "updatedAt": 1795684860029
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            },
+            {
+              "id": "srHUqoHHuggk",
+              "text": "[S1] @ 첨부 분류 \"슬롯\" → \"칸\"",
+              "children": [
+                {
+                  "id": "HnFjIVdUfZi0",
+                  "text": "파일: features/ai-workspace/model/workspaceContexts.ts",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1795684860029,
+                  "updatedAt": 1795684860029
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1795684860029,
+          "updatedAt": 1795684860029
+        },
+        {
+          "id": "tQt4kzHlO52e",
+          "text": "5-2. 자료함 (예전 Resource Manager · RM)",
+          "children": [
+            {
+              "id": "5lbjfKwBMPWV",
+              "text": "[S3] 자료 개념 다섯 개(레퍼런스 · 리소스 · 백데이터 · 지식 덱 · 에셋)를 사용자 눈에는 두 통으로",
+              "children": [
+                {
+                  "id": "PRFLfrHnc6Rx",
+                  "text": "닮고 싶은 것 = 레퍼런스 / 넣을 내용 = 자료 (칸에 붙은 것은 \"근거 자료\")",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1795684860029,
+                  "updatedAt": 1795684860029
+                },
+                {
+                  "id": "HfgrU7EFtQMd",
+                  "text": "설명 없던 약어 \"RM 에서 원본을 체크하세요\" → \"자료함에서 원본을 체크하세요\"",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1795684860029,
+                  "updatedAt": 1795684860029
+                },
+                {
+                  "id": "CcWluC0NYZW5",
+                  "text": "파일: resourcesSlot.tsx · SlotMenu.tsx · ResourceManagerHeader.tsx · ResourceNodeToolbox.tsx · RmSourceTreeSection.tsx 외",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1795684860029,
+                  "updatedAt": 1795684860029
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1795684860029,
+          "updatedAt": 1795684860029
+        },
+        {
+          "id": "diwLyfnU0TkC",
+          "text": "5-3. 속성 (예전 인스펙터)",
+          "children": [
+            {
+              "id": "brtYhMbWwvXd",
+              "text": "[N5] 칸 머리에 \"필수 확인\" 지정 버튼(방패 아이콘) 추가 → 지정한 칸은 \"필수 확인\" 배지",
+              "children": [
+                {
+                  "id": "x3S03LnfaWR3",
+                  "text": "내보내기 직전 점검 1번 항목의 재료 (스키마 SlotConstraints.mustReview 추가)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1795684860029,
+                  "updatedAt": 1795684860029
+                },
+                {
+                  "id": "1f9Q1g3wdljM",
+                  "text": "파일: entities/slot/ui/SlotMetadataCard.tsx · features/edit-slot-richtext/model/useSlotContentActions.ts · packages/vdoc-schema/src/types.ts",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1795684860029,
+                  "updatedAt": 1795684860029
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            },
+            {
+              "id": "yvLWhc32w0VQ",
+              "text": "[S1] 인스펙터 → 속성, 슬롯 → 칸, 백데이터 → 근거 자료 (빈 상태 안내 · 근거 연결 버튼)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            },
+            {
+              "id": "KIDBoxSo6Aq4",
+              "text": "[S1] 되돌리기 안내에 뜨는 이력 이름도 \"슬롯 내용 수정\" → \"칸 내용 수정\" 등",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1795684860029,
+          "updatedAt": 1795684860029
+        }
+      ],
+      "isFolded": false,
+      "createdAt": 1795684860029,
+      "updatedAt": 1795684860029
+    },
+    {
+      "id": "1qvrrYXPTmIo",
+      "text": "6. 창 · 대화상자",
+      "children": [
+        {
+          "id": "Hq4vDCsPwimS",
+          "text": "[N1 · S8] 시작 도우미 \"무엇을 하러 오셨어요?\"",
+          "children": [
+            {
+              "id": "ylRiQJEjJYZV",
+              "text": "처음 온 사람에게 한 번 자동으로 뜸, 이후엔 파일 메뉴에서",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            },
+            {
+              "id": "zDl8Fhp8sRdu",
+              "text": "카드 3장(사용성 검증 시나리오 8개 중 가장 흔한 3개만 큐레이션)",
+              "children": [
+                {
+                  "id": "MN9Ghb00kXZY",
+                  "text": "처음부터 한 장 (미리 선택 + \"처음이면 이것\") → 새 A4 문서를 만들고 AI 도우미에 1쪽 초안 지시문을 써 둠",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1795684860029,
+                  "updatedAt": 1795684860029
+                },
+                {
+                  "id": "TJUKnQWNLWJh",
+                  "text": "작년 문서 고쳐 쓰기 → 지금 문서를 복제하고 \"80%는 그대로, 바뀐 점만\" 지시문",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1795684860029,
+                  "updatedAt": 1795684860029
+                },
+                {
+                  "id": "TG0fCD0Rzcej",
+                  "text": "엉망인 자료 정리 → 자료함를 열고 \"뼈대와 블록으로 정리\" 지시문",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1795684860029,
+                  "updatedAt": 1795684860029
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            },
+            {
+              "id": "Ks6hCyJhGhJV",
+              "text": "예/아니오 질문 2개로 문서 유형 추천 (TMP.md 갈림길 A~E를 줄임)",
+              "children": [
+                {
+                  "id": "g76r9hLjRX6T",
+                  "text": "양식 있음 → A. 정형 서식 채움 / 평가 기준 있음 → B. 기준 대응형 / 둘 다 아님 → E. 자체 기획형",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1795684860029,
+                  "updatedAt": 1795684860029
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            },
+            {
+              "id": "Rlb5YXbvHe4I",
+              "text": "지시문은 \"써 두기만\" — 보내기는 사용자가 직접 (자율성 보존)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            },
+            {
+              "id": "CDE16m8P8HqK",
+              "text": "책: 5장 똑똑한 기본값 · 복잡한 선택 구조화 / 6장 큐레이션 / 4장 드물고 어려운 결정엔 넛지",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            },
+            {
+              "id": "cVYDtHW3XUVj",
+              "text": "파일: features/manage-documents/ui/StartChooserDialog.tsx · StudioPage.tsx",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1795684860029,
+          "updatedAt": 1795684860029
+        },
+        {
+          "id": "aN8FINEvmOD3",
+          "text": "[N5] 내보내기 직전 점검 \"내보내기 전에 n가지만 확인해요\"",
+          "children": [
+            {
+              "id": "aze2jl2zWXqv",
+              "text": "세 종류만, 해당 없는 항목은 아예 안 보임 → 점검할 게 없으면 확인창 없이 바로 내보냄",
+              "children": [
+                {
+                  "id": "rsLOA3rKfb2y",
+                  "text": "필수 확인 칸 중 아직 확인 안 한 칸",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1795684860029,
+                  "updatedAt": 1795684860029
+                },
+                {
+                  "id": "HfkSLcpIrdL4",
+                  "text": "검토 안 한 AI 제안 (반영 안 한 제안은 파일에 안 들어감)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1795684860029,
+                  "updatedAt": 1795684860029
+                },
+                {
+                  "id": "QK0Eb9dd6ZfG",
+                  "text": "근거 없이 AI가 쓴 칸",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1795684860029,
+                  "updatedAt": 1795684860029
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            },
+            {
+              "id": "gK9G50DQjnch",
+              "text": "항목마다 체크해야 \"확인했어요, 내보내기\"가 풀림, \"보러 가기\"로 그 칸에 바로 이동",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            },
+            {
+              "id": "HmTeHBVUlAmt",
+              "text": "책: 5장 선택 요구는 단순한 예/아니오에만 · 피드백 남발 금지 / Rin 아이디어 \"빨간 박스 서명 게이트\"",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            },
+            {
+              "id": "REFPerVzvobo",
+              "text": "파일: features/export-import-vdoc/model/exportCheck.ts · ui/ExportCheckDialog.tsx",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1795684860029,
+          "updatedAt": 1795684860029
+        },
+        {
+          "id": "UFCqYMrJTJtv",
+          "text": "[N7] 내보내면 \"완성\" 알림",
+          "children": [
+            {
+              "id": "zewBUNsdM74H",
+              "text": "첫 내보내기: \"완성! 첫 문서를 내보냈어요\" + 다음에 해 볼 것 한 줄 / 이후: \"내보냈어요\" 짧게",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            },
+            {
+              "id": "lmeWr1qFWCeP",
+              "text": "책: 6장 재미 — 재미는 일하는 도중이 아니라 끝나는 순간에 몰아서",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            },
+            {
+              "id": "xUwjQVKudSQJ",
+              "text": "파일: ExportCheckDialog.tsx (ExportFlowHost)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1795684860029,
+          "updatedAt": 1795684860029
+        },
+        {
+          "id": "6eRf0mH7Pu52",
+          "text": "[S7] 문서 삭제",
+          "children": [
+            {
+              "id": "kmawTo7bnRo3",
+              "text": "\"되돌릴 수 없습니다\" 겁주는 확인창 제거 → 지우기 직전 문서 전체와 연결된 프로젝트를 기억",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            },
+            {
+              "id": "txBEBQT73NGA",
+              "text": "되돌리기(안내 버튼 · Ctrl+Z)로 같은 ID 그대로 서버에 다시 저장하고 프로젝트에 다시 연결",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            },
+            {
+              "id": "G29YgAZiw2zU",
+              "text": "책: 5장 오류 예상 — 카드 단말기처럼 실수를 받아 주는 설계, 확인창보다 되돌리기",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            },
+            {
+              "id": "kubCXRgGBQVN",
+              "text": "파일: features/manage-documents/model/documentLifecycle.ts · DocumentLifecycleMenuItems.tsx · useOutlineRowActions.ts",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1795684860029,
+          "updatedAt": 1795684860029
+        },
+        {
+          "id": "Bhk0gSMR7hIY",
+          "text": "[S2] PDF 불러오기 진행 문구",
+          "children": [
+            {
+              "id": "T6Ng8M2lz62d",
+              "text": "\"DocIR 구조·OCR 추출\" → \"페이지 글자·표 읽기\" / \"구조 검증 · VLM 재판독\" → \"이상한 곳 다시 확인\" / \".vdoc 컴파일 및 렌더링\" → \"문서로 만들어 화면에 펼치기\"",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            },
+            {
+              "id": "LHjDIyBDJp7b",
+              "text": "파일: ImportPdfModal.tsx · PdfPagePreviewGrid.tsx",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1795684860029,
+          "updatedAt": 1795684860029
+        }
+      ],
+      "isFolded": false,
+      "createdAt": 1795684860029,
+      "updatedAt": 1795684860029
+    },
+    {
+      "id": "MYIZIZwrYIXl",
+      "text": "7. 용어 사전 [S1] — 한 개념에 한 단어",
+      "children": [
+        {
+          "id": "SfjhyC4U9apb",
+          "text": "레퍼런스 → 레퍼런스 (닮고 싶은 문서, 그대로)",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1795684860029,
+          "updatedAt": 1795684860029
+        },
+        {
+          "id": "AXOkL9ytfLj6",
+          "text": "리소스 · RM · Resource Manager → 자료 · 자료함 (넣을 내용)",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1795684860029,
+          "updatedAt": 1795684860029
+        },
+        {
+          "id": "03Vbp4qPEve7",
+          "text": "백데이터 → 근거 자료 (칸에 붙은 자료)",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1795684860029,
+          "updatedAt": 1795684860029
+        },
+        {
+          "id": "qtCpqizAGFXP",
+          "text": "에셋 → 템플릿",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1795684860029,
+          "updatedAt": 1795684860029
+        },
+        {
+          "id": "T6HFAuRop1MJ",
+          "text": "플레이그라운드 · 실험실 → 실험실",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1795684860029,
+          "updatedAt": 1795684860029
+        },
+        {
+          "id": "GXk0HOoE5Z59",
+          "text": "AI Composer → AI 도우미",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1795684860029,
+          "updatedAt": 1795684860029
+        },
+        {
+          "id": "5pzY6Y6eFITD",
+          "text": "인스펙터 → 속성",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1795684860029,
+          "updatedAt": 1795684860029
+        },
+        {
+          "id": "lKDuvc1hkVzW",
+          "text": "슬롯 → 칸",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1795684860029,
+          "updatedAt": 1795684860029
+        },
+        {
+          "id": "ANMEyMIygQvz",
+          "text": "승인 · 적용 · 반영 → 반영 / 버리기 · 반려 → 거절",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1795684860029,
+          "updatedAt": 1795684860029
+        },
+        {
+          "id": "nHmKMCk3UCwK",
+          "text": "Staged 대기열 → 제안 (제안함)",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1795684860029,
+          "updatedAt": 1795684860029
+        },
+        {
+          "id": "by6CbVaRol7S",
+          "text": "Phase 1 · 2 · 3 → 1. 기획 · 2. 서식 · 3. 집필",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1795684860029,
+          "updatedAt": 1795684860029
+        }
+      ],
+      "isFolded": false,
+      "createdAt": 1795684860029,
+      "updatedAt": 1795684860029
+    },
+    {
+      "id": "q9vMjIef3Imz",
+      "text": "8. 번호별 색인",
+      "children": [
+        {
+          "id": "SflnAkQX0xKX",
+          "text": "넛지",
+          "children": [
+            {
+              "id": "88Qz0bou0HUL",
+              "text": "N1 똑똑한 시작점 3개 → 6. 시작 도우미 · 1. 파일 메뉴",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            },
+            {
+              "id": "wlFBr54UrqaD",
+              "text": "N2 다음 빈칸 하나만 → 3. 다음 빈칸 알약 · 2-1. 쪽별 빈칸 표시",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            },
+            {
+              "id": "0o8lLQN0XzkW",
+              "text": "N3 결과 미리 보여 주기 → 1. 단계 미리보기 · 4. 영향 범위",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            },
+            {
+              "id": "zoC3qZ9DbgSe",
+              "text": "N4 근거 기본 노출 → 3. 칸 근거 칩 · 4. 제안 근거 칩",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            },
+            {
+              "id": "sf1xJZtGfIVk",
+              "text": "N5 내보내기 직전 점검 → 6. 점검 창 · 5-3. 필수 확인 지정",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            },
+            {
+              "id": "8r4dAMmg3iOY",
+              "text": "N6 남들도 이렇게 했다 → 2-2. 템플릿 사용 횟수",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            },
+            {
+              "id": "iGdmJLclMS6x",
+              "text": "N7 끝나는 순간의 재미 → 6. 완성 알림",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            },
+            {
+              "id": "LO72XpVoNPYr",
+              "text": "N8 쌓이는 초안 정리 → 2-3. 실험실 흐리게 · 보관 · 마감",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1795684860029,
+          "updatedAt": 1795684860029
+        },
+        {
+          "id": "nBPeRQAvle18",
+          "text": "슬러지",
+          "children": [
+            {
+              "id": "pnWrz1MUk4dt",
+              "text": "S1 같은 뜻 여러 이름 → 7. 용어 사전 (화면 전체 약 140곳)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            },
+            {
+              "id": "zP6UdcC2gk07",
+              "text": "S2 개발자 말 노출 → 1. 메뉴 · 단계 이름 · 3. 작업대 · 5-1. 추천 질문 · 6. PDF 진행 문구",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            },
+            {
+              "id": "3YpqtRB5CNv7",
+              "text": "S3 자료 개념 다섯 개 + RM 약어 → 5-2. 자료함",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            },
+            {
+              "id": "OnUvHl7bKveJ",
+              "text": "S4 첫 화면 막대 과다 → 3. 서식 툴바 숨김 · 5-1. 엔진 선택 접기",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            },
+            {
+              "id": "JFidF57LcFOI",
+              "text": "S5 툴팁에 숨은 설명 → 1. 즉시 뜨는 단계 카드 · 2-4. 메뉴 이름 늘 표시",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            },
+            {
+              "id": "WI7rWDGSylCn",
+              "text": "S6 모두 거절 비대칭 → 4. 거절 되돌리기",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            },
+            {
+              "id": "iF0UzKhtXA8i",
+              "text": "S7 겁주는 삭제 확인창 → 6. 문서 삭제 되돌리기",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            },
+            {
+              "id": "oYzxB2ksJf6Q",
+              "text": "S8 시작 경로 없음 → N1과 같은 처방",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1795684860029,
+              "updatedAt": 1795684860029
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1795684860029,
+          "updatedAt": 1795684860029
+        }
+      ],
+      "isFolded": false,
+      "createdAt": 1795684860029,
+      "updatedAt": 1795684860029
+    },
+    {
+      "id": "SlM0yj3Xgqgu",
+      "text": "9. 남은 숙제 (다음에 볼 것)",
+      "children": [
+        {
+          "id": "OuIG65ROtDTl",
+          "text": "쓰이지 않는 옛 컴포넌트 NewDocumentMenu.tsx 는 손대지 않음 (어디서도 안 씀)",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1795684860029,
+          "updatedAt": 1795684860029
+        },
+        {
+          "id": "mkdjuOFDnA8G",
+          "text": "\"필수 확인\" 지정은 지금 속성 패널에서 칸마다 직접 — 템플릿(템플릿)에 미리 심어 두는 흐름은 아직 없음",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1795684860029,
+          "updatedAt": 1795684860029
+        },
+        {
+          "id": "xPIty13GoD0q",
+          "text": "템플릿 사용 횟수 · 실험실 보관 · 마감은 이 브라우저에만 저장 (서버 · 팀 공유 아님)",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1795684860029,
+          "updatedAt": 1795684860029
+        },
+        {
+          "id": "nuwceYoIe7Na",
+          "text": "studio 의 pnpm test 스크립트가 저장소 밖 경로(VibePatchNote)를 가리켜 그대로는 안 돌아감 — 이번엔 npx tsx 로 같은 테스트를 돌림",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1795684860029,
+          "updatedAt": 1795684860029
+        }
+      ],
+      "isFolded": false,
+      "createdAt": 1795684860029,
+      "updatedAt": 1795684860029
+    }
+  ]
+}
