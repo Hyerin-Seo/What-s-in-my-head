@@ -1,10 +1,10 @@
 {
-  "version": 1,
+  "version": "1.0.0",
   "id": "outline-1795935589028-0806",
   "title": "국제교류위원회 규정",
   "defaultView": "bullets",
   "createdAt": 1795935589000,
-  "updatedAt": 1796023647412,
+  "updatedAt": 1796188651951,
   "docBindings": {
     "CA9fApiQ2SUP": {
       "docId": "vdoc-a4-mx1lmar3",
@@ -47,7 +47,7 @@
               "isFolded": false
             }
           ],
-          "isFolded": true,
+          "isFolded": false,
           "updatedAt": 1795941800225
         },
         {
@@ -228,7 +228,7 @@
               "isFolded": false
             }
           ],
-          "isFolded": true,
+          "isFolded": false,
           "updatedAt": 1795941800225
         },
         {
@@ -303,10 +303,26 @@
             },
             {
               "id": "aTb5tOS36VPo",
-              "text": "{{위원회명}} : 위원회 명칭 (예: 국제교류위원회, 학생복지운영위원회, 학술정보운영위원회)",
-              "children": [],
+              "text": "{{위원회명}} : ",
+              "children": [
+                {
+                  "id": "pFZCaZmJyS1M",
+                  "text": "위원회 명칭 (예: 국제교류위원회, 학생복지운영위원회, 학술정보운영위원회)",
+                  "children": [
+                    {
+                      "id": "o1JcExdt4yZR",
+                      "text": "resource",
+                      "children": [],
+                      "createdAt": 1796188581116,
+                      "updatedAt": 1796188584636
+                    }
+                  ],
+                  "createdAt": 1796188574841,
+                  "updatedAt": 1796188575071
+                }
+              ],
               "createdAt": 1795941907165,
-              "updatedAt": 1795941907165
+              "updatedAt": 1796188574841
             },
             {
               "id": "y8d10YyutQEA",
@@ -803,7 +819,7 @@
       ],
       "createdAt": 1795941796136,
       "updatedAt": 1795941907165,
-      "isFolded": true
+      "isFolded": false
     },
     {
       "id": "wAOuFcdrqvCG",
@@ -1004,7 +1020,7 @@
           ],
           "createdAt": 1796015797320,
           "updatedAt": 1796015797320,
-          "isFolded": true
+          "isFolded": false
         },
         {
           "id": "TdTRxCY7rz0b",
@@ -1819,7 +1835,7 @@
           ],
           "createdAt": 1796015797320,
           "updatedAt": 1796015797320,
-          "isFolded": true
+          "isFolded": false
         },
         {
           "id": "asR5wPtgkxCG",
