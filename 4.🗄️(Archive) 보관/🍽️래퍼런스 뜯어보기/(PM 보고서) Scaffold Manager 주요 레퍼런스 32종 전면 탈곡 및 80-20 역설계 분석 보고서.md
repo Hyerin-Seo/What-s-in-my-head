@@ -19,7 +19,7 @@
 상위: "[[(통합 원심분리기) 레퍼런스 역설계 통합 기준표]]"
 링크:
   - "[[(통합 원심분리기) 레퍼런스 역설계 통합 기준표.outline]]"
-  - "[[3.📦(Resource) 자료/SM_Spec_Discoverying/2.ideation/insights/레퍼런스와 역공학 심층 조사/04. 역공학의 대중화와 Visual Grill-Me (질문 의존성을 부수는 시각적 비계).md]]"
+  - "[[04. 역공학의 대중화와 Visual Grill-Me (질문 의존성을 부수는 시각적 비계)]]"
   - "[[비슷한 작업을 이전에 했었지. 그땐 그랬지]]"
   - "[[역설계 원심분리기 작업의 본질과 실천 로드맵]]"
   - "[[(통합 원심분리기 분석) AI Job Search (로컬 에이전트 하네스 · Drafter-Reviewer 분업 · 하드 게이팅)]]"
@@ -44,7 +44,7 @@
 > * **보고 작성**: Antigravity (Product Manager)
 > * **분석 기준**:
 >   1. [[(통합 원심분리기) 레퍼런스 역설계 통합 기준표.outline|(통합 원심분리기) 레퍼런스 역설계 통합 기준표]] (론 프리드먼 《역설계》 × 김사라 작가 《스토리 작법》)
->   2. [[3.📦(Resource) 자료/SM_Spec_Discoverying/2.ideation/insights/레퍼런스와 역공학 심층 조사/04. 역공학의 대중화와 Visual Grill-Me (질문 의존성을 부수는 시각적 비계).md|04. 역공학의 대중화와 Visual Grill-Me]] (질문 의존성을 부수는 시각적 비계)
+>   2. [[04. 역공학의 대중화와 Visual Grill-Me (질문 의존성을 부수는 시각적 비계)|04. 역공학의 대중화와 Visual Grill-Me]] (질문 의존성을 부수는 시각적 비계)
 > * **분석 대상 풀**: [[3.📦(Resource) 자료/🛖Scaffold_Manager_주요_레퍼런스]] 내 32개 핵심 레퍼런스 전체
 > * **현재 우리의 닻(Anchor)**: 매일 사용 중인 볼트의 `.outline` 에디터 환경의 결핍 해결
 
@@ -212,7 +212,7 @@ PM 관점에서 32개 레퍼런스를 분해했을 때 발견된 **"절대 우�
 2. **메모리 및 세션 오염**: 한 번 잘못 이해하면 통으로 엎어야 하고, 빈 아웃라인 뼈대를 못 잡음.
 3. **근거(Cite)와 투명성의 부재**: 작업의 출처가 없고, 규칙을 무시하며 대충대충 넘어감.
 
-이 고통을 끝내는 유일한 열쇠가 바로 [[3.📦(Resource) 자료/SM_Spec_Discoverying/2.ideation/insights/레퍼런스와 역공학 심층 조사/04. 역공학의 대중화와 Visual Grill-Me (질문 의존성을 부수는 시각적 비계).md|04. 역공학의 대중화와 Visual Grill-Me]]입니다.
+이 고통을 끝내는 유일한 열쇠가 바로 [[04. 역공학의 대중화와 Visual Grill-Me (질문 의존성을 부수는 시각적 비계)|04. 역공학의 대중화와 Visual Grill-Me]]입니다.
 
 ```
 ┌────────────────────────────────────────────────────────────────────────┐
@@ -320,7 +320,7 @@ sequenceDiagram
 
 | 파이프라인 단계 | 유저 액션 | 레퍼런스 원천 | Scaffold Manager 구현 스펙 | 비고 (흐린눈 대상) |
 | :--- | :--- | :--- | :--- | :--- |
-| **C1. 포집 & 단면<br/>(Capture & Grill-Me)** | 자료 투입 후 단면 카드 원클릭 | [[3.📦(Resource) 자료/SM_Spec_Discoverying/2.ideation/insights/레퍼런스와 역공학 심층 조사/04. 역공학의 대중화와 Visual Grill-Me (질문 의존성을 부수는 시각적 비계).md\|Visual Grill-Me]], [[(web&강추)매니패스트\|Manifest]] | `DiagnosticVisualGrillMe`<br/>- 3대 단면 썸네일 카드 동적 렌더링<br/>- 프롬프트 없는 재인(Recognition) 선택 | 복잡한 OCR/PDF 파싱 설정 흐린눈 |
+| **C1. 포집 & 단면<br/>(Capture & Grill-Me)** | 자료 투입 후 단면 카드 원클릭 | [[04. 역공학의 대중화와 Visual Grill-Me (질문 의존성을 부수는 시각적 비계)\|Visual Grill-Me]], [[(web&강추)매니패스트\|Manifest]] | `DiagnosticVisualGrillMe`<br/>- 3대 단면 썸네일 카드 동적 렌더링<br/>- 프롬프트 없는 재인(Recognition) 선택 | 복잡한 OCR/PDF 파싱 설정 흐린눈 |
 | **C2. 뼈대 조립<br/>(Structuring & Focus)** | 키보드로 불릿 구조화 및 인라인 스냅 | [[(web&강추)Things 3\|Things 3]], [[(web&강추)Workflowy\|Workflowy]] | `ZeroFrictionOutliner`<br/>- 매직 플러스 드래그 인라인 삽입<br/>- 단일 노드 줌인(Zoom-in Focus)<br/>- 1액션 1줄 (40~60자 단문 통제) | 복잡한 마크다운 수식 렌더러 흐린눈 |
 | **C3. 안전망 & Diff<br/>(Safety & Staging)** | Ctrl+S 커밋 후 AI 수정안 대조 | [[(web&강추)Git\|Git]] | `NodeCheckpointStore`<br/>- 명시적 체크포인트 스냅샷 생성<br/>- 초록/빨강 인라인 Diff 오버레이<br/>- 노드 픽스 잠금 (`Ctrl+L`) | Git CLI 터미널/리베이스 흐린눈 |
 | **C4. 공간 조망<br/>(Spatial Branching)** | 탭 키로 캔버스 전환 후 브랜치 비교 | [[(web)스크리브너 [조사해야함]\|Scrivener]], [[Heptabase(헵타베이스)\|Heptabase]], `GitKraken` | `CanvasBranchFlipper`<br/>- 1차원 아웃라인 ↔ 2차원 캔버스 플립<br/>- 대안 브랜치(v1, v2) 병렬 배치 및 병합<br/>- 스크리브닝스 선형 읽기 모드 | 무제한 화이트보드 꾸미기 흐린눈 |
@@ -338,7 +338,7 @@ sequenceDiagram
 
 > [!tip] 📎 **출처 및 관련 문서 바로가기**
 > * 원심분리기 통합 기준: [[(통합 원심분리기) 레퍼런스 역설계 통합 기준표.outline]]
-> * 역공학 및 Visual Grill-Me 핵심 명제: [[3.📦(Resource) 자료/SM_Spec_Discoverying/2.ideation/insights/레퍼런스와 역공학 심층 조사/04. 역공학의 대중화와 Visual Grill-Me (질문 의존성을 부수는 시각적 비계).md|04. 역공학의 대중화와 Visual Grill-Me]]
+> * 역공학 및 Visual Grill-Me 핵심 명제: [[04. 역공학의 대중화와 Visual Grill-Me (질문 의존성을 부수는 시각적 비계)|04. 역공학의 대중화와 Visual Grill-Me]]
 > * 과거 작업 회고 및 닻 설정: [[비슷한 작업을 이전에 했었지. 그땐 그랬지]]
 > * 역설계 작업 본질과 로드맵: [[역설계 원심분리기 작업의 본질과 실천 로드맵]]
 > * AI Job Search 심층 분석: [[(통합 원심분리기 분석) AI Job Search (로컬 에이전트 하네스 · Drafter-Reviewer 분업 · 하드 게이팅)|(통합 원심분리기 분석) AI Job Search]]

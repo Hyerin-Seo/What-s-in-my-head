@@ -29,7 +29,7 @@
   - "[[(분석) DDD 기반 타깃 도메인 정의와 정형·비정형 보이스 전략.outline]]"
   - "[[1.🎯(Project) 프로젝트/🐕망고독 R&D 프로젝트 관리/(분석) 한국형 비즈니스 문서의 구조적 특징과 글로벌 표준 대조.md]]"
   - "[[1.🎯(Project) 프로젝트/🍽️래퍼런스 뜯어보기/(분석) 창작과 작업 수행 관점의 JTBD Pain 포인트 분류.outline]]"
-  - "[[3.📦(Resource) 자료/SM_Spec_Discoverying/2.ideation/debates/정형·비정형_문서의_스캐폴드_추출_차이와_역공학의_한계/(gen)비정형 문서의 레퍼런스 역공학 — Recipe·Scaffold 추출 4대 딜레마와 기능적 비트(Beat) 모델.md]]"
+  - "[[(gen)비정형 문서의 레퍼런스 역공학 — Recipe·Scaffold 추출 4대 딜레마와 기능적 비트(Beat) 모델]]"
 담당:
   - "[[Rin]]"
 작성자:
