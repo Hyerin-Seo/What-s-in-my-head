@@ -102,3 +102,12 @@ body .bases-calendar-container .fc-event:not(.fc-event-start) {
 .bases-calendar-container .bases-calendar-event-properties > .bases-calendar-event-property:nth-child(n+2) {
   display: none;
 }
+
+/* ── 일정에 마우스를 올리면 미리 보기가 두 장 겹쳐 뜨던 것 (2026-12-02) ─────────
+   달력 플러그인이 일정 칸 전체에 미리 보기를 한 장 띄우고, 칸 안 제목·담당 링크도
+   옵시디언 베이스가 따로 한 장 더 띄웠습니다 (hoverParent 가 달라서 둘 다 살아남음).
+   링크가 마우스를 안 받게 하면 칸 쪽 한 장만 뜹니다. 누르면 그 노트가 열리는 건 그대로 —
+   달력 플러그인이 칸 클릭으로 엽니다. 위의 담당 색 칠하기(:has)는 DOM 만 보니 영향 없습니다. */
+.bases-calendar-container .bases-calendar-event-content .internal-link {
+  pointer-events: none;
+}
