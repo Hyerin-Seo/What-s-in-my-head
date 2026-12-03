@@ -1,0 +1,263 @@
+{
+  "version": "1.0.0",
+  "id": "HuKvlBKyWHyg",
+  "title": "Software Design Document 종류",
+  "rootNodes": [
+    {
+      "id": "bI43IplutQrm",
+      "text": "1. 전략 · 요구사항 정의 (Why & What)",
+      "children": [
+        {
+          "id": "ElwmrYEE8mBv",
+          "text": "단계 개요: 비즈니스 목적과 해결할 문제를 정의하고, 제품·시스템이 충족해야 할 요구사항과 범위를 합의하는 단계",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1796206766294,
+          "updatedAt": 1796207014218
+        },
+        {
+          "id": "G4naKZrNOUwc",
+          "text": "1) BRD (Business Requirements Document)",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1796206766294,
+          "updatedAt": 1796207014218
+        },
+        {
+          "id": "4NrlZJO1n4Ss",
+          "text": "2) MRD (Market Requirements Document)",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1796206766294,
+          "updatedAt": 1796207014218
+        },
+        {
+          "id": "cT2C4UadTKGX",
+          "text": "3) PR/FAQ (Press Release & FAQ)",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1796206766294,
+          "updatedAt": 1796207014218
+        },
+        {
+          "id": "Kxdkht7sv2Sy",
+          "text": "4) One-Pager / Pitch (Product Pitch)",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1796206766294,
+          "updatedAt": 1796207014218
+        },
+        {
+          "id": "5QWOVqFq0pWU",
+          "text": "5) PRD (Product Requirements Document)",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1796206766294,
+          "updatedAt": 1796207014218
+        },
+        {
+          "id": "XJpVLfMdQsXy",
+          "text": "6) SRS (Software Requirements Specification)",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1796206766294,
+          "updatedAt": 1796207014218
+        }
+      ],
+      "isFolded": false,
+      "createdAt": 1796206766294,
+      "updatedAt": 1796207014218
+    },
+    {
+      "id": "r1Lwnl4NrlQ0",
+      "text": "2. 기능 · 경험 설계 (UX & Functional Design)",
+      "children": [
+        {
+          "id": "0M2GwY5m31Gt",
+          "text": "단계 개요: 사용자가 실제로 보고 상호작용하는 정보 계층, 이용 동선, 세부 정책과 화면 동작을 구체화하는 단계",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1796206766294,
+          "updatedAt": 1796207014218
+        },
+        {
+          "id": "Xq0PskwBH8C2",
+          "text": "1) IA (Information Architecture)",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1796206766294,
+          "updatedAt": 1796207014218
+        },
+        {
+          "id": "qWEEf2c5EfQ9",
+          "text": "2) User Flow / Journey Map",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1796206766294,
+          "updatedAt": 1796207014218
+        },
+        {
+          "id": "IzLaak69iCS7",
+          "text": "3) FSD (Functional Specification Document · 기능 명세서)",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1796206766294,
+          "updatedAt": 1796207014218
+        },
+        {
+          "id": "rYwP4DnUmdSs",
+          "text": "4) 화면 설계서 (Wireframe / Storyboard)",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1796206766294,
+          "updatedAt": 1796207014218
+        }
+      ],
+      "isFolded": false,
+      "createdAt": 1796206766294,
+      "updatedAt": 1796207014218
+    },
+    {
+      "id": "yFCUYEOqYSU0",
+      "text": "3. 아키텍처 · 상위 기술 설계 (How — High-Level)",
+      "children": [
+        {
+          "id": "gBzrE0Z6eHTS",
+          "text": "단계 개요: 시스템의 큰 뼈대와 서브시스템 경계, 주요 기술 의사결정을 다루는 단계",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1796207014218,
+          "updatedAt": 1796207014218
+        },
+        {
+          "id": "8cqOP7KsYx5U",
+          "text": "1) ADD / SAD (Architecture Design Document / Software Architecture Document)",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1796207014218,
+          "updatedAt": 1796207014218
+        },
+        {
+          "id": "JXzRkKBBRccO",
+          "text": "2) HLD (High-Level Design)",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1796207014218,
+          "updatedAt": 1796207014218
+        },
+        {
+          "id": "WMY0bG9ugjtM",
+          "text": "3) Design Doc / RFC (Technical Design Document / Request for Comments)",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1796207014218,
+          "updatedAt": 1796207014218
+        },
+        {
+          "id": "nYlLUAMfFoGC",
+          "text": "4) ADR (Architecture Decision Record)",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1796207014218,
+          "updatedAt": 1796207014218
+        }
+      ],
+      "isFolded": false,
+      "createdAt": 1796207014218,
+      "updatedAt": 1796207014218
+    },
+    {
+      "id": "sllQFl5QyLWF",
+      "text": "4. 상세 기술 · 데이터 · 인터페이스 설계 (How — Low-Level)",
+      "children": [
+        {
+          "id": "J0S6AX4Vpx3L",
+          "text": "단계 개요: 실제 코드 구조, 데이터 스키마, API·이벤트 인터페이스 계약 수준으로 구체화하는 단계",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1796207014218,
+          "updatedAt": 1796207014218
+        },
+        {
+          "id": "P363lR8kNTaO",
+          "text": "1) LLD / SDD (Low-Level Design / Software Design Document)",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1796207014218,
+          "updatedAt": 1796207014218
+        },
+        {
+          "id": "XRL4YJQbfMmN",
+          "text": "2) Data Model / ERD (Entity-Relationship / Schema Spec)",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1796207014218,
+          "updatedAt": 1796207014218
+        },
+        {
+          "id": "5UCD4A84CR2k",
+          "text": "3) API / Contract Spec (Interface Control / API Specification)",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1796207014218,
+          "updatedAt": 1796207014218
+        }
+      ],
+      "isFolded": false,
+      "createdAt": 1796207014218,
+      "updatedAt": 1796207014218
+    },
+    {
+      "id": "9OSD95ya1TDV",
+      "text": "5. 실행 · 품질 · 운영 설계 (Execution & Quality)",
+      "children": [
+        {
+          "id": "qLTLqCXXD1m7",
+          "text": "단계 개요: 구현 일정, 품질 검증 기준, 보안 위협 모델링 및 출시 이후 운영 안정성을 다루는 단계",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1796207014218,
+          "updatedAt": 1796207014218
+        },
+        {
+          "id": "Lauq8iES9R13",
+          "text": "1) Implementation Plan (구현 계획서 / WBS)",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1796207014218,
+          "updatedAt": 1796207014218
+        },
+        {
+          "id": "v9LKGxxJBXLX",
+          "text": "2) Test Plan / QA Spec (테스트 계획서 / 수용 기준)",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1796207014218,
+          "updatedAt": 1796207014218
+        },
+        {
+          "id": "a48F5fzc2k8W",
+          "text": "3) Threat Model (보안 위협 모델링)",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1796207014218,
+          "updatedAt": 1796207014218
+        },
+        {
+          "id": "D02AFSS6sWFW",
+          "text": "4) Observability / Runbook (관측성 설계 / 운영 매뉴얼)",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1796207014218,
+          "updatedAt": 1796207014218
+        }
+      ],
+      "isFolded": false,
+      "createdAt": 1796207014218,
+      "updatedAt": 1796207014218
+    }
+  ],
+  "defaultView": "bullets",
+  "createdAt": 1796206766294,
+  "updatedAt": 1796207014218
+}
