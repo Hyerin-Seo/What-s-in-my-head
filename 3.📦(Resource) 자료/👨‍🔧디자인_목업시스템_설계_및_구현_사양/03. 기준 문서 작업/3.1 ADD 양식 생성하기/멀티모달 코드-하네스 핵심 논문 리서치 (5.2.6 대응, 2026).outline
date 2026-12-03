@@ -1,0 +1,490 @@
+{
+  "version": "1.0.0",
+  "id": "x6QnPUGM99H5",
+  "title": "멀티모달 코드-하네스 핵심 논문 리서치 (5.2.6 대응, 2026)",
+  "rootNodes": [
+    {
+      "id": "ZMloEmisklQz",
+      "text": "0. 출발점 — Code as Agent Harness (2605.18747v1) 5.2.6절 3대 미해결 과제",
+      "children": [
+        {
+          "id": "lMMsnK0MEqjf",
+          "text": "기준 논문: Code as Agent Harness (arXiv:2605.18747, 2026-05-18) — 5.2.6 Multimodal Code-Harness Systems",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1796275931177,
+          "updatedAt": 1796275931177
+        },
+        {
+          "id": "KwGyMNZAy1CN",
+          "text": "기존 텍스트 중심 agent-kit의 한계: 멀티모달 지각을 일회성 수동 입력으로만 취급하고, 그라운딩 계약 및 시각 검증 오라클이 부재",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1796275931177,
+          "updatedAt": 1796275931177
+        },
+        {
+          "id": "TCdL5JXPdHto",
+          "text": "3대 핵심 과제: ① 멀티모달 컨텍스트 압축·다계층 메모리 ② 시각적 그라운딩 계약·Self-Report 차단 ③ 모호·지연된 멀티모달 피드백 검증",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1796275931177,
+          "updatedAt": 1796275931177
+        }
+      ],
+      "isFolded": true,
+      "nodeType": "h2",
+      "createdAt": 1796275931177,
+      "updatedAt": 1796275931177
+    },
+    {
+      "id": "6beXcPrqTjIF",
+      "text": "1. 멀티모달 컨텍스트 압축 & 다계층 시각 메모리 (5.2.6 과제 ①)",
+      "children": [
+        {
+          "id": "Emoel0JV43NO",
+          "text": "★ arXiv:2606.14106 — Naive Visual Memory is Not Enough: A Failure-Mode Study of GUI Agents (2026-06-12)",
+          "children": [
+            {
+              "id": "GhBUdQZbp74O",
+              "text": "핵심 문제/발견: 전체 스크린샷을 그대로 메모리에 넣으면 상태 인식 실패는 줄지만, 행동·그라운딩 에러와 숨은 조작 맹목이 오히려 악화됨 (4대 실패 분류 제시)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796275931177,
+              "updatedAt": 1796275931177
+            },
+            {
+              "id": "ml884NcyP3GC",
+              "text": "제안 해법 및 성과: AGMem (Action-Grounded Visual Memory): 전체 스크린샷 대신 성공한 행동·복구와 직결된 국소 GUI 영역 크롭(image crop)만 행동에 그라운딩해 저장 → OSWorld 성공률 +33.3% 향상",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796275931177,
+              "updatedAt": 1796275931177
+            },
+            {
+              "id": "KnEtZT4CbAbU",
+              "text": "우리 하네스 반영 포인트: 원본 전체 화면(L0)과 분리하여, 행동·요소에 묶인 국소 크롭(L1) 중심으로 시각 메모리를 압축·주입하는 설계 채택",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796275931177,
+              "updatedAt": 1796275931177
+            },
+            {
+              "id": "HmEgsKiuZi8G",
+              "text": "논문 링크: https://arxiv.org/abs/2606.14106",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796275931177,
+              "updatedAt": 1796275931177
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "todo",
+          "isCompleted": false,
+          "createdAt": 1796275931177,
+          "updatedAt": 1796275931177
+        },
+        {
+          "id": "KCVpVGZ92Gub",
+          "text": "arXiv:2610.31307 — Subgoal-aware Memory Graph for GUI Agent (2026-10-22)",
+          "children": [
+            {
+              "id": "LOOBFIRECDLx",
+              "text": "핵심 문제/발견: 단일 액션 단위 메모리는 너무 미세해 의미가 없고, 전체 궤적 단위 메모리는 너무 거칠어 다른 작업에 재사용하기 어려움",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796275931177,
+              "updatedAt": 1796275931177
+            },
+            {
+              "id": "rDBY8HecZjEl",
+              "text": "제안 해법 및 성과: 과거 궤적을 동일 의도를 공유하는 서브골(Subgoal) 단위의 구조화된 메모리 그래프 노드로 증류·병합·재검색 → SPA-Bench 성공률 +11.11% 향상",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796275931177,
+              "updatedAt": 1796275931177
+            },
+            {
+              "id": "hFj8lTlE0qHK",
+              "text": "우리 하네스 반영 포인트: 장기 작업 이력을 턴 나열이 아닌 서브골 그래프 노드로 압축해 재사용성과 탐색 효율 확보",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796275931177,
+              "updatedAt": 1796275931177
+            },
+            {
+              "id": "N82PAXETkuRh",
+              "text": "논문 링크: https://arxiv.org/abs/2610.31307",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796275931177,
+              "updatedAt": 1796275931177
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "todo",
+          "isCompleted": false,
+          "createdAt": 1796275931177,
+          "updatedAt": 1796275931177
+        },
+        {
+          "id": "3GRp4A365XIB",
+          "text": "arXiv:2609.40118 — Persistent Context Graphs for Efficient Memory Compaction in LLM Agents (2026-09-30)",
+          "children": [
+            {
+              "id": "IxBzHQBCGhjL",
+              "text": "핵심 문제/발견: 요약(Summarization) 기반 압축은 과거 세부 증거를 소실시키며, 새 요청이 들어왔을 때 과거 맥락 재평가에 큰 비용과 지연 발생",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796275931177,
+              "updatedAt": 1796275931177
+            },
+            {
+              "id": "yncwa10tYGpc",
+              "text": "제안 해법 및 성과: ReCAP: 주의도 기반 중요도 점수와 의존성 링크를 경량 영구 컨텍스트 그래프에 저장, 새 요청 시 추가 모델 호출 없이 지지 컨텍스트만 선택 복원 (Codex 요약 압축 대비 지연 ~95% 감소)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796275931177,
+              "updatedAt": 1796275931177
+            },
+            {
+              "id": "aeKoTGMATLAN",
+              "text": "우리 하네스 반영 포인트: 나중에 실패가 발생했을 때 과거의 핵심 시각/상태 증거로 즉시 역추적·복원할 수 있는 영구 의존성 그래프 구조 참조",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796275931177,
+              "updatedAt": 1796275931177
+            },
+            {
+              "id": "jEGcvTElumx1",
+              "text": "논문 링크: https://arxiv.org/abs/2609.40118",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796275931177,
+              "updatedAt": 1796275931177
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "todo",
+          "isCompleted": false,
+          "createdAt": 1796275931177,
+          "updatedAt": 1796275931177
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1796275931177,
+      "updatedAt": 1796275931177
+    },
+    {
+      "id": "rjPtn4kyCCRT",
+      "text": "2. 시각적 그라운딩 · 출처 추적 & Self-Report 차단 (5.2.6 과제 ②)",
+      "children": [
+        {
+          "id": "FLJo59AvFxlW",
+          "text": "★ arXiv:2610.29609 — Who Verifies the Agent's Success Claim? Self-Report Leakage in GUI-Agent Completion Judging (2026-10-21)",
+          "children": [
+            {
+              "id": "pZvjP73NfNOE",
+              "text": "핵심 문제/발견: 판정기(Judge)에게 에이전트의 완료 보고(Self-report)를 함께 보여주기만 해도 판정이 오염되는 Self-Report Leakage 발생 (보고 차단 시 허위 완료 탐지 재현율 +13.3 ~ +43.4%p 급등)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796275931177,
+              "updatedAt": 1796275931177
+            },
+            {
+              "id": "HtWnTS6l3PS8",
+              "text": "제안 해법 및 성과: Report Isolation + Structured Auditor: 에이전트 주장 해석과 주장을 가린 독립 실행 궤적(Claim-blind Trace) 분석을 분리하고 결정론적 규칙 적용 → 위험한 허위 완료 보고 74~90% 차단",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796275931177,
+              "updatedAt": 1796275931177
+            },
+            {
+              "id": "BPf9dvRrMQvD",
+              "text": "우리 하네스 반영 포인트: 하네스 완료 검증 단계에서 실행 에이전트의 자체 보고를 격리(Report Isolation)하고, 독립 기록된 궤적·상태 증거만으로 결정론적 감사 수행",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796275931177,
+              "updatedAt": 1796275931177
+            },
+            {
+              "id": "CCtq4X86frgA",
+              "text": "논문 링크: https://arxiv.org/abs/2610.29609",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796275931177,
+              "updatedAt": 1796275931177
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "todo",
+          "isCompleted": false,
+          "createdAt": 1796275931177,
+          "updatedAt": 1796275931177
+        },
+        {
+          "id": "7C41KgA6Wl5z",
+          "text": "arXiv:2606.21005 — Building Agent Harnesses for Scientific Curation from Multimodal Sources (2026-06-19, v2 2026-07-15)",
+          "children": [
+            {
+              "id": "KYwCX1GdAEJD",
+              "text": "핵심 문제/발견: 긴 텍스트·밀집 표·그림 등 멀티모달 문서에 흩어진 증거를 교차 추론해 구조화할 때 기존 에이전트는 출처 유실과 단계별 실패 은폐 발생",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796275931177,
+              "updatedAt": 1796275931177
+            },
+            {
+              "id": "Cu0EHRWdNGf1",
+              "text": "제안 해법 및 성과: Beaver 하네스: 멀티모달 증거 툴링 + 태스크 스캐폴딩 + 출처 추적(Provenance Trace) + 영구 실행 아티팩트 기반 Evaluate-Diagnose-Revise 루프 → 프론티어 단독 대비 +23점 이상 향상",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796275931177,
+              "updatedAt": 1796275931177
+            },
+            {
+              "id": "gEw5uA0iexht",
+              "text": "우리 하네스 반영 포인트: 멀티모달 문서/캔버스 작업에서 모든 추출·편집 결과에 원본 증거 포인터(Provenance)와 영구 아티팩트 로그를 강제 결합",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796275931177,
+              "updatedAt": 1796275931177
+            },
+            {
+              "id": "FR6sVAz6jexU",
+              "text": "논문 링크: https://arxiv.org/abs/2606.21005",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796275931177,
+              "updatedAt": 1796275931177
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "todo",
+          "isCompleted": false,
+          "createdAt": 1796275931177,
+          "updatedAt": 1796275931177
+        }
+      ],
+      "isFolded": true,
+      "nodeType": "h2",
+      "createdAt": 1796275931177,
+      "updatedAt": 1796275931177
+    },
+    {
+      "id": "RypCHyg0rk71",
+      "text": "3. 모호·지연된 멀티모달 피드백 & 시각 검증 오라클 (5.2.6 과제 ③)",
+      "children": [
+        {
+          "id": "cYGMEy9dCJt4",
+          "text": "★ arXiv:2610.34577 — Rethinking Verification in Agent Harnesses (2026-10-25)",
+          "children": [
+            {
+              "id": "cffBHwgRGxuT",
+              "text": "핵심 문제/발견: 하네스 안에서 언제 개입하고 누가 검증해야 비용 대비 품질이 최대화되는지 실증 가이드 부재 (시각·인터랙티브 아티팩트 평가 기준 포함)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796275931177,
+              "updatedAt": 1796275931177
+            },
+            {
+              "id": "lhnMimnzLVJl",
+              "text": "제안 해법 및 성과: 4계층(초기 지시 · 중간 리마인더 · 완료 게이트 · 독립 Critic) 17개 설계 비교 및 VisualBench 도입 → 독립 Critic이 1.00~1.25배 비용으로 VisualBench 순선호도 +13.2 ~ +23.8점 달성",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796275931177,
+              "updatedAt": 1796275931177
+            },
+            {
+              "id": "jMovInuFdJit",
+              "text": "우리 하네스 반영 포인트: 프롬프트 리마인더나 과도한 완료 게이트 대신, 시각·인터랙티브 산출물에 특화된 독립 리뷰어(Critic) 검증 축 채택",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796275931177,
+              "updatedAt": 1796275931177
+            },
+            {
+              "id": "cGeCamq7yh29",
+              "text": "논문 링크: https://arxiv.org/abs/2610.34577",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796275931177,
+              "updatedAt": 1796275931177
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "todo",
+          "isCompleted": false,
+          "createdAt": 1796275931177,
+          "updatedAt": 1796275931177
+        },
+        {
+          "id": "zEG5HjyhD05J",
+          "text": "arXiv:2607.25904 — Interactive Reward Agent: GUI Task Evaluation via Environment-State Verification (2026-07-28)",
+          "children": [
+            {
+              "id": "ASIoXXhUndwc",
+              "text": "핵심 문제/발견: 스크린샷만 봐서는 파일 저장·설정 반영·내부 상태 변경 여부를 판정하기 어려워 시각적 완료 판정이 모호함",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796275931177,
+              "updatedAt": 1796275931177
+            },
+            {
+              "id": "P023CZwQKwSu",
+              "text": "제안 해법 및 성과: IRA (Propose-then-Verify): 검증 에이전트가 완료 조건을 제안한 뒤 시스템·앱·GUI 툴을 직접 능동 호출해 화면과 내부 환경 상태를 교차 검증 → GUI-RewardBench 정확도 86.9%",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796275931177,
+              "updatedAt": 1796275931177
+            },
+            {
+              "id": "squxsvyg5fza",
+              "text": "우리 하네스 반영 포인트: 시각 스냅샷 검증과 내부 상태(문서 AST · 파일 · DB/설정) 능동 프로빙을 결합한 교차 검증 오라클 설계",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796275931177,
+              "updatedAt": 1796275931177
+            },
+            {
+              "id": "MyNKgcuxnaTA",
+              "text": "논문 링크: https://arxiv.org/abs/2607.25904",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796275931177,
+              "updatedAt": 1796275931177
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "todo",
+          "isCompleted": false,
+          "createdAt": 1796275931177,
+          "updatedAt": 1796275931177
+        },
+        {
+          "id": "T0L5oHZLKHve",
+          "text": "arXiv:2604.05477 — Don't Act Blindly: Robust GUI Automation via Action-Effect Verification and Self-Correction (2026-04-07)",
+          "children": [
+            {
+              "id": "ABUcG0VIwUHF",
+              "text": "핵심 문제/발견: 네트워크 지연·렌더링 딜레이·시스템 인터럽트 환경에서 직전 행동 성공을 가정하고 다음 행동을 연쇄 실행해 치명적 오류 누적",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796275931177,
+              "updatedAt": 1796275931177
+            },
+            {
+              "id": "PIXtZP0QqCrn",
+              "text": "제안 해법 및 성과: VeriGUI (TVAE: Thinking–Verification–Action–Expectation): 매 행동마다 예상 효과를 명시하고 실제 반영 여부를 검증해 실패 루프를 차단·자가 복구",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796275931177,
+              "updatedAt": 1796275931177
+            },
+            {
+              "id": "8EijEvDrOc7i",
+              "text": "우리 하네스 반영 포인트: 행동 스키마에 expected_delta(예상 효과)를 의무 포함하고, 렌더 안정화 대기 후 사후 대조하는 TVAE 실행 루프 적용",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796275931177,
+              "updatedAt": 1796275931177
+            },
+            {
+              "id": "Buf4ziurvLkm",
+              "text": "논문 링크: https://arxiv.org/abs/2604.05477",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796275931177,
+              "updatedAt": 1796275931177
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "todo",
+          "isCompleted": false,
+          "createdAt": 1796275931177,
+          "updatedAt": 1796275931177
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1796275931177,
+      "updatedAt": 1796275931177
+    },
+    {
+      "id": "3aKDFSgONi5L",
+      "text": "4. 최우선 필독 3축 (하네스 코어 설계 적용 순서)",
+      "children": [
+        {
+          "id": "iwz9ACbr1K6W",
+          "text": "1순위 [시각 메모리 압축]: 2606.14106 (AGMem) — 전체 스크린샷 대신 행동 그라운딩 국소 크롭",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1796275931177,
+          "updatedAt": 1796275931177
+        },
+        {
+          "id": "pObpZtm3nelr",
+          "text": "2순위 [자체 보고 차단·감사]: 2610.29609 (Report Isolation + Structured Auditor) — 주장 격리 후 독립 궤적 결정론 검증",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1796275931177,
+          "updatedAt": 1796275931177
+        },
+        {
+          "id": "4H3pgDmbCstf",
+          "text": "3순위 [시각·내부 상태 교차 검증]: 2610.34577 (VisualBench 독립 Critic) + 2607.25904 (IRA 능동 환경 프로빙)",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1796275931177,
+          "updatedAt": 1796275931177
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1796275931177,
+      "updatedAt": 1796275931177
+    }
+  ],
+  "defaultView": "bullets",
+  "createdAt": 1796275931177,
+  "updatedAt": 1796276090362
+}

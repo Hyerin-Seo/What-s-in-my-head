@@ -29,6 +29,11 @@ views:
         - 히스토리
     columnColors:
       note.상태: {}
+    cardOrders:
+      note.상태:
+        to do: []
+        진행중:
+          - 1.🎯(Project) 프로젝트/🤑2027.02.03 출시/ADD(Agent Design Docs)_레퍼조사&양식 생성.md
   - type: kanban-view
     name: 👤 Rin
     filters:
@@ -114,5 +119,5 @@ views:
       - 일정
       - 마감
       - 작성자
-newItemFolder: "1.🎯(Project) 프로젝트/🤑2027.02.03 출시"
-newItemTemplate: "1.🎯(Project) 프로젝트/!(Template) 새 할 일.md"
+newItemFolder: 1.🎯(Project) 프로젝트/🤑2027.02.03 출시
+newItemTemplate: 1.🎯(Project) 프로젝트/!(Template) 새 할 일.md
