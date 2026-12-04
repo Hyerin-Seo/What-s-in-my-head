@@ -1,0 +1,383 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1396 1004" width="1396" height="1004">
+  <!-- Background -->
+  <rect width="1396" height="1004" fill="#FFFFFF" rx="12"/>
+
+  <!-- Header -->
+  <rect width="1396" height="88" fill="#F8FAFC" rx="12"/>
+  <rect y="76" width="1396" height="12" fill="#F8FAFC"/>
+  <line x1="0" y1="88" x2="1396" y2="88" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="28" y="38" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="21" font-weight="700" fill="#111827">SWEBOK v4 (KA 1 ~ KA 15) — 설계 문서 번들 커버 범위 맵</text>
+  <text x="28" y="64" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="12.5" fill="#4B5563">임의 그룹 분류 없이, 각 번들이 SWEBOK v4 실무 15개 지식 영역(KA 1~15) 중 어디를 커버하는지만 시작 단계·범위 순으로 정렬</text>
+
+  <!-- Legend -->
+  <g transform="translate(954, 18)">
+    <rect x="0" y="0" width="418" height="52" rx="9" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="14" y="12" width="24" height="11" rx="3.5" fill="#2563EB"/>
+    <text x="44" y="21.5" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="11" font-weight="600" fill="#1F2937">수명주기 주 커버 (KA 1~7)</text>
+    <rect x="210" y="12" width="24" height="11" rx="3.5" fill="#475569"/>
+    <text x="240" y="21.5" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="11" font-weight="600" fill="#1F2937">횡단 영역 주 커버 (KA 8~15)</text>
+    <rect x="14" y="32" width="24" height="11" rx="3.5" fill="#DBEAFE" stroke="#60A5FA" stroke-width="1.1" stroke-dasharray="3 2"/>
+    <text x="44" y="41.5" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="11" fill="#475569">부분 · 보조 커버 (점선)</text>
+    <text x="210" y="41.5" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="11" font-weight="600" fill="#D97706">주황 숫자: 커버 번들 3개 이하 열</text>
+  </g>
+
+  <!-- Top Band: Lifecycle (KA 1~7) vs Cross-cutting (KA 8~15) -->
+  <rect x="24" y="88" width="224" height="74" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="36" y="122" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="13" font-weight="700" fill="#1E293B">번들 / 템플릿 팩 (22종)</text>
+  <text x="36" y="142" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="10.5" fill="#64748B">정렬: 시작 KA 오름차순 → 커버 길이 내림차순</text>
+
+  <rect x="248" y="88" width="518" height="26" fill="#DBEAFE" stroke="#BFDBFE" stroke-width="1"/>
+  <text x="507" y="105.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="11.5" font-weight="700" fill="#1E40AF">수명주기 핵심 흐름 (KA 1 ~ KA 7)</text>
+
+  <rect x="780" y="88" width="592" height="26" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="1076" y="105.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="11.5" font-weight="700" fill="#334155">횡단 · 통제 · 관리 · 보안 · 경제 영역 (KA 8 ~ KA 15)</text>
+
+  <!-- Gap Separator between KA 7 and KA 8 -->
+  <rect x="766" y="88" width="14" height="860" fill="#F8FAFC"/>
+  <line x1="766" y1="88" x2="766" y2="948" stroke="#CBD5E1" stroke-width="1.2"/>
+  <line x1="780" y1="88" x2="780" y2="948" stroke="#CBD5E1" stroke-width="1.2"/>
+
+  <!-- Column Headers & Grid -->
+  
+  <rect x="248" y="114" width="74" height="48" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="285" y="134" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">KA 1</text>
+  <text x="285" y="151" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="11" font-weight="500" fill="#475569">요구</text>
+  <line x1="248" y1="162" x2="248" y2="948" stroke="#E5E7EB" stroke-width="1"/><rect x="322" y="162" width="74" height="748" fill="#FAFBFC"/>
+  <rect x="322" y="114" width="74" height="48" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="359" y="134" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">KA 2</text>
+  <text x="359" y="151" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="11" font-weight="500" fill="#475569">아키텍처</text>
+  <line x1="322" y1="162" x2="322" y2="948" stroke="#E5E7EB" stroke-width="1"/>
+  <rect x="396" y="114" width="74" height="48" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="433" y="134" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">KA 3</text>
+  <text x="433" y="151" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="11" font-weight="500" fill="#475569">상세설계</text>
+  <line x1="396" y1="162" x2="396" y2="948" stroke="#E5E7EB" stroke-width="1"/><rect x="470" y="162" width="74" height="748" fill="#FAFBFC"/>
+  <rect x="470" y="114" width="74" height="48" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="507" y="134" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">KA 4</text>
+  <text x="507" y="151" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="11" font-weight="500" fill="#475569">구현</text>
+  <line x1="470" y1="162" x2="470" y2="948" stroke="#E5E7EB" stroke-width="1"/>
+  <rect x="544" y="114" width="74" height="48" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="581" y="134" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">KA 5</text>
+  <text x="581" y="151" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="11" font-weight="500" fill="#475569">테스트</text>
+  <line x1="544" y1="162" x2="544" y2="948" stroke="#E5E7EB" stroke-width="1"/><rect x="618" y="162" width="74" height="748" fill="#FAFBFC"/>
+  <rect x="618" y="114" width="74" height="48" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="655" y="134" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">KA 6</text>
+  <text x="655" y="151" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="11" font-weight="500" fill="#475569">운영</text>
+  <line x1="618" y1="162" x2="618" y2="948" stroke="#E5E7EB" stroke-width="1"/>
+  <rect x="692" y="114" width="74" height="48" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="729" y="134" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">KA 7</text>
+  <text x="729" y="151" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="11" font-weight="500" fill="#475569">유지보수</text>
+  <line x1="692" y1="162" x2="692" y2="948" stroke="#E5E7EB" stroke-width="1"/><rect x="780" y="162" width="74" height="748" fill="#FAFBFC"/>
+  <rect x="780" y="114" width="74" height="48" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="817" y="134" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">KA 8</text>
+  <text x="817" y="151" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="11" font-weight="500" fill="#475569">형상관리</text>
+  <line x1="780" y1="162" x2="780" y2="948" stroke="#E5E7EB" stroke-width="1"/>
+  <rect x="854" y="114" width="74" height="48" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="891" y="134" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">KA 9</text>
+  <text x="891" y="151" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="11" font-weight="500" fill="#475569">공학관리</text>
+  <line x1="854" y1="162" x2="854" y2="948" stroke="#E5E7EB" stroke-width="1"/><rect x="928" y="162" width="74" height="748" fill="#FAFBFC"/>
+  <rect x="928" y="114" width="74" height="48" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="965" y="134" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">KA 10</text>
+  <text x="965" y="151" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="11" font-weight="500" fill="#475569">프로세스</text>
+  <line x1="928" y1="162" x2="928" y2="948" stroke="#E5E7EB" stroke-width="1"/>
+  <rect x="1002" y="114" width="74" height="48" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="1039" y="134" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">KA 11</text>
+  <text x="1039" y="151" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="11" font-weight="500" fill="#475569">모델·방법</text>
+  <line x1="1002" y1="162" x2="1002" y2="948" stroke="#E5E7EB" stroke-width="1"/><rect x="1076" y="162" width="74" height="748" fill="#FAFBFC"/>
+  <rect x="1076" y="114" width="74" height="48" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="1113" y="134" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">KA 12</text>
+  <text x="1113" y="151" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="11" font-weight="500" fill="#475569">품질</text>
+  <line x1="1076" y1="162" x2="1076" y2="948" stroke="#E5E7EB" stroke-width="1"/>
+  <rect x="1150" y="114" width="74" height="48" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="1187" y="134" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">KA 13</text>
+  <text x="1187" y="151" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="11" font-weight="500" fill="#475569">보안</text>
+  <line x1="1150" y1="162" x2="1150" y2="948" stroke="#E5E7EB" stroke-width="1"/><rect x="1224" y="162" width="74" height="748" fill="#FAFBFC"/>
+  <rect x="1224" y="114" width="74" height="48" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="1261" y="134" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">KA 14</text>
+  <text x="1261" y="151" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="11" font-weight="500" fill="#475569">전문실무</text>
+  <line x1="1224" y1="162" x2="1224" y2="948" stroke="#E5E7EB" stroke-width="1"/>
+  <rect x="1298" y="114" width="74" height="48" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="1335" y="134" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">KA 15</text>
+  <text x="1335" y="151" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="11" font-weight="500" fill="#475569">경제성</text>
+  <line x1="1298" y1="162" x2="1298" y2="948" stroke="#E5E7EB" stroke-width="1"/>
+  <line x1="1372" y1="162" x2="1372" y2="948" stroke="#CBD5E1" stroke-width="1"/>
+
+  <!-- Rows -->
+  <g>
+    
+    <line x1="24" y1="196" x2="1372" y2="196" stroke="#F1F5F9" stroke-width="1"/>
+    <text x="36" y="183.5" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="12" font-weight="600" fill="#1F2937">한국 공공 SI 산출물 팩</text>
+    <rect x="253" y="169" width="434" height="20" rx="5" fill="#2563EB"/>
+    <text x="470" y="182.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">1–6</text>
+    <rect x="785" y="169" width="212" height="20" rx="5" fill="#475569"/>
+    <text x="891" y="182.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">8–10</text>
+    <rect x="1081" y="169" width="64" height="20" rx="5" fill="#475569"/>
+    <text x="1113" y="182.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">12</text>
+    <rect x="698" y="170" width="62" height="18" rx="4.5" fill="#DBEAFE" stroke="#60A5FA" stroke-width="1.1" stroke-dasharray="3 2"/>
+    <text x="729" y="182.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="9.5" font-weight="600" fill="#1D4ED8">7</text>
+    <rect x="1156" y="170" width="62" height="18" rx="4.5" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1.1" stroke-dasharray="3 2"/>
+    <text x="1187" y="182.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="9.5" font-weight="600" fill="#475569">13</text>
+  </g>
+  <g>
+    
+    <line x1="24" y1="230" x2="1372" y2="230" stroke="#F1F5F9" stroke-width="1"/>
+    <text x="36" y="217.5" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="12" font-weight="600" fill="#1F2937">RUP / 4+1 View 팩</text>
+    <rect x="253" y="203" width="360" height="20" rx="5" fill="#2563EB"/>
+    <text x="433" y="216.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">1–5</text>
+    <rect x="785" y="203" width="212" height="20" rx="5" fill="#475569"/>
+    <text x="891" y="216.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">8–10</text>
+    <rect x="1081" y="203" width="64" height="20" rx="5" fill="#475569"/>
+    <text x="1113" y="216.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">12</text>
+    <rect x="624" y="204" width="62" height="18" rx="4.5" fill="#DBEAFE" stroke="#60A5FA" stroke-width="1.1" stroke-dasharray="3 2"/>
+    <text x="655" y="216.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="9.5" font-weight="600" fill="#1D4ED8">6</text>
+    <rect x="1008" y="204" width="62" height="18" rx="4.5" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1.1" stroke-dasharray="3 2"/>
+    <text x="1039" y="216.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="9.5" font-weight="600" fill="#475569">11</text>
+  </g>
+  <g>
+    
+    <line x1="24" y1="264" x2="1372" y2="264" stroke="#F1F5F9" stroke-width="1"/>
+    <text x="36" y="251.5" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="12" font-weight="600" fill="#1F2937">BMAD-METHOD</text>
+    <rect x="253" y="237" width="360" height="20" rx="5" fill="#2563EB"/>
+    <text x="433" y="250.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">1–5</text>
+    <rect x="859" y="237" width="138" height="20" rx="5" fill="#475569"/>
+    <text x="928" y="250.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">9–10</text>
+    
+  </g>
+  <g>
+    
+    <line x1="24" y1="298" x2="1372" y2="298" stroke="#F1F5F9" stroke-width="1"/>
+    <text x="36" y="285.5" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="12" font-weight="600" fill="#1F2937">GitHub Spec Kit</text>
+    <rect x="253" y="271" width="286" height="20" rx="5" fill="#2563EB"/>
+    <text x="396" y="284.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">1–4</text>
+    <rect x="933" y="271" width="64" height="20" rx="5" fill="#475569"/>
+    <text x="965" y="284.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">10</text>
+    <rect x="550" y="272" width="62" height="18" rx="4.5" fill="#DBEAFE" stroke="#60A5FA" stroke-width="1.1" stroke-dasharray="3 2"/>
+    <text x="581" y="284.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="9.5" font-weight="600" fill="#1D4ED8">5</text>
+  </g>
+  <g>
+    
+    <line x1="24" y1="332" x2="1372" y2="332" stroke="#F1F5F9" stroke-width="1"/>
+    <text x="36" y="319.5" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="12" font-weight="600" fill="#1F2937">AWS Kiro Spec Bundle</text>
+    <rect x="253" y="305" width="286" height="20" rx="5" fill="#2563EB"/>
+    <text x="396" y="318.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">1–4</text>
+    <rect x="550" y="306" width="62" height="18" rx="4.5" fill="#DBEAFE" stroke="#60A5FA" stroke-width="1.1" stroke-dasharray="3 2"/>
+    <text x="581" y="318.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="9.5" font-weight="600" fill="#1D4ED8">5</text>
+  </g>
+  <g>
+    
+    <line x1="24" y1="366" x2="1372" y2="366" stroke="#F1F5F9" stroke-width="1"/>
+    <text x="36" y="353.5" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="12" font-weight="600" fill="#1F2937">OpenSpec</text>
+    <rect x="253" y="339" width="64" height="20" rx="5" fill="#2563EB"/>
+    <text x="285" y="352.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">1</text>
+    <rect x="401" y="339" width="138" height="20" rx="5" fill="#2563EB"/>
+    <text x="470" y="352.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">3–4</text>
+    <rect x="785" y="339" width="64" height="20" rx="5" fill="#475569"/>
+    <text x="817" y="352.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">8</text>
+    <rect x="328" y="340" width="62" height="18" rx="4.5" fill="#DBEAFE" stroke="#60A5FA" stroke-width="1.1" stroke-dasharray="3 2"/>
+    <text x="359" y="352.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="9.5" font-weight="600" fill="#1D4ED8">2</text>
+  </g>
+  <g>
+    
+    <line x1="24" y1="400" x2="1372" y2="400" stroke="#F1F5F9" stroke-width="1"/>
+    <text x="36" y="387.5" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="12" font-weight="600" fill="#1F2937">TOGAF ACF</text>
+    <rect x="253" y="373" width="138" height="20" rx="5" fill="#2563EB"/>
+    <text x="322" y="386.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">1–2</text>
+    <rect x="859" y="373" width="138" height="20" rx="5" fill="#475569"/>
+    <text x="928" y="386.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">9–10</text>
+    <rect x="1155" y="373" width="64" height="20" rx="5" fill="#475569"/>
+    <text x="1187" y="386.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">13</text>
+    <rect x="1303" y="373" width="64" height="20" rx="5" fill="#475569"/>
+    <text x="1335" y="386.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">15</text>
+    <rect x="624" y="374" width="62" height="18" rx="4.5" fill="#DBEAFE" stroke="#60A5FA" stroke-width="1.1" stroke-dasharray="3 2"/>
+    <text x="655" y="386.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="9.5" font-weight="600" fill="#1D4ED8">6</text>
+    <rect x="1008" y="374" width="62" height="18" rx="4.5" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1.1" stroke-dasharray="3 2"/>
+    <text x="1039" y="386.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="9.5" font-weight="600" fill="#475569">11</text>
+  </g>
+  <g>
+    
+    <line x1="24" y1="434" x2="1372" y2="434" stroke="#F1F5F9" stroke-width="1"/>
+    <text x="36" y="421.5" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="12" font-weight="600" fill="#1F2937">ISO/IEC 29148 (SRS)</text>
+    <rect x="253" y="407" width="64" height="20" rx="5" fill="#2563EB"/>
+    <text x="285" y="420.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">1</text>
+    <rect x="933" y="407" width="64" height="20" rx="5" fill="#475569"/>
+    <text x="965" y="420.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">10</text>
+    <rect x="1081" y="407" width="138" height="20" rx="5" fill="#475569"/>
+    <text x="1150" y="420.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">12–13</text>
+    <rect x="550" y="408" width="62" height="18" rx="4.5" fill="#DBEAFE" stroke="#60A5FA" stroke-width="1.1" stroke-dasharray="3 2"/>
+    <text x="581" y="420.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="9.5" font-weight="600" fill="#1D4ED8">5</text>
+  </g>
+  <g>
+    
+    <line x1="24" y1="468" x2="1372" y2="468" stroke="#F1F5F9" stroke-width="1"/>
+    <text x="36" y="455.5" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="12" font-weight="600" fill="#1F2937">Volere (27섹션)</text>
+    <rect x="253" y="441" width="64" height="20" rx="5" fill="#2563EB"/>
+    <text x="285" y="454.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">1</text>
+    <rect x="1081" y="441" width="138" height="20" rx="5" fill="#475569"/>
+    <text x="1150" y="454.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">12–13</text>
+    <rect x="1303" y="441" width="64" height="20" rx="5" fill="#475569"/>
+    <text x="1335" y="454.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">15</text>
+    
+  </g>
+  <g>
+    
+    <line x1="24" y1="502" x2="1372" y2="502" stroke="#F1F5F9" stroke-width="1"/>
+    <text x="36" y="489.5" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="12" font-weight="600" fill="#1F2937">req42</text>
+    <rect x="253" y="475" width="64" height="20" rx="5" fill="#2563EB"/>
+    <text x="285" y="488.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">1</text>
+    <rect x="1007" y="475" width="138" height="20" rx="5" fill="#475569"/>
+    <text x="1076" y="488.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">11–12</text>
+    
+  </g>
+  <g>
+    
+    <line x1="24" y1="536" x2="1372" y2="536" stroke="#F1F5F9" stroke-width="1"/>
+    <text x="36" y="523.5" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="12" font-weight="600" fill="#1F2937">Atlassian Playbook (PRD)</text>
+    <rect x="253" y="509" width="64" height="20" rx="5" fill="#2563EB"/>
+    <text x="285" y="522.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">1</text>
+    <rect x="859" y="509" width="64" height="20" rx="5" fill="#475569"/>
+    <text x="891" y="522.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">9</text>
+    <rect x="402" y="510" width="62" height="18" rx="4.5" fill="#DBEAFE" stroke="#60A5FA" stroke-width="1.1" stroke-dasharray="3 2"/>
+    <text x="433" y="522.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="9.5" font-weight="600" fill="#1D4ED8">3</text>
+  </g>
+  <g>
+    
+    <line x1="24" y1="570" x2="1372" y2="570" stroke="#F1F5F9" stroke-width="1"/>
+    <text x="36" y="557.5" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="12" font-weight="600" fill="#1F2937">Basecamp Shape Up</text>
+    <rect x="253" y="543" width="64" height="20" rx="5" fill="#2563EB"/>
+    <text x="285" y="556.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">1</text>
+    <rect x="859" y="543" width="64" height="20" rx="5" fill="#475569"/>
+    <text x="891" y="556.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">9</text>
+    <rect x="402" y="544" width="62" height="18" rx="4.5" fill="#DBEAFE" stroke="#60A5FA" stroke-width="1.1" stroke-dasharray="3 2"/>
+    <text x="433" y="556.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="9.5" font-weight="600" fill="#1D4ED8">3</text>
+  </g>
+  <g>
+    
+    <line x1="24" y1="604" x2="1372" y2="604" stroke="#F1F5F9" stroke-width="1"/>
+    <text x="36" y="591.5" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="12" font-weight="600" fill="#1F2937">Amazon PR/FAQ + 6-Pager</text>
+    <rect x="253" y="577" width="64" height="20" rx="5" fill="#2563EB"/>
+    <text x="285" y="590.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">1</text>
+    <rect x="1303" y="577" width="64" height="20" rx="5" fill="#475569"/>
+    <text x="1335" y="590.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">15</text>
+    
+  </g>
+  <g>
+    <rect x="24" y="604" width="1348" height="34" fill="#EFF6FF" fill-opacity="0.75"/>
+    <line x1="24" y1="638" x2="1372" y2="638" stroke="#F1F5F9" stroke-width="1"/>
+    <text x="36" y="625.5" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="12" font-weight="700" fill="#1E3A8A">arc42-template ★</text>
+    <rect x="327" y="611" width="138" height="20" rx="5" fill="#2563EB" stroke="#1E3A8A" stroke-width="1.3"/>
+    <text x="396" y="624.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">2–3</text>
+    <rect x="1081" y="611" width="138" height="20" rx="5" fill="#475569" stroke="#1E3A8A" stroke-width="1.3"/>
+    <text x="1150" y="624.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">12–13</text>
+    <rect x="624" y="612" width="62" height="18" rx="4.5" fill="#DBEAFE" stroke="#60A5FA" stroke-width="1.1" stroke-dasharray="3 2"/>
+    <text x="655" y="624.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="9.5" font-weight="600" fill="#1D4ED8">6</text>
+  </g>
+  <g>
+    
+    <line x1="24" y1="672" x2="1372" y2="672" stroke="#F1F5F9" stroke-width="1"/>
+    <text x="36" y="659.5" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="12" font-weight="600" fill="#1F2937">SEI Views &amp; Beyond</text>
+    <rect x="327" y="645" width="138" height="20" rx="5" fill="#2563EB"/>
+    <text x="396" y="658.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">2–3</text>
+    <rect x="1007" y="645" width="138" height="20" rx="5" fill="#475569"/>
+    <text x="1076" y="658.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">11–12</text>
+    
+  </g>
+  <g>
+    
+    <line x1="24" y1="706" x2="1372" y2="706" stroke="#F1F5F9" stroke-width="1"/>
+    <text x="36" y="693.5" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="12" font-weight="600" fill="#1F2937">IEEE 1016 (SDD)</text>
+    <rect x="327" y="679" width="138" height="20" rx="5" fill="#2563EB"/>
+    <text x="396" y="692.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">2–3</text>
+    <rect x="1007" y="679" width="138" height="20" rx="5" fill="#475569"/>
+    <text x="1076" y="692.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">11–12</text>
+    
+  </g>
+  <g>
+    
+    <line x1="24" y1="740" x2="1372" y2="740" stroke="#F1F5F9" stroke-width="1"/>
+    <text x="36" y="727.5" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="12" font-weight="600" fill="#1F2937">Google Design Docs</text>
+    <rect x="327" y="713" width="138" height="20" rx="5" fill="#2563EB"/>
+    <text x="396" y="726.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">2–3</text>
+    <rect x="1155" y="713" width="64" height="20" rx="5" fill="#475569"/>
+    <text x="1187" y="726.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">13</text>
+    <rect x="254" y="714" width="62" height="18" rx="4.5" fill="#DBEAFE" stroke="#60A5FA" stroke-width="1.1" stroke-dasharray="3 2"/>
+    <text x="285" y="726.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="9.5" font-weight="600" fill="#1D4ED8">1</text>
+    <rect x="550" y="714" width="62" height="18" rx="4.5" fill="#DBEAFE" stroke="#60A5FA" stroke-width="1.1" stroke-dasharray="3 2"/>
+    <text x="581" y="726.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="9.5" font-weight="600" fill="#1D4ED8">5</text>
+  </g>
+  <g>
+    
+    <line x1="24" y1="774" x2="1372" y2="774" stroke="#F1F5F9" stroke-width="1"/>
+    <text x="36" y="761.5" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="12" font-weight="600" fill="#1F2937">C4 Model</text>
+    <rect x="327" y="747" width="138" height="20" rx="5" fill="#2563EB"/>
+    <text x="396" y="760.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">2–3</text>
+    <rect x="1007" y="747" width="64" height="20" rx="5" fill="#475569"/>
+    <text x="1039" y="760.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">11</text>
+    <rect x="476" y="748" width="62" height="18" rx="4.5" fill="#DBEAFE" stroke="#60A5FA" stroke-width="1.1" stroke-dasharray="3 2"/>
+    <text x="507" y="760.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="9.5" font-weight="600" fill="#1D4ED8">4</text>
+  </g>
+  <g>
+    
+    <line x1="24" y1="808" x2="1372" y2="808" stroke="#F1F5F9" stroke-width="1"/>
+    <text x="36" y="795.5" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="12" font-weight="600" fill="#1F2937">RFC Template Pack</text>
+    <rect x="327" y="781" width="138" height="20" rx="5" fill="#2563EB"/>
+    <text x="396" y="794.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">2–3</text>
+    <rect x="1229" y="781" width="64" height="20" rx="5" fill="#475569"/>
+    <text x="1261" y="794.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">14</text>
+    
+  </g>
+  <g>
+    
+    <line x1="24" y1="842" x2="1372" y2="842" stroke="#F1F5F9" stroke-width="1"/>
+    <text x="36" y="829.5" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="12" font-weight="600" fill="#1F2937">MADR (ADR)</text>
+    <rect x="327" y="815" width="64" height="20" rx="5" fill="#2563EB"/>
+    <text x="359" y="828.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">2</text>
+    <rect x="1230" y="816" width="62" height="18" rx="4.5" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1.1" stroke-dasharray="3 2"/>
+    <text x="1261" y="828.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="9.5" font-weight="600" fill="#475569">14</text>
+  </g>
+  <g>
+    
+    <line x1="24" y1="876" x2="1372" y2="876" stroke="#F1F5F9" stroke-width="1"/>
+    <text x="36" y="863.5" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="12" font-weight="600" fill="#1F2937">AGENTS.md (AAIF)</text>
+    <rect x="475" y="849" width="138" height="20" rx="5" fill="#2563EB"/>
+    <text x="544" y="862.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">4–5</text>
+    <rect x="785" y="849" width="64" height="20" rx="5" fill="#475569"/>
+    <text x="817" y="862.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">8</text>
+    <rect x="933" y="849" width="64" height="20" rx="5" fill="#475569"/>
+    <text x="965" y="862.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">10</text>
+    
+  </g>
+  <g>
+    
+    <line x1="24" y1="910" x2="1372" y2="910" stroke="#F1F5F9" stroke-width="1"/>
+    <text x="36" y="897.5" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="12" font-weight="600" fill="#1F2937">Diátaxis</text>
+    <rect x="697" y="883" width="64" height="20" rx="5" fill="#2563EB"/>
+    <text x="729" y="896.5" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">7</text>
+    
+  </g>
+
+
+  <!-- Summary Row -->
+  <rect x="24" y="910" width="1348" height="38" fill="#F8FAFC"/>
+  <line x1="24" y1="910" x2="1372" y2="910" stroke="#CBD5E1" stroke-width="1.4"/>
+  <text x="36" y="933" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="11.5" font-weight="700" fill="#334155">열별 커버 번들 수 (주 / 부분 포함)</text>
+  <text x="285" y="933" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">13 (14)</text>
+  <text x="359" y="933" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">13 (14)</text>
+  <text x="433" y="933" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">12 (14)</text>
+  <text x="507" y="933" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">7 (8)</text>
+  <text x="581" y="933" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">4 (8)</text>
+  <text x="655" y="933" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">1 (4)</text>
+  <text x="729" y="933" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="11.5" font-weight="700" fill="#D97706">1 (2)</text>
+  <text x="817" y="933" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">4</text>
+  <text x="891" y="933" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">6</text>
+  <text x="965" y="933" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">7</text>
+  <text x="1039" y="933" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">4 (6)</text>
+  <text x="1113" y="933" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">8</text>
+  <text x="1187" y="933" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">5 (6)</text>
+  <text x="1261" y="933" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="11.5" font-weight="700" fill="#D97706">1 (2)</text>
+  <text x="1335" y="933" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="11.5" font-weight="700" fill="#D97706">3</text>
+
+  <!-- Outer Frame -->
+  <rect x="24" y="88" width="1348" height="860" fill="none" stroke="#CBD5E1" stroke-width="1.2" rx="4"/>
+
+  <!-- Footer -->
+  <text x="28" y="982" font-family="'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="11" fill="#64748B">※ SWEBOK v4 18개 KA 중 16~18번(컴퓨팅·수학·공학 기초)은 학문 기초 영역이므로 제외  |  하단 합계 표기: 주 커버 수 (부분 커버 포함 시 괄호 병기)  |  ★ arc42-template</text>
+</svg>

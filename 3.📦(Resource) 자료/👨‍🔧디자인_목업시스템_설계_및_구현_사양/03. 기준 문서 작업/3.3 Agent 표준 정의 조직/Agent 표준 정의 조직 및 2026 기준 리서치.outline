@@ -1,0 +1,344 @@
+{
+  "version": "1.0.0",
+  "id": "Fl3HVxJlCGw9",
+  "title": "Agent 표준 정의 조직 및 2026 기준 리서치",
+  "rootNodes": [
+    {
+      "id": "k1SAkYm384Fw",
+      "text": "1. 2026 종합 아키텍처 · 하네스 엔지니어링 서베이 (SWEBOK 대응)",
+      "children": [
+        {
+          "id": "6hDtEWS3Vz0s",
+          "text": "arXiv:2606.20683 — From Question Answering to Task Completion: A Survey on Agent System and Harness Design (2026-06-14)",
+          "children": [
+            {
+              "id": "hzwUBqx3frVH",
+              "text": "사이트 주소: https://arxiv.org/abs/2606.20683",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796273337770,
+              "updatedAt": 1796273337770
+            },
+            {
+              "id": "cUVW8ljxd6h8",
+              "text": "여기서 발견할 것: 에이전트 하네스 6대 책임 분해(Observation · Context · Control · Action · State · Verification & Governance)와 태스크 성격별 하네스 설계 기준",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796273337770,
+              "updatedAt": 1796273337770
+            },
+            {
+              "id": "RJaGXbDX12Dp",
+              "text": "간략 설명: 프롬프트 → 컨텍스트 → 하네스 엔지니어링 진화와 Agent = Model + Harness 6대 런타임 책임을 총정리한 2026년 종합 서베이 논문",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796273337770,
+              "updatedAt": 1796273470069
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "todo",
+          "isCompleted": false,
+          "createdAt": 1796273337770,
+          "updatedAt": 1796273337770
+        },
+        {
+          "id": "c464vWMePaiR",
+          "text": "Awesome-Agent-Engineering (arXiv:2606.20683 동반 큐레이션 저장소)",
+          "children": [
+            {
+              "id": "HBpTHEaLLhDk",
+              "text": "간략 설명: 위 2026 종합 서베이 논문과 함께 관리되는 에이전트 엔지니어링·하네스 핵심 논문·도구 큐레이션 저장소",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796273337770,
+              "updatedAt": 1796273337770
+            },
+            {
+              "id": "3iRWsDhRYSeK",
+              "text": "사이트 주소: https://github.com/ggjy/Awesome-Agent-Engineering",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796273337770,
+              "updatedAt": 1796273337770
+            },
+            {
+              "id": "uTbgXWzHqy5o",
+              "text": "여기서 발견할 것: 2026년 최신 하네스·평가(Eval)·메모리·오케스트레이션 레퍼런스 중 추가로 깊게 팔 1차 문헌 선별",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796273337770,
+              "updatedAt": 1796273337770
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "todo",
+          "isCompleted": false,
+          "createdAt": 1796273337770,
+          "updatedAt": 1796273337770
+        },
+        {
+          "id": "QLP56PacGDRR",
+          "text": "arXiv:2609.00006 — Harness Engineering: Anatomy, Architecture, and Evolution of Coding Agents (2026-07-15)",
+          "children": [
+            {
+              "id": "nQ5qOCRcOWM1",
+              "text": "간략 설명: Claude Code, Codex CLI, Gemini CLI 등 2026년 실전 코딩 에이전트들의 구조와 아키텍처 진화를 해부한 논문",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796273337770,
+              "updatedAt": 1796273337770
+            },
+            {
+              "id": "TcbZWCanghlu",
+              "text": "사이트 주소: https://arxiv.org/abs/2609.00006",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796273337770,
+              "updatedAt": 1796273337770
+            },
+            {
+              "id": "mc0mhXCEOtM8",
+              "text": "여기서 발견할 것: 실전 코딩 에이전트가 채택한 공통 실행 루프·컨텍스트 검색(flat markdown/ripgrep)·상태 검증·서브에이전트 위임 패턴",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796273337770,
+              "updatedAt": 1796273337770
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "todo",
+          "isCompleted": false,
+          "createdAt": 1796273337770,
+          "updatedAt": 1796273337770
+        },
+        {
+          "id": "cx2NuzZLEHfL",
+          "text": "arXiv:2605.18747 — Code as Agent Harness (2026-05-18)",
+          "children": [
+            {
+              "id": "VjY94dIkCqa3",
+              "text": "간략 설명: 자연어 프롬프트 의존을 줄이고 결정론적 코드 기반으로 에이전트 하네스를 설계하는 2026년 연구",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796273337770,
+              "updatedAt": 1796273337770
+            },
+            {
+              "id": "7JN0FxNu5Jy2",
+              "text": "사이트 주소: https://arxiv.org/abs/2605.18747",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796273337770,
+              "updatedAt": 1796273337770
+            },
+            {
+              "id": "qeF7Qa40KcVB",
+              "text": "여기서 발견할 것: 자연어 지시 대신 코드·타입·스키마·테스트로 에이전트 동작 경계를 강제하는 설계 패턴",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796273337770,
+              "updatedAt": 1796273337770
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "todo",
+          "isCompleted": false,
+          "createdAt": 1796273337770,
+          "updatedAt": 1796273337770
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1796273337770,
+      "updatedAt": 1796273337770
+    },
+    {
+      "id": "dizxa3MhfCHY",
+      "text": "2. 2026 벤더 중립 표준 조직 · 보안 · 거버넌스",
+      "children": [
+        {
+          "id": "rGoPgHKiF9aK",
+          "text": "Agentic AI Foundation (AAIF — Linux Foundation 산하) & AGENTS.md 표준",
+          "children": [
+            {
+              "id": "qb59I1uWZc1L",
+              "text": "간략 설명: OpenAI·Anthropic 등이 AGENTS.md, MCP, goose를 벤더 중립 오픈 표준으로 통합 관리하기 위해 출범한 리눅스 재단 산하 에이전트 표준 재단",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796273337770,
+              "updatedAt": 1796273337770
+            },
+            {
+              "id": "N8aworiuL1nK",
+              "text": "사이트 주소: https://aaif.io/ | https://agents.md/",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796273337770,
+              "updatedAt": 1796273337770
+            },
+            {
+              "id": "t58BakASRZEx",
+              "text": "여기서 발견할 것: AGENTS.md가 리포지토리 단위에서 에이전트에게 지시·제약·검증 규칙을 전달하는 공식 규격과 ADD 양식과의 연결 지점",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796273337770,
+              "updatedAt": 1796273337770
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "todo",
+          "isCompleted": false,
+          "createdAt": 1796273337770,
+          "updatedAt": 1796273337770
+        },
+        {
+          "id": "pf6VgNBk53fF",
+          "text": "NIST AI Agent Standards Initiative (2026-02-17 발표 / 2026-11-09 개정)",
+          "children": [
+            {
+              "id": "p7eNRrkl2Erw",
+              "text": "간략 설명: 미국 국립표준기술연구소(NIST)가 에이전트 신원(NHI)·권한·상호운용성·리스크 관리를 위해 추진하는 공식 표준 이니셔티브",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796273337770,
+              "updatedAt": 1796273337770
+            },
+            {
+              "id": "axDO5FHWrT0f",
+              "text": "사이트 주소: https://www.nist.gov/caisi/ai-agent-standards-initiative",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796273337770,
+              "updatedAt": 1796273337770
+            },
+            {
+              "id": "yFxiaJImpzna",
+              "text": "여기서 발견할 것: 에이전트 자율성 등급, 비인간 신원(NHI)·위임 권한(Authorization) 요건, 엔터프라이즈 거버넌스 체크 항목",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796273337770,
+              "updatedAt": 1796273337770
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "todo",
+          "isCompleted": false,
+          "createdAt": 1796273337770,
+          "updatedAt": 1796273337770
+        },
+        {
+          "id": "Arg6xU42pBxs",
+          "text": "OWASP Top 10 for Agentic Applications (2026년판)",
+          "children": [
+            {
+              "id": "EZgQ40031GFX",
+              "text": "간략 설명: OWASP GenAI Security Project가 발표한 자율 에이전트 10대 핵심 위협(ASI01~ASI10) 및 통제 기준",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796273337770,
+              "updatedAt": 1796273337770
+            },
+            {
+              "id": "QjPyaG6S2sOE",
+              "text": "사이트 주소: https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796273337770,
+              "updatedAt": 1796273337770
+            },
+            {
+              "id": "ptDoy29mB6nz",
+              "text": "여기서 발견할 것: 최소 자율성(Least Agency)·강한 관측성(Strong Observability) 원칙과 목표 탈취·툴 오용·메모리 오염·연쇄 장애·Kill Switch 등 필수 통제 슬롯",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796273337770,
+              "updatedAt": 1796273337770
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "todo",
+          "isCompleted": false,
+          "createdAt": 1796273337770,
+          "updatedAt": 1796273337770
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1796273337770,
+      "updatedAt": 1796273337770
+    },
+    {
+      "id": "9C7bhDTq2ziz",
+      "text": "3. 2026 인터페이스 · 통신 프로토콜 표준",
+      "children": [
+        {
+          "id": "d67U8t7NDBVk",
+          "text": "MCP (Model Context Protocol — 2026-07-28 스펙) & A2A (Agent2Agent Protocol — 2026-11-30 갱신)",
+          "children": [
+            {
+              "id": "dxYPHZCVn3Ty",
+              "text": "간략 설명: 에이전트↔툴/데이터 연결 표준(MCP)과 에이전트↔에이전트 협업·위임 표준(A2A) 공식 명세",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796273337770,
+              "updatedAt": 1796273337770
+            },
+            {
+              "id": "AiOnU0z0ypKw",
+              "text": "사이트 주소: https://modelcontextprotocol.io/ | https://a2a-protocol.org/",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796273337770,
+              "updatedAt": 1796273337770
+            },
+            {
+              "id": "reM2tMf2zN4N",
+              "text": "여기서 발견할 것: 툴·리소스·컨텍스트 인터페이스 계약 형식(MCP)과 멀티 에이전트 간 작업 위임·상태 전달 규약(A2A)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796273337770,
+              "updatedAt": 1796273337770
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "todo",
+          "isCompleted": false,
+          "createdAt": 1796273337770,
+          "updatedAt": 1796273337770
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1796273337770,
+      "updatedAt": 1796273337770
+    }
+  ],
+  "defaultView": "bullets",
+  "createdAt": 1796273337770,
+  "updatedAt": 1796274413192
+}
