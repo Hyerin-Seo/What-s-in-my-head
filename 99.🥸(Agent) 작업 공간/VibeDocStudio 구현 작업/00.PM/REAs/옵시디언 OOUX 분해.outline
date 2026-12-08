@@ -1,0 +1,81 @@
+{
+  "version": "1.0.0",
+  "id": "outline-1796726387975-6e0c",
+  "title": "옵시디언 OOUX 분해",
+  "defaultView": "bullets",
+  "createdAt": 1796726387975,
+  "updatedAt": 1796726387975,
+  "rootNodes": [
+    {
+      "id": "ol-6519c0ad",
+      "text": "옵시디언 기본 Objects (OOUX)",
+      "isFolded": false,
+      "children": [
+        {
+          "id": "ol-9595e122",
+          "text": "Vault (보관함)",
+          "isFolded": false,
+          "children": [],
+          "note": "모든 파일·폴더·설정이 속하는 최상위 독립 저장 단위 (로컬 디렉토리 1개 = 1 Vault)"
+        },
+        {
+          "id": "ol-efd49867",
+          "text": "Folder (폴더)",
+          "isFolded": false,
+          "children": [],
+          "note": "Vault 안에서 파일들을 계층적으로 담고 분류하는 디렉토리 단위"
+        },
+        {
+          "id": "ol-38e35b26",
+          "text": "File (파일)",
+          "isFolded": false,
+          "children": [
+            {
+              "id": "ol-8064f7a2",
+              "text": "Note (.md)",
+              "isFolded": false,
+              "children": [],
+              "note": "마크다운 기반의 핵심 지식 문서 객체 (본문·속성·블록 포함)"
+            },
+            {
+              "id": "ol-f321caa0",
+              "text": "Canvas (.canvas)",
+              "isFolded": false,
+              "children": [],
+              "note": "노트·텍스트·미디어 카드와 연결선을 2D 공간에 배치하는 보드 객체"
+            },
+            {
+              "id": "ol-f464141a",
+              "text": "Base (.base)",
+              "isFolded": false,
+              "children": [],
+              "note": "Note의 속성(Property) 조건으로 노트들을 표·카드 뷰로 묶어 조회·편집하는 데이터베이스 파일"
+            },
+            {
+              "id": "ol-525f0423",
+              "text": "Attachment (첨부 파일)",
+              "isFolded": false,
+              "children": [],
+              "note": "Note·Canvas에 삽입되거나 참조되는 비마크다운 파일 (이미지, PDF, 오디오 등)"
+            }
+          ],
+          "note": "Vault 내 디스크에 저장되어 열기·이름변경·이동·삭제·링크의 대상이 되는 기본 단위"
+        },
+        {
+          "id": "ol-797370f6",
+          "text": "Heading / Block (제목 · 블록)",
+          "isFolded": false,
+          "children": [],
+          "note": "Note 내부에서 개별 주소(#제목, #^블록ID)를 가져 독립적으로 링크·임베드되는 하위 단위"
+        },
+        {
+          "id": "ol-92e4f833",
+          "text": "Tag (#태그)",
+          "isFolded": false,
+          "children": [],
+          "note": "폴더 계층을 가로질러 Note를 다중 분류·필터링하는 라벨 객체"
+        }
+      ]
+    }
+  ]
+}
