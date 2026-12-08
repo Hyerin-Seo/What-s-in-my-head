@@ -1,0 +1,1536 @@
+{
+  "version": "1.0.0",
+  "id": "IQtUEXyKzb7Z",
+  "title": "REF_Obsidian_TopMenu",
+  "rootNodes": [
+    {
+      "id": "iwpIyhyxKPvV",
+      "text": "메타 · 선별 가이드",
+      "children": [
+        {
+          "id": "zr3Gzo3RmT45",
+          "text": "출처: Obsidian 1.15.1 (obsidian-1.15.1.asar · main.js + app.js 역설계)",
+          "children": [],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "OOp0USLXSstA",
+          "text": "공통 동작: appCommand 항목은 코어 플러그인 비활성 시 자동 숨김 · 단축키는 사용자 설정 > 기본값 동적 바인딩",
+          "children": [],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "GMGaiIiSuyzO",
+          "text": "선별 태그: 항목 끝에 [채택] / [제외] / [변형 → 기능명] 표기 후 ui-specs/ 정본으로 승격",
+          "children": [],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        }
+      ],
+      "createdAt": 1796618485685,
+      "updatedAt": 1796618485685
+    },
+    {
+      "id": "PX6fDObafxKs",
+      "text": "0. Obsidian (macOS 전용)",
+      "children": [
+        {
+          "id": "dtYwfi6XMXkQ",
+          "text": "About Obsidian",
+          "children": [
+            {
+              "id": "9yJG43R2ZBVC",
+              "text": "→ DIALOG 버전 정보 (Copy 지원)",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "VXX0AZwgmQ3X",
+          "text": "Preferences... (Cmd+,)",
+          "children": [
+            {
+              "id": "EfyctHzvl1z1",
+              "text": "→ ACTION app:open-settings",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "XObexnZzGKzn",
+          "text": "Services",
+          "children": [
+            {
+              "id": "MhQvudN6WnZ1",
+              "text": "→ ROLE services",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "KEbTfWBTfv0f",
+          "text": "Hide Obsidian (Cmd+H)",
+          "children": [
+            {
+              "id": "ktXtnh6tfsco",
+              "text": "→ ACTION app.hide()",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "RDHy2bqTrwwo",
+          "text": "Hide Others",
+          "children": [
+            {
+              "id": "8wfqB8qZ4DGh",
+              "text": "→ ROLE hideOthers",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "iuk6V9C2CKCN",
+          "text": "Show All",
+          "children": [
+            {
+              "id": "2bO3y50pYHU9",
+              "text": "→ ROLE unhide",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "KAnBvLoIPnbl",
+          "text": "Quit Obsidian (Cmd+Q)",
+          "children": [
+            {
+              "id": "3y1K3tASU3FU",
+              "text": "→ ACTION app.quit()",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        }
+      ],
+      "createdAt": 1796618485685,
+      "updatedAt": 1796618485685
+    },
+    {
+      "id": "9BJWf22Om4Gz",
+      "text": "1. File (&File · Alt+F)",
+      "children": [
+        {
+          "id": "O9A566uA9vQK",
+          "text": "New Note (Ctrl+N)",
+          "children": [
+            {
+              "id": "yArodvfw5Omh",
+              "text": "→ ACTION file-explorer:new-file",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "0szQbOcdoZUj",
+          "text": "New Note to the Right (Ctrl+Shift+N)",
+          "children": [
+            {
+              "id": "vPDcDl3eP8j3",
+              "text": "→ ACTION file-explorer:new-file-in-new-pane",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "rTFot7ghEzjO",
+          "text": "New Tab (Ctrl+T)",
+          "children": [
+            {
+              "id": "dDzK1mJ9dkss",
+              "text": "→ ACTION workspace:new-tab",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "cqskjIzdKlBp",
+          "text": "New Window",
+          "children": [
+            {
+              "id": "yilhHKWD3gFZ",
+              "text": "→ ACTION workspace:new-window",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "K4mVO5DJyAr7",
+          "text": "Open Quickly... (Ctrl+O)",
+          "children": [
+            {
+              "id": "giHpYabxk4PK",
+              "text": "→ ACTION switcher:open",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "aPfwWZhmSAjT",
+          "text": "Open File...",
+          "children": [
+            {
+              "id": "btVtquDbeShn",
+              "text": "→ ACTION app:open-file",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "mNWD2XUpEl0P",
+          "text": "Open Vault...",
+          "children": [
+            {
+              "id": "i0cAQvGfsXb5",
+              "text": "→ MODAL 볼트 선택기 (Vault Switcher)",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "k8B8rLwhrtaE",
+          "text": "Open Recent (Windows / macOS)",
+          "children": [
+            {
+              "id": "QDrgy2IK2YVg",
+              "text": "→ SUBMENU recentDocuments",
+              "children": [
+                {
+                  "id": "wPk5WIHjNtH5",
+                  "text": "Clear Recent",
+                  "children": [
+                    {
+                      "id": "Vm6O7kY6DU33",
+                      "text": "→ ROLE clearRecentDocuments",
+                      "children": [],
+                      "createdAt": 1796618485685,
+                      "updatedAt": 1796618485685
+                    }
+                  ],
+                  "createdAt": 1796618485685,
+                  "updatedAt": 1796618485685
+                }
+              ],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "CMMBCNtm5vOB",
+          "text": "Close Tab (Ctrl+W)",
+          "children": [
+            {
+              "id": "saAq9THEmVLF",
+              "text": "→ ACTION workspace:close",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "SUJQ45eTNCXj",
+          "text": "Close Window (Ctrl+Shift+W)",
+          "children": [
+            {
+              "id": "c1k8v3JvpUQf",
+              "text": "→ ACTION workspace:close-window",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "PU1e0Qm0tj2v",
+          "text": "Share (macOS 전용)",
+          "children": [
+            {
+              "id": "MgePnEBak3JP",
+              "text": "→ ROLE shareMenu",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            },
+            {
+              "id": "GSH8phf3N9O1",
+              "text": "동적 상태: 현재 활성 파일 경로 바인딩 (없으면 비활성)",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "6xWPnLcOZDEW",
+          "text": "Export To PDF...",
+          "children": [
+            {
+              "id": "j22ztkmX1Gb2",
+              "text": "→ ACTION workspace:export-pdf",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "nW69iR60dDFf",
+          "text": "Quit / Exit (Windows / Linux 전용)",
+          "children": [
+            {
+              "id": "ZEcyhh5qd2NC",
+              "text": "→ ROLE quit",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        }
+      ],
+      "createdAt": 1796618485685,
+      "updatedAt": 1796618485685
+    },
+    {
+      "id": "9pBIQUv1mhPg",
+      "text": "2. Edit (&Edit · Alt+E)",
+      "children": [
+        {
+          "id": "VHrrR66B1iX0",
+          "text": "Undo (Ctrl+Z)",
+          "children": [
+            {
+              "id": "4fKI6Dl8AB4G",
+              "text": "→ ROLE undo",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "0DYEgqhfut04",
+          "text": "Redo (Ctrl+Shift+Z)",
+          "children": [
+            {
+              "id": "e9pRCXc5gVxY",
+              "text": "→ ACTION 활성 엘리먼트 KeyboardEvent / webContents.redo()",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "fHVgHbqw9iqJ",
+          "text": "Cut (Ctrl+X)",
+          "children": [
+            {
+              "id": "NVpX95PUrqtf",
+              "text": "→ ROLE cut",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "ToJ4IeqB15JH",
+          "text": "Copy (Ctrl+C)",
+          "children": [
+            {
+              "id": "4FQAngyy6BEL",
+              "text": "→ ROLE copy",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "OoPMvGuf4P7E",
+          "text": "Paste (Ctrl+V)",
+          "children": [
+            {
+              "id": "VmHM2qj6V8oZ",
+              "text": "→ ROLE paste",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "EtHQBctBao0H",
+          "text": "Paste and Match Style (Ctrl+Shift+V / 보조 Ctrl+Shift+Alt+V)",
+          "children": [
+            {
+              "id": "LB16Ncb8xn18",
+              "text": "→ ROLE pasteAndMatchStyle",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "i7oZVVnnfoIF",
+          "text": "Delete",
+          "children": [
+            {
+              "id": "8MIIDCMKNdtC",
+              "text": "→ ROLE delete",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "1tXXWEL07yXP",
+          "text": "Select All (Ctrl+A)",
+          "children": [
+            {
+              "id": "pbyqszFNlAUS",
+              "text": "→ ROLE selectAll",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "c0mrwpFT3ApY",
+          "text": "Find (Ctrl+F)",
+          "children": [
+            {
+              "id": "3tnbtj912Vgj",
+              "text": "→ ACTION editor:open-search",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "bds3pdGh0Lgr",
+          "text": "Replace (Ctrl+H / macOS Cmd+Alt+F)",
+          "children": [
+            {
+              "id": "j449oWO5aa5J",
+              "text": "→ ACTION editor:open-search-replace",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "VrkWgCfAbiff",
+          "text": "Substitutions (macOS 전용)",
+          "children": [
+            {
+              "id": "fFgzigi5hDo1",
+              "text": "→ SUBMENU",
+              "children": [
+                {
+                  "id": "LbCZFx5gRUn9",
+                  "text": "Show Substitutions",
+                  "children": [
+                    {
+                      "id": "WQ1s5yAuxMyN",
+                      "text": "→ ROLE showSubstitutions",
+                      "children": [],
+                      "createdAt": 1796618485685,
+                      "updatedAt": 1796618485685
+                    }
+                  ],
+                  "createdAt": 1796618485685,
+                  "updatedAt": 1796618485685
+                },
+                {
+                  "id": "8mI59nSPmyFL",
+                  "text": "Smart Quotes",
+                  "children": [
+                    {
+                      "id": "FRrPif26XqC3",
+                      "text": "→ ROLE toggleSmartQuotes",
+                      "children": [],
+                      "createdAt": 1796618485685,
+                      "updatedAt": 1796618485685
+                    }
+                  ],
+                  "createdAt": 1796618485685,
+                  "updatedAt": 1796618485685
+                },
+                {
+                  "id": "bUb6luygjdAX",
+                  "text": "Smart Dashes",
+                  "children": [
+                    {
+                      "id": "KKEoxBqUrsfX",
+                      "text": "→ ROLE toggleSmartDashes",
+                      "children": [],
+                      "createdAt": 1796618485685,
+                      "updatedAt": 1796618485685
+                    }
+                  ],
+                  "createdAt": 1796618485685,
+                  "updatedAt": 1796618485685
+                },
+                {
+                  "id": "rMEeQUFhy4dZ",
+                  "text": "Text Replacement",
+                  "children": [
+                    {
+                      "id": "aEHdvmnwVopX",
+                      "text": "→ ROLE toggleTextReplacement",
+                      "children": [],
+                      "createdAt": 1796618485685,
+                      "updatedAt": 1796618485685
+                    }
+                  ],
+                  "createdAt": 1796618485685,
+                  "updatedAt": 1796618485685
+                }
+              ],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "yJlfZyVW2ncp",
+          "text": "Speech (macOS 전용)",
+          "children": [
+            {
+              "id": "1FAC1Xke76uo",
+              "text": "→ SUBMENU",
+              "children": [
+                {
+                  "id": "VIO0aVbatdDT",
+                  "text": "Start Speaking",
+                  "children": [
+                    {
+                      "id": "megIpgSXlujc",
+                      "text": "→ ROLE startSpeaking",
+                      "children": [],
+                      "createdAt": 1796618485685,
+                      "updatedAt": 1796618485685
+                    }
+                  ],
+                  "createdAt": 1796618485685,
+                  "updatedAt": 1796618485685
+                },
+                {
+                  "id": "a1EYpQcfUBzA",
+                  "text": "Stop Speaking",
+                  "children": [
+                    {
+                      "id": "MApgKFITgtsE",
+                      "text": "→ ROLE stopSpeaking",
+                      "children": [],
+                      "createdAt": 1796618485685,
+                      "updatedAt": 1796618485685
+                    }
+                  ],
+                  "createdAt": 1796618485685,
+                  "updatedAt": 1796618485685
+                }
+              ],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        }
+      ],
+      "createdAt": 1796618485685,
+      "updatedAt": 1796618485685
+    },
+    {
+      "id": "tjNmXzFuPnq8",
+      "text": "3. Insert (&Insert)",
+      "children": [
+        {
+          "id": "gWYxskifS195",
+          "text": "Link (위키링크)",
+          "children": [
+            {
+              "id": "JvltLlX9N77B",
+              "text": "→ ACTION editor:insert-wikilink",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "HleP1BfsgfWJ",
+          "text": "Markdown Link (Ctrl+K)",
+          "children": [
+            {
+              "id": "FmnctFaGA2cX",
+              "text": "→ ACTION editor:insert-link",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "KpL4YSQgrAdY",
+          "text": "Callout",
+          "children": [
+            {
+              "id": "OVnlAsvmr1Qm",
+              "text": "→ ACTION editor:insert-callout",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "YW6EJMMusQBc",
+          "text": "Quote",
+          "children": [
+            {
+              "id": "Fdukfs4JmOJ3",
+              "text": "→ ACTION editor:insert-blockquote",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "vE0toCZ32q2r",
+          "text": "Code Block",
+          "children": [
+            {
+              "id": "8Rnal3BlE568",
+              "text": "→ ACTION editor:insert-codeblock",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "4qXD9cJrVY3R",
+          "text": "Math Block",
+          "children": [
+            {
+              "id": "om8obc1Gore5",
+              "text": "→ ACTION editor:insert-mathblock",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "0N1wq0xxdr1B",
+          "text": "Table",
+          "children": [
+            {
+              "id": "7KLi9XAwiYE9",
+              "text": "→ ACTION editor:insert-table",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "CMAVpBZFi7uY",
+          "text": "Footnote",
+          "children": [
+            {
+              "id": "91AGcQGWOX97",
+              "text": "→ ACTION editor:insert-footnote",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "iNW17D1ttwoq",
+          "text": "Bullet List",
+          "children": [
+            {
+              "id": "vwwKz3P9gImx",
+              "text": "→ ACTION editor:toggle-bullet-list",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "90n9yMTiDk19",
+          "text": "Numbered List",
+          "children": [
+            {
+              "id": "nq8eQyMIYPZ9",
+              "text": "→ ACTION editor:toggle-numbered-list",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "QvZSid7wQGKW",
+          "text": "Task List (Ctrl+L)",
+          "children": [
+            {
+              "id": "1jvfiPoIbNFa",
+              "text": "→ ACTION editor:toggle-checklist-status",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "P0gxVKPDXG7V",
+          "text": "Insert Attachment...",
+          "children": [
+            {
+              "id": "67i3CFaYWYyl",
+              "text": "→ ACTION editor:attach-file",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "VZCyH8turUWH",
+          "text": "Folding",
+          "children": [
+            {
+              "id": "LAzC8XuNHjb4",
+              "text": "→ SUBMENU",
+              "children": [
+                {
+                  "id": "WD3Ydiugw1hc",
+                  "text": "Fold All",
+                  "children": [
+                    {
+                      "id": "WCtIDfpaPrs0",
+                      "text": "→ ACTION editor:fold-all",
+                      "children": [],
+                      "createdAt": 1796618485685,
+                      "updatedAt": 1796618485685
+                    }
+                  ],
+                  "createdAt": 1796618485685,
+                  "updatedAt": 1796618485685
+                },
+                {
+                  "id": "fUvIGvb19JRH",
+                  "text": "Unfold All",
+                  "children": [
+                    {
+                      "id": "lcVYKzeAghdV",
+                      "text": "→ ACTION editor:unfold-all",
+                      "children": [],
+                      "createdAt": 1796618485685,
+                      "updatedAt": 1796618485685
+                    }
+                  ],
+                  "createdAt": 1796618485685,
+                  "updatedAt": 1796618485685
+                },
+                {
+                  "id": "TSHIUmoVSoz4",
+                  "text": "Fold More",
+                  "children": [
+                    {
+                      "id": "I1sRUcdz54T4",
+                      "text": "→ ACTION editor:fold-more",
+                      "children": [],
+                      "createdAt": 1796618485685,
+                      "updatedAt": 1796618485685
+                    }
+                  ],
+                  "createdAt": 1796618485685,
+                  "updatedAt": 1796618485685
+                },
+                {
+                  "id": "QBZT3RfUoihE",
+                  "text": "Fold Less",
+                  "children": [
+                    {
+                      "id": "L843jBfOFkiY",
+                      "text": "→ ACTION editor:fold-less",
+                      "children": [],
+                      "createdAt": 1796618485685,
+                      "updatedAt": 1796618485685
+                    }
+                  ],
+                  "createdAt": 1796618485685,
+                  "updatedAt": 1796618485685
+                }
+              ],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        }
+      ],
+      "createdAt": 1796618485685,
+      "updatedAt": 1796618485685
+    },
+    {
+      "id": "oN9dXVmSsA79",
+      "text": "4. Format (&Format · 커서 선택 500ms 디바운스 상태 동기화)",
+      "children": [
+        {
+          "id": "noiSnZs1ctIX",
+          "text": "Heading 1 ~ Heading 6 (radio)",
+          "children": [
+            {
+              "id": "OLBMTgYhDSrW",
+              "text": "→ ACTION editor:set-heading-1 ~ editor:set-heading-6",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "tZ6ONfLb93Mm",
+          "text": "Body (radio)",
+          "children": [
+            {
+              "id": "cGQhutHYXxWc",
+              "text": "→ ACTION editor:set-heading-0",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "kJDXPZPmT5oY",
+          "text": "Bold (checkbox · Ctrl+B)",
+          "children": [
+            {
+              "id": "VahqJAmE63mB",
+              "text": "→ ACTION editor:toggle-bold",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "HULCaiG7EJEK",
+          "text": "Italics (checkbox · Ctrl+I)",
+          "children": [
+            {
+              "id": "fwFN2A7QG4O0",
+              "text": "→ ACTION editor:toggle-italics",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "3N3qLVdA6EHl",
+          "text": "Code (checkbox)",
+          "children": [
+            {
+              "id": "BCdZGxVztkNv",
+              "text": "→ ACTION editor:toggle-code",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "pO2ub249GyJ6",
+          "text": "Highlight (checkbox)",
+          "children": [
+            {
+              "id": "w5XNKGIQ6sRM",
+              "text": "→ ACTION editor:toggle-highlight",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "cxXYo3xKMEdS",
+          "text": "Strikethrough (checkbox)",
+          "children": [
+            {
+              "id": "YTVWoVdEXkZU",
+              "text": "→ ACTION editor:toggle-strikethrough",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "nNWhzcaNdSN5",
+          "text": "Math (checkbox)",
+          "children": [
+            {
+              "id": "m7p94NhzYtD9",
+              "text": "→ ACTION editor:toggle-inline-math",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "1F94ggzubyVn",
+          "text": "Comment (checkbox · Ctrl+/)",
+          "children": [
+            {
+              "id": "nLTYs4pIinFR",
+              "text": "→ ACTION editor:toggle-comments",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        }
+      ],
+      "createdAt": 1796618485685,
+      "updatedAt": 1796618485685
+    },
+    {
+      "id": "gTRysgHu9PCl",
+      "text": "5. View (&View · Alt+V)",
+      "children": [
+        {
+          "id": "TciujYP2QFxJ",
+          "text": "Actual Size (Ctrl+0)",
+          "children": [
+            {
+              "id": "PmzeUyQhvsqV",
+              "text": "→ ACTION setFrameZoomLevel(0)",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "iWKylTcd8tcm",
+          "text": "Zoom In (Ctrl+=)",
+          "children": [
+            {
+              "id": "Ur9kVSECZgyW",
+              "text": "→ ACTION zoomLevel + 0.5",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "Xm9M99UaJq2m",
+          "text": "Zoom Out (Ctrl+-)",
+          "children": [
+            {
+              "id": "T6CdcgKRFbuH",
+              "text": "→ ACTION zoomLevel - 0.5",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "zd0YEzFmzMlO",
+          "text": "Navigate Back (Ctrl+Alt+←)",
+          "children": [
+            {
+              "id": "JvC63K577jfR",
+              "text": "→ ACTION app:go-back",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "Q3shuToSaJ2D",
+          "text": "Navigate Forward (Ctrl+Alt+→)",
+          "children": [
+            {
+              "id": "6RBgRTZXfGB1",
+              "text": "→ ACTION app:go-forward",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "8tobLpLJPqhi",
+          "text": "Force Reload",
+          "children": [
+            {
+              "id": "v8tJk7EDMEXR",
+              "text": "→ ROLE forceReload",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "1BFLhbERrZEz",
+          "text": "Toggle Developer Tools (Ctrl+Shift+I / macOS Cmd+Alt+I)",
+          "children": [
+            {
+              "id": "m8mEa0MEUwKs",
+              "text": "→ ACTION webContents.toggleDevTools()",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "Hsi3iTJ5kIcb",
+          "text": "Toggle Full Screen",
+          "children": [
+            {
+              "id": "syQ0wuwgNWRw",
+              "text": "→ ROLE togglefullscreen",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "NCpprPFausZK",
+          "text": "Reading View (checkbox · Ctrl+E)",
+          "children": [
+            {
+              "id": "rGhlgYaHZ3NX",
+              "text": "→ ACTION markdown:toggle-preview",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            },
+            {
+              "id": "sWigS7cj8EGt",
+              "text": "비활성 조건: 활성 에디터 없음",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "8KfryI4XaxQk",
+          "text": "Source Mode (checkbox)",
+          "children": [
+            {
+              "id": "Mpfys0MVOJ20",
+              "text": "→ ACTION editor:toggle-source",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            },
+            {
+              "id": "De4lAbAiIyQl",
+              "text": "비활성 조건: 활성 에디터 없음 또는 Reading View 활성",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "6CWyck7Dujjk",
+          "text": "Left Sidebar (checkbox)",
+          "children": [
+            {
+              "id": "1p8h9BTWrEX9",
+              "text": "→ ACTION app:toggle-left-sidebar",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            },
+            {
+              "id": "aTXIilWJIr6p",
+              "text": "비활성 조건: 메인 창 아님 (activeWindow !== window)",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "2aFNTNS5Pc1u",
+          "text": "Right Sidebar (checkbox)",
+          "children": [
+            {
+              "id": "0FaL66lAEvxP",
+              "text": "→ ACTION app:toggle-right-sidebar",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            },
+            {
+              "id": "C4MG7O4CiReC",
+              "text": "비활성 조건: 메인 창 아님",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "zeYWRJChl5ET",
+          "text": "Ribbon (checkbox)",
+          "children": [
+            {
+              "id": "CwUmcdUHtBca",
+              "text": "→ ACTION app:toggle-ribbon",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            },
+            {
+              "id": "K9nET0QnEQel",
+              "text": "비활성 조건: 메인 창 아님",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "MpsLatge58nP",
+          "text": "Split Right",
+          "children": [
+            {
+              "id": "93vymQFkYegS",
+              "text": "→ ACTION workspace:split-vertical",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "4NzAdiQm8kxq",
+          "text": "Split Down",
+          "children": [
+            {
+              "id": "ep7f4FCnmSAB",
+              "text": "→ ACTION workspace:split-horizontal",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        }
+      ],
+      "createdAt": 1796618485685,
+      "updatedAt": 1796618485685
+    },
+    {
+      "id": "fHcRC6ZtioTV",
+      "text": "6. Window (&Window · Alt+W)",
+      "children": [
+        {
+          "id": "AM7xwkh9oo3E",
+          "text": "Minimize (macOS Cmd+M)",
+          "children": [
+            {
+              "id": "CBNHqsEEo2OS",
+              "text": "→ ROLE minimize",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "y5NzMt9zbkyF",
+          "text": "Zoom (macOS 전용)",
+          "children": [
+            {
+              "id": "wZpv1AQGhsvt",
+              "text": "→ ROLE zoom",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "XBOJfRvd4WaA",
+          "text": "Move To New Window",
+          "children": [
+            {
+              "id": "gbNzshQ9k5Cm",
+              "text": "→ ACTION workspace:move-to-new-window",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            },
+            {
+              "id": "HjllV2vimEpx",
+              "text": "비활성 조건: 활성 탭이 FileView 아님",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "4wjp34saX519",
+          "text": "Always on Top (checkbox)",
+          "children": [
+            {
+              "id": "M98ngDjfKGaC",
+              "text": "→ ACTION setAlwaysOnTop(!isAlwaysOnTop)",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "zWGWCgbIku7a",
+          "text": "Bring All to Front",
+          "children": [
+            {
+              "id": "BnRfYsoiHEYk",
+              "text": "→ ROLE front",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        }
+      ],
+      "createdAt": 1796618485685,
+      "updatedAt": 1796618485685
+    },
+    {
+      "id": "rWTR1haexYrH",
+      "text": "7. Help (&Help · Alt+H)",
+      "children": [
+        {
+          "id": "PnCHu75I7X5m",
+          "text": "Open Help",
+          "children": [
+            {
+              "id": "0gwHc0bqRpa6",
+              "text": "→ WINDOW 내장 도움말 열기",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "KKZAV2NewTtR",
+          "text": "Release Notes",
+          "children": [
+            {
+              "id": "GNjeeFSIDXyF",
+              "text": "→ ACTION app:show-release-notes",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "QtZxGoWiNibr",
+          "text": "Homepage",
+          "children": [
+            {
+              "id": "827ATEQs0sWr",
+              "text": "→ EXTERNAL obsidian.md",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "R85XXVXSfS5y",
+          "text": "Community",
+          "children": [
+            {
+              "id": "AuWT8xwHqdNc",
+              "text": "→ EXTERNAL obsidian.md/community",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "e8NWbOvqNDkD",
+          "text": "Help Center",
+          "children": [
+            {
+              "id": "3NGQf67kDrGA",
+              "text": "→ EXTERNAL help.obsidian.md",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "E1KpoqSM7nBw",
+          "text": "Show Debug Info",
+          "children": [
+            {
+              "id": "R39yxh2Hnbvw",
+              "text": "→ ACTION app:show-debug-info",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        },
+        {
+          "id": "mW6ms9PnV1zA",
+          "text": "Open Sandbox Vault",
+          "children": [
+            {
+              "id": "TA3WKYoINhJU",
+              "text": "→ ACTION app:open-sandbox-vault",
+              "children": [],
+              "createdAt": 1796618485685,
+              "updatedAt": 1796618485685
+            }
+          ],
+          "createdAt": 1796618485685,
+          "updatedAt": 1796618485685
+        }
+      ],
+      "createdAt": 1796618485685,
+      "updatedAt": 1796618485685
+    }
+  ],
+  "defaultView": "bullets",
+  "createdAt": 1796618485685,
+  "updatedAt": 1796618485685
+}

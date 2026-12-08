@@ -1,0 +1,419 @@
+{
+  "version": "1.0.0",
+  "id": "UiIdRule01v1",
+  "title": "UI 화면 ID 및 요소 넘버링 규약",
+  "rootNodes": [
+    {
+      "id": "Sec01ModId00",
+      "text": "1. 화면 · 모듈 ID 규약 (IA · 문서 관리용)",
+      "children": [
+        {
+          "id": "Sec01Fmt0001",
+          "text": "포맷: 기본 `[영역]_[기능/탭]_[번호]` / 하위 메뉴 `[부모ID]_[메뉴키]` / 상태 `[모듈ID]_[상태]`",
+          "children": [
+            {
+              "id": "YXA2XKo8kdgk",
+              "text": "하위 메뉴 키에는 상태 예약어(`REQ`, `RUN`, `DONE`, `EMPTY`, `ERR`) 사용 금지",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1796617501230,
+              "updatedAt": 1796617501230
+            }
+          ],
+          "createdAt": 1796615820000,
+          "updatedAt": 1796617501230
+        },
+        {
+          "id": "Sec01Pfx0002",
+          "text": "영역 접두사 (Prefix Legend)",
+          "children": [
+            {
+              "id": "Sec01PfxLyt1",
+              "text": "LYT / GLB (공통 고정 셸)",
+              "children": [
+                {
+                  "id": "WWAdP3iBXDQv",
+                  "text": "LYT_TOP_01 (Top Menu Bar)",
+                  "children": [],
+                  "createdAt": 1796615911191,
+                  "updatedAt": 1796616018422
+                },
+                {
+                  "id": "wKtTCKdKbu7k",
+                  "text": "LYT_ACT_01 (Left Activity Bar)",
+                  "children": [],
+                  "createdAt": 1796615914166,
+                  "updatedAt": 1796615914166
+                },
+                {
+                  "id": "FnJXjSmRUgdk",
+                  "text": "LYT_TOP_01_FILE (상단 File 드롭다운 메뉴)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1796617501230,
+                  "updatedAt": 1796617501230
+                }
+              ],
+              "createdAt": 1796615820000,
+              "updatedAt": 1796617501230
+            },
+            {
+              "id": "Sec01PfxPnl2",
+              "text": "PNL / SIDE (전환 사이드 패널)",
+              "children": [
+                {
+                  "id": "UO350BNF0Unr",
+                  "text": "PNL_ELM_01 (Page & Element)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1796616018422,
+                  "updatedAt": 1796616018422
+                },
+                {
+                  "id": "YxCJtkfh9zsJ",
+                  "text": "PNL_REF_01 (Reference Tab)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1796616018422,
+                  "updatedAt": 1796616018422
+                },
+                {
+                  "id": "lgaRiMvo1Kxe",
+                  "text": "PNL_TPL_01 (Template Tab)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1796616018422,
+                  "updatedAt": 1796616018422
+                }
+              ],
+              "createdAt": 1796615820000,
+              "updatedAt": 1796616018422
+            },
+            {
+              "id": "Sec01PfxMai3",
+              "text": "MAIN / WS (메인 중앙 작업 영역)",
+              "children": [
+                {
+                  "id": "TuDWIvlxjmWI",
+                  "text": "MAIN_DOC_01 (문서 편집 뷰)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1796616018422,
+                  "updatedAt": 1796616018422
+                },
+                {
+                  "id": "fhXx2cwYQMDP",
+                  "text": "MAIN_REF_01 (레퍼런스 전체 보기)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1796616018422,
+                  "updatedAt": 1796616018422
+                }
+              ],
+              "createdAt": 1796615820000,
+              "updatedAt": 1796616018422
+            },
+            {
+              "id": "Sec01PfxAi04",
+              "text": "AI (AI · 인라인 모듈)",
+              "children": [
+                {
+                  "id": "NEgu8VZoemEq",
+                  "text": "AI_CMP_01 (AI-Composer)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1796616018422,
+                  "updatedAt": 1796616018422
+                },
+                {
+                  "id": "VoGs0ktBMK3Q",
+                  "text": "AI_INL_01 (Inline-AI)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1796616018422,
+                  "updatedAt": 1796616018422
+                }
+              ],
+              "createdAt": 1796615820000,
+              "updatedAt": 1796617501230
+            },
+            {
+              "id": "M64c42ZxKKKL",
+              "text": "MDL / SET / OVL (모달 · 설정 · 오버레이)",
+              "children": [
+                {
+                  "id": "9Ontcj19QhXW",
+                  "text": "MDL_EXPORT_01 (PDF 내보내기 모달)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1796617501230,
+                  "updatedAt": 1796617501230
+                },
+                {
+                  "id": "07INWtF7mPHJ",
+                  "text": "SET_PREF_01 (환경설정 오버레이)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1796617501230,
+                  "updatedAt": 1796617501230
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1796617501230,
+              "updatedAt": 1796617501230
+            }
+          ],
+          "createdAt": 1796615820000,
+          "updatedAt": 1796617501230
+        },
+        {
+          "id": "Sec01Stt0003",
+          "text": "상태 접미사 (State Suffix)",
+          "children": [
+            {
+              "id": "Sec01SttReq1",
+              "text": "`_REQ` (작업 지시, u->a)",
+              "children": [
+                {
+                  "id": "cGaexa5uqcuz",
+                  "text": "AI_CMP_01_REQ",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1796616018422,
+                  "updatedAt": 1796616018422
+                }
+              ],
+              "createdAt": 1796615820000,
+              "updatedAt": 1796616018422
+            },
+            {
+              "id": "Sec01SttRun2",
+              "text": "`_RUN` (작업 중 · 참고 표시, a->u)",
+              "children": [
+                {
+                  "id": "IcjJYq7ANFHq",
+                  "text": "AI_CMP_01_RUN",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1796616018422,
+                  "updatedAt": 1796616018422
+                }
+              ],
+              "createdAt": 1796615820000,
+              "updatedAt": 1796616018422
+            },
+            {
+              "id": "Sec01SttDon3",
+              "text": "`_DONE` (작업 완료 · 구간 매핑, a->u)",
+              "children": [
+                {
+                  "id": "X7tBjGhBKCpm",
+                  "text": "AI_CMP_01_DONE",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1796616018422,
+                  "updatedAt": 1796616018422
+                }
+              ],
+              "createdAt": 1796615820000,
+              "updatedAt": 1796616018422
+            },
+            {
+              "id": "Sec01SttEmp4",
+              "text": "`_EMPTY` (빈 화면 / Empty State)",
+              "children": [],
+              "createdAt": 1796615820000,
+              "updatedAt": 1796616018422
+            },
+            {
+              "id": "Sec01SttErr5",
+              "text": "`_ERR` (오류 상태 / Error State)",
+              "children": [],
+              "createdAt": 1796615820000,
+              "updatedAt": 1796616018422
+            }
+          ],
+          "createdAt": 1796615820000,
+          "updatedAt": 1796615820000
+        }
+      ],
+      "createdAt": 1796615820000,
+      "updatedAt": 1796615820000
+    },
+    {
+      "id": "Sec02Desc000",
+      "text": "2. 시안 내부 디스크립션 넘버링 규약 (UI 요소 설명용)",
+      "children": [
+        {
+          "id": "Sec02Rule001",
+          "text": "넘버링 방식",
+          "children": [
+            {
+              "id": "z1K8bJG5qOsl",
+              "text": "채택: 영역 고정 계층형 (1-1, 1-2 또는 A-1, A-2)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1796616018422,
+              "updatedAt": 1796616018422
+            },
+            {
+              "id": "tIiaJ6cXCMej",
+              "text": "금지: 단순 순차형 (1, 2, 3...)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1796616018422,
+              "updatedAt": 1796616018422
+            }
+          ],
+          "createdAt": 1796615820000,
+          "updatedAt": 1796616018422
+        },
+        {
+          "id": "Sec02Area002",
+          "text": "앞자리 영역 번호 고정",
+          "children": [
+            {
+              "id": "Sec02Area01a",
+              "text": "1-x: Top Menu Bar",
+              "children": [],
+              "createdAt": 1796615820000,
+              "updatedAt": 1796615820000
+            },
+            {
+              "id": "Sec02Area02b",
+              "text": "2-x: Left Activity Bar",
+              "children": [],
+              "createdAt": 1796615820000,
+              "updatedAt": 1796615820000
+            },
+            {
+              "id": "Sec02Area03c",
+              "text": "3-x: Side Panel",
+              "children": [],
+              "createdAt": 1796615820000,
+              "updatedAt": 1796615820000
+            },
+            {
+              "id": "Sec02Area04d",
+              "text": "4-x: Main View",
+              "children": [],
+              "createdAt": 1796615820000,
+              "updatedAt": 1796615820000
+            },
+            {
+              "id": "PwqNqCGrWb9s",
+              "text": "5-x: Modal / Overlay",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1796617501230,
+              "updatedAt": 1796617501230
+            },
+            {
+              "id": "qomkHXVmPTTM",
+              "text": "6-x: AI / Inline",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1796617501230,
+              "updatedAt": 1796617501230
+            }
+          ],
+          "createdAt": 1796615820000,
+          "updatedAt": 1796617501230
+        },
+        {
+          "id": "Sec02Goal003",
+          "text": "목적",
+          "children": [
+            {
+              "id": "OYQhXREYjF8n",
+              "text": "특정 영역 내 신규 UI 요소 추가 시 타 영역 번호 밀림 방지",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1796616018422,
+              "updatedAt": 1796616018422
+            }
+          ],
+          "createdAt": 1796615820000,
+          "updatedAt": 1796616018422
+        }
+      ],
+      "createdAt": 1796615820000,
+      "updatedAt": 1796615820000
+    },
+    {
+      "id": "Sec03Ops0000",
+      "text": "3. 운영 · 유지보수 가드레일",
+      "children": [
+        {
+          "id": "Sec03Ops0001",
+          "text": "결번 재사용 금지",
+          "children": [
+            {
+              "id": "XhWci1icT7NT",
+              "text": "삭제된 ID는 당겨 쓰지 않고 공번 유지 또는 (Deprecated) 처리",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1796616018422,
+              "updatedAt": 1796616018422
+            }
+          ],
+          "createdAt": 1796615820000,
+          "updatedAt": 1796616018422
+        },
+        {
+          "id": "Sec03Ops0002",
+          "text": "보드 분리",
+          "children": [
+            {
+              "id": "dN8Y8UnRas7w",
+              "text": "아이데이션 흐름 보드와 상세 스펙 보드 분리",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1796616018422,
+              "updatedAt": 1796616018422
+            },
+            {
+              "id": "8Tk6a4MOnKII",
+              "text": "상세 스펙 보드는 모듈별 독립 프레임 + 상단 ID 표기",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1796616018422,
+              "updatedAt": 1796616018422
+            }
+          ],
+          "createdAt": 1796615820000,
+          "updatedAt": 1796616018422
+        },
+        {
+          "id": "Sec03Ops0003",
+          "text": "약어 규칙표(Legend) 고정",
+          "children": [
+            {
+              "id": "tkzVxvzK0Et7",
+              "text": "보드 좌측 상단에 접두사 · 상태 약어 규칙 상시 배치",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1796616018422,
+              "updatedAt": 1796616018422
+            },
+            {
+              "id": "dLdw3AgUA9KM",
+              "text": "정본 규약: [[_SCHEMA]] · 전체 맵: [[UI Spec 전체 구조 맵.outline]]",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1796617501230,
+              "updatedAt": 1796617501230
+            }
+          ],
+          "createdAt": 1796615820000,
+          "updatedAt": 1796617501230
+        }
+      ],
+      "createdAt": 1796615820000,
+      "updatedAt": 1796615820000
+    }
+  ],
+  "defaultView": "bullets",
+  "createdAt": 1796615820000,
+  "updatedAt": 1796617501230
+}

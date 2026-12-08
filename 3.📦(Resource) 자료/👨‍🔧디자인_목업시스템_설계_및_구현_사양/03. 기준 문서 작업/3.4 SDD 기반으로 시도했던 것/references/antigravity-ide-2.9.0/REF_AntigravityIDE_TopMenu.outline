@@ -1,0 +1,2848 @@
+{
+  "version": "1.0.0",
+  "id": "sE57gdudz9xE",
+  "title": "REF_AntigravityIDE_TopMenu",
+  "rootNodes": [
+    {
+      "id": "D2A9ZKzg1Gxj",
+      "text": "메타 · 선별 가이드",
+      "children": [
+        {
+          "id": "dRhcvqtN8ALi",
+          "text": "출처: Antigravity IDE 2.9.0 (VS Code 1.107.0 기반 · workbench.desktop.main.js + nls.messages.json 역설계)",
+          "children": [],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "9Q9DUUYYdCkz",
+          "text": "구조 특성: MenuRegistry.appendMenuItem(MenuId.Menubar*) + Action2 + EditorAction 분산 등록을 group/order 순으로 복원",
+          "children": [],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "Fr1vthf7lFcc",
+          "text": "표기 규칙: Antigravity IDE 고유 확장 항목은 [★ AGY]로 표시",
+          "children": [],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "uLuwaL7q57Gt",
+          "text": "선별 태그: 항목 끝에 [채택] / [제외] / [변형 → 기능명] 표기 후 ui-specs/ 정본으로 승격",
+          "children": [],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        }
+      ],
+      "createdAt": 1796619305773,
+      "updatedAt": 1796619305773
+    },
+    {
+      "id": "o6WUC7eLgZwO",
+      "text": "0. Workspace (조건부 표시 · [★ AGY])",
+      "children": [
+        {
+          "id": "TbbKyZz1qniA",
+          "text": "New Workspace... / New JJ Workspace...",
+          "children": [
+            {
+              "id": "Ut2TefkSTSPB",
+              "text": "→ ACTION workbench.action.newJjWorkspace (워크스페이스 생성)",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "KatnZKk0cMiz",
+          "text": "Open Workspace...",
+          "children": [
+            {
+              "id": "EabbZI9VZDt7",
+              "text": "→ QUICKPICK 워크스페이스 목록 선택",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        }
+      ],
+      "createdAt": 1796619305773,
+      "updatedAt": 1796619305773
+    },
+    {
+      "id": "GU3ul19Paip4",
+      "text": "1. File (&File · Alt+F)",
+      "children": [
+        {
+          "id": "sodyIlpQpzif",
+          "text": "New Text File (Ctrl+N)",
+          "children": [
+            {
+              "id": "Tw4GjcjB2wn0",
+              "text": "→ ACTION workbench.action.files.newUntitledFile",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "pNNzshZW7kVL",
+          "text": "New File... (Ctrl+Alt+Win+N)",
+          "children": [
+            {
+              "id": "UirlCdUMw96r",
+              "text": "→ ACTION welcome.showNewFileEntries",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "UmldrsQLT1rZ",
+          "text": "New Window (Ctrl+Shift+N)",
+          "children": [
+            {
+              "id": "86AEnRohHcRq",
+              "text": "→ ACTION workbench.action.newWindow",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "5OtzESgwVfcq",
+          "text": "New Window with Profile",
+          "children": [
+            {
+              "id": "sdP5jGklal5G",
+              "text": "→ SUBMENU 프로필별 새 창 (동적 목록)",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "POP3krBvkCRI",
+          "text": "Open File... (Ctrl+O)",
+          "children": [
+            {
+              "id": "30CmrJVAGtH5",
+              "text": "→ ACTION workbench.action.files.openFile",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "4A91yvwpkhYC",
+          "text": "Open Folder... (Ctrl+K Ctrl+O)",
+          "children": [
+            {
+              "id": "6heP1LgSPvct",
+              "text": "→ ACTION workbench.action.files.openFolder",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "ag1X4DJD32Th",
+          "text": "Open Workspace from File...",
+          "children": [
+            {
+              "id": "Mn9jUgeot6lC",
+              "text": "→ ACTION workbench.action.openWorkspace",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "ggDXsXrhzFIB",
+          "text": "Open Recent",
+          "children": [
+            {
+              "id": "o3l3GWTy1Gz1",
+              "text": "→ SUBMENU MenubarRecentMenu",
+              "children": [
+                {
+                  "id": "1dq9ArslfLvJ",
+                  "text": "Reopen Closed Editor (Ctrl+Shift+T)",
+                  "children": [
+                    {
+                      "id": "XpnbSvj4Ah2v",
+                      "text": "→ ACTION workbench.action.reopenClosedEditor",
+                      "children": [],
+                      "createdAt": 1796619305773,
+                      "updatedAt": 1796619305773
+                    }
+                  ],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                },
+                {
+                  "id": "DuyEPVr5Dpre",
+                  "text": "최근 워크스페이스 / 파일 목록 (동적 슬롯)",
+                  "children": [],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                },
+                {
+                  "id": "7MbWU7udP605",
+                  "text": "More... (Ctrl+R)",
+                  "children": [
+                    {
+                      "id": "zuPenPF8Bs8g",
+                      "text": "→ ACTION workbench.action.openRecent",
+                      "children": [],
+                      "createdAt": 1796619305773,
+                      "updatedAt": 1796619305773
+                    }
+                  ],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                },
+                {
+                  "id": "WVDGBU5IgHeW",
+                  "text": "Clear Recently Opened",
+                  "children": [
+                    {
+                      "id": "7TSXGHirsQPt",
+                      "text": "→ ACTION workbench.action.clearRecentFiles",
+                      "children": [],
+                      "createdAt": 1796619305773,
+                      "updatedAt": 1796619305773
+                    }
+                  ],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                }
+              ],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "sPKDtCSqJC8a",
+          "text": "Add Folder to Workspace...",
+          "children": [
+            {
+              "id": "FFIzqhMO9vHV",
+              "text": "→ ACTION workbench.action.addRootFolder",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "om8ZleBStzMW",
+          "text": "Save Workspace As...",
+          "children": [
+            {
+              "id": "j881l0RyMeSB",
+              "text": "→ ACTION workbench.action.saveWorkspaceAs",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "wosonIpsKJes",
+          "text": "Duplicate Workspace",
+          "children": [
+            {
+              "id": "y2b5yxyJz25X",
+              "text": "→ ACTION workbench.action.duplicateWorkspace",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "wrTgQ1SRqKdG",
+          "text": "Save (Ctrl+S)",
+          "children": [
+            {
+              "id": "B1vsxZoaholO",
+              "text": "→ ACTION workbench.action.files.save",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "NxxIUq5LUSqO",
+          "text": "Save As... (Ctrl+Shift+S)",
+          "children": [
+            {
+              "id": "8bzNdGpev8mw",
+              "text": "→ ACTION workbench.action.files.saveAs",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "gIAPEeBDn35P",
+          "text": "Save All (Ctrl+K S)",
+          "children": [
+            {
+              "id": "7ORi8mBIAMgp",
+              "text": "→ ACTION workbench.action.files.saveAll",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "DmOKIxIVzkAb",
+          "text": "Share",
+          "children": [
+            {
+              "id": "ns8XItzXGjAg",
+              "text": "→ SUBMENU MenubarShare",
+              "children": [
+                {
+                  "id": "Ue4PZm8nJeDw",
+                  "text": "Export Profile...",
+                  "children": [
+                    {
+                      "id": "dNDj1zgLL2xT",
+                      "text": "→ ACTION workbench.profiles.actions.export",
+                      "children": [],
+                      "createdAt": 1796619305773,
+                      "updatedAt": 1796619305773
+                    }
+                  ],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                },
+                {
+                  "id": "3bNVjWX6e2OH",
+                  "text": "Copy Link / 확장 공유 항목 (동적 슬롯)",
+                  "children": [],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                }
+              ],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "M3856QaV2PUF",
+          "text": "Auto Save (checkbox)",
+          "children": [
+            {
+              "id": "t7pH48Ww13Xl",
+              "text": "→ ACTION workbench.action.toggleAutoSave",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "xqM3nWD00zwD",
+          "text": "Preferences",
+          "children": [
+            {
+              "id": "kdtiUOQ0D4Wg",
+              "text": "→ SUBMENU MenubarPreferencesMenu",
+              "children": [
+                {
+                  "id": "xux8UWjhFCyw",
+                  "text": "Profiles",
+                  "children": [
+                    {
+                      "id": "HjjUuw8db9Li",
+                      "text": "→ SUBMENU 프로필 전환 · 생성 · 관리",
+                      "children": [],
+                      "createdAt": 1796619305773,
+                      "updatedAt": 1796619305773
+                    }
+                  ],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                },
+                {
+                  "id": "ZNg1sTFLMEuK",
+                  "text": "Settings (Ctrl+,)",
+                  "children": [
+                    {
+                      "id": "PlA44z7vBWYj",
+                      "text": "→ ACTION workbench.action.openSettings",
+                      "children": [],
+                      "createdAt": 1796619305773,
+                      "updatedAt": 1796619305773
+                    }
+                  ],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                },
+                {
+                  "id": "dUVmER3HOmko",
+                  "text": "Online Services Settings",
+                  "children": [
+                    {
+                      "id": "Y8Bv6whCoTYE",
+                      "text": "→ ACTION settings.filterByOnline",
+                      "children": [],
+                      "createdAt": 1796619305773,
+                      "updatedAt": 1796619305773
+                    }
+                  ],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                },
+                {
+                  "id": "ElkIThHPN8Va",
+                  "text": "Extensions (Ctrl+Shift+X)",
+                  "children": [
+                    {
+                      "id": "QE7lscKahIN3",
+                      "text": "→ ACTION workbench.view.extensions",
+                      "children": [],
+                      "createdAt": 1796619305773,
+                      "updatedAt": 1796619305773
+                    }
+                  ],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                },
+                {
+                  "id": "cEUK2kdTWIDT",
+                  "text": "Keyboard Shortcuts (Ctrl+K Ctrl+S)",
+                  "children": [
+                    {
+                      "id": "fp0RAiSlPOys",
+                      "text": "→ ACTION workbench.action.openGlobalKeybindings",
+                      "children": [],
+                      "createdAt": 1796619305773,
+                      "updatedAt": 1796619305773
+                    }
+                  ],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                },
+                {
+                  "id": "knbzQXyEPPrS",
+                  "text": "Configure Snippets",
+                  "children": [
+                    {
+                      "id": "PUmPIHLcqXSr",
+                      "text": "→ ACTION workbench.action.openSnippets",
+                      "children": [],
+                      "createdAt": 1796619305773,
+                      "updatedAt": 1796619305773
+                    }
+                  ],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                },
+                {
+                  "id": "0RtdrEu8WUGN",
+                  "text": "Themes",
+                  "children": [
+                    {
+                      "id": "SFLoEObgeBUF",
+                      "text": "→ SUBMENU Color / File Icon / Product Icon Theme (workbench.action.selectTheme)",
+                      "children": [],
+                      "createdAt": 1796619305773,
+                      "updatedAt": 1796619305773
+                    }
+                  ],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                },
+                {
+                  "id": "pMTCyLX1DFqS",
+                  "text": "Backup and Sync Settings... / Settings Sync",
+                  "children": [
+                    {
+                      "id": "K910sAutBBEc",
+                      "text": "→ ACTION workbench.userDataSync.actions.manage",
+                      "children": [],
+                      "createdAt": 1796619305773,
+                      "updatedAt": 1796619305773
+                    }
+                  ],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                }
+              ],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "SQPWrvnjiEAH",
+          "text": "Revert File",
+          "children": [
+            {
+              "id": "87kpmOeyvnBb",
+              "text": "→ ACTION workbench.action.files.revert",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "NZsQZEU5FsJT",
+          "text": "Close Editor (Ctrl+W)",
+          "children": [
+            {
+              "id": "YiBJPwrQ0onN",
+              "text": "→ ACTION workbench.action.closeActiveEditor",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "sL40dTk0I8by",
+          "text": "Close Folder (Ctrl+K F)",
+          "children": [
+            {
+              "id": "oa46ovuW0raH",
+              "text": "→ ACTION workbench.action.closeFolder",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "1f9sbjEMa224",
+          "text": "Close Remote Connection",
+          "children": [
+            {
+              "id": "THjA5YvjclLu",
+              "text": "→ ACTION workbench.action.remote.close",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            },
+            {
+              "id": "3HmFNcQhpX9h",
+              "text": "조건: 원격 연결 활성 시",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "SLudkEV6PUWD",
+          "text": "Close Window (Alt+F4)",
+          "children": [
+            {
+              "id": "dvvTfDO4GgkD",
+              "text": "→ ACTION workbench.action.closeWindow",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "3xVSGV7T3JX1",
+          "text": "Confirm Before Close (checkbox)",
+          "children": [
+            {
+              "id": "WyvyocOT1jYe",
+              "text": "→ ACTION workbench.action.toggleConfirmBeforeClose",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "PZrwfQ6xG57O",
+          "text": "Exit",
+          "children": [
+            {
+              "id": "yYSbZzdWpUlZ",
+              "text": "→ ACTION workbench.action.quit",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        }
+      ],
+      "createdAt": 1796619305773,
+      "updatedAt": 1796619305773
+    },
+    {
+      "id": "jMtco5bqUf6r",
+      "text": "2. Edit (&Edit · Alt+E)",
+      "children": [
+        {
+          "id": "GEh6J1Fet2Z0",
+          "text": "Undo (Ctrl+Z)",
+          "children": [
+            {
+              "id": "C7w39mMEXD2T",
+              "text": "→ ACTION undo",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "qHNa3fXubJha",
+          "text": "Redo (Ctrl+Y / Ctrl+Shift+Z)",
+          "children": [
+            {
+              "id": "AnuPioIkdscB",
+              "text": "→ ACTION redo",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "tQI91wSK36BJ",
+          "text": "Cut (Ctrl+X)",
+          "children": [
+            {
+              "id": "75qLo9bPHO2N",
+              "text": "→ ACTION editor.action.clipboardCutAction",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "QOuToTrLNERU",
+          "text": "Copy (Ctrl+C)",
+          "children": [
+            {
+              "id": "KAdUYOFDqO5r",
+              "text": "→ ACTION editor.action.clipboardCopyAction",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "Ie8NGlR3JBOh",
+          "text": "Copy As",
+          "children": [
+            {
+              "id": "3t4133hCofmy",
+              "text": "→ SUBMENU MenubarCopy (동적 확장 포맷 복사)",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "cMlt1uc6MaeO",
+          "text": "Paste (Ctrl+V)",
+          "children": [
+            {
+              "id": "TCDku6oKbmN8",
+              "text": "→ ACTION editor.action.clipboardPasteAction",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "7qymZo0bZAeM",
+          "text": "Find (Ctrl+F)",
+          "children": [
+            {
+              "id": "pXJ58GyxwKTd",
+              "text": "→ ACTION actions.find",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "Yqy90rP2rilp",
+          "text": "Replace (Ctrl+H)",
+          "children": [
+            {
+              "id": "qBJoICYkf9PA",
+              "text": "→ ACTION editor.action.startFindReplaceAction",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "HoLK6u6UyVIT",
+          "text": "Find in Files (Ctrl+Shift+F)",
+          "children": [
+            {
+              "id": "I4seshiWcvna",
+              "text": "→ ACTION workbench.action.findInFiles",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "wuJi1EbB3j7e",
+          "text": "Replace in Files (Ctrl+Shift+H)",
+          "children": [
+            {
+              "id": "OzoycExBDLVk",
+              "text": "→ ACTION workbench.action.replaceInFiles",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "oNKTnG9j6HVc",
+          "text": "Toggle Line Comment (Ctrl+/)",
+          "children": [
+            {
+              "id": "6DzA2xCWApOY",
+              "text": "→ ACTION editor.action.commentLine",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "i47tBvqHsepF",
+          "text": "Toggle Block Comment (Shift+Alt+A)",
+          "children": [
+            {
+              "id": "ELdBuiJhUtY9",
+              "text": "→ ACTION editor.action.blockComment",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "EDGeJM6hT48v",
+          "text": "Emmet: Expand Abbreviation",
+          "children": [
+            {
+              "id": "OXkspwmhXTjb",
+              "text": "→ ACTION editor.emmet.action.expandAbbreviation",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        }
+      ],
+      "createdAt": 1796619305773,
+      "updatedAt": 1796619305773
+    },
+    {
+      "id": "Oa42dgsEtdff",
+      "text": "3. Selection (&Selection · Alt+S)",
+      "children": [
+        {
+          "id": "iFNzpsKLHIIC",
+          "text": "Select All (Ctrl+A)",
+          "children": [
+            {
+              "id": "fT7IhcbNK1VE",
+              "text": "→ ACTION editor.action.selectAll",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "OE6o8m400w0l",
+          "text": "Expand Selection (Shift+Alt+→)",
+          "children": [
+            {
+              "id": "2tq4fjDEEF6j",
+              "text": "→ ACTION editor.action.smartSelect.expand",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "OXvWmt382vnR",
+          "text": "Shrink Selection (Shift+Alt+←)",
+          "children": [
+            {
+              "id": "0tYorp4yxsUM",
+              "text": "→ ACTION editor.action.smartSelect.shrink",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "xlXJt9O0llFb",
+          "text": "Copy Line Up (Shift+Alt+↑)",
+          "children": [
+            {
+              "id": "o1euP9wPxAC5",
+              "text": "→ ACTION editor.action.copyLinesUpAction",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "ZGxapKLIZFvm",
+          "text": "Copy Line Down (Shift+Alt+↓)",
+          "children": [
+            {
+              "id": "GihgUa53aRsC",
+              "text": "→ ACTION editor.action.copyLinesDownAction",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "bElWKYbPCah9",
+          "text": "Move Line Up (Alt+↑)",
+          "children": [
+            {
+              "id": "LIlWPTlL5SN6",
+              "text": "→ ACTION editor.action.moveLinesUpAction",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "pdZPO4813FCJ",
+          "text": "Move Line Down (Alt+↓)",
+          "children": [
+            {
+              "id": "kW0zfywhqBTz",
+              "text": "→ ACTION editor.action.moveLinesDownAction",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "397OSsa8HmPc",
+          "text": "Duplicate Selection",
+          "children": [
+            {
+              "id": "16cyvmL8z8NQ",
+              "text": "→ ACTION editor.action.duplicateSelection",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "brrBw5V4rjdK",
+          "text": "Add Cursor Above (Ctrl+Alt+↑)",
+          "children": [
+            {
+              "id": "w6pZUeuwgOsr",
+              "text": "→ ACTION editor.action.insertCursorAbove",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "fTYCBHz3ur1Q",
+          "text": "Add Cursor Below (Ctrl+Alt+↓)",
+          "children": [
+            {
+              "id": "4qOdG24gMfcv",
+              "text": "→ ACTION editor.action.insertCursorBelow",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "KC7UxsZgBk1s",
+          "text": "Add Cursors to Line Ends (Shift+Alt+I)",
+          "children": [
+            {
+              "id": "QbQfvtLOu0BK",
+              "text": "→ ACTION editor.action.insertCursorAtEndOfEachLineSelected",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "TgCWVoyPl3r1",
+          "text": "Add Selection to Next Find Match (Ctrl+D)",
+          "children": [
+            {
+              "id": "UP1Bf1c69Zm9",
+              "text": "→ ACTION editor.action.addSelectionToNextFindMatch",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "klY21KsSFcmE",
+          "text": "Add Selection to Previous Find Match",
+          "children": [
+            {
+              "id": "buh92YT8uAbz",
+              "text": "→ ACTION editor.action.addSelectionToPreviousFindMatch",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "7smrW1PfIL28",
+          "text": "Select All Occurrences of Find Match (Ctrl+Shift+L)",
+          "children": [
+            {
+              "id": "g4gLoC9xNsVC",
+              "text": "→ ACTION editor.action.selectHighlights",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "hpzM1jTuhrss",
+          "text": "Switch to Ctrl+Click / Alt+Click for Multi-Cursor",
+          "children": [
+            {
+              "id": "Q0okvjeXmJ36",
+              "text": "→ ACTION workbench.action.toggleMultiCursorModifier",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "gudQXmNLPZiE",
+          "text": "Column Selection Mode (checkbox)",
+          "children": [
+            {
+              "id": "ub6zou3DNcif",
+              "text": "→ ACTION editor.action.toggleColumnSelection",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        }
+      ],
+      "createdAt": 1796619305773,
+      "updatedAt": 1796619305773
+    },
+    {
+      "id": "Xjew5Hb78kYm",
+      "text": "4. View (&View · Alt+V)",
+      "children": [
+        {
+          "id": "WVhGOocFR9UV",
+          "text": "Command Palette... (Ctrl+Shift+P)",
+          "children": [
+            {
+              "id": "tf65tLyUX5fQ",
+              "text": "→ ACTION workbench.action.showCommands",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "zqfgZbJrvzAG",
+          "text": "Open View...",
+          "children": [
+            {
+              "id": "7qHJciTlCNBC",
+              "text": "→ ACTION workbench.action.openView",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "pLCEqeAyqMC0",
+          "text": "Appearance",
+          "children": [
+            {
+              "id": "i8ZQlAiNHixV",
+              "text": "→ SUBMENU MenubarAppearanceMenu",
+              "children": [
+                {
+                  "id": "N9bChr17L9s5",
+                  "text": "Full Screen (F11)",
+                  "children": [
+                    {
+                      "id": "DtXUiJORvF9D",
+                      "text": "→ ACTION workbench.action.toggleFullScreen",
+                      "children": [],
+                      "createdAt": 1796619305773,
+                      "updatedAt": 1796619305773
+                    }
+                  ],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                },
+                {
+                  "id": "r6Gp2vKv1mt3",
+                  "text": "Zen Mode (Ctrl+K Z)",
+                  "children": [
+                    {
+                      "id": "MRaAhBDQyqmE",
+                      "text": "→ ACTION workbench.action.toggleZenMode",
+                      "children": [],
+                      "createdAt": 1796619305773,
+                      "updatedAt": 1796619305773
+                    }
+                  ],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                },
+                {
+                  "id": "GB5kTqPpniUG",
+                  "text": "Centered Layout",
+                  "children": [
+                    {
+                      "id": "C2CxQBoAr9YU",
+                      "text": "→ ACTION workbench.action.toggleCenteredLayout",
+                      "children": [],
+                      "createdAt": 1796619305773,
+                      "updatedAt": 1796619305773
+                    }
+                  ],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                },
+                {
+                  "id": "lTBkOB8rwXam",
+                  "text": "Menu Bar / Custom Title Bar (checkbox)",
+                  "children": [
+                    {
+                      "id": "PUt4YvqeHB33",
+                      "text": "→ ACTION toggle.toggleCustomTitleBar",
+                      "children": [],
+                      "createdAt": 1796619305773,
+                      "updatedAt": 1796619305773
+                    }
+                  ],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                },
+                {
+                  "id": "YXEPLbWTocAI",
+                  "text": "Primary Side Bar (Ctrl+B · checkbox)",
+                  "children": [
+                    {
+                      "id": "XglCmwHSwJs3",
+                      "text": "→ ACTION workbench.action.toggleSidebarVisibility",
+                      "children": [],
+                      "createdAt": 1796619305773,
+                      "updatedAt": 1796619305773
+                    }
+                  ],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                },
+                {
+                  "id": "mI5x4gMTj0Kk",
+                  "text": "Secondary Side Bar (Ctrl+Alt+B · checkbox)",
+                  "children": [
+                    {
+                      "id": "LFKWkfFLGWvM",
+                      "text": "→ ACTION workbench.action.toggleAuxiliaryBar",
+                      "children": [],
+                      "createdAt": 1796619305773,
+                      "updatedAt": 1796619305773
+                    }
+                  ],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                },
+                {
+                  "id": "l1EkdflvAdgk",
+                  "text": "Status Bar (checkbox)",
+                  "children": [
+                    {
+                      "id": "KVZk46lEprzN",
+                      "text": "→ ACTION workbench.action.toggleStatusbarVisibility",
+                      "children": [],
+                      "createdAt": 1796619305773,
+                      "updatedAt": 1796619305773
+                    }
+                  ],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                },
+                {
+                  "id": "39Lnylie16Fu",
+                  "text": "Panel (Ctrl+J · checkbox)",
+                  "children": [
+                    {
+                      "id": "EqHCF7Dwa2KG",
+                      "text": "→ ACTION workbench.action.togglePanel",
+                      "children": [],
+                      "createdAt": 1796619305773,
+                      "updatedAt": 1796619305773
+                    }
+                  ],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                },
+                {
+                  "id": "8ZyoLUqO72rv",
+                  "text": "Move Primary Side Bar Left/Right",
+                  "children": [
+                    {
+                      "id": "snWnnxNkwOqr",
+                      "text": "→ ACTION workbench.action.toggleSidebarPosition",
+                      "children": [],
+                      "createdAt": 1796619305773,
+                      "updatedAt": 1796619305773
+                    }
+                  ],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                },
+                {
+                  "id": "OhwfnUnEVIc6",
+                  "text": "Activity Bar Position",
+                  "children": [
+                    {
+                      "id": "tbV1X1Dghh4J",
+                      "text": "→ SUBMENU ActivityBarPositionMenu (Default / Top / Bottom / Hidden)",
+                      "children": [],
+                      "createdAt": 1796619305773,
+                      "updatedAt": 1796619305773
+                    }
+                  ],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                },
+                {
+                  "id": "nuuN9qhYPviC",
+                  "text": "Secondary Activity Bar Position",
+                  "children": [
+                    {
+                      "id": "7LQBIMpLpJwb",
+                      "text": "→ SUBMENU AuxiliaryActivityBarPositionMenu (Default / Top / Bottom / Hidden)",
+                      "children": [],
+                      "createdAt": 1796619305773,
+                      "updatedAt": 1796619305773
+                    }
+                  ],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                },
+                {
+                  "id": "rB3eb9L5LPWM",
+                  "text": "Panel Position",
+                  "children": [
+                    {
+                      "id": "lY6Q9fU8SZA3",
+                      "text": "→ SUBMENU PanelPositionMenu (Top / Left / Right / Bottom)",
+                      "children": [],
+                      "createdAt": 1796619305773,
+                      "updatedAt": 1796619305773
+                    }
+                  ],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                },
+                {
+                  "id": "VKen71Jv9uaa",
+                  "text": "Align Panel",
+                  "children": [
+                    {
+                      "id": "ZN7YcdIN5UFo",
+                      "text": "→ SUBMENU PanelAlignmentMenu (Center / Justify / Left / Right)",
+                      "children": [],
+                      "createdAt": 1796619305773,
+                      "updatedAt": 1796619305773
+                    }
+                  ],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                },
+                {
+                  "id": "znwZTkybERZt",
+                  "text": "Tab Bar",
+                  "children": [
+                    {
+                      "id": "24ag9FzutdFW",
+                      "text": "→ SUBMENU EditorTabsBarShowTabsSubmenu",
+                      "children": [],
+                      "createdAt": 1796619305773,
+                      "updatedAt": 1796619305773
+                    }
+                  ],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                },
+                {
+                  "id": "WuvkTlLHth4W",
+                  "text": "Editor Actions Position",
+                  "children": [
+                    {
+                      "id": "bGhCeqr0Fipj",
+                      "text": "→ SUBMENU EditorActionsPositionSubmenu",
+                      "children": [],
+                      "createdAt": 1796619305773,
+                      "updatedAt": 1796619305773
+                    }
+                  ],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                },
+                {
+                  "id": "tde48C3FX1nm",
+                  "text": "Minimap (checkbox)",
+                  "children": [
+                    {
+                      "id": "XW1HVlzHCff0",
+                      "text": "→ ACTION editor.action.toggleMinimap",
+                      "children": [],
+                      "createdAt": 1796619305773,
+                      "updatedAt": 1796619305773
+                    }
+                  ],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                },
+                {
+                  "id": "t3zAup7SN1Ib",
+                  "text": "Breadcrumbs (checkbox)",
+                  "children": [
+                    {
+                      "id": "qgMLXy8Eq2af",
+                      "text": "→ ACTION breadcrumbs.toggle",
+                      "children": [],
+                      "createdAt": 1796619305773,
+                      "updatedAt": 1796619305773
+                    }
+                  ],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                },
+                {
+                  "id": "AdNvwC6xXX0Z",
+                  "text": "Sticky Scroll (checkbox)",
+                  "children": [
+                    {
+                      "id": "5B2zWt0SqreT",
+                      "text": "→ ACTION editor.action.toggleStickyScroll",
+                      "children": [],
+                      "createdAt": 1796619305773,
+                      "updatedAt": 1796619305773
+                    }
+                  ],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                },
+                {
+                  "id": "n8zUDEpHz1Cc",
+                  "text": "Render Whitespace (checkbox)",
+                  "children": [
+                    {
+                      "id": "XPPZcJmB2q0c",
+                      "text": "→ ACTION editor.action.toggleRenderWhitespace",
+                      "children": [],
+                      "createdAt": 1796619305773,
+                      "updatedAt": 1796619305773
+                    }
+                  ],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                },
+                {
+                  "id": "kqpnqyDvw578",
+                  "text": "Render Control Characters (checkbox)",
+                  "children": [
+                    {
+                      "id": "vXZGgLohS0xL",
+                      "text": "→ ACTION editor.action.toggleRenderControlCharacter",
+                      "children": [],
+                      "createdAt": 1796619305773,
+                      "updatedAt": 1796619305773
+                    }
+                  ],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                },
+                {
+                  "id": "RFFd27bGvu7g",
+                  "text": "Zoom In (Ctrl+=)",
+                  "children": [
+                    {
+                      "id": "TAXh9H0LouO1",
+                      "text": "→ ACTION workbench.action.zoomIn",
+                      "children": [],
+                      "createdAt": 1796619305773,
+                      "updatedAt": 1796619305773
+                    }
+                  ],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                },
+                {
+                  "id": "fhZY2exUH1CN",
+                  "text": "Zoom Out (Ctrl+-)",
+                  "children": [
+                    {
+                      "id": "LQNMM1d2NjRg",
+                      "text": "→ ACTION workbench.action.zoomOut",
+                      "children": [],
+                      "createdAt": 1796619305773,
+                      "updatedAt": 1796619305773
+                    }
+                  ],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                },
+                {
+                  "id": "4PFqj1HlnVtb",
+                  "text": "Reset Zoom (Ctrl+Numpad0)",
+                  "children": [
+                    {
+                      "id": "hMmnGDT03E5M",
+                      "text": "→ ACTION workbench.action.zoomReset",
+                      "children": [],
+                      "createdAt": 1796619305773,
+                      "updatedAt": 1796619305773
+                    }
+                  ],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                }
+              ],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "ZFcRRzP3aYLL",
+          "text": "Editor Layout",
+          "children": [
+            {
+              "id": "3xOJX3PHTfmE",
+              "text": "→ SUBMENU MenubarLayoutMenu",
+              "children": [
+                {
+                  "id": "J6qCBsjQ2KJW",
+                  "text": "Split Up / Down / Left / Right",
+                  "children": [
+                    {
+                      "id": "ryu524B87pvO",
+                      "text": "→ ACTION workbench.action.splitEditorUp/Down/Left/Right",
+                      "children": [],
+                      "createdAt": 1796619305773,
+                      "updatedAt": 1796619305773
+                    }
+                  ],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                },
+                {
+                  "id": "xTYTEyBZUVtJ",
+                  "text": "Split in Group / Join in Group",
+                  "children": [
+                    {
+                      "id": "FbSeF6FYP2Xq",
+                      "text": "→ ACTION workbench.action.splitEditorInGroup / joinEditorInGroup",
+                      "children": [],
+                      "createdAt": 1796619305773,
+                      "updatedAt": 1796619305773
+                    }
+                  ],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                },
+                {
+                  "id": "8bim38uJle2e",
+                  "text": "Move Editor into New Window",
+                  "children": [
+                    {
+                      "id": "EMS96TfHuPpN",
+                      "text": "→ ACTION workbench.action.moveEditorToNewWindow",
+                      "children": [],
+                      "createdAt": 1796619305773,
+                      "updatedAt": 1796619305773
+                    }
+                  ],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                },
+                {
+                  "id": "dQqOoZObpUtF",
+                  "text": "Copy Editor into New Window",
+                  "children": [
+                    {
+                      "id": "sygNPWLKdF0o",
+                      "text": "→ ACTION workbench.action.copyEditorToNewWindow",
+                      "children": [],
+                      "createdAt": 1796619305773,
+                      "updatedAt": 1796619305773
+                    }
+                  ],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                },
+                {
+                  "id": "B1nxquLUnk7B",
+                  "text": "Single / Two Columns / Three Columns / Two Rows / Three Rows / Grid (2x2) / Two Rows Right",
+                  "children": [
+                    {
+                      "id": "L03Nwv3MGElK",
+                      "text": "→ ACTION 프리셋 레이아웃 전환",
+                      "children": [],
+                      "createdAt": 1796619305773,
+                      "updatedAt": 1796619305773
+                    }
+                  ],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                },
+                {
+                  "id": "jjVGC6ayrw4G",
+                  "text": "Flip Layout (Shift+Alt+0)",
+                  "children": [
+                    {
+                      "id": "Pb6SxoWqMetC",
+                      "text": "→ ACTION workbench.action.toggleEditorGroupLayout",
+                      "children": [],
+                      "createdAt": 1796619305773,
+                      "updatedAt": 1796619305773
+                    }
+                  ],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                }
+              ],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "qqg2RIfejQe1",
+          "text": "Views (동적 뷰 컨테이너 슬롯)",
+          "children": [
+            {
+              "id": "u06TDLoyT5kI",
+              "text": "Explorer (Ctrl+Shift+E) · Search (Ctrl+Shift+F) · Source Control (Ctrl+Shift+G) · Run and Debug (Ctrl+Shift+D) · Extensions (Ctrl+Shift+X)",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            },
+            {
+              "id": "bc6cCLhYJ8As",
+              "text": "Problems (Ctrl+Shift+M) · Output (Ctrl+Shift+U) · Debug Console (Ctrl+Shift+Y) · Terminal (Ctrl+)",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "ZE8oPbCDHl5t",
+          "text": "Word Wrap (Alt+Z · checkbox)",
+          "children": [
+            {
+              "id": "zuxhbObOOVAq",
+              "text": "→ ACTION editor.action.toggleWordWrap",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        }
+      ],
+      "createdAt": 1796619305773,
+      "updatedAt": 1796619305773
+    },
+    {
+      "id": "fSDJ7eMLpPMN",
+      "text": "5. Go (&Go · Alt+G)",
+      "children": [
+        {
+          "id": "lTXYNXu0EuwF",
+          "text": "Back (Alt+←)",
+          "children": [
+            {
+              "id": "f2PpnSRTwgLX",
+              "text": "→ ACTION workbench.action.navigateBack",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "4xBMqmUGTzl3",
+          "text": "Forward (Alt+→)",
+          "children": [
+            {
+              "id": "BI0SuKc1vvML",
+              "text": "→ ACTION workbench.action.navigateForward",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "QN9R1xrimyPi",
+          "text": "Last Edit Location (Ctrl+K Ctrl+Q)",
+          "children": [
+            {
+              "id": "zs8bnYdXK2C7",
+              "text": "→ ACTION workbench.action.navigateToLastEditLocation",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "Jvvfbcd56gL0",
+          "text": "Switch Editor",
+          "children": [
+            {
+              "id": "tZFm8Upukq7Z",
+              "text": "→ SUBMENU MenubarSwitchEditorMenu",
+              "children": [
+                {
+                  "id": "xYNSNjdEONoF",
+                  "text": "Next / Previous Editor",
+                  "children": [
+                    {
+                      "id": "OZtOTfkCDHZA",
+                      "text": "→ ACTION workbench.action.nextEditor / previousEditor",
+                      "children": [],
+                      "createdAt": 1796619305773,
+                      "updatedAt": 1796619305773
+                    }
+                  ],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                },
+                {
+                  "id": "yW576ZjxNZm0",
+                  "text": "Next / Previous Used Editor",
+                  "children": [
+                    {
+                      "id": "AEjVWqP92CFp",
+                      "text": "→ ACTION workbench.action.openNextRecentlyUsedEditor / Previous",
+                      "children": [],
+                      "createdAt": 1796619305773,
+                      "updatedAt": 1796619305773
+                    }
+                  ],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                },
+                {
+                  "id": "5QsqAnZeJFQA",
+                  "text": "Next / Previous Editor in Group",
+                  "children": [
+                    {
+                      "id": "qSFNLCyXreR1",
+                      "text": "→ ACTION workbench.action.nextEditorInGroup / previousEditorInGroup",
+                      "children": [],
+                      "createdAt": 1796619305773,
+                      "updatedAt": 1796619305773
+                    }
+                  ],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                },
+                {
+                  "id": "WDUQLtqCnRiW",
+                  "text": "First / Second Side in Editor",
+                  "children": [
+                    {
+                      "id": "AtlnrMFBxe8I",
+                      "text": "→ ACTION workbench.action.focusFirstSideEditor / SecondSideEditor",
+                      "children": [],
+                      "createdAt": 1796619305773,
+                      "updatedAt": 1796619305773
+                    }
+                  ],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                }
+              ],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "GcxSeUHHlv6K",
+          "text": "Switch Group",
+          "children": [
+            {
+              "id": "rvgNWhd0Ru6u",
+              "text": "→ SUBMENU MenubarSwitchGroupMenu",
+              "children": [
+                {
+                  "id": "2mVRdLGMpRUG",
+                  "text": "Group 1 ~ Group 5",
+                  "children": [
+                    {
+                      "id": "iM5JPMUzjSc0",
+                      "text": "→ ACTION workbench.action.focusFirstEditorGroup ~ Fifth",
+                      "children": [],
+                      "createdAt": 1796619305773,
+                      "updatedAt": 1796619305773
+                    }
+                  ],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                },
+                {
+                  "id": "IkAKm6yRp1GH",
+                  "text": "Next / Previous Group",
+                  "children": [
+                    {
+                      "id": "xqztzsa20m8B",
+                      "text": "→ ACTION workbench.action.focusNextGroup / focusPreviousGroup",
+                      "children": [],
+                      "createdAt": 1796619305773,
+                      "updatedAt": 1796619305773
+                    }
+                  ],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                },
+                {
+                  "id": "bNiLe8hxMTHy",
+                  "text": "Group Left / Right / Above / Below",
+                  "children": [
+                    {
+                      "id": "D01e1Kergxho",
+                      "text": "→ ACTION workbench.action.focusLeftGroup / Right / Above / Below",
+                      "children": [],
+                      "createdAt": 1796619305773,
+                      "updatedAt": 1796619305773
+                    }
+                  ],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                }
+              ],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "3ltFKnbC1bkg",
+          "text": "Go to File... (Ctrl+P)",
+          "children": [
+            {
+              "id": "HSPGfVBffchB",
+              "text": "→ ACTION workbench.action.quickOpen",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "2sQPfpmQzjVD",
+          "text": "Go to Symbol in Workspace... (Ctrl+T)",
+          "children": [
+            {
+              "id": "XnRsrckDJzuy",
+              "text": "→ ACTION workbench.action.showAllSymbols",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "UzchIlI6wiZM",
+          "text": "Go to Symbol in Editor... (Ctrl+Shift+O)",
+          "children": [
+            {
+              "id": "IsdMCUSmye3Z",
+              "text": "→ ACTION workbench.action.gotoSymbol",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "uNyHnPxCYgKM",
+          "text": "Go to Definition (F12)",
+          "children": [
+            {
+              "id": "9W1jcivedqAY",
+              "text": "→ ACTION editor.action.revealDefinition",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "64Y19LtRBzRF",
+          "text": "Go to Declaration",
+          "children": [
+            {
+              "id": "Hnt1V07vaBgB",
+              "text": "→ ACTION editor.action.revealDeclaration",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "sFcbfcM1ROm0",
+          "text": "Go to Type Definition",
+          "children": [
+            {
+              "id": "wXC7tEII5pQo",
+              "text": "→ ACTION editor.action.goToTypeDefinition",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "V58SEI54jirA",
+          "text": "Go to Implementations (Ctrl+F12)",
+          "children": [
+            {
+              "id": "thjqOjwzt0Po",
+              "text": "→ ACTION editor.action.goToImplementation",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "cdBF0nb2IHQn",
+          "text": "Go to References (Shift+F12)",
+          "children": [
+            {
+              "id": "A6knFc0nRbXz",
+              "text": "→ ACTION editor.action.goToReferences",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "r1rDw0uvdfpH",
+          "text": "Go to Line/Column... (Ctrl+G)",
+          "children": [
+            {
+              "id": "7EsE4kYJviSX",
+              "text": "→ ACTION workbench.action.gotoLine",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "UDbrEltRwqkT",
+          "text": "Go to Bracket (Ctrl+Shift+\\)",
+          "children": [
+            {
+              "id": "iDaJksdmPuhi",
+              "text": "→ ACTION editor.action.jumpToBracket",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "HDd0RJDHytYE",
+          "text": "Next / Previous Problem (F8 / Shift+F8)",
+          "children": [
+            {
+              "id": "0GwBmwIoiuHl",
+              "text": "→ ACTION editor.action.marker.nextInFiles / prevInFiles",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "peDTEexgQMgk",
+          "text": "Next / Previous Change (Alt+F3 / Shift+Alt+F3)",
+          "children": [
+            {
+              "id": "P5dVgOlse2LX",
+              "text": "→ ACTION editor.action.dirtydiff.next / previous",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        }
+      ],
+      "createdAt": 1796619305773,
+      "updatedAt": 1796619305773
+    },
+    {
+      "id": "tuvsWjXfqIHX",
+      "text": "6. Run (&Run · Alt+R)",
+      "children": [
+        {
+          "id": "w2r9YQduPPf9",
+          "text": "Start Debugging (F5)",
+          "children": [
+            {
+              "id": "o5hR8H3LhJDz",
+              "text": "→ ACTION workbench.action.debug.start",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "odPfwcrCJj6O",
+          "text": "Run Without Debugging (Ctrl+F5)",
+          "children": [
+            {
+              "id": "md5OaWnGy5al",
+              "text": "→ ACTION workbench.action.debug.run",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "bfIYhOaDf0P2",
+          "text": "Stop Debugging (Shift+F5)",
+          "children": [
+            {
+              "id": "WMtLwIehv126",
+              "text": "→ ACTION workbench.action.debug.stop",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "cMkFaCsWmwQE",
+          "text": "Restart Debugging (Ctrl+Shift+F5)",
+          "children": [
+            {
+              "id": "Ja2XUdaRITwp",
+              "text": "→ ACTION workbench.action.debug.restart",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "BGYhvlrhiAot",
+          "text": "Open Configurations / Add Configuration...",
+          "children": [
+            {
+              "id": "khCwIpUNOP1n",
+              "text": "→ ACTION debug.addConfiguration",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "Q5K4nm46eFyT",
+          "text": "Step Over (F10) / Step Into (F11) / Step Out (Shift+F11) / Continue (F5)",
+          "children": [
+            {
+              "id": "amkwrGzgLuFA",
+              "text": "→ ACTION workbench.action.debug.stepOver / stepInto / stepOut / continue",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "K2ACxcJJ4s18",
+          "text": "Toggle Breakpoint (F9)",
+          "children": [
+            {
+              "id": "AI8Y1aengruQ",
+              "text": "→ ACTION editor.debug.action.toggleBreakpoint",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "lXcTDty8e67h",
+          "text": "New Breakpoint",
+          "children": [
+            {
+              "id": "KqQ3hNnkRQ9e",
+              "text": "→ SUBMENU MenubarNewBreakpointMenu",
+              "children": [
+                {
+                  "id": "1PBmSjHOviJK",
+                  "text": "Conditional Breakpoint...",
+                  "children": [
+                    {
+                      "id": "KPELuYY29MzD",
+                      "text": "→ ACTION editor.debug.action.conditionalBreakpoint",
+                      "children": [],
+                      "createdAt": 1796619305773,
+                      "updatedAt": 1796619305773
+                    }
+                  ],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                },
+                {
+                  "id": "XFKtfFAQuayx",
+                  "text": "Edit Breakpoint",
+                  "children": [
+                    {
+                      "id": "2URPSKZ94Dub",
+                      "text": "→ ACTION editor.debug.action.editBreakpoint",
+                      "children": [],
+                      "createdAt": 1796619305773,
+                      "updatedAt": 1796619305773
+                    }
+                  ],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                },
+                {
+                  "id": "vmkrnGToyafO",
+                  "text": "Inline Breakpoint (Shift+F9)",
+                  "children": [
+                    {
+                      "id": "M5N6GdfBEi2u",
+                      "text": "→ ACTION editor.debug.action.toggleInlineBreakpoint",
+                      "children": [],
+                      "createdAt": 1796619305773,
+                      "updatedAt": 1796619305773
+                    }
+                  ],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                },
+                {
+                  "id": "M8OFXUJITjEN",
+                  "text": "Function Breakpoint...",
+                  "children": [
+                    {
+                      "id": "iTmCHxpoqNz8",
+                      "text": "→ ACTION workbench.debug.viewlet.action.addFunctionBreakpointAction",
+                      "children": [],
+                      "createdAt": 1796619305773,
+                      "updatedAt": 1796619305773
+                    }
+                  ],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                },
+                {
+                  "id": "OpFus0UD74At",
+                  "text": "Triggered Breakpoint...",
+                  "children": [
+                    {
+                      "id": "bma8t1JhQNXR",
+                      "text": "→ ACTION editor.debug.action.triggerByBreakpoint",
+                      "children": [],
+                      "createdAt": 1796619305773,
+                      "updatedAt": 1796619305773
+                    }
+                  ],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                },
+                {
+                  "id": "DZH5LeWb2zED",
+                  "text": "Logpoint...",
+                  "children": [
+                    {
+                      "id": "9JQP29mcmdnX",
+                      "text": "→ ACTION editor.debug.action.addLogPoint",
+                      "children": [],
+                      "createdAt": 1796619305773,
+                      "updatedAt": 1796619305773
+                    }
+                  ],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                }
+              ],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "SQgTWcgwXQGX",
+          "text": "Enable / Disable / Remove All Breakpoints",
+          "children": [
+            {
+              "id": "Bp3DtJTQS6sa",
+              "text": "→ ACTION workbench.debug.viewlet.action.enableAllBreakpoints / disableAll / removeAll",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "hzHhMNRPoHdw",
+          "text": "Install Additional Debuggers...",
+          "children": [
+            {
+              "id": "sHaRaxRIlkrp",
+              "text": "→ ACTION debug.installAdditionalDebuggers",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        }
+      ],
+      "createdAt": 1796619305773,
+      "updatedAt": 1796619305773
+    },
+    {
+      "id": "oSfDN0l7sMlL",
+      "text": "7. Terminal (&Terminal · Alt+T)",
+      "children": [
+        {
+          "id": "GzLRXNRCflfn",
+          "text": "New Terminal (Ctrl+Shift+)",
+          "children": [
+            {
+              "id": "B25EiGX2zHvL",
+              "text": "→ ACTION workbench.action.terminal.new",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "7CA05x3VLv6s",
+          "text": "New Terminal Window",
+          "children": [
+            {
+              "id": "AMI0EmIzMSu4",
+              "text": "→ ACTION workbench.action.terminal.newInNewWindow",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "HNwKjGwA4u3E",
+          "text": "Split Terminal (Ctrl+Shift+5)",
+          "children": [
+            {
+              "id": "yWsRZvn4B54F",
+              "text": "→ ACTION workbench.action.terminal.split",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "wYVdgzvotcoS",
+          "text": "Run Task...",
+          "children": [
+            {
+              "id": "CmyeARkgqxH1",
+              "text": "→ ACTION workbench.action.tasks.runTask",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "oG7ATDM1thoD",
+          "text": "Run Build Task... (Ctrl+Shift+B)",
+          "children": [
+            {
+              "id": "QbIlaQq3nanZ",
+              "text": "→ ACTION workbench.action.tasks.build",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "Ifzzbdcq37F1",
+          "text": "Run Active File",
+          "children": [
+            {
+              "id": "yzOInKrqOSjB",
+              "text": "→ ACTION workbench.action.terminal.runActiveFile",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "qu02kUj7uN44",
+          "text": "Run Selected Text",
+          "children": [
+            {
+              "id": "wW1g7RE4RWcb",
+              "text": "→ ACTION workbench.action.terminal.runSelectedText",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "QGMEDDbib5OJ",
+          "text": "Show Running Tasks...",
+          "children": [
+            {
+              "id": "EWwGZ0cawIPr",
+              "text": "→ ACTION workbench.action.tasks.showTasks",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "IO0C81N9uH3w",
+          "text": "Restart Running Task...",
+          "children": [
+            {
+              "id": "KH5RBcHdsIu6",
+              "text": "→ ACTION workbench.action.tasks.restartTask",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "AVLocDdfZCSh",
+          "text": "Terminate Task...",
+          "children": [
+            {
+              "id": "9WOUNqEM0YJv",
+              "text": "→ ACTION workbench.action.tasks.terminate",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "b7p53hnj9jlk",
+          "text": "Configure Tasks...",
+          "children": [
+            {
+              "id": "lVKMOgkM47xZ",
+              "text": "→ ACTION workbench.action.tasks.configureTaskRunner",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "fQftWrFpcaCU",
+          "text": "Configure Default Build Task...",
+          "children": [
+            {
+              "id": "RFEV4oN1rdd8",
+              "text": "→ ACTION workbench.action.tasks.configureDefaultBuildTask",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        }
+      ],
+      "createdAt": 1796619305773,
+      "updatedAt": 1796619305773
+    },
+    {
+      "id": "9DzlBOIngDGr",
+      "text": "8. Help (&Help · Alt+H)",
+      "children": [
+        {
+          "id": "gd9kIju84b6v",
+          "text": "Welcome",
+          "children": [
+            {
+              "id": "FlIgZyVK0ndc",
+              "text": "→ ACTION workbench.action.openWalkthrough",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "i3mzGxei54LN",
+          "text": "Show All Commands (Ctrl+Shift+P)",
+          "children": [
+            {
+              "id": "h5Pczbn1ZrJs",
+              "text": "→ ACTION workbench.action.showCommands",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "6tIwuEI7jrNq",
+          "text": "Documentation",
+          "children": [
+            {
+              "id": "CzV2FKYS59mG",
+              "text": "→ EXTERNAL workbench.action.openDocumentationUrl",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "C5BRc3FSYEjP",
+          "text": "Editor Playground",
+          "children": [
+            {
+              "id": "ayA9oay1rNLM",
+              "text": "→ ACTION workbench.action.showInteractivePlayground",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "dj3pxtJjVFtF",
+          "text": "Open Walkthrough...",
+          "children": [
+            {
+              "id": "O0VegfRRyVDN",
+              "text": "→ ACTION welcome.showAllWalkthroughs",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "A8mW1LQPeiRD",
+          "text": "Provide Feedback [★ AGY]",
+          "children": [
+            {
+              "id": "6gJvDKDqXRB6",
+              "text": "→ ACTION workbench.action.provideFeedback → antigravity.openIssueReporter",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "wUvY3tSkSiLQ",
+          "text": "Download Diagnostics [★ AGY]",
+          "children": [
+            {
+              "id": "1VPN4urrNAfn",
+              "text": "→ ACTION workbench.action.downloadDiagnostics → antigravity.downloadDiagnostics",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "7L3v4rydK04l",
+          "text": "Show Release Notes",
+          "children": [
+            {
+              "id": "yHyvIzq6NGTN",
+              "text": "→ ACTION update.showCurrentReleaseNotes",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "MSqweRhPk0tT",
+          "text": "Keyboard Shortcuts Reference (Ctrl+K Ctrl+R)",
+          "children": [
+            {
+              "id": "izDmV7nEB0Rw",
+              "text": "→ EXTERNAL workbench.action.keybindingsReference",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "RE3tZfLJxfog",
+          "text": "Video Tutorials / Tips and Tricks",
+          "children": [
+            {
+              "id": "S7Km6V6RvYin",
+              "text": "→ EXTERNAL openVideoTutorialsUrl / openTipsAndTricksUrl",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "P5b8veoYHEeN",
+          "text": "Join Us on YouTube / Search Feature Requests",
+          "children": [
+            {
+              "id": "r4fWuubknJmi",
+              "text": "→ EXTERNAL openYouTubeUrl / openRequestFeatureUrl",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "uM7Xv91LTxjc",
+          "text": "View License / Privacy Statement",
+          "children": [
+            {
+              "id": "FhvU7u23Zk0L",
+              "text": "→ EXTERNAL openLicenseUrl / openPrivacyStatementUrl",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "MejsKnbUrXen",
+          "text": "Toggle Developer Tools",
+          "children": [
+            {
+              "id": "07W3NorOdtjF",
+              "text": "→ ACTION workbench.action.toggleDevTools",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "1vWPwzL3KZ5J",
+          "text": "Open Process Explorer",
+          "children": [
+            {
+              "id": "cHKaWdETKvuk",
+              "text": "→ ACTION workbench.action.openProcessExplorer",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "xQ9WPv0a2m0u",
+          "text": "About",
+          "children": [
+            {
+              "id": "YJPYpccHhE7Q",
+              "text": "→ DIALOG workbench.action.showAboutDialog",
+              "children": [],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        }
+      ],
+      "createdAt": 1796619305773,
+      "updatedAt": 1796619305773
+    },
+    {
+      "id": "BSZ2pPahV8Px",
+      "text": "9. Top Title Bar 확장 컨트롤 (Command Center · Layout Controls)",
+      "children": [
+        {
+          "id": "NDlXvhYfLobe",
+          "text": "중앙 · Command Center (CommandCenter)",
+          "children": [
+            {
+              "id": "rYfjSKRyAWku",
+              "text": "Go Back / Go Forward 화살표",
+              "children": [
+                {
+                  "id": "cCD7vO7ontbt",
+                  "text": "→ ACTION workbench.action.navigateBack / navigateForward",
+                  "children": [],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                }
+              ],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            },
+            {
+              "id": "8x9SIc2O45yQ",
+              "text": "통합 검색 · 커맨드 바 (Search for code, files and commands)",
+              "children": [
+                {
+                  "id": "ALT7t9Rf5FVj",
+                  "text": "→ ACTION workbench.action.openCommandCenterDefault",
+                  "children": [],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                }
+              ],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            },
+            {
+              "id": "uBXEe1TPmspK",
+              "text": "Debug Toolbar (조건부 도킹)",
+              "children": [
+                {
+                  "id": "N7P4PsDDSYHl",
+                  "text": "→ SUBMENU DebugToolBar (config.debug.toolBarLocation == commandCenter)",
+                  "children": [],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                }
+              ],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        },
+        {
+          "id": "T8AJpIDgU0n3",
+          "text": "우측 · Layout Controls (LayoutControlMenu)",
+          "children": [
+            {
+              "id": "tno4mh5Va6u3",
+              "text": "Toggle Agent [★ AGY]",
+              "children": [
+                {
+                  "id": "ocS6aRg0jBxE",
+                  "text": "→ ACTION antigravity.openAgent (우측 Agent 패널 토글)",
+                  "children": [],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                }
+              ],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            },
+            {
+              "id": "Envcgft639Su",
+              "text": "Toggle Primary Side Bar",
+              "children": [
+                {
+                  "id": "x1N5kdDEqtju",
+                  "text": "→ ACTION workbench.action.toggleSidebarVisibility",
+                  "children": [],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                }
+              ],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            },
+            {
+              "id": "G3ZwTYLypSnV",
+              "text": "Toggle Panel",
+              "children": [
+                {
+                  "id": "Qxqu5VhFYrcj",
+                  "text": "→ ACTION workbench.action.togglePanel",
+                  "children": [],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                }
+              ],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            },
+            {
+              "id": "tlBO9VlsoQ5l",
+              "text": "Toggle Secondary Side Bar",
+              "children": [
+                {
+                  "id": "PC5mANAv7vSn",
+                  "text": "→ ACTION workbench.action.toggleAuxiliaryBar",
+                  "children": [],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                }
+              ],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            },
+            {
+              "id": "vCYCgbFxJn6Z",
+              "text": "Configure Layout",
+              "children": [
+                {
+                  "id": "Zk0ffY2LT9Gj",
+                  "text": "→ SUBMENU LayoutControlMenuSubmenu (Customize Layout...)",
+                  "children": [],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                }
+              ],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            },
+            {
+              "id": "4k7PGJeohr2r",
+              "text": "Always on Top / Compact Mode (보조 창 전용)",
+              "children": [
+                {
+                  "id": "8YwLohbP2097",
+                  "text": "→ ACTION enable/disableWindowAlwaysOnTop · CompactAuxiliaryWindow",
+                  "children": [],
+                  "createdAt": 1796619305773,
+                  "updatedAt": 1796619305773
+                }
+              ],
+              "createdAt": 1796619305773,
+              "updatedAt": 1796619305773
+            }
+          ],
+          "createdAt": 1796619305773,
+          "updatedAt": 1796619305773
+        }
+      ],
+      "createdAt": 1796619305773,
+      "updatedAt": 1796619305773
+    }
+  ],
+  "defaultView": "bullets",
+  "createdAt": 1796619305773,
+  "updatedAt": 1796619305773
+}
