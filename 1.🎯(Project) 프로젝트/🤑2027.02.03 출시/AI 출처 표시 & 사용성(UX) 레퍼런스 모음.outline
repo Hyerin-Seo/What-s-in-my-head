@@ -1,0 +1,727 @@
+{
+  "version": "1.0.0",
+  "id": "aiRef2026123",
+  "title": "AI 출처 표시 & 사용성(UX) 레퍼런스 모음",
+  "rootNodes": [
+    {
+      "id": "refIntro0001",
+      "text": "📌 수집 목적 : AI가 쓴 글의 근거(출처)를 누구나 믿고 바로 확인할 수 있게 만들고, AI 입력창과 작업 감독 화면을 쉽고 직관적으로 설계하기 위해 모은 핵심 레퍼런스 6곳입니다.",
+      "children": [],
+      "isFolded": false,
+      "note": "공유된 7개 탭 중 중복된 Agentic Design 2개를 합쳐 고유 6개 사이트로 정리했습니다.\n",
+      "createdAt": 1796269800000,
+      "updatedAt": 1796271425933
+    },
+    {
+      "id": "01ZbraOASrPn",
+      "text": "https://share.gemini.google/4oCR6PVjYt4y",
+      "children": [
+        {
+          "id": "vgF96VTZITaz",
+          "text": "↑↑↑ 위 제미나이 대화를 통해 뽑은 레퍼런스로, 추가 대화를 통해 더 폭넓은 ax 레퍼런스 수집한다면 대.환.영",
+          "children": [],
+          "createdAt": 1796271432428,
+          "updatedAt": 1796271484788
+        }
+      ],
+      "createdAt": 1796271428978,
+      "updatedAt": 1796271430192
+    },
+    {
+      "id": "refSum000001",
+      "text": "📊 한눈에 보는 6개 레퍼런스 요약",
+      "children": [
+        {
+          "id": "refSumItem01",
+          "text": "1. UI Patterns — 출처 표시의 기본 원칙 (어디가 원문이고 어디가 AI 추측인지 구분)",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1796269800000,
+          "updatedAt": 1796269800000
+        },
+        {
+          "id": "refSumItem02",
+          "text": "2. Brightwave — 실전 문서 근거 연결 (PDF·엑셀 원본 위치를 화면 이동 없이 바로 확인)",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1796269800000,
+          "updatedAt": 1796269800000
+        },
+        {
+          "id": "refSumItem03",
+          "text": "3. Telerik Design System — 출처 버튼 상세 디자인 (단일/다중 출처 칩과 미리보기 팝업)",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1796269800000,
+          "updatedAt": 1796269800000
+        },
+        {
+          "id": "refSumItem04",
+          "text": "4. The Shape of AI — AI 화면 설계 도감 (AI 서비스에 쓰이는 화면 패턴을 6가지로 분류)",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1796269800000,
+          "updatedAt": 1796269800000
+        },
+        {
+          "id": "refSumItem05",
+          "text": "5. AI UX Playground — 유명 AI 입력창 분석 (제미나이 등 실제 서비스의 장단점 해부)",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1796269800000,
+          "updatedAt": 1796269800000
+        },
+        {
+          "id": "refSumItem06",
+          "text": "6. Agentic Design — AI 자율 작업 감독 방식 (AI가 알아서 일하되 문제 시 사람이 개입)",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1796269800000,
+          "updatedAt": 1796269800000
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "h1",
+      "createdAt": 1796269800000,
+      "updatedAt": 1796269800000
+    },
+    {
+      "id": "refSite00001",
+      "text": "★1. UI Patterns — AI 출처 표시의 기본 원칙",
+      "children": [
+        {
+          "id": "refS1Link001",
+          "text": "링크 : https://ui-patterns.com/patterns/SourceCitations",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1796269800000,
+          "updatedAt": 1796269800000
+        },
+        {
+          "id": "refS1Why0001",
+          "text": "한줄 요약 : 사용자가 AI 답변 중 '믿어도 되는 부분'과 '직접 확인해야 할 부분'을 헷갈리지 않게 보여주는 교과서 가이드",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1796269800000,
+          "updatedAt": 1796269800000
+        },
+        {
+          "id": "refS1Pts0001",
+          "text": "핵심 포인트",
+          "children": [
+            {
+              "id": "refS1Pt00001",
+              "text": "문장 끝마다 [1], [2] 같은 번호를 붙여 어떤 자료에서 온 말인지 바로 연결",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1796269800000,
+              "updatedAt": 1796269800000
+            },
+            {
+              "id": "refS1Pt00002",
+              "text": "원문 그대로 가져온 내용(Read)과 AI가 추측한 내용(Inferred)을 눈으로 딱 구분",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1796269800000,
+              "updatedAt": 1796269800000
+            },
+            {
+              "id": "refS1Pt00003",
+              "text": "정확도를 '83%' 같은 숫자 대신 '보통 수준'처럼 이해하기 쉬운 말로 안내",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1796269800000,
+              "updatedAt": 1796269800000
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1796269800000,
+          "updatedAt": 1796269800000
+        },
+        {
+          "id": "refS1Img0001",
+          "text": "화면 캡처 (문장별 [1][2] 번호 출처 예시)",
+          "children": [],
+          "isFolded": false,
+          "file": {
+            "target": "ui-patterns-source-citations.png"
+          },
+          "createdAt": 1796269800000,
+          "updatedAt": 1796269800000
+        },
+        {
+          "id": "LvpqG3XqTekc",
+          "text": "show, don't tell 의 comment 구현 어떻게 할지에 대한 아이디어 (like comos + my.mind tag)",
+          "children": [],
+          "file": {
+            "target": "Pasted image 20261203125607.png"
+          },
+          "createdAt": 1796270167218,
+          "updatedAt": 1796270694773
+        },
+        {
+          "id": "RAaHb4eXjUqH",
+          "text": "Cosmos",
+          "children": [],
+          "file": {
+            "target": "Pasted image 20261203125925.png"
+          },
+          "createdAt": 1796270365638,
+          "updatedAt": 1796270399485
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "h1",
+      "note": "https://ui-patterns.com/patterns/SourceCitations",
+      "createdAt": 1796269800000,
+      "updatedAt": 1796271277426
+    },
+    {
+      "id": "refSite00002",
+      "text": "★★2. Brightwave — 실제로 먹히는 AI 출처 기능 구축 사례",
+      "children": [
+        {
+          "id": "refS2Link001",
+          "text": "링크 : https://www.brightwave.io/blog/citations",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1796269800000,
+          "updatedAt": 1796269800000
+        },
+        {
+          "id": "refS2Why0001",
+          "text": "한줄 요약 : 보고서 옆에 PDF·엑셀 원본을 띄워두고, AI가 쓴 문장의 정확한 근거 위치를 형광펜처럼 바로 짚어주는 실전 사례",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1796269800000,
+          "updatedAt": 1796269800000
+        },
+        {
+          "id": "refS2Pts0001",
+          "text": "핵심 포인트",
+          "children": [
+            {
+              "id": "refS2Pt00001",
+              "text": "파일 종류별 정확한 위치 연결 : PDF는 네모 영역, 엑셀은 특정 칸, 일반 문서는 글자 위치까지 콕 집어 표시",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1796269800000,
+              "updatedAt": 1796269800000
+            },
+            {
+              "id": "refS2Pt00002",
+              "text": "화면 이동 없는 즉시 확인 : 다른 탭으로 넘어가지 않고 옆 화면에서 바로 원본을 대조",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1796269800000,
+              "updatedAt": 1796269800000
+            },
+            {
+              "id": "refS2Pt00003",
+              "text": "엉뚱한 출처 방지 : 여러 자료를 합쳐 쓴 문장도 근거가 진짜 맞는지 자동으로 두 번 검사",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1796269800000,
+              "updatedAt": 1796269800000
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1796269800000,
+          "updatedAt": 1796269800000
+        },
+        {
+          "id": "refS2Img0001",
+          "text": "화면 캡처 (좌측 PDF 원본 · 우측 AI 보고서 형광펜 연동 화면)",
+          "children": [],
+          "isFolded": false,
+          "file": {
+            "target": "brightwave-citations.png"
+          },
+          "createdAt": 1796269800000,
+          "updatedAt": 1796269800000
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "h1",
+      "note": "https://www.brightwave.io/blog/citations",
+      "createdAt": 1796269800000,
+      "updatedAt": 1796271253425
+    },
+    {
+      "id": "refSite00003",
+      "text": "★★3. Telerik Design System — 출처 버튼(Citation) UI 상세 설계",
+      "children": [
+        {
+          "id": "refS3Link001",
+          "text": "링크 : https://www.telerik.com/design-system/docs/components/citation/",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1796269800000,
+          "updatedAt": 1796269800000
+        },
+        {
+          "id": "refS3Why0001",
+          "text": "한줄 요약 : 출처 버튼을 실제로 어떻게 생기고 어떻게 움직이게 만들지 그대로 참고할 수 있는 부품(컴포넌트) 설명서",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1796269800000,
+          "updatedAt": 1796269800000
+        },
+        {
+          "id": "2BUmtabpVJSU",
+          "text": "https://www.telerik.com/design-system/docs/",
+          "children": [
+            {
+              "id": "wt0XMpTwiFZI",
+              "text": "데모부터 각 ui 컴포넌트별 설명까지 프론트 개발 당시 보던 딱 docs 그자체였음.",
+              "children": [],
+              "createdAt": 1796271082996,
+              "updatedAt": 1796271112325
+            }
+          ],
+          "createdAt": 1796271080274,
+          "updatedAt": 1796271082517
+        },
+        {
+          "id": "refS3Pts0001",
+          "text": "핵심 포인트",
+          "children": [
+            {
+              "id": "refS3Pt00001",
+              "text": "출처 개수별 표시 : 출처가 1개면 이름만 표시, 여러 개면 '대표 출처 +5' 형태로 깔끔하게 묶음",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1796269800000,
+              "updatedAt": 1796269800000
+            },
+            {
+              "id": "refS3Pt00002",
+              "text": "글 흐름 안 끊는 미리보기 : 마우스를 올리거나 누르면 작은 미리보기 창이 뜨고, 화살표(← →)로 여러 출처를 넘겨봄",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1796269800000,
+              "updatedAt": 1796269800000
+            },
+            {
+              "id": "refS3Pt00003",
+              "text": "보너스 참고 : 왼쪽 메뉴에 AI 생각 과정, 도구 실행 표시 등 다른 AI 화면 부품들도 같이 정리되어 있음",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1796269800000,
+              "updatedAt": 1796269800000
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1796269800000,
+          "updatedAt": 1796269800000
+        },
+        {
+          "id": "refS3Img0001",
+          "text": "화면 캡처 (단일 출처 vs 다중 출처 +5 미리보기 팝업 비교)",
+          "children": [],
+          "isFolded": false,
+          "file": {
+            "target": "telerik-citation-component.png"
+          },
+          "createdAt": 1796269800000,
+          "updatedAt": 1796269800000
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "h1",
+      "note": "https://www.telerik.com/design-system/docs/components/citation/",
+      "createdAt": 1796269800000,
+      "updatedAt": 1796271250903
+    },
+    {
+      "id": "refSite00004",
+      "text": "★★4. The Shape of AI — AI 화면 패턴 백과사전",
+      "children": [
+        {
+          "id": "refS4Link001",
+          "text": "링크 : https://www.shapeof.ai/",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1796269800000,
+          "updatedAt": 1796269800000
+        },
+        {
+          "id": "refS4Why0001",
+          "text": "한줄 요약 : '요즘 잘 나가는 AI 서비스들은 화면을 어떻게 짜지?'를 6가지 큰 주제로 모아둔 그림 도감",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1796269800000,
+          "updatedAt": 1796269800000
+        },
+        {
+          "id": "refS4Pts0001",
+          "text": "핵심 포인트",
+          "children": [
+            {
+              "id": "refS4Pt00001",
+              "text": "AI 화면 요소를 6묶음으로 정리 : 시작 안내(Wayfinders), 입력(Inputs), 세부 조절(Tuners), 통제·검증(Governors), 신뢰 요소(Trust builders), AI 표시(Identifiers)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1796269800000,
+              "updatedAt": 1796269800000
+            },
+            {
+              "id": "refS4Pt00002",
+              "text": "특히 'Governors(통제·검증)' 메뉴에 출처 표시, 참고 자료, AI 생각 흐름, 검증 버튼 아이디어가 잘 모여 있음",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1796269800000,
+              "updatedAt": 1796269800000
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1796269800000,
+          "updatedAt": 1796269800000
+        },
+        {
+          "id": "refS4Img0001",
+          "text": "화면 캡처 (6대 카테고리 메뉴 및 시각 카드 목록)",
+          "children": [],
+          "isFolded": false,
+          "file": {
+            "target": "shape-of-ai.png"
+          },
+          "createdAt": 1796269800000,
+          "updatedAt": 1796269800000
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "h1",
+      "note": "https://www.shapeof.ai/",
+      "createdAt": 1796269800000,
+      "updatedAt": 1796271268224
+    },
+    {
+      "id": "refSite00005",
+      "text": "★★★5. AI UX Playground — 실제 AI 서비스 입력창 해부 (Gemini 편)",
+      "children": [
+        {
+          "id": "refS5Link001",
+          "text": "링크 : https://aiuxplayground.com/teardowns/gemini/composer",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1796269800000,
+          "updatedAt": 1796269800000
+        },
+        {
+          "id": "refS5Why0001",
+          "text": "한줄 요약 : 제미나이·챗GPT·클로드 같은 실제 AI 입력창을 뜯어보며 '따라할 점'과 '피할 점'을 딱 짚어주는 실무 리뷰",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1796269800000,
+          "updatedAt": 1796269800000
+        },
+        {
+          "id": "refS5Pts0001",
+          "text": "핵심 포인트",
+          "children": [
+            {
+              "id": "refS5Pt00001",
+              "text": "첫 화면은 무조건 단순하게 : 복잡한 버튼 없이 입력창 하나만 띄워 누구나 바로 타이핑 가능",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1796269800000,
+              "updatedAt": 1796269800000
+            },
+            {
+              "id": "refS5Pt00002",
+              "text": "버튼 역할 분리 : 왼쪽 '+'는 파일·도구 추가, 오른쪽은 AI 모델·깊이 선택으로 헷갈리지 않게 배치",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1796269800000,
+              "updatedAt": 1796269800000
+            },
+            {
+              "id": "refS5Pt00003",
+              "text": "실무 기획 체크표 제공 : 잘한 점 / 아쉬운 점 / 따라할 것 / 버릴 것 순서로 정리되어 의사결정에 바로 활용 가능",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1796269800000,
+              "updatedAt": 1796269800000
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1796269800000,
+          "updatedAt": 1796269800000
+        },
+        {
+          "id": "refS5Img0001",
+          "text": "화면 캡처 (Gemini 입력창 기본 화면 및 잘한 점 분석)",
+          "children": [],
+          "isFolded": false,
+          "file": {
+            "target": "aiuxplayground-gemini-composer.png"
+          },
+          "createdAt": 1796269800000,
+          "updatedAt": 1796269800000
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "h1",
+      "note": "https://aiuxplayground.com/teardowns/gemini/composer",
+      "createdAt": 1796269800000,
+      "updatedAt": 1796271264021
+    },
+    {
+      "id": "1s3yW5EHQKJL",
+      "text": "https://aiuxplayground.com/",
+      "children": [],
+      "createdAt": 1796271188491,
+      "updatedAt": 1796271194156
+    },
+    {
+      "id": "UJl2eHD2cb7E",
+      "text": "그냥 이 사이트 그대로 가져갈게. 디자인 / 구성 / 글 작성 방식 모든 부분에서 합격!",
+      "children": [],
+      "createdAt": 1796271196606,
+      "updatedAt": 1796271220753
+    },
+    {
+      "id": "PMwWlB4WcJHo",
+      "text": "여기 탭들 눌러보면 그냥 감탄임 holy!",
+      "children": [],
+      "file": {
+        "target": "Pasted image 20261203131602.png"
+      },
+      "createdAt": 1796271362390,
+      "updatedAt": 1796271380266
+    },
+    {
+      "id": "refSite00006",
+      "text": "★6. Agentic Design — AI 자율 작업 감독 방식 (Human On the Loop)",
+      "children": [
+        {
+          "id": "refS6Link001",
+          "text": "링크 : https://agentic-design.ai/patterns/ui-ux-patterns/human-on-the-loop",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1796269800000,
+          "updatedAt": 1796269800000
+        },
+        {
+          "id": "refS6Why0001",
+          "text": "한줄 요약 : AI가 일일이 사람 허락을 기다리지 않고 알아서 진행하되, 이상 상황이 생기면 사람이 즉시 멈추고 개입하는 운영 설계법",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1796269800000,
+          "updatedAt": 1796269800000
+        },
+        {
+          "id": "refS6Pts0001",
+          "text": "핵심 포인트",
+          "children": [
+            {
+              "id": "refS6Pt00001",
+              "text": "매번 승인(HITL) vs 감독·개입(HOTL) : 속도가 중요한 업무는 AI가 먼저 달리고, 위험 신호가 뜰 때만 사람이 브레이크를 밟는 구조",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1796269800000,
+              "updatedAt": 1796269800000
+            },
+            {
+              "id": "refS6Pt00002",
+              "text": "주의할 점(Watch out) : 평소 별일이 없으면 사람이 화면을 놓치기 쉬우므로, 알림·긴급 정지 버튼이 눈에 잘 띄어야 함",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1796269800000,
+              "updatedAt": 1796269800000
+            },
+            {
+              "id": "refS6Pt00003",
+              "text": "함께 참고할 AI 화면 키워드 : 필요한 정보만 단계별 공개, 확신도 시각화, 승인 대기함 등 32개 표준 패턴 수록",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1796269800000,
+              "updatedAt": 1796269800000
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1796269800000,
+          "updatedAt": 1796269800000
+        },
+        {
+          "id": "refS6Img0001",
+          "text": "화면 캡처 (Human On the Loop 30초 요약 및 좌측 32개 UI/UX 패턴 메뉴)",
+          "children": [],
+          "isFolded": false,
+          "file": {
+            "target": "agentic-design-hotl.png"
+          },
+          "createdAt": 1796269800000,
+          "updatedAt": 1796269800000
+        },
+        {
+          "id": "refS6Ax00001",
+          "text": "실무에 바로 써먹는 AX(에이전트 UX) 핵심 용어 4개 축 (UI/UX 32개 중 엄선)",
+          "children": [
+            {
+              "id": "refS6AxG0001",
+              "text": "1. 통제권 & 승인 흐름 (Control & Oversight)",
+              "children": [
+                {
+                  "id": "refS6Ax10001",
+                  "text": "㉮ Human-in-the-Loop (HITL) : 매 단계 사람이 직접 승인해야 다음으로 넘어가는 구조",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1796271000000,
+                  "updatedAt": 1796271000000
+                },
+                {
+                  "id": "refS6Ax10002",
+                  "text": "㉯ Human-on-the-Loop (HOTL) : AI가 알아서 진행하되 이상 신호나 예외가 뜰 때만 사람이 개입하는 감독 구조",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1796271000000,
+                  "updatedAt": 1796271000000
+                },
+                {
+                  "id": "refS6Ax10003",
+                  "text": "㉰ Approval Queues & Escalation Chains (AQE) : AI가 만든 초안·작업을 대기열에 쌓아두고 단계별로 승인·반려하는 흐름",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1796271000000,
+                  "updatedAt": 1796271000000
+                },
+                {
+                  "id": "refS6Ax10004",
+                  "text": "㉱ Mixed-Initiative Interface (MIP) : 채팅처럼 턴을 주고받지 않고 같은 문서·화면 위에서 사람과 AI가 주도권을 넘나들며 공동 작업",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1796271000000,
+                  "updatedAt": 1796271000000
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1796271000000,
+              "updatedAt": 1796271000000
+            },
+            {
+              "id": "refS6AxG0002",
+              "text": "2. 근거(Citation) & 신뢰도 시각화 (Trust & Reasoning)",
+              "children": [
+                {
+                  "id": "refS6Ax20001",
+                  "text": "㉮ Trust and Transparency Patterns (TTP) : 출처 표시·작업 이력 공개 등 사용자가 AI를 믿게 만드는 패턴 묶음",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1796271000000,
+                  "updatedAt": 1796271000000
+                },
+                {
+                  "id": "refS6Ax20002",
+                  "text": "㉯ Confidence Visualization (CVP) : AI의 확신도나 근거 일치 정도를 눈으로 바로 보이게 표현",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1796271000000,
+                  "updatedAt": 1796271000000
+                },
+                {
+                  "id": "refS6Ax20003",
+                  "text": "㉰ Visual Reasoning Patterns (VRP) : AI가 여러 자료를 엮어 결론 내린 논리 과정을 글 대신 그림·도식으로 보여줌",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1796271000000,
+                  "updatedAt": 1796271000000
+                },
+                {
+                  "id": "refS6Ax20004",
+                  "text": "㉱ Agent Status & Activity UI (ASP) : AI가 지금 어떤 문서를 읽고 어떤 도구를 실행 중인지 실시간 상태 표시",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1796271000000,
+                  "updatedAt": 1796271000000
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1796271000000,
+              "updatedAt": 1796271000000
+            },
+            {
+              "id": "refS6AxG0003",
+              "text": "3. 정보 노출 & 컨텍스트 관리 (Disclosure & Context)",
+              "children": [
+                {
+                  "id": "refS6Ax30001",
+                  "text": "㉮ Progressive Disclosure UI (PDP) : 요약 → 마우스 미리보기 → 원문 강조처럼 화면을 가리지 않고 필요한 깊이만큼만 단계별 공개",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1796271000000,
+                  "updatedAt": 1796271000000
+                },
+                {
+                  "id": "refS6Ax30002",
+                  "text": "㉯ Context Window Management UI (CWM) : AI가 현재 참고 중인 문서·폴더·기억을 사용자가 직접 켜고 끄며 통제",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1796271000000,
+                  "updatedAt": 1796271000000
+                },
+                {
+                  "id": "refS6Ax30003",
+                  "text": "㉰ Generative UI (GenUI) : 긴 글 대신 상황에 맞는 비교표·카드·차트 화면을 AI가 즉석에서 그려서 제시",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1796271000000,
+                  "updatedAt": 1796271000000
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1796271000000,
+              "updatedAt": 1796271000000
+            },
+            {
+              "id": "refS6AxG0004",
+              "text": "4. 협업 & 예외 처리 (Collaboration & Recovery)",
+              "children": [
+                {
+                  "id": "refS6Ax40001",
+                  "text": "㉮ Agent Collaboration UX (ACX) : 여러 AI가 역할을 나눠 일할 때 그 과정을 사용자에게 깔끔하게 정리해 보여줌",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1796271000000,
+                  "updatedAt": 1796271000000
+                },
+                {
+                  "id": "refS6Ax40002",
+                  "text": "㉯ Error Handling and Recovery (ERP) : AI가 잘못된 근거를 잡거나 실패했을 때 전체를 날리지 않고 해당 단계만 되돌려 수정",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1796271000000,
+                  "updatedAt": 1796271000000
+                },
+                {
+                  "id": "refS6Ax40003",
+                  "text": "㉰ Ambient Agent Patterns (AAP) : 일일이 명령하지 않아도 백그라운드에서 조용히 자료를 정리·감시하다 필요할 때만 결과 알림",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1796271000000,
+                  "updatedAt": 1796271000000
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1796271000000,
+              "updatedAt": 1796271000000
+            }
+          ],
+          "isFolded": true,
+          "note": "개발자용 기술 문서 톤이라 기본 탭이 딱딱해 보이지만, 중간의 Flow Visualization·Interactive Demo 탭을 누르면 도식과 데모를 볼 수 있음 (https://agentic-design.ai/patterns/ui-ux-patterns)",
+          "createdAt": 1796271000000,
+          "updatedAt": 1796271000000
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "h1",
+      "note": "https://agentic-design.ai/patterns/ui-ux-patterns/human-on-the-loop (중복 탭 2개 통합)",
+      "createdAt": 1796269800000,
+      "updatedAt": 1796271281765
+    }
+  ],
+  "defaultView": "bullets",
+  "createdAt": 1796269800000,
+  "updatedAt": 1796271484789
+}
