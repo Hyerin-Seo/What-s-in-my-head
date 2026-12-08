@@ -1,0 +1,461 @@
+{
+  "version": "1.0.0",
+  "id": "ooh8J2Vi31nC",
+  "title": "Object-Oriented UX",
+  "rootNodes": [
+    {
+      "id": "mlhWN3SWalz1",
+      "text": "저자의 아이디어 발단",
+      "children": [
+        {
+          "id": "irasKPIUT8V2",
+          "text": "2012년 급박한 일정에서 나온 아이디어와 프로토타입 - 향후 다듬어진 개념도",
+          "children": [
+            {
+              "id": "4JyB4FDCBhJ0",
+              "text": "BEFORE_2012년 처음 CNN 페이지_초기 프로토타입",
+              "children": [],
+              "file": {
+                "target": "Pasted image 20261207231121.png"
+              },
+              "createdAt": 1796652662245,
+              "updatedAt": 1796652798180
+            },
+            {
+              "id": "DGnnNsd70Qn4",
+              "text": "AFTER_시스템 중심 기획_OOUX 잡힌 후",
+              "children": [],
+              "isFolded": false,
+              "file": {
+                "target": "Pasted image 20261207231056.png"
+              },
+              "createdAt": 1796652314839,
+              "updatedAt": 1796652808189
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1796652690635,
+          "updatedAt": 1796652717261
+        }
+      ],
+      "isFolded": true,
+      "createdAt": 1796652314839,
+      "updatedAt": 1796652649746
+    },
+    {
+      "id": "scWCXsDZVrT6",
+      "text": "Mobile first, content first, and objects first",
+      "children": [
+        {
+          "id": "abU2nQmMhqnQ",
+          "text": "이러한 접근 방식은 콘텐츠 퍼스트(content first), 즉 ‘캔버스 인(canvas-in)’ 디자인이 아닌 ‘콘텐츠 아웃(content-out) 디자인’ 개념과도 아주 잘 맞물립니다",
+          "children": [
+            {
+              "id": "1IF3TcGvBUru",
+              "text": "https://adactio.com/journal/4523",
+              "children": [],
+              "createdAt": 1796653099937,
+              "updatedAt": 1796653102173
+            }
+          ],
+          "createdAt": 1796653040667,
+          "updatedAt": 1796653100908
+        },
+        {
+          "id": "yzmYJeL7wvMK",
+          "text": "모바일 퍼스트란 단순히 ‘강제 우선순위 지정(forced prioritization)’을 의미, 레이아웃은 나중에 생각",
+          "children": [],
+          "createdAt": 1796653067300,
+          "updatedAt": 1796653137649
+        },
+        {
+          "id": "S2YCZlZ5ronz",
+          "text": "개념 정의",
+          "children": [
+            {
+              "id": "ekAXTwAyQLEd",
+              "text": "모바일 퍼스트 (Mobile First): ",
+              "children": [
+                {
+                  "id": "qNCtA8Vfg7W6",
+                  "text": "단순히 \"모바일 화면부터 만든다\"가 아니라, \"좁은 화면(1단 세로 줄)에 다 못 넣으니, 가장 중요한 것부터 순서대로 줄을 세워라(강제 우선순위)\"라는 사고방식입니다.",
+                  "children": [],
+                  "createdAt": 1796653536048,
+                  "updatedAt": 1796653536387
+                }
+              ],
+              "nodeType": "bullet",
+              "createdAt": 1796653517229,
+              "updatedAt": 1796653536048
+            },
+            {
+              "id": "osMTC03bD23J",
+              "text": "캔버스 인 (Canvas-in) 디자인: ",
+              "children": [
+                {
+                  "id": "GgC7YEDVatST",
+                  "text": "옛날 방식입니다. \"일단 빈 도화지(데스크톱 화면 틀, 상단 바, 좌측 사이드바, 우측 패널 등)를 먼저 예쁘게 쪼개 놓고, 그 빈칸에 맞춰서 글과 기능을 구겨 넣는 방식\"입니다.",
+                  "children": [],
+                  "createdAt": 1796653539970,
+                  "updatedAt": 1796653540162
+                }
+              ],
+              "nodeType": "bullet",
+              "createdAt": 1796653517229,
+              "updatedAt": 1796653539970
+            },
+            {
+              "id": "YHGqaDWdBPlb",
+              "text": "콘텐츠 아웃 (Content-out) 디자인: ",
+              "children": [
+                {
+                  "id": "61y3ST3lhey4",
+                  "text": "반대로 \"안에 들어갈 알맹이(글, 데이터)의 크기와 중요도를 먼저 정한 뒤, 그 알맹이를 담을 그릇(화면 레이아웃)을 바깥쪽으로 확장해 나가는 방식\"입니다. (현재 백그라운드 탭에 열어두신 제레미 키스의 글이 바로 이 개념입니다!)",
+                  "children": [],
+                  "createdAt": 1796653543307,
+                  "updatedAt": 1796653543407
+                }
+              ],
+              "nodeType": "bullet",
+              "createdAt": 1796653517229,
+              "updatedAt": 1796653543307
+            },
+            {
+              "id": "fDjTQcclxIW1",
+              "text": "Evergreen copy: 서비스 소개글, 이용약관처럼 기획자가 미리 다 써놓을 수 있는 고정된 글입니다.",
+              "children": [],
+              "nodeType": "bullet",
+              "createdAt": 1796653589162,
+              "updatedAt": 1796653592425
+            },
+            {
+              "id": "sRJbog9tl7rO",
+              "text": "Instantiated objects: 쇼핑몰의 상품, 뉴스 기사, 그리고 지금 만드시는 툴의 노트·에이전트 실행 기록처럼 사용자가 쓰면서 무한히 찍어내는 개별 데이터입니다.",
+              "children": [],
+              "nodeType": "bullet",
+              "createdAt": 1796653589162,
+              "updatedAt": 1796653592425
+            }
+          ],
+          "createdAt": 1796653520955,
+          "updatedAt": 1796653526785
+        }
+      ],
+      "isFolded": true,
+      "createdAt": 1796653037600,
+      "updatedAt": 1796653064228
+    },
+    {
+      "id": "MelzjPvMQbqO",
+      "text": "여러가지 OOUX 의 강력한 기능!",
+      "children": [
+        {
+          "id": "Dl8ay26LZqUC",
+          "text": "하이라이트: 가장 강력한 무기 '맥락적 내비게이션(Contextual Navigation)'",
+          "children": [
+            {
+              "id": "HwDncW3f1Vzc",
+              "text": "저자가 개인적으로 가장 좋아하는 이유라며 비중 있게 다루는 대목입니다.",
+              "children": [],
+              "nodeType": "bullet",
+              "createdAt": 1796653902798,
+              "updatedAt": 1796653941040
+            },
+            {
+              "id": "49kw873OXfMf",
+              "text": "상단 메뉴(Navigation)의 한계: 모바일에서는 햄버거 메뉴 속에 숨겨지고, 17인치 큰 모니터에서도 사용자는 처음 들어오면 상단 메뉴를 무시하고 화면 본문의 큼직한 콘텐츠(객체)부터 클릭합니다. (\"상단 내비게이션은 비상구(Fire escape)일 뿐이다\" — Val Jencks)",
+              "children": [],
+              "nodeType": "bullet",
+              "createdAt": 1796653902798,
+              "updatedAt": 1796653960897
+            },
+            {
+              "id": "K8ekwk28CCU0",
+              "text": "콘텐츠를 통한 콘텐츠 탐색: 메뉴바나 검색창에 의존하지 않고, 객체와 객체 사이의 연결고리를 타고 끊김 없이 탐색하게 만들어야 합니다.",
+              "children": [
+                {
+                  "id": "ysQHw3ShtIKE",
+                  "text": "예시, 요리 사이트 예시 다이어그램: 사용자가 레시피(Recipe)를 보다가 → 그 레시피를 쓴 셰프(Chef)의 다른 요리로 넘어가고 → 그 셰프가 즐겨 쓰는 재료(Ingredient)를 클릭해 또 다른 레시피로 넘어가는 식으로 막다른 길 없이 탐험하게 만듭니다.",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1796653902798,
+                  "updatedAt": 1796653955860
+                }
+              ],
+              "nodeType": "bullet",
+              "createdAt": 1796653902798,
+              "updatedAt": 1796653960897
+            }
+          ],
+          "isFolded": true,
+          "createdAt": 1796653908648,
+          "updatedAt": 1796653923308
+        }
+      ],
+      "nodeType": "bullet",
+      "createdAt": 1796653902798,
+      "updatedAt": 1796653919729
+    },
+    {
+      "id": "y7uBRehrupnW",
+      "text": "Object Mapping",
+      "children": [
+        {
+          "id": "9DL2m4pwh9jZ",
+          "text": "정의: 전통적인 콘텐츠가 아닌 ‘소프트웨어/시스템’을 설계하는 디자이너들을 위한 콘텐츠 모델링(Content Modeling) 실전 프로세스입니다.",
+          "children": [],
+          "createdAt": 1796654275966,
+          "updatedAt": 1796654275966
+        },
+        {
+          "id": "Ij7Ac9GbsF6L",
+          "text": "핵심 원칙: 화면 템플릿이나 UI 패턴 같은 구현 시스템(Systems of implementation)을 만들기 전에, 사용자의 멘탈 모델과 일치하는 현실 세계의 객체 시스템(System of real-world objects)부터 먼저 설계해야 한다는 점을 강조합니다.",
+          "children": [],
+          "nodeType": "bullet",
+          "createdAt": 1796654259061,
+          "updatedAt": 1796654272084
+        },
+        {
+          "id": "ecNOwmPZ30zu",
+          "text": "준비물: 팀원들과 함께 화이트보드 앞에 모여 포스트잇(Sticky notes)을 꺼내는 것으로 시작합니다.",
+          "children": [],
+          "nodeType": "bullet",
+          "createdAt": 1796654259061,
+          "updatedAt": 1796654272084
+        },
+        {
+          "id": "5UpCX21lMPBx",
+          "text": "프로세스",
+          "children": [
+            {
+              "id": "Auxp231m5yxj",
+              "text": "STEP 1 : Extract objects from goals",
+              "children": [
+                {
+                  "id": "7s375mYzMIWG",
+                  "text": "막연한 브레인스토밍 대신 ‘프로젝트 기획안(Brief)’에서 시작",
+                  "children": [],
+                  "file": {
+                    "target": "Pasted image 20261207233937.png"
+                  },
+                  "createdAt": 1796654376250,
+                  "updatedAt": 1796654388517
+                },
+                {
+                  "id": "7Z0gKU7n8g6M",
+                  "text": "예시 시나리오: DIY 홈 인테리어 사용자(DIYers)와 인테리어 제품 브랜드(Brands)를 연결해 주는 앱. (과제를 올리고, 브랜드가 제품 기반 해결책을 제안하며, 댓글을 달고 과제를 완료하는 서비스)",
+                  "children": [],
+                  "createdAt": 1796654413754,
+                  "updatedAt": 1796654414043
+                },
+                {
+                  "id": "SZAH5SUoNknR",
+                  "text": "STEP 1의 최종 산출물: 파란색 포스트잇(Blue Stickies)",
+                  "children": [
+                    {
+                      "id": "EfszarPY1rdN",
+                      "text": "파란 포스트잇으로 뽑아낸 명사 리스트",
+                      "children": [],
+                      "file": {
+                        "target": "Pasted image 20261207234313.png"
+                      },
+                      "createdAt": 1796654584860,
+                      "updatedAt": 1796654608896
+                    },
+                    {
+                      "id": "irAoFy4wobDn",
+                      "text": "이렇게 10~15분간 걸러낸 핵심 객체들(Challenge, Solution, Product, DIYer, Brand, Comment)을 각각 파란색 포스트잇 한 장씩에 적어 벽에 붙이면서 STEP 1이 마무리됩니다.",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1796654579121,
+                      "updatedAt": 1796654583656
+                    }
+                  ],
+                  "nodeType": "bullet",
+                  "createdAt": 1796654579121,
+                  "updatedAt": 1796654579121
+                }
+              ],
+              "isFolded": true,
+              "createdAt": 1796654204491,
+              "updatedAt": 1796654331522
+            },
+            {
+              "id": "Qcl4bgZmTYpO",
+              "text": "STEP 2 : Define core content of objects",
+              "children": [
+                {
+                  "id": "dQ65VkKiAWRf",
+                  "text": "객체의 핵심 콘텐츠와 메타데이터 정의 예시",
+                  "children": [],
+                  "file": {
+                    "target": "Pasted image 20261207234535.png"
+                  },
+                  "createdAt": 1796654694346,
+                  "updatedAt": 1796654792734
+                },
+                {
+                  "id": "6mRH4uWkldT0",
+                  "text": "포스트잇 색깔 구분법:",
+                  "children": [
+                    {
+                      "id": "oBvKNjCFNNpO",
+                      "text": "노란색 포스트잇 (Core Content): 제목, 설명, 이미지처럼 객체를 이루는 핵심 콘텐츠.",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1796654764247,
+                      "updatedAt": 1796654767312
+                    },
+                    {
+                      "id": "XtLu5uI9UMYx",
+                      "text": "빨간색 포스트잇 (Metadata): 사용자가 정렬(Sort)하거나 필터링(Filter)할 기준이 되는 데이터(예: 좋아요 수, 날짜, 예산 범위 등).",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1796654764247,
+                      "updatedAt": 1796654767312
+                    },
+                    {
+                      "id": "7ofH9AxiMzWC",
+                      "text": "(팁: 확신이 없는 요소는 일단 물음표(?)를 붙여서 적어두고 다음으로 넘어갑니다.)",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1796654764247,
+                      "updatedAt": 1796654767312
+                    }
+                  ],
+                  "nodeType": "bullet",
+                  "createdAt": 1796654764247,
+                  "updatedAt": 1796654764247
+                }
+              ],
+              "isFolded": true,
+              "createdAt": 1796654678567,
+              "updatedAt": 1796654693359
+            },
+            {
+              "id": "DYD20sQUkhPi",
+              "text": "STEP 3:  Nest objects for cross-linking",
+              "children": [
+                {
+                  "id": "awmCwvEx9Wbx",
+                  "text": "\"한 객체 안에 다른 어떤 객체들이 들어갈(중첩될) 수 있는가?\"를 사고 실험하며 객체 간 관계를 정의",
+                  "children": [],
+                  "file": {
+                    "target": "Pasted image 20261207234846.png"
+                  },
+                  "createdAt": 1796654925646,
+                  "updatedAt": 1796654950275
+                }
+              ],
+              "isFolded": true,
+              "createdAt": 1796654849143,
+              "updatedAt": 1796654860352
+            },
+            {
+              "id": "Yhdvdo17xRuz",
+              "text": "STEP 4: Forced ranking",
+              "children": [
+                {
+                  "id": "cjGkbpWUq5mE",
+                  "text": "강제 우선순위 지정_레이아웃NONO_정보의 중요도YES!",
+                  "children": [],
+                  "file": {
+                    "target": "Pasted image 20261207235024.png"
+                  },
+                  "createdAt": 1796655013902,
+                  "updatedAt": 1796655081842
+                },
+                {
+                  "id": "EG6N4ubOoHaJ",
+                  "text": "핵심 작업: 앞 단계에서 각각 따로 적어둔 노란색·빨간색·중첩된 파란색 포스트잇들을 가장 중요한 것부터 덜 중요한 순서대로 위에서 아래로 일렬로 재배치합니다.",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1796655032416,
+                  "updatedAt": 1796655032416
+                },
+                {
+                  "id": "NEJ0j6ZCInps",
+                  "text": "주의할 점 (팀원 안심시키기):",
+                  "children": [
+                    {
+                      "id": "LaQu9XZ4u4oP",
+                      "text": "이 순서는 화면의 위·아래 위치(레이아웃)가 아니라 \"정보의 중요도 위계\"입니다. (낮은 순위 요소라도 화면 상단의 접힌 패널 안에 들어갈 수 있습니다.)",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1796655032416,
+                      "updatedAt": 1796655053513
+                    },
+                    {
+                      "id": "zpTloVMmwsRW",
+                      "text": "기본 정렬 기준이 '인기순'이라면 좋아요 수 메타데이터가 최상위로 올라가는 식입니다.",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1796655032416,
+                      "updatedAt": 1796655035461
+                    }
+                  ],
+                  "nodeType": "bullet",
+                  "createdAt": 1796655032416,
+                  "updatedAt": 1796655032416
+                }
+              ],
+              "isFolded": true,
+              "createdAt": 1796655002460,
+              "updatedAt": 1796655012035
+            }
+          ],
+          "createdAt": 1796654311534,
+          "updatedAt": 1796654330746
+        },
+        {
+          "id": "7Ko6lHS59Rfo",
+          "text": "",
+          "children": [],
+          "createdAt": 1796654253490,
+          "updatedAt": 1796654255671
+        }
+      ],
+      "createdAt": 1796654198679,
+      "updatedAt": 1796654204315
+    },
+    {
+      "id": "16RYdEqatgbP",
+      "text": "원문 출처",
+      "children": [
+        {
+          "id": "EVTPot63H4tx",
+          "text": "https://alistapart.com/article/object-oriented-ux/#section2",
+          "children": [],
+          "createdAt": 1796652939993,
+          "updatedAt": 1796652940429
+        },
+        {
+          "id": "0s65vDhyuBno",
+          "text": "by Sophia V. Prater",
+          "children": [],
+          "createdAt": 1796659762977,
+          "updatedAt": 1796659774731
+        },
+        {
+          "id": "46VeD8pJemi5",
+          "text": "October 20, 2015",
+          "children": [],
+          "createdAt": 1796659775588,
+          "updatedAt": 1796659780864
+        }
+      ],
+      "createdAt": 1796652928374,
+      "updatedAt": 1796652948223
+    },
+    {
+      "id": "0fhwg4tG2VEW",
+      "text": "",
+      "children": [],
+      "createdAt": 1796652649833,
+      "updatedAt": 1796652722968
+    }
+  ],
+  "defaultView": "bullets",
+  "createdAt": 1796652314839,
+  "updatedAt": 1796659780864
+}

@@ -1,0 +1,102 @@
+{
+  "version": "1.0.0",
+  "id": "mIHwS4gJg7YP",
+  "title": "OOUX_A Foundation for Interaction Design",
+  "rootNodes": [
+    {
+      "id": "zxt3eTLGiFJt",
+      "text": "아티클의 스토리라인",
+      "children": [
+        {
+          "id": "sqXfs6BcBLF6",
+          "text": "CTAs 합치기",
+          "children": [],
+          "createdAt": 1796660241189,
+          "updatedAt": 1796661660746
+        },
+        {
+          "id": "mSCv4bu9MQyg",
+          "text": "도입: ‘선형적 흐름(User Flow)’에서 ‘객체 기반 인터랙션’으로",
+          "children": [
+            {
+              "id": "LiVuraEKXdWd",
+              "text": "기존 userflow 방식의 문제",
+              "children": [],
+              "file": {
+                "target": "Pasted image 20261208011426.png"
+              },
+              "createdAt": 1796660066570,
+              "updatedAt": 1796660081799
+            },
+            {
+              "id": "rjVc0LVzY8RZ",
+              "text": "문제 제기: 1편에서 포스트잇으로 ‘객체(명사)’들의 구조를 잡았다면, 이제 그 객체로 사용자가 무엇을 할 수 있는지 ‘행동(동사)’을 정의할 차례입니다.",
+              "children": [],
+              "nodeType": "bullet",
+              "createdAt": 1796660101945,
+              "updatedAt": 1796660135320
+            },
+            {
+              "id": "emzzWOohJite",
+              "text": "핵심 전환: 흔히 쓰이는 ‘선형적 유저 플로우(A화면 → B화면 → C화면)’는 한 줄짜리 정해진 경로만 보여줄 뿐, 복잡한 시스템에서 사용자가 자유롭게 행동하는 방식을 담아내지 못합니다.",
+              "children": [],
+              "nodeType": "bullet",
+              "createdAt": 1796660101945,
+              "updatedAt": 1796660135320
+            },
+            {
+              "id": "GYLdMh4mmcvZ",
+              "text": "해법: 객체 지향 프로그래밍(OOP)에서 객체가 ‘속성(데이터)’과 ‘메서드(행동)’를 함께 품고 있듯, OOUX에서도 각 객체가 스스로 수행할 수 있는 행동(CTA: Call to Action)을 객체에 직접 매핑해야 합니다.",
+              "children": [],
+              "nodeType": "bullet",
+              "createdAt": 1796660101945,
+              "updatedAt": 1796660135320
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1796659981542,
+          "updatedAt": 1796660111567
+        }
+      ],
+      "isFolded": false,
+      "createdAt": 1796659981542,
+      "updatedAt": 1796660149257
+    },
+    {
+      "id": "gUzw6JKVwLqB",
+      "text": "원문 출처",
+      "children": [
+        {
+          "id": "w6eVD1zOS8iv",
+          "text": "https://alistapart.com/article/ooux-a-foundation-for-interaction-design/",
+          "children": [],
+          "nodeType": "bullet",
+          "createdAt": 1796660155976,
+          "updatedAt": 1796660173828
+        },
+        {
+          "id": "o418ueWEoNVt",
+          "text": "by Sophia V. Prater",
+          "children": [],
+          "nodeType": "bullet",
+          "createdAt": 1796660155976,
+          "updatedAt": 1796660155976
+        },
+        {
+          "id": "P2gmWrrsuW02",
+          "text": "April 19, 2016",
+          "children": [],
+          "nodeType": "bullet",
+          "createdAt": 1796660155976,
+          "updatedAt": 1796660186617
+        }
+      ],
+      "nodeType": "bullet",
+      "createdAt": 1796660155976,
+      "updatedAt": 1796660155976
+    }
+  ],
+  "defaultView": "bullets",
+  "createdAt": 1796659981542,
+  "updatedAt": 1796661660746
+}

@@ -4,7 +4,7 @@
   "title": "02.03 Task 뽑기",
   "defaultView": "bullets",
   "createdAt": 1796285507943,
-  "updatedAt": 1796345685223,
+  "updatedAt": 1796688298648,
   "rootNodes": [
     {
       "id": "wKkcKYULW7qK",
@@ -726,7 +726,7 @@
                   ],
                   "createdAt": 1796300139272,
                   "updatedAt": 1796300139272,
-                  "isFolded": false
+                  "isFolded": true
                 },
                 {
                   "id": "Aytn0bIVcM7x",
@@ -1375,7 +1375,8 @@
                     }
                   ],
                   "createdAt": 1796302981401,
-                  "updatedAt": 1796302981401
+                  "updatedAt": 1796302981401,
+                  "isFolded": false
                 },
                 {
                   "id": "oeh173wUEKh6",
@@ -1492,16 +1493,17 @@
                     }
                   ],
                   "createdAt": 1796303412646,
-                  "updatedAt": 1796303423316
+                  "updatedAt": 1796303423316,
+                  "isFolded": true
                 }
               ],
               "createdAt": 1796287155724,
               "updatedAt": 1796287155724,
-              "isFolded": true
+              "isFolded": false
             },
             {
               "id": "5cR7m5cIHeNu",
-              "text": "1) 개발 및 구현 (Core Product)",
+              "text": "1) 개발 및 구현 (Core Product)_v1",
               "children": [
                 {
                   "id": "qSeGMLXraJJd",
@@ -3343,8 +3345,598 @@
                 }
               ],
               "createdAt": 1796286603421,
-              "updatedAt": 1796286603421,
+              "updatedAt": 1796366341031,
               "isFolded": true
+            },
+            {
+              "id": "zgUZ2dTkeQvs",
+              "text": "1) 개발 및 구현_v2",
+              "children": [
+                {
+                  "id": "186s45eGpm5n",
+                  "text": "RFP 초안 작성",
+                  "children": [
+                    {
+                      "id": "nNpRVe2xY1wp",
+                      "text": "제일 Rough한 RFP",
+                      "children": [
+                        {
+                          "id": "3nwklrZoI36y",
+                          "text": "SRS + 기능명세서 정도?",
+                          "children": [],
+                          "createdAt": 1796366380645,
+                          "updatedAt": 1796366385966
+                        },
+                        {
+                          "id": "oosMWTR4msMf",
+                          "text": "다른 것은 몰라도 신규 패널 혹은 사양 개념에 대한 컨셉 + 주요 기능들",
+                          "children": [],
+                          "createdAt": 1796366386332,
+                          "updatedAt": 1796366401559
+                        },
+                        {
+                          "id": "nydSAdqknHmh",
+                          "text": "AI 시나리오들",
+                          "children": [],
+                          "createdAt": 1796366401733,
+                          "updatedAt": 1796366405004
+                        },
+                        {
+                          "id": "Q6NxlEXGMHFZ",
+                          "text": "구현 우선순위들, 핵심 기능",
+                          "children": [],
+                          "createdAt": 1796366507313,
+                          "updatedAt": 1796366526387
+                        },
+                        {
+                          "id": "020H2KiDGzkO",
+                          "text": "전체 구현 범위 - 모듈들",
+                          "children": [],
+                          "createdAt": 1796368390541,
+                          "updatedAt": 1796368395697
+                        }
+                      ],
+                      "createdAt": 1796366364202,
+                      "updatedAt": 1796366373218
+                    }
+                  ],
+                  "createdAt": 1796366355070,
+                  "updatedAt": 1796366363980
+                },
+                {
+                  "id": "Suukv4juj5m2",
+                  "text": "대략적인 화면 구성 및 배치 + 이벤트들",
+                  "children": [],
+                  "createdAt": 1796366373974,
+                  "updatedAt": 1796366535401
+                },
+                {
+                  "id": "jlmKM0zDv55o",
+                  "text": "테스트 베드 만들기",
+                  "children": [],
+                  "createdAt": 1796366627737,
+                  "updatedAt": 1796366632302
+                },
+                {
+                  "id": "cjZ4xZY6sCHf",
+                  "text": "IDE 정비하기",
+                  "children": [
+                    {
+                      "id": "1Ba4J5cowh5t",
+                      "text": "0) 아키텍처 기본 원칙 (Phase 1 MVP 기준)",
+                      "children": [
+                        {
+                          "id": "WK45t8ws4Ggo",
+                          "text": "셸 전략 — VS Code Fork 미사용, 순수 Electron + React(Dockview) 기반 경량 워크벤치 (옵시디언형 구조 + 단일 DOM/상태 공유)",
+                          "children": [],
+                          "createdAt": 1796368312651,
+                          "updatedAt": 1796368312651
+                        },
+                        {
+                          "id": "2739sYNtw8Er",
+                          "text": "Phase 1 스코프 컷 — A4 페이지 분할(.vdoc) · .vasset/.vstyle · 노션형 DB 제외, 순수 마크다운(.md) 문서 관리 집중",
+                          "children": [],
+                          "createdAt": 1796368312651,
+                          "updatedAt": 1796368312651
+                        },
+                        {
+                          "id": "hNpoi2LFi0Gg",
+                          "text": "Phase 2 확장 대비 — PanelRegistry · SQLite file_properties · StagedDiff.diffKind 를 열어두어 추후 .base / .canvas / A4 조판 플러그인 추가 가능하게 설계",
+                          "children": [],
+                          "createdAt": 1796368312651,
+                          "updatedAt": 1796368312651
+                        }
+                      ],
+                      "createdAt": 1796368312651,
+                      "updatedAt": 1796368312651,
+                      "isFolded": true
+                    },
+                    {
+                      "id": "TGdPSBgEVJsI",
+                      "text": "1) Scratch",
+                      "children": [
+                        {
+                          "id": "R8qIwX6XLMME",
+                          "text": "이정도 사이즈 프로젝트 리버스 엔지니어링",
+                          "children": [],
+                          "createdAt": 1796368855058,
+                          "updatedAt": 1796368869448
+                        },
+                        {
+                          "id": "7Jv0aeQOIJ5j",
+                          "text": "각 주요 단계마다 자동화 툴, 툴 사용 관련해서 리스트업하기",
+                          "children": [
+                            {
+                              "id": "87etA7KfMxVP",
+                              "text": "webviewer 그냥 써 웬만하면",
+                              "children": [],
+                              "createdAt": 1796369048227,
+                              "updatedAt": 1796369057872
+                            },
+                            {
+                              "id": "NaFhkV4XroE3",
+                              "text": "직접 구현과 그냥 이용할 것",
+                              "children": [],
+                              "createdAt": 1796369066132,
+                              "updatedAt": 1796369072669
+                            }
+                          ],
+                          "createdAt": 1796368869529,
+                          "updatedAt": 1796368929670
+                        },
+                        {
+                          "id": "XQ7vi43gTHcb",
+                          "text": "",
+                          "children": [],
+                          "createdAt": 1796368930164,
+                          "updatedAt": 1796368930164
+                        }
+                      ],
+                      "createdAt": 1796368839881,
+                      "updatedAt": 1796368854841
+                    },
+                    {
+                      "id": "vvhhkZ03czK8",
+                      "text": "에이전트 만들기",
+                      "children": [
+                        {
+                          "id": "DCkZRT6T3zru",
+                          "text": "Headless 코어 분리 — UI 비의존 순수 패키지(Gate 0)로 구현해 향후 타 셸/확장 이식성 확보",
+                          "children": [],
+                          "createdAt": 1796368312651,
+                          "updatedAt": 1796368312651
+                        },
+                        {
+                          "id": "DlYfp8cOOZ96",
+                          "text": "멀티 모델 라우팅(클라우드 API · BYOK · 로컬 LLM) 및 턴 루프 · 컨텍스트 예산 관리",
+                          "children": [],
+                          "createdAt": 1796368312651,
+                          "updatedAt": 1796368312651
+                        },
+                        {
+                          "id": "PS3BMFi9RTGG",
+                          "text": "도구 실행 경계(읽기 전용 vs 상태 변경) 및 출처 인용(Citation) 강제 가드레일",
+                          "children": [],
+                          "createdAt": 1796368312651,
+                          "updatedAt": 1796368312651
+                        }
+                      ],
+                      "createdAt": 1796366598150,
+                      "updatedAt": 1796366653747
+                    },
+                    {
+                      "id": "RIJmfEwkTv4T",
+                      "text": "에이전트 IDE 연동하기",
+                      "children": [
+                        {
+                          "id": "pqBDrdOQVMJ7",
+                          "text": "Panel-Agent Bridge — 활성 문서 · 커서/선택 블록 · 뷰포트 컨텍스트 암묵적 주입",
+                          "children": [],
+                          "createdAt": 1796368312651,
+                          "updatedAt": 1796368312651
+                        },
+                        {
+                          "id": "yi6mJBwf6ZS6",
+                          "text": "채팅 ↔ 에디터 실시간 매핑 (인라인 요약/Diff 카드 · 원문 줄 점프 & 하이라이트 · 페어 탭 싱크)",
+                          "children": [],
+                          "createdAt": 1796368312651,
+                          "updatedAt": 1796368312651
+                        },
+                        {
+                          "id": "lsDpumwiRo8c",
+                          "text": "능력 단계적 연동 — 단일 문서 수정(Level 1) → 크로스 파일 참조 · 일괄 제안(Level 2~3)",
+                          "children": [],
+                          "createdAt": 1796368312651,
+                          "updatedAt": 1796368312651
+                        }
+                      ],
+                      "createdAt": 1796366601665,
+                      "updatedAt": 1796366653747
+                    },
+                    {
+                      "id": "ptDFKgcFPG4c",
+                      "text": "마크다운 에디터 만들기 (노션급 꾸미기 + .md 정본)",
+                      "children": [
+                        {
+                          "id": "DK0e6SNtPN9S",
+                          "text": "엔진 채택 — CodeMirror 6 대신 가벼운 Tiptap 기반 노션형 블록 에디터 (/ 슬래시 커맨드 · 블록 드래그 핸들 · 리치 블록)",
+                          "children": [],
+                          "createdAt": 1796368312651,
+                          "updatedAt": 1796368312651
+                        },
+                        {
+                          "id": "M1VgisTa86Ug",
+                          "text": "노션급 꾸미기(DB 제외) — 콜아웃(> [!info]) · 토글(<details>) · 다단(:::columns) · 강조/색상 · 이미지 리사이즈 · GFM 표",
+                          "children": [],
+                          "createdAt": 1796368312651,
+                          "updatedAt": 1796368312651
+                        },
+                        {
+                          "id": "4r7hRb3etkMk",
+                          "text": "무손실 마크다운 직렬화 — 표준 확장 문법 규약으로 순수 .md 파일 저장 (Git/Agent 호환 유지)",
+                          "children": [],
+                          "createdAt": 1796368312651,
+                          "updatedAt": 1796368312651
+                        },
+                        {
+                          "id": "dK0afd2VHP3F",
+                          "text": "Phase 2 대비 추상화 — EditorBridge 어댑터로 분리해 추후 A4 조판(.vdoc) · .vasset 확장 가능하게 유지",
+                          "children": [],
+                          "createdAt": 1796368312651,
+                          "updatedAt": 1796368312651
+                        }
+                      ],
+                      "createdAt": 1796366658133,
+                      "updatedAt": 1796368312651
+                    },
+                    {
+                      "id": "NXLbO1YXD9pA",
+                      "text": "PDF · Webview 뷰어 엔진 (Phase 1 리서치 뷰어)",
+                      "children": [
+                        {
+                          "id": "PZhP6F2sxt15",
+                          "text": "PDF 렌더링 (헵타베이스 수준) — PDF.js 기반 가상 스크롤 · 페이지/타일 캐싱(100p+ 대용량 대응)",
+                          "children": [],
+                          "createdAt": 1796368875426,
+                          "updatedAt": 1796368875426
+                        },
+                        {
+                          "id": "SJShjTvxmNql",
+                          "text": "PDF 텍스트·영역 앵커링 — 텍스트 레이어 선택 · 영역(bbox) 드래그 하이라이트 · 마크다운 인용(#pN, #bbox) 양방향 점프",
+                          "children": [],
+                          "createdAt": 1796368875426,
+                          "updatedAt": 1796368875426
+                        },
+                        {
+                          "id": "aCVw3Hp3XMmt",
+                          "text": "PDF AI 오버레이 마킹 — 원본 비파괴 근거/리스크 박스(resource.mark) 렌더링",
+                          "children": [],
+                          "createdAt": 1796368875426,
+                          "updatedAt": 1796368875426
+                        },
+                        {
+                          "id": "OZpkE3D8IqzG",
+                          "text": "WebViewer (표시 전용) — Electron 내장 <webview> / CSP 격리 iframe 기반 별도 서버 없는 즉시 열람",
+                          "children": [],
+                          "createdAt": 1796368875426,
+                          "updatedAt": 1796368875426
+                        },
+                        {
+                          "id": "9hTaAR2Xia6H",
+                          "text": "WebViewer 듀얼 뷰 & 앵커링 — 라이브 웹 + 정제 마크다운/원형 스냅샷(.vclip) 전환 및 본문 하이라이트 점프",
+                          "children": [],
+                          "createdAt": 1796368875426,
+                          "updatedAt": 1796368875426
+                        }
+                      ],
+                      "createdAt": 1796368875426,
+                      "updatedAt": 1796368875426
+                    },
+                    {
+                      "id": "gDW75vrtagJ7",
+                      "text": "DB 설계하기",
+                      "children": [
+                        {
+                          "id": "klHMMlHUfYeQ",
+                          "text": "하이브리드 저장 구조 — 원본은 로컬 .md 파일 정본, 인덱스 · 상태 · 관계 · 이력은 SQLite(WAL 모드) 담당",
+                          "children": [],
+                          "createdAt": 1796368312651,
+                          "updatedAt": 1796368312651
+                        },
+                        {
+                          "id": "yYUNvmw0RE7e",
+                          "text": "FTS5 전문 검색 엔진 — 한국어/영문 토크나이징 기반 밀리초 단위 로컬 검색",
+                          "children": [],
+                          "createdAt": 1796368312651,
+                          "updatedAt": 1796368312651
+                        },
+                        {
+                          "id": "2CbpsmDJzFuV",
+                          "text": "양방향 관계 그래프 테이블 — [[위키링크]] · 백링크 · 태그 · 임베드 참조 무결성 관리",
+                          "children": [],
+                          "createdAt": 1796368312651,
+                          "updatedAt": 1796368312651
+                        },
+                        {
+                          "id": "BfIj2GIqZq7X",
+                          "text": "file_properties 테이블 선행 설계 — .md YAML Frontmatter key-value 인덱싱 (추후 .base 쿼리 뷰 기반 확보)",
+                          "children": [],
+                          "createdAt": 1796368312651,
+                          "updatedAt": 1796368312651
+                        }
+                      ],
+                      "createdAt": 1796366665488,
+                      "updatedAt": 1796366669347
+                    },
+                    {
+                      "id": "Jr73Y5Gfy5DW",
+                      "text": "Layout - 패널 만들기",
+                      "children": [
+                        {
+                          "id": "F7y0NF5VGsge",
+                          "text": "Dockview 기반 스플릿/도킹 워크벤치 — 좌/우 사이드바 · 중앙 무한 분할 · 멀티 탭 · 페어 탭 그룹(문서 ↔ 참조 자료)",
+                          "children": [],
+                          "createdAt": 1796368312651,
+                          "updatedAt": 1796368312651
+                        },
+                        {
+                          "id": "C5YnnKwyy34J",
+                          "text": "iframe 격리 없는 단일 DOM/상태 공유 — 클릭 한 번으로 반대편 탭 원문 점프 및 하이라이트 동기화",
+                          "children": [],
+                          "createdAt": 1796368312651,
+                          "updatedAt": 1796368312651
+                        },
+                        {
+                          "id": "q4crlEkGg5ZS",
+                          "text": "PanelRegistry(확장자별 뷰어 매핑) — Phase 1(.md, PDF/이미지 읽기) → Phase 2(.base, .canvas, .vdoc 등록)",
+                          "children": [],
+                          "createdAt": 1796368312651,
+                          "updatedAt": 1796368312651
+                        },
+                        {
+                          "id": "yfhb4TdkHoeG",
+                          "text": "워크스페이스 레이아웃 직렬화 — 패널 분할 · 열린 탭 · 사이드바 상태 로컬 저장 및 복원",
+                          "children": [],
+                          "createdAt": 1796368312651,
+                          "updatedAt": 1796368312651
+                        }
+                      ],
+                      "createdAt": 1796366669437,
+                      "updatedAt": 1796366677690
+                    },
+                    {
+                      "id": "V8trt1FYnbUl",
+                      "text": "스레드 - 비동기 시스템",
+                      "children": [
+                        {
+                          "id": "rcJvhgH1l4qP",
+                          "text": "프로세스/스레드 분리 — Electron 메인(파일 I/O · SQLite) + 렌더러 UI + 백그라운드 Worker(인덱싱 · 대용량 파싱 · 그래프)",
+                          "children": [],
+                          "createdAt": 1796368312651,
+                          "updatedAt": 1796368312651
+                        },
+                        {
+                          "id": "VbFGRPsbeubK",
+                          "text": "Agent 스트리밍 응답 및 중단/재개(Abort/Resume) 비동기 태스크 큐 관리",
+                          "children": [],
+                          "createdAt": 1796368312651,
+                          "updatedAt": 1796368312651
+                        }
+                      ],
+                      "createdAt": 1796366783880,
+                      "updatedAt": 1796366804174
+                    },
+                    {
+                      "id": "eXSvsnyqVGei",
+                      "text": "파일 시스템",
+                      "children": [
+                        {
+                          "id": "HW2DlzZ9NCbH",
+                          "text": "로컬 볼트(Vault) 단일 정본 — 폴더 · .md · 첨부 미디어를 표준 로컬 파일로 보관 (옵시디언형 로컬 퍼스트)",
+                          "children": [],
+                          "createdAt": 1796368312651,
+                          "updatedAt": 1796368312651
+                        },
+                        {
+                          "id": "Xqz2eW59Dgcr",
+                          "text": "OS File Watcher — 외부 편집(Git · 타 에디터) 감지 시 디바운싱 후 증분 재파싱/재인덱싱",
+                          "children": [],
+                          "createdAt": 1796368312651,
+                          "updatedAt": 1796368312651
+                        },
+                        {
+                          "id": "v23Yv92jueYQ",
+                          "text": "원자적 쓰기(Atomic Write: temp → fsync → rename) 및 baseHash 낙관적 락 충돌 방지",
+                          "children": [],
+                          "createdAt": 1796368312651,
+                          "updatedAt": 1796368312651
+                        }
+                      ],
+                      "createdAt": 1796366815392,
+                      "updatedAt": 1796366820508
+                    },
+                    {
+                      "id": "lfk2xuYriZTs",
+                      "text": "external 시스템",
+                      "children": [
+                        {
+                          "id": "OhsWD6jfyv6K",
+                          "text": "외부 LLM API / BYOK / 로컬 모델 커넥터 및 MCP 툴 어댑터",
+                          "children": [],
+                          "createdAt": 1796368312651,
+                          "updatedAt": 1796368312651
+                        },
+                        {
+                          "id": "1yINAcSeEW4y",
+                          "text": "데이터 마이그레이션(Import/Export) — Obsidian 볼트(.md · 위키링크 · 콜아웃) 및 Notion 백업 무손실 이관 지원",
+                          "children": [],
+                          "createdAt": 1796368312651,
+                          "updatedAt": 1796368312651
+                        },
+                        {
+                          "id": "HZlFGX10rjNl",
+                          "text": "웹 클리핑 및 외부 참조 리소스(.vclip / .md 변환) 수집 연동",
+                          "children": [],
+                          "createdAt": 1796368312651,
+                          "updatedAt": 1796368312651
+                        },
+                        {
+                          "id": "sZQ0ANdPZYdV",
+                          "text": "Browser / Scraper 엔진 (2단계 분리) — 기본 HTTP Fetch+Readability 클리핑 / 고급 동적 탐색 시 Playwright·Browser MCP 별도 워커 호출",
+                          "children": [],
+                          "createdAt": 1796368875426,
+                          "updatedAt": 1796368875426
+                        }
+                      ],
+                      "createdAt": 1796366829601,
+                      "updatedAt": 1796366840340
+                    },
+                    {
+                      "id": "NnFn7kVpAVa0",
+                      "text": "Staged Diff · 변경 검토 · Undo 시스템",
+                      "children": [
+                        {
+                          "id": "5F8EiYEpyt0q",
+                          "text": "안전장치 루프 — AI 직접 덮어쓰기 원천 차단 → 제안(Staged) → 미리보기(Diff) → 승인/거절 → 원자적 반영",
+                          "children": [],
+                          "createdAt": 1796368312651,
+                          "updatedAt": 1796368312651
+                        },
+                        {
+                          "id": "db3zkOMncjI7",
+                          "text": "Phase 1 Diff UI — 마크다운 라인/블록 단위 Unified Diff 뷰어 및 부분 수락/거절 지원",
+                          "children": [],
+                          "createdAt": 1796368312651,
+                          "updatedAt": 1796368312651
+                        },
+                        {
+                          "id": "lUD7io7kIQCD",
+                          "text": "확장성 확보 — StagedDiff.diffKind 를 text_diff 외 추후 .canvas / .base용 json_patch 까지 수용 가능하게 정의",
+                          "children": [],
+                          "createdAt": 1796368312651,
+                          "updatedAt": 1796368312651
+                        },
+                        {
+                          "id": "IESB5sCQWS4N",
+                          "text": "델타 이력 및 원클릭 롤백(Undo) 저널 관리",
+                          "children": [],
+                          "createdAt": 1796368312651,
+                          "updatedAt": 1796368312651
+                        }
+                      ],
+                      "createdAt": 1796366987586,
+                      "updatedAt": 1796366987934
+                    },
+                    {
+                      "id": "TUYJuffgYPQv",
+                      "text": "공용 커널 · 계약 · 이벤트 버스 (Shared Kernel & Bridge)",
+                      "children": [
+                        {
+                          "id": "TkKrOF51v4cg",
+                          "text": "Core 3대 축 + Bridge 계약 — Vault · Workspace · IndexCache · EditorBridge · PanelBridge 인터페이스 고정",
+                          "children": [],
+                          "createdAt": 1796368312651,
+                          "updatedAt": 1796368312651
+                        },
+                        {
+                          "id": "x9iJzeSoZoG1",
+                          "text": "UI-코어 분리 — 공용 타입(DocumentIR · StagedDiff · ResourceTag · ToolSchema) 단일 정본 유지",
+                          "children": [],
+                          "createdAt": 1796368312651,
+                          "updatedAt": 1796368312651
+                        },
+                        {
+                          "id": "Ez0GvkkG8lEJ",
+                          "text": "전역 이벤트 버스 — 파일 변경 · 탭 포커스 · Diff 상태 변경 이벤트 실시간 구독/전파",
+                          "children": [],
+                          "createdAt": 1796368312651,
+                          "updatedAt": 1796368312651
+                        }
+                      ],
+                      "createdAt": 1796366999371,
+                      "updatedAt": 1796366999964
+                    },
+                    {
+                      "id": "7pPwC7XmPh4C",
+                      "text": "인덱싱 · 검색 · 컨텍스트 파이프라인",
+                      "children": [
+                        {
+                          "id": "7CaZpfpoNDni",
+                          "text": "증분 마크다운 파서 — 헤딩 트리 · YAML Frontmatter · [[위키링크]] · 블록 ID · 태그 실시간 추출",
+                          "children": [],
+                          "createdAt": 1796368312651,
+                          "updatedAt": 1796368312651
+                        },
+                        {
+                          "id": "fE9aivUO9ClN",
+                          "text": "FTS5 + 메타데이터 결합 검색 및 Agent 그라운딩(선택 영역 · 백링크 · 관련 문서 컨텍스트 주입)",
+                          "children": [],
+                          "createdAt": 1796368312651,
+                          "updatedAt": 1796368312651
+                        }
+                      ],
+                      "createdAt": 1796367047161,
+                      "updatedAt": 1796367047334
+                    },
+                    {
+                      "id": "y5dprFJRWI4F",
+                      "text": "호스트 보안 · 샌드박스 · 관측/배포 기반",
+                      "children": [
+                        {
+                          "id": "9xdlqvHUgrCF",
+                          "text": "볼트 경계 샌드박스(워크스페이스 외부 파일 접근 차단) 및 API 키(BYOK) OS 키체인 암호화 저장",
+                          "children": [],
+                          "createdAt": 1796368312651,
+                          "updatedAt": 1796368312651
+                        },
+                        {
+                          "id": "kg06xX8TCDxk",
+                          "text": "웹뷰/외부 콘텐츠 CSP 격리 및 턴별 토큰·지연·도구 호출 트레이스 관측 로그",
+                          "children": [],
+                          "createdAt": 1796368312651,
+                          "updatedAt": 1796368312651
+                        },
+                        {
+                          "id": "NF2CViqPYW3i",
+                          "text": "브라우저/외부 서버 권한 게이트(Permission Gate) — Playwright·MCP 등 별도 서버 실행 및 외부 네트워크 접근 시 사용자 사전 승인 · 도메인 허용 경계 체크",
+                          "children": [],
+                          "createdAt": 1796368875426,
+                          "updatedAt": 1796368875426
+                        },
+                        {
+                          "id": "LE342P8fB3rr",
+                          "text": "OS별 패키징(Windows/macOS) · 코드 사이닝 · 자동 업데이트 · 크래시 리포트 수집",
+                          "children": [],
+                          "createdAt": 1796368312651,
+                          "updatedAt": 1796368312651
+                        }
+                      ],
+                      "createdAt": 1796367048665,
+                      "updatedAt": 1796367104945
+                    }
+                  ],
+                  "createdAt": 1796366446434,
+                  "updatedAt": 1796366597494,
+                  "isFolded": true
+                },
+                {
+                  "id": "CH0xcsMhOF41",
+                  "text": "user 시나리오 및 유저 인터페이스 정의하기",
+                  "children": [],
+                  "createdAt": 1796366620762,
+                  "updatedAt": 1796613042191
+                },
+                {
+                  "id": "O2OM5hTKrr3B",
+                  "text": "디자인 시스템 정의 및 장착하기",
+                  "children": [],
+                  "createdAt": 1796613042344,
+                  "updatedAt": 1796613066412
+                }
+              ],
+              "createdAt": 1796366345540,
+              "updatedAt": 1796366354664,
+              "isFolded": false
             },
             {
               "id": "CciddDHZJn7g",
@@ -3389,6 +3981,28 @@
               "createdAt": 1796286603421,
               "updatedAt": 1796286603421,
               "isFolded": false
+            },
+            {
+              "id": "uLuHiuJznkCW",
+              "text": "2) 배포·인스톨러 및 글로벌 인프라 (Release & Packaging)_v2",
+              "children": [
+                {
+                  "id": "XPlFBfOElfAb",
+                  "text": "개발 서버 및 배포 환경 구성",
+                  "children": [],
+                  "createdAt": 1796366725820,
+                  "updatedAt": 1796366874581
+                },
+                {
+                  "id": "4sVY6wIgDn1g",
+                  "text": "",
+                  "children": [],
+                  "createdAt": 1796366874656,
+                  "updatedAt": 1796366874656
+                }
+              ],
+              "createdAt": 1796366715035,
+              "updatedAt": 1796366863489
             },
             {
               "id": "rnMGpwIpy0FL",
@@ -3699,7 +4313,7 @@
               ],
               "createdAt": 1796290644926,
               "updatedAt": 1796291208618,
-              "isFolded": true
+              "isFolded": false
             },
             {
               "id": "BjJ1jNNFXZEV",
@@ -4826,16 +5440,38 @@
               "createdAt": 1796286603421,
               "updatedAt": 1796287535103,
               "isFolded": true
+            },
+            {
+              "id": "bJ9TJQFm42lT",
+              "text": "가격 책정 설정 및 price - refund 체계 정비",
+              "children": [
+                {
+                  "id": "zoarvk5wQqgL",
+                  "text": "회원가입 및 계정 관리 - 가격에 따른 접근 권한, 사용 제한 차이",
+                  "children": [],
+                  "createdAt": 1796367122537,
+                  "updatedAt": 1796367156449
+                },
+                {
+                  "id": "DxekWZb6jorj",
+                  "text": "",
+                  "children": [],
+                  "createdAt": 1796367130186,
+                  "updatedAt": 1796367130186
+                }
+              ],
+              "createdAt": 1796366912440,
+              "updatedAt": 1796366930267
             }
           ],
           "createdAt": 1796286603421,
           "updatedAt": 1796286672628,
-          "isFolded": true
+          "isFolded": false
         }
       ],
       "createdAt": 1796286603421,
       "updatedAt": 1796286603421,
-      "isFolded": false
+      "isFolded": true
     },
     {
       "id": "SygYKSUuiZGC",
@@ -4954,6 +5590,2420 @@
       "createdAt": 1796297720865,
       "updatedAt": 1796297729834,
       "isFolded": true
+    },
+    {
+      "id": "BzPV4K3db96A",
+      "text": "02.03 Task_V4",
+      "children": [
+        {
+          "id": "YOKMZmALexce",
+          "text": "그룹 A. 기획 · 아키텍처 계약 · 디자인 세팅",
+          "children": [
+            {
+              "id": "kYWcJHYtngnx",
+              "text": "1단계. 기반 및 범위 고정",
+              "children": [
+                {
+                  "id": "QTa2UGGSf9Xo",
+                  "text": "리포지토리 및 기본 개발 환경 세팅",
+                  "children": [
+                    {
+                      "id": "1xmO3l2aKhiq",
+                      "text": "모노레포 및 패키지 경계 폴더 구조 생성 (Core, Editor, Host)",
+                      "children": [],
+                      "createdAt": 1796615160921,
+                      "updatedAt": 1796615160921
+                    },
+                    {
+                      "id": "UYoUHoko75zn",
+                      "text": "Git 저장소 생성",
+                      "children": [],
+                      "createdAt": 1796615160921,
+                      "updatedAt": 1796615160921
+                    },
+                    {
+                      "id": "TE51bStmP1FX",
+                      "text": "이슈 보드 세팅",
+                      "children": [],
+                      "createdAt": 1796615160921,
+                      "updatedAt": 1796615160921
+                    },
+                    {
+                      "id": "QDm3sMER7Akg",
+                      "text": "브랜치 전략 수립",
+                      "children": [],
+                      "createdAt": 1796615160921,
+                      "updatedAt": 1796615160921
+                    },
+                    {
+                      "id": "5DnZcXO2qNBp",
+                      "text": "기본 CI 파이프라인 구성",
+                      "children": [],
+                      "createdAt": 1796615160921,
+                      "updatedAt": 1796615160921
+                    }
+                  ],
+                  "createdAt": 1796615160921,
+                  "updatedAt": 1796615160921,
+                  "isFolded": true
+                },
+                {
+                  "id": "1VGD69I2Dvcw",
+                  "text": "Phase 1 MVP 컷라인 확정",
+                  "children": [
+                    {
+                      "id": "JqBVd0qMgoNL",
+                      "text": "포함 범위 확정",
+                      "children": [
+                        {
+                          "id": "6fQViCbWqnsq",
+                          "text": "마크다운(.md) 문서 정본 관리",
+                          "children": [],
+                          "createdAt": 1796615160921,
+                          "updatedAt": 1796631825553,
+                          "isCompleted": true,
+                          "completedAt": 1796631825553
+                        },
+                        {
+                          "id": "kT1HUCFCYAfa",
+                          "text": "Tiptap 노션급 블록 에디터",
+                          "children": [],
+                          "createdAt": 1796615160921,
+                          "updatedAt": 1796615160921
+                        },
+                        {
+                          "id": "XV1mN0LrvfEN",
+                          "text": "PDF.js 리서치 뷰어",
+                          "children": [],
+                          "createdAt": 1796615160921,
+                          "updatedAt": 1796615160921
+                        },
+                        {
+                          "id": "Q0WwN5n8p3Xt",
+                          "text": "WebViewer (표시 전용 및 .vclip 듀얼 뷰)",
+                          "children": [],
+                          "createdAt": 1796615160921,
+                          "updatedAt": 1796615160921
+                        },
+                        {
+                          "id": "tmv9TUzsZDTi",
+                          "text": "Headless Agent 및 Staged Diff",
+                          "children": [],
+                          "createdAt": 1796615160921,
+                          "updatedAt": 1796615160921
+                        }
+                      ],
+                      "createdAt": 1796615160921,
+                      "updatedAt": 1796615160921
+                    },
+                    {
+                      "id": "SNRluMmyI9pi",
+                      "text": "포함 범위 확정_by.mang",
+                      "children": [
+                        {
+                          "id": "wmiyPlvAIk7P",
+                          "text": "[What] IS IDENTITY :",
+                          "children": [
+                            {
+                              "id": "RA4to1UJPsIr",
+                              "text": "기획/설계 메모앱!",
+                              "children": [],
+                              "createdAt": 1796633137830,
+                              "updatedAt": 1796633149024
+                            },
+                            {
+                              "id": "9xqK1ydkJIpG",
+                              "text": "기획/설계 문서 번들 예시",
+                              "children": [
+                                {
+                                  "id": "GfqxXvFb5WPi",
+                                  "text": "GDD(Game Design Documents)",
+                                  "children": [
+                                    {
+                                      "id": "SkcZQQMAzaf6",
+                                      "text": "수많은 템플릿들을 다뤄야 할 수도 또한, 수많은 것들을 고려해야함",
+                                      "children": [],
+                                      "createdAt": 1796632618431,
+                                      "updatedAt": 1796632643379
+                                    }
+                                  ],
+                                  "createdAt": 1796632598192,
+                                  "updatedAt": 1796632754087,
+                                  "isFolded": true
+                                },
+                                {
+                                  "id": "eft7wOKUT0TS",
+                                  "text": "SDD(Software Design Documents)",
+                                  "children": [
+                                    {
+                                      "id": "964vnn4ATqlV",
+                                      "text": "정의할 것도 다양하고, 설계하는 순서도 꽤나 중요함",
+                                      "children": [],
+                                      "createdAt": 1796632656144,
+                                      "updatedAt": 1796632694019
+                                    },
+                                    {
+                                      "id": "Fy4nT65aihWJ",
+                                      "text": "각각의 문서를 작성하는 기준이나 문법도 존재",
+                                      "children": [],
+                                      "createdAt": 1796632695562,
+                                      "updatedAt": 1796632702917
+                                    }
+                                  ],
+                                  "createdAt": 1796632643746,
+                                  "updatedAt": 1796632754087
+                                },
+                                {
+                                  "id": "TRM92ZAJ2dHv",
+                                  "text": "BDD(Book Design Documents)",
+                                  "children": [
+                                    {
+                                      "id": "245bBo9nGYTP",
+                                      "text": "이건 실제로 존재하는 개념일지는 모르겠으나, 이 과정을 진행하는 것은 자명함",
+                                      "children": [],
+                                      "createdAt": 1796632734304,
+                                      "updatedAt": 1796632774654
+                                    }
+                                  ],
+                                  "createdAt": 1796632720316,
+                                  "updatedAt": 1796632754087
+                                },
+                                {
+                                  "id": "avfFGdV0d0uA",
+                                  "text": "등등의 수많은 복잡한 기획/설계 문서들",
+                                  "children": [],
+                                  "createdAt": 1796632775266,
+                                  "updatedAt": 1796632784687
+                                }
+                              ],
+                              "createdAt": 1796632742126,
+                              "updatedAt": 1796632749838,
+                              "isFolded": true
+                            },
+                            {
+                              "id": "vL1d75e3hTbB",
+                              "text": "Grade 혹은 정도",
+                              "children": [
+                                {
+                                  "id": "7yuhs4z4qcvH",
+                                  "text": "가장 '초기' 단계에서 Ideation 및 Develop을 진행할 때, 마스터 리더 혹은 아이디어 메이커 본인, PM 등 전체 40프로 정도의 \"스케치\"를 확 넓히고 '시뮬레이션' 해보고(전문용어로 와꾸) 싶을 때",
+                                  "children": [],
+                                  "createdAt": 1796632902633,
+                                  "updatedAt": 1796633180488
+                                },
+                                {
+                                  "id": "1VRGXZmTjmrX",
+                                  "text": "지식 노동 - 그 중에서도 '뇌를 열어야하는 경우'-'몰입'을 하는 경우 이를 부스팅 내지는 어시스턴트하는 것이 메인",
+                                  "children": [],
+                                  "createdAt": 1796633047758,
+                                  "updatedAt": 1796633103407
+                                },
+                                {
+                                  "id": "7XfiLqz81ZBK",
+                                  "text": "기획/설계를 본격적 '구체화' x -> 이것은 각각의 전문 툴들 이용",
+                                  "children": [],
+                                  "createdAt": 1796632866747,
+                                  "updatedAt": 1796633112585
+                                },
+                                {
+                                  "id": "oKBm31Zpsw0Z",
+                                  "text": "협업 x -> 이것도 마찬가지 전문 툴 이용",
+                                  "children": [
+                                    {
+                                      "id": "zt27vBHOPmfc",
+                                      "text": "단, 'AGENT 협업' O",
+                                      "children": [],
+                                      "createdAt": 1796633265553,
+                                      "updatedAt": 1796633279930
+                                    }
+                                  ],
+                                  "createdAt": 1796632891660,
+                                  "updatedAt": 1796632902242
+                                },
+                                {
+                                  "id": "1dcBpqWpTTK2",
+                                  "text": "가령, 여행? 인테리어 계획? 이번 주 워크샵 계획? - 손에만 익는다면 얼마든지 사용가능",
+                                  "children": [],
+                                  "createdAt": 1796633188658,
+                                  "updatedAt": 1796633214799
+                                }
+                              ],
+                              "createdAt": 1796632862430,
+                              "updatedAt": 1796632866551,
+                              "isFolded": true
+                            },
+                            {
+                              "id": "FLnxKAhPKe8Y",
+                              "text": "Main Concept",
+                              "children": [
+                                {
+                                  "id": "KUUg5q5RqVDN",
+                                  "text": "Show Don't Tell",
+                                  "children": [
+                                    {
+                                      "id": "2qfHtbtk7YoM",
+                                      "text": "이번 프로젝트에서 agent에 대한 행동 양식에 대한 1번 지침",
+                                      "children": [],
+                                      "createdAt": 1796633326602,
+                                      "updatedAt": 1796633350642
+                                    },
+                                    {
+                                      "id": "qWq4Ot118RDk",
+                                      "text": "반대의 경우도 마찬가지(user -> agent) 유저가 에이전트에게 지시를 내려야하는 것도 지금은 그저 그대로 지시를 할 수가 없음(이것도 새로운 용어가 있으면 좋겠는데 말이지..)",
+                                      "children": [],
+                                      "createdAt": 1796633351747,
+                                      "updatedAt": 1796633403387
+                                    },
+                                    {
+                                      "id": "HqDnMQnpiDqB",
+                                      "text": "작업 지시에 따른 적절한 행동 지침의 예",
+                                      "children": [
+                                        {
+                                          "id": "dvHzF0Hm0Lu5",
+                                          "text": "내가 이전에 {... 업체} 관련해서 어디 사양서에 대한 큰 컨셉을 작성해둔 것이 있는데 말이지... 어디 넣어놨는지를 모르겠네?",
+                                          "children": [
+                                            {
+                                              "id": "wL92Qb6SYkrl",
+                                              "text": "AS-IS : 채팅창 ... 답변 {링크} -> (클릭) -> 탭 전환 / List -> (일일이 클릭) -> 다 전환",
+                                              "children": [],
+                                              "createdAt": 1796633500442,
+                                              "updatedAt": 1796633588635
+                                            },
+                                            {
+                                              "id": "jlloykxfJZDr",
+                                              "text": "TO-BE : 채팅창 ... 답변 -> (ctrl + hover) or (직접 인용) -> (scan) + query 근거(RAG 베이스) 혹은 접근 방식",
+                                              "children": [],
+                                              "createdAt": 1796633505731,
+                                              "updatedAt": 1796633742185
+                                            }
+                                          ],
+                                          "createdAt": 1796633436768,
+                                          "updatedAt": 1796633499484
+                                        },
+                                        {
+                                          "id": "HL0neCaEvoLf",
+                                          "text": "해당 양식(PDF를 넣으며)이 내가 주로 작업을 하던거야. 이걸 베이스로 작업을 진행해보고 싶은데 '템플릿'으로 만들어줘",
+                                          "children": [
+                                            {
+                                              "id": "GiVS76ANgey7",
+                                              "text": "AS-IS : '채팅창'에 그냥 출력, 그나마 나아가면 파일 어느 디렉토리에 생성해 둠, Artifact를 보여줌",
+                                              "children": [],
+                                              "createdAt": 1796633844970,
+                                              "updatedAt": 1796633891268
+                                            },
+                                            {
+                                              "id": "hxCXbe2wCnsi",
+                                              "text": "TO-BE : 탭 창에 두 개를 동시에 띄워줌 + 채팅창에는 기존 문서에서 '범위' 내지는 '구간' 과 같이 시각적으로 팔로윙이 가능한 인덱스를 추가해서 어디서부터 어디가 어떻게 이전되었는지를 '보여줌'",
+                                              "children": [],
+                                              "createdAt": 1796633851457,
+                                              "updatedAt": 1796633974429
+                                            }
+                                          ],
+                                          "createdAt": 1796633786003,
+                                          "updatedAt": 1796633844564
+                                        },
+                                        {
+                                          "id": "DKOQU9jDcfE0",
+                                          "text": "내용 수정의 예",
+                                          "children": [
+                                            {
+                                              "id": "Wt52r4SXHuyb",
+                                              "text": "AS-IS : '어떤 표현들을 수정해줘' -> 그냥 수정",
+                                              "children": [],
+                                              "createdAt": 1796634034297,
+                                              "updatedAt": 1796634055967
+                                            },
+                                            {
+                                              "id": "Zn0mkOdd6LkJ",
+                                              "text": "TO-BE : '어떤 표현들을 수정해줘' -> 비교, Unified Diff 스타일로 적용가능하도록",
+                                              "children": [
+                                                {
+                                                  "id": "lJpGaVk9lfSK",
+                                                  "text": "like Code Editor",
+                                                  "children": [],
+                                                  "createdAt": 1796634092382,
+                                                  "updatedAt": 1796634102105
+                                                },
+                                                {
+                                                  "id": "WXE1kbROaaKC",
+                                                  "text": "Commit 기능을 통해, 특정 버전 관리가 가능하도록",
+                                                  "children": [],
+                                                  "createdAt": 1796634102371,
+                                                  "updatedAt": 1796634118123
+                                                },
+                                                {
+                                                  "id": "52tqKTrTp0zF",
+                                                  "text": "다른 컨셉의 브랜치와 비교가 가능하도록",
+                                                  "children": [],
+                                                  "createdAt": 1796634118856,
+                                                  "updatedAt": 1796634129543
+                                                }
+                                              ],
+                                              "createdAt": 1796634056920,
+                                              "updatedAt": 1796634091636
+                                            }
+                                          ],
+                                          "createdAt": 1796634025792,
+                                          "updatedAt": 1796634137095
+                                        }
+                                      ],
+                                      "createdAt": 1796633424768,
+                                      "updatedAt": 1796633436405
+                                    }
+                                  ],
+                                  "createdAt": 1796633318032,
+                                  "updatedAt": 1796633326087
+                                }
+                              ],
+                              "createdAt": 1796633305431,
+                              "updatedAt": 1796633317356,
+                              "isFolded": true
+                            }
+                          ],
+                          "createdAt": 1796632590778,
+                          "updatedAt": 1796633253447
+                        },
+                        {
+                          "id": "N9ywLlvVqiWO",
+                          "text": "여러 특수 문서 유형 관리(.outline, .md, (.base), (.canvas) + ...(지속추가)) ",
+                          "children": [
+                            {
+                              "id": "NkGLmkw7aiYr",
+                              "text": "특징 : 각 유형은 Markdown(json 추가 및 개량) 을 통해 'agent'가 이해가 쉽고, 다루기 쉬운(작성 및 수정) 형태 + 사람의 가시성을 한 차원 높이는 형태를 제공",
+                              "children": [],
+                              "createdAt": 1796631691451,
+                              "updatedAt": 1796631779461
+                            },
+                            {
+                              "id": "jUOszBU79cxj",
+                              "text": "단방향 인터페이스(MCP 연동 시 AGENT -> 에디터 접근) -> 양방향 인터페이스로 개선(에디터 -> AGENT로 직접 지시)",
+                              "children": [
+                                {
+                                  "id": "yhCJJgABOcUJ",
+                                  "text": "가장 대표적인 인터페이스 예시 -> '바로 여기' 추가해, 작업 결과를 이쪽에 표시를 해 등등 ",
+                                  "children": [
+                                    {
+                                      "id": "EGcGBvL4z6ti",
+                                      "text": "AS-IS : 캡쳐 혹은 문맥을 지시한 후 MCP로 맥락 이식 진행하고 연결 작업을 해야",
+                                      "children": [],
+                                      "createdAt": 1796631898849,
+                                      "updatedAt": 1796631945291
+                                    },
+                                    {
+                                      "id": "jObL11p9H7Mz",
+                                      "text": "TO-BE : user select -> Agent가 그냥 바로 작업 들어감",
+                                      "children": [],
+                                      "createdAt": 1796631945508,
+                                      "updatedAt": 1796631967493
+                                    }
+                                  ],
+                                  "createdAt": 1796631880902,
+                                  "updatedAt": 1796631984906,
+                                  "isFolded": false
+                                }
+                              ],
+                              "createdAt": 1796631780073,
+                              "updatedAt": 1796631875391
+                            }
+                          ],
+                          "createdAt": 1796631628532,
+                          "updatedAt": 1796632006329,
+                          "isFolded": false
+                        },
+                        {
+                          "id": "aUqyBTPBtYVp",
+                          "text": "Template 과 Template Pack 을 통한 작업 관리(기획/설계 특화)",
+                          "children": [
+                            {
+                              "id": "Sdp8pYnep0af",
+                              "text": "[Main Value] : ",
+                              "children": [
+                                {
+                                  "id": "iAxIG2Fmcat7",
+                                  "text": "1. 에이전트에게 작업 지시를 내리고 인젝션 하는 과정(매번 신입 사원 교육시키기)를 할 필요가 없다",
+                                  "children": [],
+                                  "createdAt": 1796632434641,
+                                  "updatedAt": 1796632479388
+                                },
+                                {
+                                  "id": "907p8Iv0Aa08",
+                                  "text": "2. 에이전트 작업 결과의 일관성, 품질을 보장한다",
+                                  "children": [],
+                                  "createdAt": 1796632480372,
+                                  "updatedAt": 1796632512561
+                                },
+                                {
+                                  "id": "D0CaK0One25g",
+                                  "text": "3. 에이전트만 잘 알아볼 수 있는 코드형 문서가 아닌 그나마 '사람'이 친숙한 문서를 통해 다형성 및 직관성, 가독성을 확보한다(그나마)",
+                                  "children": [],
+                                  "createdAt": 1796632530950,
+                                  "updatedAt": 1796632579928
+                                }
+                              ],
+                              "createdAt": 1796632386693,
+                              "updatedAt": 1796632434641
+                            },
+                            {
+                              "id": "1d55knnEpUY9",
+                              "text": "SDD(Spec-Driven Develop) 의 사상을 문서에 접목시킨 개념",
+                              "children": [],
+                              "createdAt": 1796632097948,
+                              "updatedAt": 1796632126843
+                            },
+                            {
+                              "id": "YDucX0y6468f",
+                              "text": "Template/Assets?? 용어는 아직 미정",
+                              "children": [],
+                              "createdAt": 1796632107820,
+                              "updatedAt": 1796633034813
+                            }
+                          ],
+                          "createdAt": 1796631876428,
+                          "updatedAt": 1796632097523,
+                          "isFolded": true
+                        },
+                        {
+                          "id": "uq2b9PXXba43",
+                          "text": "기획/설계 특화된 전문 에이전트를 통해 팀 단위의 프로젝트 관리",
+                          "children": [
+                            {
+                              "id": "a06MGndJu1Sh",
+                              "text": "Agent 공통 스펙",
+                              "children": [],
+                              "createdAt": 1796640109560,
+                              "updatedAt": 1796640123478
+                            },
+                            {
+                              "id": "0be517gzHZlQ",
+                              "text": "Agent 종류",
+                              "children": [
+                                {
+                                  "id": "y9pdXadLnZgE",
+                                  "text": "Research Manager",
+                                  "children": [
+                                    {
+                                      "id": "c16GxqTGK0li",
+                                      "text": "흠흠...",
+                                      "children": [],
+                                      "createdAt": 1796633019712,
+                                      "updatedAt": 1796633021610
+                                    }
+                                  ],
+                                  "createdAt": 1796632173895,
+                                  "updatedAt": 1796640137020
+                                },
+                                {
+                                  "id": "zz7Lcvx53k67",
+                                  "text": "Context Manager",
+                                  "children": [],
+                                  "createdAt": 1796632181825,
+                                  "updatedAt": 1796640137020
+                                },
+                                {
+                                  "id": "dS24ZYHJ5WW9",
+                                  "text": "{Reference Manager}",
+                                  "children": [],
+                                  "createdAt": 1796632186641,
+                                  "updatedAt": 1796640137020
+                                },
+                                {
+                                  "id": "Zf9XKvgeboU1",
+                                  "text": "Document Manager",
+                                  "children": [],
+                                  "createdAt": 1796632202825,
+                                  "updatedAt": 1796640137020
+                                },
+                                {
+                                  "id": "GGtXILdL4MgS",
+                                  "text": "Resource Manager",
+                                  "children": [],
+                                  "createdAt": 1796632225506,
+                                  "updatedAt": 1796640137020
+                                }
+                              ],
+                              "createdAt": 1796640126868,
+                              "updatedAt": 1796640133066
+                            }
+                          ],
+                          "createdAt": 1796632134695,
+                          "updatedAt": 1796632173518,
+                          "isFolded": false
+                        },
+                        {
+                          "id": "h51ewsgfbBk7",
+                          "text": "워크스페이스의 스펙",
+                          "children": [
+                            {
+                              "id": "0sE3vu4MZMyX",
+                              "text": "Visual 베이스의 '작업 검증' 및 '인용-출처' 검증을 통한 에이전트 코워킹 인지 부하 감소",
+                              "children": [
+                                {
+                                  "id": "Ipjl6lxAg8MB",
+                                  "text": "PDF 를 능동적으로 첨부해주는 특히 인지 부하를 줄이려는 여러가지 시도가 존재",
+                                  "children": [
+                                    {
+                                      "id": "n5VeDIE8PkYP",
+                                      "text": "",
+                                      "children": [],
+                                      "createdAt": 1796632341247,
+                                      "updatedAt": 1796632341739
+                                    }
+                                  ],
+                                  "createdAt": 1796632280097,
+                                  "updatedAt": 1796640174639
+                                }
+                              ],
+                              "createdAt": 1796640153304,
+                              "updatedAt": 1796640164975,
+                              "isFolded": true
+                            },
+                            {
+                              "id": "h89skqFC2o1h",
+                              "text": "어디든 접근 및 조작이 가능한 Agent Trigger",
+                              "children": [],
+                              "createdAt": 1796640189189,
+                              "updatedAt": 1796640202693
+                            },
+                            {
+                              "id": "rIWbcTbLaecT",
+                              "text": "언제든, 어디서든 체킹이 빠른 Agent의 작업 이력(과거의 내용을 찾으려고 할 때, 어디서 했는지를 보려고 할 때 등등)",
+                              "children": [],
+                              "createdAt": 1796640203675,
+                              "updatedAt": 1796640247728
+                            },
+                            {
+                              "id": "TaD94PKfF7LX",
+                              "text": "디테일부터 전체적인 아웃라인까지 통제된 시야에서 조작 가능한 복잡하고 디테일한 지시 제어",
+                              "children": [
+                                {
+                                  "id": "KBJP2wsSLf7E",
+                                  "text": "말이 추상적이니 - '도쿄 여행 블로그에 쓸 재료를 큰 컨셉별 주제 3가지를 각각 폴더로 만들고 현재 작업중인 {}.proj - 폴더 하위에 새로 생성해서 각각 30개씩 수집한 다음 폴더 앞에 .outline으로 정리해서 만들어놔라' + 더 붙이자면 얼마든 가능하겠지",
+                                  "children": [],
+                                  "createdAt": 1796640417218,
+                                  "updatedAt": 1796640517529
+                                }
+                              ],
+                              "createdAt": 1796640338778,
+                              "updatedAt": 1796640401317
+                            }
+                          ],
+                          "createdAt": 1796632241719,
+                          "updatedAt": 1796640161770,
+                          "isFolded": false
+                        }
+                      ],
+                      "createdAt": 1796631623558,
+                      "updatedAt": 1796631655199
+                    },
+                    {
+                      "id": "vw1bezH78fYa",
+                      "text": "제외 범위 확정 (Phase 2 이관)",
+                      "children": [
+                        {
+                          "id": "jZywwuvLMOha",
+                          "text": "A4 페이지 조판(.vdoc)",
+                          "children": [],
+                          "createdAt": 1796615160921,
+                          "updatedAt": 1796615160921
+                        },
+                        {
+                          "id": "vic1pdcfmq3o",
+                          "text": ".vasset · .vstyle 엔진",
+                          "children": [],
+                          "createdAt": 1796615160921,
+                          "updatedAt": 1796615160921
+                        },
+                        {
+                          "id": "7dCE7hEmZjcI",
+                          "text": "노션형 관계형 DB 뷰",
+                          "children": [],
+                          "createdAt": 1796615160921,
+                          "updatedAt": 1796615160921
+                        },
+                        {
+                          "id": "1h3ZVicxfgvJ",
+                          "text": "Notion 백업 무손실 이관",
+                          "children": [],
+                          "createdAt": 1796615160921,
+                          "updatedAt": 1796615160921
+                        }
+                      ],
+                      "createdAt": 1796615160921,
+                      "updatedAt": 1796615160921,
+                      "isFolded": true
+                    },
+                    {
+                      "id": "CXqmVAU6ElJ1",
+                      "text": "Phase 2 확장용 추상화 포인트 명시",
+                      "children": [
+                        {
+                          "id": "xfmi7GYDzTwM",
+                          "text": "PanelRegistry",
+                          "children": [],
+                          "createdAt": 1796615160921,
+                          "updatedAt": 1796615160921
+                        },
+                        {
+                          "id": "d83d3Srk7yl3",
+                          "text": "EditorBridge",
+                          "children": [],
+                          "createdAt": 1796615160921,
+                          "updatedAt": 1796615160921
+                        },
+                        {
+                          "id": "VWzM5X8yCCad",
+                          "text": "file_properties 테이블",
+                          "children": [],
+                          "createdAt": 1796615160921,
+                          "updatedAt": 1796615160921
+                        },
+                        {
+                          "id": "mAFUjfGEJMns",
+                          "text": "StagedDiff.diffKind",
+                          "children": [],
+                          "createdAt": 1796615160921,
+                          "updatedAt": 1796615160921
+                        }
+                      ],
+                      "createdAt": 1796615160921,
+                      "updatedAt": 1796615160921,
+                      "isFolded": true
+                    }
+                  ],
+                  "createdAt": 1796615160921,
+                  "updatedAt": 1796615160921
+                }
+              ],
+              "createdAt": 1796615160921,
+              "updatedAt": 1796615160921
+            },
+            {
+              "id": "zic0lAREE9DV",
+              "text": "2단계. 사용자 흐름 및 화면 명세",
+              "children": [
+                {
+                  "id": "y6fpRJ6U3COx",
+                  "text": "핵심 User E2E 시나리오 정의",
+                  "children": [
+                    {
+                      "id": "pR2y2QQeV6Sb",
+                      "text": "시나리오 1: 자료 수집 및 열람 (.vclip 클리핑, PDF 열기, bbox 선택)",
+                      "children": [],
+                      "createdAt": 1796615160921,
+                      "updatedAt": 1796615160921
+                    },
+                    {
+                      "id": "h1G964pvUC4S",
+                      "text": "시나리오 2: 작성 및 원천 인용 (노션급 .md 작성, #pN/#bbox 삽입, 페어 탭 점프)",
+                      "children": [],
+                      "createdAt": 1796615160921,
+                      "updatedAt": 1796615160921
+                    },
+                    {
+                      "id": "536755RdTfWr",
+                      "text": "시나리오 3: AI 제안 및 검토 (컨텍스트 자동 주입, Staged Diff 제안, 부분 승인/Undo)",
+                      "children": [],
+                      "createdAt": 1796615160921,
+                      "updatedAt": 1796615160921
+                    },
+                    {
+                      "id": "BbnA41WM4G0X",
+                      "text": "시나리오 4: 초기 진입 및 이관 (첫 실행 온보딩, Obsidian 볼트 임포트)",
+                      "children": [],
+                      "createdAt": 1796615160921,
+                      "updatedAt": 1796615160921
+                    }
+                  ],
+                  "createdAt": 1796615160921,
+                  "updatedAt": 1796615160921
+                },
+                {
+                  "id": "bL6RPC0Rg5iy",
+                  "text": "화면 구성 · 패널 역할 및 이벤트 매트릭스 정의",
+                  "children": [
+                    {
+                      "id": "lIOBRMPFQaVS",
+                      "text": "메인 워크벤치 배치 와이어프레임",
+                      "children": [
+                        {
+                          "id": "SpJK1okIU0P7",
+                          "text": "좌/우 사이드바 (파일 탐색기, Agent/Diff 패널)",
+                          "children": [],
+                          "createdAt": 1796615160921,
+                          "updatedAt": 1796615160921
+                        },
+                        {
+                          "id": "v1OuIwRQpYNw",
+                          "text": "중앙 멀티 탭 및 페어 탭 그룹",
+                          "children": [],
+                          "createdAt": 1796615160921,
+                          "updatedAt": 1796615160921
+                        },
+                        {
+                          "id": "bZQIL6qJT8hF",
+                          "text": "커맨드 팔레트 (Ctrl/Cmd+K) 및 퀵 스위처",
+                          "children": [],
+                          "createdAt": 1796615160921,
+                          "updatedAt": 1796615160921
+                        }
+                      ],
+                      "createdAt": 1796615160921,
+                      "updatedAt": 1796615160921
+                    },
+                    {
+                      "id": "7V7o6vSJPSav",
+                      "text": "패널별 기능 경계 정의",
+                      "children": [
+                        {
+                          "id": "DUPSpQjGiLzb",
+                          "text": "파일 탐색기",
+                          "children": [],
+                          "createdAt": 1796615160921,
+                          "updatedAt": 1796615160921
+                        },
+                        {
+                          "id": "Xq4H2LKiqe2h",
+                          "text": "Tiptap 에디터",
+                          "children": [],
+                          "createdAt": 1796615160921,
+                          "updatedAt": 1796615160921
+                        },
+                        {
+                          "id": "QvK3q1IU11r2",
+                          "text": "PDF 뷰어",
+                          "children": [],
+                          "createdAt": 1796615160921,
+                          "updatedAt": 1796615160921
+                        },
+                        {
+                          "id": "2l6xub4CS5L0",
+                          "text": "WebViewer",
+                          "children": [],
+                          "createdAt": 1796615160921,
+                          "updatedAt": 1796615160921
+                        },
+                        {
+                          "id": "ygmaJr6m93z9",
+                          "text": "채팅 및 Staged Diff 리뷰 패널",
+                          "children": [],
+                          "createdAt": 1796615160921,
+                          "updatedAt": 1796615160921
+                        }
+                      ],
+                      "createdAt": 1796615160921,
+                      "updatedAt": 1796615160921
+                    },
+                    {
+                      "id": "GMNFAZ5cZp6b",
+                      "text": "핵심 이벤트 흐름 정의",
+                      "children": [
+                        {
+                          "id": "gFO7PeUkY9N1",
+                          "text": "인용 클릭 → 페어 탭 원문 점프 및 하이라이트",
+                          "children": [],
+                          "createdAt": 1796615160921,
+                          "updatedAt": 1796615160921
+                        },
+                        {
+                          "id": "f2BJMN2gpdfJ",
+                          "text": "Diff 승인/거절 → 원자적 파일 반영 또는 롤백",
+                          "children": [],
+                          "createdAt": 1796615160921,
+                          "updatedAt": 1796615160921
+                        },
+                        {
+                          "id": "hC1NzxERB0Nm",
+                          "text": "외부 파일 수정 → Watcher 감지 및 증분 재인덱싱",
+                          "children": [],
+                          "createdAt": 1796615160921,
+                          "updatedAt": 1796615160921
+                        }
+                      ],
+                      "createdAt": 1796615160921,
+                      "updatedAt": 1796615160921
+                    }
+                  ],
+                  "createdAt": 1796615160921,
+                  "updatedAt": 1796615160921
+                }
+              ],
+              "createdAt": 1796615160921,
+              "updatedAt": 1796615160921
+            },
+            {
+              "id": "wMnR4l8aKBtd",
+              "text": "3단계. 명세서 및 기술 계약 동결",
+              "children": [
+                {
+                  "id": "LY3TX3fp50hP",
+                  "text": "Phase 1 Rough RFP 및 기능명세서(SRS) 확정",
+                  "children": [
+                    {
+                      "id": "DugvdJpGrfHw",
+                      "text": "확정된 스코프·시나리오·패널 사양 기능 목록화",
+                      "children": [],
+                      "createdAt": 1796615160921,
+                      "updatedAt": 1796615160921
+                    },
+                    {
+                      "id": "PCQBjQCC3IaU",
+                      "text": "기능별 구현 우선순위 확정 (P0 필수 / P1 보완 / Phase 2 이관)",
+                      "children": [],
+                      "createdAt": 1796615160921,
+                      "updatedAt": 1796615160921
+                    },
+                    {
+                      "id": "AH3yCyvwMY55",
+                      "text": "직접 구현 vs 외부 라이브러리 채택 목록 확정",
+                      "children": [
+                        {
+                          "id": "Pe0wILluroon",
+                          "text": "외부 도입: Tiptap, PDF.js, Dockview, SQLite FTS5, Electron webview",
+                          "children": [],
+                          "createdAt": 1796615160921,
+                          "updatedAt": 1796615160921
+                        },
+                        {
+                          "id": "scUBBlQe9Htu",
+                          "text": "직접 구현: Shared Kernel, Panel-Agent Bridge, Staged Diff, Citation 가드레일",
+                          "children": [],
+                          "createdAt": 1796615160921,
+                          "updatedAt": 1796615160921
+                        }
+                      ],
+                      "createdAt": 1796615160921,
+                      "updatedAt": 1796615160921
+                    }
+                  ],
+                  "createdAt": 1796615160921,
+                  "updatedAt": 1796615160921
+                },
+                {
+                  "id": "dUl1LAjmYn7z",
+                  "text": "마크다운 확장 문법 및 리소스 앵커 규약 확정",
+                  "children": [
+                    {
+                      "id": "DGEAjmw7zD4U",
+                      "text": "노션급 확장 블록 .md 직렬화 문법 정의",
+                      "children": [
+                        {
+                          "id": "9aF1HzHTPvCn",
+                          "text": "콜아웃 (> [!info])",
+                          "children": [],
+                          "createdAt": 1796615160921,
+                          "updatedAt": 1796615160921
+                        },
+                        {
+                          "id": "GQ7yNr58C5xs",
+                          "text": "토글 (<details>)",
+                          "children": [],
+                          "createdAt": 1796615160921,
+                          "updatedAt": 1796615160921
+                        },
+                        {
+                          "id": "X4i4uRvVxcZC",
+                          "text": "다단 (:::columns)",
+                          "children": [],
+                          "createdAt": 1796615160921,
+                          "updatedAt": 1796615160921
+                        },
+                        {
+                          "id": "32hWtQbt3CiW",
+                          "text": "이미지 리사이즈",
+                          "children": [],
+                          "createdAt": 1796615160921,
+                          "updatedAt": 1796615160921
+                        },
+                        {
+                          "id": "936ZBEui31bh",
+                          "text": "GFM 표",
+                          "children": [],
+                          "createdAt": 1796615160921,
+                          "updatedAt": 1796615160921
+                        },
+                        {
+                          "id": "Qe6B3mlJSDOM",
+                          "text": "외부 에디터 호환 및 파싱 실패 폴백 규칙",
+                          "children": [],
+                          "createdAt": 1796615160921,
+                          "updatedAt": 1796615160921
+                        }
+                      ],
+                      "createdAt": 1796615160921,
+                      "updatedAt": 1796615160921
+                    },
+                    {
+                      "id": "PvfsFO79woBI",
+                      "text": "인라인 참조 및 앵커 문법 고정",
+                      "children": [
+                        {
+                          "id": "UZ0OSfdOex1j",
+                          "text": "[[위키링크]]",
+                          "children": [],
+                          "createdAt": 1796615160921,
+                          "updatedAt": 1796615160921
+                        },
+                        {
+                          "id": "oIcvsdLvieog",
+                          "text": "블록 ID (^id)",
+                          "children": [],
+                          "createdAt": 1796615160921,
+                          "updatedAt": 1796615160921
+                        },
+                        {
+                          "id": "fYTqeAik5NyY",
+                          "text": "리소스 인용 (#pN, #bbox, #L1-10)",
+                          "children": [],
+                          "createdAt": 1796615160921,
+                          "updatedAt": 1796615160921
+                        }
+                      ],
+                      "createdAt": 1796615160921,
+                      "updatedAt": 1796615160921
+                    }
+                  ],
+                  "createdAt": 1796615160921,
+                  "updatedAt": 1796615160921
+                },
+                {
+                  "id": "jUF5VABgqZWW",
+                  "text": "공용 커널 타입 · Bridge · DB 스키마 동결",
+                  "children": [
+                    {
+                      "id": "B1V1KtnDoMdb",
+                      "text": "공용 타입 정의",
+                      "children": [
+                        {
+                          "id": "g00s6m6zIvhX",
+                          "text": "DocumentIR (Phase 1 Markdown+Block AST)",
+                          "children": [],
+                          "createdAt": 1796615160921,
+                          "updatedAt": 1796615160921
+                        },
+                        {
+                          "id": "IjmsNGNjYh8a",
+                          "text": "StagedDiff (diffKind, baseHash)",
+                          "children": [],
+                          "createdAt": 1796615160921,
+                          "updatedAt": 1796615160921
+                        },
+                        {
+                          "id": "FK3HhAi0eO0g",
+                          "text": "ResourceTag",
+                          "children": [],
+                          "createdAt": 1796615160921,
+                          "updatedAt": 1796615160921
+                        },
+                        {
+                          "id": "jr8go1ye0dl6",
+                          "text": "ToolSchema",
+                          "children": [],
+                          "createdAt": 1796615160921,
+                          "updatedAt": 1796615160921
+                        }
+                      ],
+                      "createdAt": 1796615160921,
+                      "updatedAt": 1796615160921
+                    },
+                    {
+                      "id": "OgsSZrb3E2IT",
+                      "text": "모듈 간 인터페이스 시그니처 고정",
+                      "children": [
+                        {
+                          "id": "BvfBRFouKZK7",
+                          "text": "Vault",
+                          "children": [],
+                          "createdAt": 1796615160921,
+                          "updatedAt": 1796615160921
+                        },
+                        {
+                          "id": "YxjTjX52CJMy",
+                          "text": "Workspace",
+                          "children": [],
+                          "createdAt": 1796615160921,
+                          "updatedAt": 1796615160921
+                        },
+                        {
+                          "id": "aSjwCBmYEroi",
+                          "text": "IndexCache",
+                          "children": [],
+                          "createdAt": 1796615160921,
+                          "updatedAt": 1796615160921
+                        },
+                        {
+                          "id": "7owXsmMykNam",
+                          "text": "EditorBridge",
+                          "children": [],
+                          "createdAt": 1796615160921,
+                          "updatedAt": 1796615160921
+                        },
+                        {
+                          "id": "eqf1Uem0S7CD",
+                          "text": "PanelBridge",
+                          "children": [],
+                          "createdAt": 1796615160921,
+                          "updatedAt": 1796615160921
+                        }
+                      ],
+                      "createdAt": 1796615160921,
+                      "updatedAt": 1796615160921
+                    },
+                    {
+                      "id": "wy9zqufkoaxB",
+                      "text": "SQLite 핵심 테이블 스키마 확정",
+                      "children": [
+                        {
+                          "id": "Jb8rJqI7ETHl",
+                          "text": "files",
+                          "children": [],
+                          "createdAt": 1796615160921,
+                          "updatedAt": 1796615160921
+                        },
+                        {
+                          "id": "kxGDF0BJsSsf",
+                          "text": "fts_index (한국어 토크나이징 전략 포함)",
+                          "children": [],
+                          "createdAt": 1796615160921,
+                          "updatedAt": 1796615160921
+                        },
+                        {
+                          "id": "sqj7SmcInR0o",
+                          "text": "links (양방향 그래프)",
+                          "children": [],
+                          "createdAt": 1796615160921,
+                          "updatedAt": 1796615160921
+                        },
+                        {
+                          "id": "A2SQ1aQqetk4",
+                          "text": "file_properties (Frontmatter)",
+                          "children": [],
+                          "createdAt": 1796615160921,
+                          "updatedAt": 1796615160921
+                        },
+                        {
+                          "id": "UCDa30XgN5e8",
+                          "text": "marks_and_journal (resource.mark 및 Diff/Undo 저널)",
+                          "children": [],
+                          "createdAt": 1796615160921,
+                          "updatedAt": 1796615160921
+                        }
+                      ],
+                      "createdAt": 1796615160921,
+                      "updatedAt": 1796615160921
+                    }
+                  ],
+                  "createdAt": 1796615160921,
+                  "updatedAt": 1796615160921
+                },
+                {
+                  "id": "U5StS0lBAAQd",
+                  "text": "Gate 0 Agent 도구 및 컨텍스트 계약 동결",
+                  "children": [
+                    {
+                      "id": "1mZGgAIbFGp9",
+                      "text": "읽기 전용 vs 상태 변경 ToolSchema 확정",
+                      "children": [],
+                      "createdAt": 1796615160921,
+                      "updatedAt": 1796615160921
+                    },
+                    {
+                      "id": "c8nOuBG1Sayy",
+                      "text": "Panel-Agent 암묵적 컨텍스트 페이로드 정의",
+                      "children": [
+                        {
+                          "id": "zDFtSHY8CcUM",
+                          "text": "에디터 커서 및 선택 블록",
+                          "children": [],
+                          "createdAt": 1796615160921,
+                          "updatedAt": 1796615160921
+                        },
+                        {
+                          "id": "ETv2tQ6l8Quf",
+                          "text": "PDF 현재 페이지 및 선택 bbox",
+                          "children": [],
+                          "createdAt": 1796615160921,
+                          "updatedAt": 1796615160921
+                        },
+                        {
+                          "id": "HLARbDkgPtoT",
+                          "text": "WebViewer 현재 URL 및 .vclip 스냅샷 상태",
+                          "children": [],
+                          "createdAt": 1796615160921,
+                          "updatedAt": 1796615160921
+                        }
+                      ],
+                      "createdAt": 1796615160921,
+                      "updatedAt": 1796615160921
+                    },
+                    {
+                      "id": "baCicLMs1yw6",
+                      "text": "출처 인용(Citation) 검증 규칙 및 StagedDiff 포맷 고정",
+                      "children": [],
+                      "createdAt": 1796615160921,
+                      "updatedAt": 1796615160921
+                    }
+                  ],
+                  "createdAt": 1796615160921,
+                  "updatedAt": 1796615160921
+                }
+              ],
+              "createdAt": 1796615160921,
+              "updatedAt": 1796615160921
+            },
+            {
+              "id": "AS1GA12TOuxt",
+              "text": "4단계. 디자인 시스템 및 테스트 데이터 준비",
+              "children": [
+                {
+                  "id": "BEyoGmGyS79g",
+                  "text": "디자인 시스템 토큰 및 공통 UI 규격 수립",
+                  "children": [
+                    {
+                      "id": "eOOgElCw2deD",
+                      "text": "다크/라이트 테마 색상 토큰",
+                      "children": [],
+                      "createdAt": 1796615160921,
+                      "updatedAt": 1796615160921
+                    },
+                    {
+                      "id": "8jipSR64zM9F",
+                      "text": "워크벤치 크롬 및 에디터 타이포그래피 토큰",
+                      "children": [],
+                      "createdAt": 1796615160921,
+                      "updatedAt": 1796615160921
+                    },
+                    {
+                      "id": "V6vlWLddd7Jc",
+                      "text": "Tiptap 리치 블록 시각 스타일 (콜아웃, 토글, 다단, 표)",
+                      "children": [],
+                      "createdAt": 1796615160921,
+                      "updatedAt": 1796615160921
+                    },
+                    {
+                      "id": "d627l2LMTrmY",
+                      "text": "Staged Diff(추가/삭제/충돌) 및 resource.mark 오버레이 스타일",
+                      "children": [],
+                      "createdAt": 1796615160921,
+                      "updatedAt": 1796615160921
+                    },
+                    {
+                      "id": "1P9e8b7trtpe",
+                      "text": "공통 컴포넌트 규격 (버튼, 모달, 탭, 토스트, 단축키 포커스 링)",
+                      "children": [],
+                      "createdAt": 1796615160921,
+                      "updatedAt": 1796615160921
+                    }
+                  ],
+                  "createdAt": 1796615160921,
+                  "updatedAt": 1796615160921
+                },
+                {
+                  "id": "CAjMTpsYeSBA",
+                  "text": "검증용 테스트 데이터셋(샘플 볼트) 구축",
+                  "children": [
+                    {
+                      "id": "0OHYaxbeqVip",
+                      "text": "대용량(100p+) 및 스캔본 PDF 샘플 준비",
+                      "children": [],
+                      "createdAt": 1796615160921,
+                      "updatedAt": 1796615160921
+                    },
+                    {
+                      "id": "PQwWd8NmBr8L",
+                      "text": "확장 문법 포함 리치 .md 및 위키링크 연결 볼트 구성",
+                      "children": [],
+                      "createdAt": 1796615160921,
+                      "updatedAt": 1796615160921
+                    },
+                    {
+                      "id": "IRJuvVsYZblQ",
+                      "text": ".vclip 웹 스냅샷 샘플 준비",
+                      "children": [],
+                      "createdAt": 1796615160921,
+                      "updatedAt": 1796615160921
+                    },
+                    {
+                      "id": "QzXvqEG0NyEZ",
+                      "text": "Obsidian 임포트 테스트 볼트 구성",
+                      "children": [],
+                      "createdAt": 1796615160921,
+                      "updatedAt": 1796615160921
+                    }
+                  ],
+                  "createdAt": 1796615160921,
+                  "updatedAt": 1796615160921
+                }
+              ],
+              "createdAt": 1796615160921,
+              "updatedAt": 1796615160921
+            }
+          ],
+          "createdAt": 1796614270601,
+          "updatedAt": 1796614270601,
+          "isFolded": false
+        },
+        {
+          "id": "VbsSo1elJpd1",
+          "text": "그룹 B. 코어 제품 개발",
+          "children": [
+            {
+              "id": "ZoAd9t11p5JF",
+              "text": "B-1. 데이터 · 파일시스템 · Agent 코어 (Headless)",
+              "children": [
+                {
+                  "id": "svvOWiMphJ2F",
+                  "text": "로컬 파일시스템 및 감시 계층 구축",
+                  "children": [
+                    {
+                      "id": "hui0gB2Ah4Om",
+                      "text": "볼트 디렉터리 관리",
+                      "children": [],
+                      "createdAt": 1796614270601,
+                      "updatedAt": 1796614270601
+                    },
+                    {
+                      "id": "WXyvpIYsm0Pf",
+                      "text": "원자적 쓰기 (temp → fsync → rename)",
+                      "children": [],
+                      "createdAt": 1796614270601,
+                      "updatedAt": 1796614270601
+                    },
+                    {
+                      "id": "6URXy1BQXWSV",
+                      "text": "baseHash 낙관적 락 충돌 감지",
+                      "children": [],
+                      "createdAt": 1796614270601,
+                      "updatedAt": 1796614270601
+                    },
+                    {
+                      "id": "TNUp8NE4yffG",
+                      "text": "OS File Watcher 증분 감지",
+                      "children": [],
+                      "createdAt": 1796614270601,
+                      "updatedAt": 1796614270601
+                    }
+                  ],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601,
+                  "isFolded": true
+                },
+                {
+                  "id": "3uW44d3XZ3zH",
+                  "text": "SQLite 인덱스 및 관계 그래프 DB 구축",
+                  "children": [
+                    {
+                      "id": "t413tFgt8SGI",
+                      "text": "WAL 모드 적용",
+                      "children": [],
+                      "createdAt": 1796614270601,
+                      "updatedAt": 1796614270601
+                    },
+                    {
+                      "id": "vussplubCSfc",
+                      "text": "FTS5 한국어 토크나이징 검색",
+                      "children": [],
+                      "createdAt": 1796614270601,
+                      "updatedAt": 1796614270601
+                    },
+                    {
+                      "id": "343dtLIZWZM3",
+                      "text": "file_properties 테이블 (Frontmatter 인덱싱)",
+                      "children": [],
+                      "createdAt": 1796614270601,
+                      "updatedAt": 1796614270601
+                    },
+                    {
+                      "id": "k1WzRM9pI7km",
+                      "text": "위키링크 · 백링크 · 태그 관계 그래프",
+                      "children": [],
+                      "createdAt": 1796614270601,
+                      "updatedAt": 1796614270601
+                    }
+                  ],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601,
+                  "isFolded": true
+                },
+                {
+                  "id": "EtjFhqTWh3DD",
+                  "text": "문서 · 리소스 인덱싱 파이프라인 구현",
+                  "children": [
+                    {
+                      "id": "u6QML42xx1x3",
+                      "text": "증분 마크다운 파서 (헤딩, 위키링크, 블록 ID, 태그)",
+                      "children": [],
+                      "createdAt": 1796614270601,
+                      "updatedAt": 1796614270601
+                    },
+                    {
+                      "id": "YJT9LXugf2h8",
+                      "text": "PDF 텍스트 본문 인덱싱",
+                      "children": [],
+                      "createdAt": 1796614270601,
+                      "updatedAt": 1796614270601
+                    },
+                    {
+                      "id": "7ksoOco1aFgd",
+                      "text": ".vclip 정본 마크다운 인덱싱",
+                      "children": [],
+                      "createdAt": 1796614270601,
+                      "updatedAt": 1796614270601
+                    }
+                  ],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601,
+                  "isFolded": true
+                },
+                {
+                  "id": "gHgm9R0043hj",
+                  "text": "Headless Agent 실행 코어 구축",
+                  "children": [
+                    {
+                      "id": "NlWJ6iNR1tmm",
+                      "text": "멀티 모델 및 BYOK · 로컬 LLM 라우팅",
+                      "children": [],
+                      "createdAt": 1796614270601,
+                      "updatedAt": 1796614270601
+                    },
+                    {
+                      "id": "X2TzrH0tSo5k",
+                      "text": "턴 루프 및 컨텍스트 윈도우 예산 관리",
+                      "children": [],
+                      "createdAt": 1796614270601,
+                      "updatedAt": 1796614270601
+                    },
+                    {
+                      "id": "Ri57qt3zCa9W",
+                      "text": "스트리밍 응답 및 중단/재개 태스크 큐",
+                      "children": [],
+                      "createdAt": 1796614270601,
+                      "updatedAt": 1796614270601
+                    }
+                  ],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601,
+                  "isFolded": true
+                },
+                {
+                  "id": "i05v1FaihERV",
+                  "text": "도구 실행 경계 및 인용 가드레일 적용",
+                  "children": [
+                    {
+                      "id": "sx9sMiCOWNrn",
+                      "text": "읽기 전용 vs 상태 변경 도구 분리",
+                      "children": [],
+                      "createdAt": 1796614270601,
+                      "updatedAt": 1796614270601
+                    },
+                    {
+                      "id": "bMiDws2M2hqh",
+                      "text": "출처 인용(Citation) 강제 및 환각 방지",
+                      "children": [],
+                      "createdAt": 1796614270601,
+                      "updatedAt": 1796614270601
+                    }
+                  ],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601,
+                  "isFolded": true
+                },
+                {
+                  "id": "khjiHCquktiW",
+                  "text": "Staged Diff · Undo 저널 구현 및 Gate 0 검증",
+                  "children": [
+                    {
+                      "id": "wqE6fqWhp1zY",
+                      "text": "직접 덮어쓰기 차단 및 제안→승인→반영 루프",
+                      "children": [],
+                      "createdAt": 1796614270601,
+                      "updatedAt": 1796614270601
+                    },
+                    {
+                      "id": "JRxuGyMGBSrW",
+                      "text": "원클릭 롤백(Undo) 저널 관리",
+                      "children": [],
+                      "createdAt": 1796614270601,
+                      "updatedAt": 1796614270601
+                    },
+                    {
+                      "id": "OZWkUQ2Syr2i",
+                      "text": "UI 없는 Headless 1사이클 완주 확인",
+                      "children": [],
+                      "createdAt": 1796614270601,
+                      "updatedAt": 1796614270601
+                    }
+                  ],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601,
+                  "isFolded": true
+                }
+              ],
+              "createdAt": 1796614270601,
+              "updatedAt": 1796614270601,
+              "isFolded": true
+            },
+            {
+              "id": "0T9OPNk0PcYZ",
+              "text": "B-2. 워크벤치 · 에디터 · 리서치 뷰어 UI",
+              "children": [
+                {
+                  "id": "05EAUni9Ff7D",
+                  "text": "Electron + Dockview 워크벤치 레이아웃 구현",
+                  "children": [
+                    {
+                      "id": "gef7DmOlYMGE",
+                      "text": "좌/우 사이드바 및 중앙 무한 분할",
+                      "children": [],
+                      "createdAt": 1796614270601,
+                      "updatedAt": 1796614270601
+                    },
+                    {
+                      "id": "EOhFhM2BhFWc",
+                      "text": "멀티 탭 및 페어 탭 그룹 (문서 ↔ 참조 자료)",
+                      "children": [],
+                      "createdAt": 1796614270601,
+                      "updatedAt": 1796614270601
+                    },
+                    {
+                      "id": "NKZ22JKXvZTO",
+                      "text": "확장자별 PanelRegistry 매핑",
+                      "children": [],
+                      "createdAt": 1796614270601,
+                      "updatedAt": 1796614270601
+                    },
+                    {
+                      "id": "EaIMQfHi29Xi",
+                      "text": "워크스페이스 레이아웃 저장 및 복원",
+                      "children": [],
+                      "createdAt": 1796614270601,
+                      "updatedAt": 1796614270601
+                    }
+                  ],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601,
+                  "isFolded": true
+                },
+                {
+                  "id": "uNLF7ZjhDOpB",
+                  "text": "IDE 기본 내비게이션 UI 구현",
+                  "children": [
+                    {
+                      "id": "2hkUtU8D6JXO",
+                      "text": "파일 탐색기 (트리, 드래그앤드롭, 컨텍스트 메뉴)",
+                      "children": [],
+                      "createdAt": 1796614270601,
+                      "updatedAt": 1796614270601
+                    },
+                    {
+                      "id": "LeLOLhJKchFJ",
+                      "text": "커맨드 팔레트 (Ctrl/Cmd+K)",
+                      "children": [],
+                      "createdAt": 1796614270601,
+                      "updatedAt": 1796614270601
+                    },
+                    {
+                      "id": "GCy4nzidvzK3",
+                      "text": "퀵 스위처 (파일·심볼 빠른 이동)",
+                      "children": [],
+                      "createdAt": 1796614270601,
+                      "updatedAt": 1796614270601
+                    }
+                  ],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601,
+                  "isFolded": true
+                },
+                {
+                  "id": "SDVgMVLlQSY0",
+                  "text": "Tiptap 노션급 마크다운 에디터 구현",
+                  "children": [
+                    {
+                      "id": "2CDzQqWWxx8q",
+                      "text": "슬래시(/) 커맨드 및 블록 드래그 핸들",
+                      "children": [],
+                      "createdAt": 1796614270601,
+                      "updatedAt": 1796614270601
+                    },
+                    {
+                      "id": "421sg3374MSs",
+                      "text": "노션급 리치 블록 (콜아웃, 토글, 다단, 이미지 리사이즈, GFM 표)",
+                      "children": [],
+                      "createdAt": 1796614270601,
+                      "updatedAt": 1796614270601
+                    },
+                    {
+                      "id": "cMfqYdLvJ4D0",
+                      "text": "위키링크 자동완성 및 인용 배지 (#pN, #bbox)",
+                      "children": [],
+                      "createdAt": 1796614270601,
+                      "updatedAt": 1796614270601
+                    },
+                    {
+                      "id": "15YBu3Lv87tp",
+                      "text": "표준 확장 문법 기반 .md 무손실 왕복 직렬화",
+                      "children": [],
+                      "createdAt": 1796614270601,
+                      "updatedAt": 1796614270601
+                    }
+                  ],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601,
+                  "isFolded": true
+                },
+                {
+                  "id": "1jgrCYEj4hYY",
+                  "text": "PDF.js 리서치 뷰어 엔진 구현",
+                  "children": [
+                    {
+                      "id": "Ss66IYxbVQT4",
+                      "text": "가상 스크롤 및 페이지/타일 캐싱 (100p+ 대응)",
+                      "children": [],
+                      "createdAt": 1796614270601,
+                      "updatedAt": 1796614270601
+                    },
+                    {
+                      "id": "3uKPCbspQiMV",
+                      "text": "텍스트 레이어 선택 및 영역(bbox) 드래그 하이라이트",
+                      "children": [],
+                      "createdAt": 1796614270601,
+                      "updatedAt": 1796614270601
+                    },
+                    {
+                      "id": "4YUV0M1z3I3J",
+                      "text": "마크다운 인용 클릭 시 해당 페이지·좌표 양방향 점프",
+                      "children": [],
+                      "createdAt": 1796614270601,
+                      "updatedAt": 1796614270601
+                    },
+                    {
+                      "id": "6Z3zMIU14XgO",
+                      "text": "AI 비파괴 오버레이 마킹 (resource.mark) 렌더링",
+                      "children": [],
+                      "createdAt": 1796614270601,
+                      "updatedAt": 1796614270601
+                    }
+                  ],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601,
+                  "isFolded": true
+                },
+                {
+                  "id": "Qae57MLCNEGk",
+                  "text": "WebViewer 리서치 뷰어 구현",
+                  "children": [
+                    {
+                      "id": "nuFEbJDqNCl1",
+                      "text": "Electron 내장 webview / CSP 격리 표시 전용 뷰어",
+                      "children": [],
+                      "createdAt": 1796614270601,
+                      "updatedAt": 1796614270601
+                    },
+                    {
+                      "id": "EmJ2JgXzM3hi",
+                      "text": "라이브 웹 ↔ .vclip 정제 마크다운/스냅샷 듀얼 뷰 전환",
+                      "children": [],
+                      "createdAt": 1796614270601,
+                      "updatedAt": 1796614270601
+                    },
+                    {
+                      "id": "QIRzm6dG9kmR",
+                      "text": "본문 인용 클릭 시 하이라이트 점프",
+                      "children": [],
+                      "createdAt": 1796614270601,
+                      "updatedAt": 1796614270601
+                    }
+                  ],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601,
+                  "isFolded": true
+                },
+                {
+                  "id": "E0gmRxPnKfcc",
+                  "text": "Agent ↔ IDE 실시간 연동 구현",
+                  "children": [
+                    {
+                      "id": "e0G04Tvp6387",
+                      "text": "Panel-Agent Bridge (에디터 커서, PDF bbox, WebViewer URL 주입)",
+                      "children": [],
+                      "createdAt": 1796614270601,
+                      "updatedAt": 1796614270601
+                    },
+                    {
+                      "id": "E71G6kP5AeIy",
+                      "text": "채팅 인라인 요약 및 Diff 승인/거절 카드",
+                      "children": [],
+                      "createdAt": 1796614270601,
+                      "updatedAt": 1796614270601
+                    },
+                    {
+                      "id": "ylcpV8uFIfSK",
+                      "text": "Tiptap 블록 하이라이트 ↔ 라인 Diff 매핑 뷰",
+                      "children": [],
+                      "createdAt": 1796614270601,
+                      "updatedAt": 1796614270601
+                    }
+                  ],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601,
+                  "isFolded": true
+                }
+              ],
+              "createdAt": 1796614270601,
+              "updatedAt": 1796614270601,
+              "isFolded": true
+            },
+            {
+              "id": "QKZWrl7GqIY6",
+              "text": "B-3. 외부 연동 · 보안 · 다국어/온보딩",
+              "children": [
+                {
+                  "id": "MupyNwqoBVf4",
+                  "text": "Browser / Scraper 2단계 분리 구현",
+                  "children": [
+                    {
+                      "id": "xVa7hd54VcQC",
+                      "text": "1단계: 기본 HTTP Fetch + Readability 클리핑 (.vclip)",
+                      "children": [],
+                      "createdAt": 1796614270601,
+                      "updatedAt": 1796614270601
+                    },
+                    {
+                      "id": "1u0WK3QIF9GN",
+                      "text": "2단계: 동적 탐색 시 Playwright/Browser MCP 권한 게이트",
+                      "children": [],
+                      "createdAt": 1796614270601,
+                      "updatedAt": 1796614270601
+                    }
+                  ],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601,
+                  "isFolded": true
+                },
+                {
+                  "id": "zjlktBhbNYlV",
+                  "text": "외부 데이터 마이그레이션 구현",
+                  "children": [
+                    {
+                      "id": "PXlwr0Vs3L0O",
+                      "text": "Obsidian 볼트 (.md, 위키링크, 콜아웃) 무손실 임포트",
+                      "children": [],
+                      "createdAt": 1796614270601,
+                      "updatedAt": 1796614270601
+                    },
+                    {
+                      "id": "8TSGf6l5F0lN",
+                      "text": "기본 Markdown/HTML 내보내기 및 가져오기",
+                      "children": [],
+                      "createdAt": 1796614270601,
+                      "updatedAt": 1796614270601
+                    }
+                  ],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601,
+                  "isFolded": true
+                },
+                {
+                  "id": "1jS508HbOQx6",
+                  "text": "호스트 보안 하드닝",
+                  "children": [
+                    {
+                      "id": "V94a0d9JmBAQ",
+                      "text": "볼트 경계 샌드박스 (외부 파일 접근 차단)",
+                      "children": [],
+                      "createdAt": 1796614270601,
+                      "updatedAt": 1796614270601
+                    },
+                    {
+                      "id": "QGQbwJgd3usL",
+                      "text": "API 키(BYOK) OS 키체인 암호화 저장",
+                      "children": [],
+                      "createdAt": 1796614270601,
+                      "updatedAt": 1796614270601
+                    },
+                    {
+                      "id": "eZ3DpIjqWnAk",
+                      "text": "Tiptap/마크다운 HTML DOM Sanitizer (XSS 차단)",
+                      "children": [],
+                      "createdAt": 1796614270601,
+                      "updatedAt": 1796614270601
+                    },
+                    {
+                      "id": "yDthBEvZl2YN",
+                      "text": "웹뷰/외부 콘텐츠 CSP 격리",
+                      "children": [],
+                      "createdAt": 1796614270601,
+                      "updatedAt": 1796614270601
+                    }
+                  ],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601,
+                  "isFolded": true
+                },
+                {
+                  "id": "3ocjgCmZnzf5",
+                  "text": "다국어(i18n) 및 첫 실행 온보딩 구현",
+                  "children": [
+                    {
+                      "id": "ki1CFwQQ2sGw",
+                      "text": "영어(Default) 및 한국어 다국어 리소스 적용",
+                      "children": [],
+                      "createdAt": 1796614270601,
+                      "updatedAt": 1796614270601
+                    },
+                    {
+                      "id": "fTZzfW914bVa",
+                      "text": "첫 실행 튜토리얼 및 샘플 볼트 제공",
+                      "children": [],
+                      "createdAt": 1796614270601,
+                      "updatedAt": 1796614270601
+                    }
+                  ],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601,
+                  "isFolded": true
+                }
+              ],
+              "createdAt": 1796614270601,
+              "updatedAt": 1796614270601,
+              "isFolded": true
+            }
+          ],
+          "createdAt": 1796614270601,
+          "updatedAt": 1796614270601,
+          "isFolded": true
+        },
+        {
+          "id": "supUeeFqRcWW",
+          "text": "그룹 C. 빌드 · 배포 · 품질 검증",
+          "children": [
+            {
+              "id": "70DEgNVGjzcg",
+              "text": "OS별 패키징 및 인스톨러 빌드",
+              "children": [
+                {
+                  "id": "PCbLr1VWLo3Q",
+                  "text": "Windows 인스톨러 빌드 파이프라인",
+                  "children": [],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601
+                },
+                {
+                  "id": "tZljs6tnA8p0",
+                  "text": "macOS 앱 번들 및 DMG 빌드 파이프라인",
+                  "children": [],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601
+                }
+              ],
+              "createdAt": 1796614270601,
+              "updatedAt": 1796614270601,
+              "isFolded": true
+            },
+            {
+              "id": "SV39p13j3oT0",
+              "text": "OS 코드 사이닝 및 공증 자동화",
+              "children": [
+                {
+                  "id": "u71wkf9YbePO",
+                  "text": "Windows 코드 사이닝 인증서 발급 및 서명 적용",
+                  "children": [],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601
+                },
+                {
+                  "id": "E7STrSjxZSvM",
+                  "text": "macOS Apple Developer 공증(Notarization) 자동화",
+                  "children": [],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601
+                }
+              ],
+              "createdAt": 1796614270601,
+              "updatedAt": 1796614270601,
+              "isFolded": true
+            },
+            {
+              "id": "56bVvmPy0gVS",
+              "text": "자동 업데이트 및 배포 인프라 구성",
+              "children": [
+                {
+                  "id": "cgPUgwtzsVo0",
+                  "text": "인앱 자동 업데이트(Auto-update) 파이프라인",
+                  "children": [],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601
+                },
+                {
+                  "id": "3K3rXNnpOIgD",
+                  "text": "글로벌 다운로드 CDN 구축 (GitHub Releases / R2)",
+                  "children": [],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601
+                }
+              ],
+              "createdAt": 1796614270601,
+              "updatedAt": 1796614270601,
+              "isFolded": true
+            },
+            {
+              "id": "EOZ6zsyG6DnR",
+              "text": "릴리즈 보안 및 오탐 사전 점검",
+              "children": [
+                {
+                  "id": "cEtHAtli0sUV",
+                  "text": "의존성 취약점 스캔",
+                  "children": [],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601
+                },
+                {
+                  "id": "iwJolpXPoqAq",
+                  "text": "릴리즈 SHA-256 체크섬 공개",
+                  "children": [],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601
+                },
+                {
+                  "id": "CREoCekqf6vM",
+                  "text": "백신 오탐(Windows Defender / VirusTotal) 점검",
+                  "children": [],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601
+                }
+              ],
+              "createdAt": 1796614270601,
+              "updatedAt": 1796614270601,
+              "isFolded": true
+            },
+            {
+              "id": "ogGCHVAFr0bs",
+              "text": "Agent 평가 및 회귀 테스트 수행",
+              "children": [
+                {
+                  "id": "81qZZfzPfBQo",
+                  "text": "Eval 데이터셋 구축",
+                  "children": [],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601
+                },
+                {
+                  "id": "qVdAlbubK2VH",
+                  "text": "모델·프롬프트 변경 시 회귀 테스트 실행",
+                  "children": [],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601
+                }
+              ],
+              "createdAt": 1796614270601,
+              "updatedAt": 1796614270601,
+              "isFolded": true
+            },
+            {
+              "id": "V6HCAeop9c7W",
+              "text": "클린 OS 설치 및 데이터 안정성 검증",
+              "children": [
+                {
+                  "id": "mtIeMKpICA7x",
+                  "text": "클린 Windows/macOS 설치 및 업데이트 테스트",
+                  "children": [],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601
+                },
+                {
+                  "id": "Ge5YWXWgb3PC",
+                  "text": "로컬 파일 백업·복구 및 크래시 복원 검증",
+                  "children": [],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601
+                }
+              ],
+              "createdAt": 1796614270601,
+              "updatedAt": 1796614270601,
+              "isFolded": true
+            },
+            {
+              "id": "1dLOE4BWV74O",
+              "text": "클로즈드 베타 및 운영 지표 체계 구축",
+              "children": [
+                {
+                  "id": "oJCutK4XYqhR",
+                  "text": "클로즈드 베타 테스터 운영 및 피드백 수렴",
+                  "children": [],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601
+                },
+                {
+                  "id": "nUEimHKpCtMV",
+                  "text": "인앱 버그 리포트 버튼 (로그·버전 첨부)",
+                  "children": [],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601
+                },
+                {
+                  "id": "MfkFB1IkIpot",
+                  "text": "크래시 로그 수집 및 핵심 퍼널 지표(옵트인/아웃) 점검",
+                  "children": [],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601
+                }
+              ],
+              "createdAt": 1796614270601,
+              "updatedAt": 1796614270601,
+              "isFolded": true
+            },
+            {
+              "id": "TEddRETiPaqS",
+              "text": "RC 동결 및 초기 지원 문서 작성",
+              "children": [
+                {
+                  "id": "551nW14Hs3DS",
+                  "text": "Release Candidate(RC) 빌드 동결",
+                  "children": [],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601
+                },
+                {
+                  "id": "JTA51lhdcDcm",
+                  "text": "초기 FAQ 및 트러블슈팅 문서 작성 (보안 경고 해제, 백업·복구)",
+                  "children": [],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601
+                }
+              ],
+              "createdAt": 1796614270601,
+              "updatedAt": 1796614270601,
+              "isFolded": true
+            }
+          ],
+          "createdAt": 1796614270601,
+          "updatedAt": 1796614270601,
+          "isFolded": true
+        },
+        {
+          "id": "yh2Iz0EZ1rv2",
+          "text": "그룹 D. 사업 · 행정 · 법무 · 수익화",
+          "children": [
+            {
+              "id": "ea2TI70lUPWP",
+              "text": "사업자 형태 확정 및 사업자등록증 발급",
+              "children": [
+                {
+                  "id": "teUbH6aoybkh",
+                  "text": "개인 vs 법인 확정 (정부지원사업 예비창업 자격 충돌 점검)",
+                  "children": [],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601
+                },
+                {
+                  "id": "26lgU4dKly3A",
+                  "text": "소프트웨어 개발·공급 업종 코드 확인 및 사업자등록",
+                  "children": [],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601
+                }
+              ],
+              "createdAt": 1796614270601,
+              "updatedAt": 1796614270601,
+              "isFolded": true
+            },
+            {
+              "id": "aPaC7aOpoGUy",
+              "text": "사업자 계좌 및 세무 기본 세팅",
+              "children": [
+                {
+                  "id": "ESUiPrDB08C4",
+                  "text": "사업자 전용 계좌 개설",
+                  "children": [],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601
+                },
+                {
+                  "id": "ZpGc2QaHNjct",
+                  "text": "외화(USD) 입금용 SWIFT 계좌 개설",
+                  "children": [],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601
+                },
+                {
+                  "id": "uMe965LzWPxz",
+                  "text": "홈택스 기본 세팅",
+                  "children": [],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601
+                }
+              ],
+              "createdAt": 1796614270601,
+              "updatedAt": 1796614270601,
+              "isFolded": true
+            },
+            {
+              "id": "cJd4Ii8TeFFR",
+              "text": "통신판매업 및 세무 프로세스 확인",
+              "children": [
+                {
+                  "id": "0ajwMBm03bCo",
+                  "text": "통신판매업 신고 (온라인 유료 판매 시 필수)",
+                  "children": [],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601
+                },
+                {
+                  "id": "t9XZPTxbz39n",
+                  "text": "해외 매출 영세율(수출) 부가세 및 세금계산서 프로세스 확인",
+                  "children": [],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601
+                }
+              ],
+              "createdAt": 1796614270601,
+              "updatedAt": 1796614270601,
+              "isFolded": true
+            },
+            {
+              "id": "n7vLVXaB2H7N",
+              "text": "론칭 모델 및 가격·계정 체계 수립",
+              "children": [
+                {
+                  "id": "WkSj95WT6M91",
+                  "text": "론칭 모델 확정 (무료 오픈 베타 vs 유료 라이선스)",
+                  "children": [],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601
+                },
+                {
+                  "id": "hFp6bxnYD75a",
+                  "text": "가격 책정 및 환불 정책 수립",
+                  "children": [],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601
+                },
+                {
+                  "id": "rocwHnhWpvtg",
+                  "text": "회원가입·계정 및 플랜별 접근 권한 설계",
+                  "children": [],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601
+                }
+              ],
+              "createdAt": 1796614270601,
+              "updatedAt": 1796614270601,
+              "isFolded": true
+            },
+            {
+              "id": "hV6crX3b6Rp7",
+              "text": "결제 대행(PG / MoR) 가맹 심사 완료",
+              "children": [
+                {
+                  "id": "n00TOeE8u0rt",
+                  "text": "국내 PG 또는 해외 MoR(Lemon Squeezy / Paddle) 선택",
+                  "children": [],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601
+                },
+                {
+                  "id": "gsTfXU1smMpp",
+                  "text": "영문 웹사이트·가격표·환불규정·약관 검수 대응",
+                  "children": [],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601
+                },
+                {
+                  "id": "VbIcikyjvUse",
+                  "text": "정산 계좌 연결 완료",
+                  "children": [],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601
+                }
+              ],
+              "createdAt": 1796614270601,
+              "updatedAt": 1796614270601,
+              "isFolded": true
+            },
+            {
+              "id": "CgppjRbGOtc2",
+              "text": "결제 및 라이선스 시스템 연동",
+              "children": [
+                {
+                  "id": "grQtpaCkOSf2",
+                  "text": "결제 웹훅 및 주문 상태 연동",
+                  "children": [],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601
+                },
+                {
+                  "id": "0hrjgeWWkGbI",
+                  "text": "라이선스 키 발급·검증 로직 구현",
+                  "children": [],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601
+                },
+                {
+                  "id": "TQgslPjj57YT",
+                  "text": "활성화 기기 수 제한 및 환불 플로우 구현",
+                  "children": [],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601
+                }
+              ],
+              "createdAt": 1796614270601,
+              "updatedAt": 1796614270601,
+              "isFolded": true
+            },
+            {
+              "id": "gKXVNU7K6xXf",
+              "text": "약관 및 글로벌 컴플라이언스 문서 작성",
+              "children": [
+                {
+                  "id": "1AoZCjFizKr9",
+                  "text": "영문/국문 이용약관(ToS) 작성",
+                  "children": [],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601
+                },
+                {
+                  "id": "M9HeKD6K9rUQ",
+                  "text": "영문/국문 개인정보처리방침 작성",
+                  "children": [],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601
+                },
+                {
+                  "id": "04x0I0QRyq4d",
+                  "text": "오픈소스 라이선스 고지 작성",
+                  "children": [],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601
+                },
+                {
+                  "id": "U05ixMefeC78",
+                  "text": "GDPR/CCPA 옵트인 및 데이터 삭제 창구 대응",
+                  "children": [],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601
+                }
+              ],
+              "createdAt": 1796614270601,
+              "updatedAt": 1796614270601,
+              "isFolded": true
+            }
+          ],
+          "createdAt": 1796614270601,
+          "updatedAt": 1796614270601,
+          "isFolded": true
+        },
+        {
+          "id": "nzJHOMZxXsun",
+          "text": "그룹 E. 마케팅 · 런칭 준비",
+          "children": [
+            {
+              "id": "HEAgkVFdS4AC",
+              "text": "브랜드 정체성 확정 및 기초 점검",
+              "children": [
+                {
+                  "id": "8xHzRs7QeqHE",
+                  "text": "네이밍 및 로고 확정",
+                  "children": [],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601
+                },
+                {
+                  "id": "oTSiGL0lKDK0",
+                  "text": "상표권(KIPRIS) 및 GitHub·도메인 중복 점검",
+                  "children": [],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601
+                }
+              ],
+              "createdAt": 1796614270601,
+              "updatedAt": 1796614270601,
+              "isFolded": true
+            },
+            {
+              "id": "pJ5dJTnCeCDX",
+              "text": "도메인 · 이메일 · 채널 핸들 선점",
+              "children": [
+                {
+                  "id": "71FVec3DAFUt",
+                  "text": "공식 도메인 및 이메일(hello@, support@) 확보",
+                  "children": [],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601
+                },
+                {
+                  "id": "1KF2s7IC8zgd",
+                  "text": "소셜·런칭 채널 핸들 선점 (X, YouTube, Product Hunt, GeekNews, Disquiet)",
+                  "children": [],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601
+                }
+              ],
+              "createdAt": 1796614270601,
+              "updatedAt": 1796614270601,
+              "isFolded": true
+            },
+            {
+              "id": "Tw3zgehUApUu",
+              "text": "웹 랜딩 및 릴리즈 페이지 제작",
+              "children": [
+                {
+                  "id": "97aOmJVmhaUO",
+                  "text": "제품 소개 글 및 랜딩 페이지 제작",
+                  "children": [],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601
+                },
+                {
+                  "id": "lKQD5KVX8q05",
+                  "text": "OS별 다운로드 및 릴리즈 노트(Changelog) 페이지 제작",
+                  "children": [],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601
+                }
+              ],
+              "createdAt": 1796614270601,
+              "updatedAt": 1796614270601,
+              "isFolded": true
+            },
+            {
+              "id": "Ajbb9mWBnUiM",
+              "text": "비주얼 킷 및 SEO 세팅",
+              "children": [
+                {
+                  "id": "fSIQkkhE7Kgx",
+                  "text": "OS별 앱 아이콘 및 스크린샷 세트 제작",
+                  "children": [],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601
+                },
+                {
+                  "id": "TBLdKv6m1b12",
+                  "text": "60초 데모 영상 및 GIF 제작",
+                  "children": [],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601
+                },
+                {
+                  "id": "VnReckROx3ea",
+                  "text": "Open Graph 공유 썸네일 및 검색 엔진 SEO 세팅",
+                  "children": [],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601
+                }
+              ],
+              "createdAt": 1796614270601,
+              "updatedAt": 1796614270601,
+              "isFolded": true
+            },
+            {
+              "id": "8kkd4x1pHRfe",
+              "text": "GitHub 및 커뮤니티 채널 세팅",
+              "children": [
+                {
+                  "id": "u00w2Z7jx04l",
+                  "text": "GitHub 릴리즈 저장소, README, 이슈 템플릿 정리",
+                  "children": [],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601
+                },
+                {
+                  "id": "yHzlGVAsDzch",
+                  "text": "Discord 또는 GitHub Discussions 커뮤니티 세팅",
+                  "children": [],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601
+                }
+              ],
+              "createdAt": 1796614270601,
+              "updatedAt": 1796614270601,
+              "isFolded": true
+            },
+            {
+              "id": "I67kifGMU10J",
+              "text": "론칭 캠페인 및 배포 실행",
+              "children": [
+                {
+                  "id": "vLQhFC7kLJWk",
+                  "text": "채널별 배포 (Product Hunt, GeekNews, Disquiet, Reddit/HN)",
+                  "children": [],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601
+                },
+                {
+                  "id": "YJfVeWoCwWWd",
+                  "text": "초기 대기자 및 베타 테스터 릴리즈 알림 발송",
+                  "children": [],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601
+                }
+              ],
+              "createdAt": 1796614270601,
+              "updatedAt": 1796614270601,
+              "isFolded": true
+            }
+          ],
+          "createdAt": 1796614270601,
+          "updatedAt": 1796614270601,
+          "isFolded": true
+        },
+        {
+          "id": "eRgxnW48OITN",
+          "text": "그룹 F. 정부지원사업 준비",
+          "children": [
+            {
+              "id": "toE75AEoBRDf",
+              "text": "목표 공고 탐색 및 지원 자격 검증",
+              "children": [
+                {
+                  "id": "x7TQQ3w53VpT",
+                  "text": "예비창업 vs 초기창업 지원 요건 대조",
+                  "children": [],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601
+                },
+                {
+                  "id": "V9ELYBuqUPyW",
+                  "text": "사업자등록 및 02.03 유료화 일정 충돌 여부 확정",
+                  "children": [],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601
+                }
+              ],
+              "createdAt": 1796614270601,
+              "updatedAt": 1796614270601,
+              "isFolded": true
+            },
+            {
+              "id": "YPYLkru0Bl7w",
+              "text": "사업계획서 및 증빙 자료 정리",
+              "children": [
+                {
+                  "id": "uyB2M1x7efmD",
+                  "text": "사업계획서 초안 작성",
+                  "children": [],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601
+                },
+                {
+                  "id": "wmqBsm2Zagko",
+                  "text": "제품 프로토타입·데모 시연 증빙 패키지 정리",
+                  "children": [],
+                  "createdAt": 1796614270601,
+                  "updatedAt": 1796614270601
+                }
+              ],
+              "createdAt": 1796614270601,
+              "updatedAt": 1796614270601,
+              "isFolded": true
+            }
+          ],
+          "createdAt": 1796614270601,
+          "updatedAt": 1796614270601,
+          "isFolded": true
+        }
+      ],
+      "createdAt": 1796613589025,
+      "updatedAt": 1796613600768,
+      "isFolded": false
     }
   ]
 }

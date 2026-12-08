@@ -1,0 +1,762 @@
+{
+  "version": "1.0.0",
+  "id": "UiSpecMap01v",
+  "title": "UI Spec 전체 구조 맵",
+  "rootNodes": [
+    {
+      "id": "MapSec01Tree",
+      "text": "1. 화면 · 모듈 계층 및 호출 흐름 (1-x ~ 6-x)",
+      "children": [
+        {
+          "id": "MapArea1Top0",
+          "text": "1-x · [[LYT_TOP_01]] 상단 메뉴 바 (SHELL · 초안)",
+          "children": [
+            {
+              "id": "MapTop11File",
+              "text": "1-1 · `TOP_MENU_FILE` (File · `Alt+F`) ",
+              "children": [
+                {
+                  "id": "qMEUVLdwvVLm",
+                  "text": "→ SUBMENU [[LYT_TOP_01_FILE]]",
+                  "children": [
+                    {
+                      "id": "MapFile111Nw",
+                      "text": "1-1-1 · `FILE_NEW_NOTE` (새 노트 생성 · `Ctrl+N`) ",
+                      "children": [
+                        {
+                          "id": "Cl4hAPbkhIL8",
+                          "text": "→ CMD `cmd:workspace.createNote`",
+                          "children": [],
+                          "createdAt": 1796617747827,
+                          "updatedAt": 1796628316924
+                        },
+                        {
+                          "id": "MapFile111Ds",
+                          "text": "상속 ([[_COMMANDS]]): 활성 `workspace.isOpen` · 단축키 `Ctrl+N`",
+                          "children": [],
+                          "createdAt": 1796617420000,
+                          "updatedAt": 1796628316924
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1796617420000,
+                      "updatedAt": 1796617784748
+                    },
+                    {
+                      "id": "MapFile112Rc",
+                      "text": "1-1-2 · `FILE_OPEN_REC` (Open Recent)",
+                      "children": [
+                        {
+                          "id": "ifTUmL7bf3An",
+                          "text": "→ SUBMENU [[LYT_TOP_01_FILE_REC]] (미작성)",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1796617877990,
+                          "updatedAt": 1796617877990
+                        },
+                        {
+                          "id": "MapFile112Ds",
+                          "text": "비활성 조건: `recentFiles.length === 0`",
+                          "children": [],
+                          "createdAt": 1796617420000,
+                          "updatedAt": 1796617420000
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1796617420000,
+                      "updatedAt": 1796617877990
+                    },
+                    {
+                      "id": "MapFile113Ex",
+                      "text": "1-1-3 · `FILE_EXPORT_PDF` (PDF로 내보내기...)",
+                      "children": [
+                        {
+                          "id": "vBQFABEHyTdi",
+                          "text": "→ CMD `cmd:export.openPdfModal` → MODAL [[MDL_EXPORT_01]] (미작성)",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1796617877990,
+                          "updatedAt": 1796628316924
+                        },
+                        {
+                          "id": "MapFile113Ds",
+                          "text": "상속 ([[_COMMANDS]]): 활성 `editor.hasActiveDoc`",
+                          "children": [],
+                          "createdAt": 1796617420000,
+                          "updatedAt": 1796628316924
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1796617420000,
+                      "updatedAt": 1796617877990
+                    },
+                    {
+                      "id": "MapFile114Pr",
+                      "text": "1-1-4 · `FILE_PREF` (Preferences · `Ctrl+,`)",
+                      "children": [
+                        {
+                          "id": "WVGG4nkWZ9tq",
+                          "text": "→ CMD `cmd:ui.openPreferences` → OVERLAY [[SET_PREF_01]]",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1796617877990,
+                          "updatedAt": 1796628316924
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1796617420000,
+                      "updatedAt": 1796617877990
+                    },
+                    {
+                      "id": "MapFile115Ex",
+                      "text": "1-1-5 · `FILE_EXIT` (Exit)",
+                      "children": [
+                        {
+                          "id": "SlbwvCu281Pc",
+                          "text": "→ CMD `cmd:app.quit`",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1796617877990,
+                          "updatedAt": 1796628316924
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1796617420000,
+                      "updatedAt": 1796617877990
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1796617776023,
+                  "updatedAt": 1796617779534
+                }
+              ],
+              "isFolded": true,
+              "createdAt": 1796617420000,
+              "updatedAt": 1796617776023
+            },
+            {
+              "id": "MapTop12Edit",
+              "text": "1-2 · `TOP_MENU_EDIT` (Edit · `Alt+E`)",
+              "children": [
+                {
+                  "id": "zXVG3RXwRwUY",
+                  "text": "→ SUBMENU TBD",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1796617877990,
+                  "updatedAt": 1796617877990
+                }
+              ],
+              "isFolded": true,
+              "createdAt": 1796617420000,
+              "updatedAt": 1796617877990
+            },
+            {
+              "id": "MapTop13View",
+              "text": "1-3 · `TOP_MENU_VIEW` (View · `Alt+V`)",
+              "children": [
+                {
+                  "id": "lPMjbc6uYoc4",
+                  "text": "→ SUBMENU TBD",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1796617877990,
+                  "updatedAt": 1796617877990
+                }
+              ],
+              "isFolded": true,
+              "createdAt": 1796617420000,
+              "updatedAt": 1796617877990
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1796617420000,
+          "updatedAt": 1796617420000
+        },
+        {
+          "id": "MapArea2Act0",
+          "text": "2-x · [[LYT_ACT_01]] 좌측 액티비티 바 (SHELL · 미작성)",
+          "children": [
+            {
+              "id": "MapAct21Set0",
+              "text": "2-1 · `ACT_VAULT_SETTING` (설정 아이콘)",
+              "children": [
+                {
+                  "id": "WMApXH6qRfrf",
+                  "text": "→ CMD `cmd:ui.openPreferences` → OVERLAY [[SET_PREF_01]]",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1796617877990,
+                  "updatedAt": 1796628316924
+                },
+                {
+                  "id": "IiCdhAj7ETQR",
+                  "text": "파라미터 오버라이드: `initialTab=\"Vault\"`",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1796617877990,
+                  "updatedAt": 1796628316924
+                }
+              ],
+              "isFolded": true,
+              "createdAt": 1796617420000,
+              "updatedAt": 1796617877990
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1796617420000,
+          "updatedAt": 1796617420000
+        },
+        {
+          "id": "MapArea3Pnl0",
+          "text": "3-x · 전환 사이드 패널 (PANEL · 예정)",
+          "children": [
+            {
+              "id": "MapPnlElm001",
+              "text": "[[PNL_ELM_01]] Page & Element",
+              "children": [],
+              "createdAt": 1796617420000,
+              "updatedAt": 1796617420000
+            },
+            {
+              "id": "MapPnlRef002",
+              "text": "[[PNL_REF_01]] Reference Tab",
+              "children": [],
+              "createdAt": 1796617420000,
+              "updatedAt": 1796617420000
+            },
+            {
+              "id": "MapPnlTpl003",
+              "text": "[[PNL_TPL_01]] Template Tab",
+              "children": [],
+              "createdAt": 1796617420000,
+              "updatedAt": 1796617420000
+            }
+          ],
+          "isFolded": true,
+          "createdAt": 1796617420000,
+          "updatedAt": 1796617420000
+        },
+        {
+          "id": "MapArea4Main",
+          "text": "4-x · 중앙 메인 작업 영역 (MAIN_VIEW · 예정)",
+          "children": [
+            {
+              "id": "MapMainDoc01",
+              "text": "[[MAIN_DOC_01]] 문서 편집 뷰",
+              "children": [],
+              "createdAt": 1796617420000,
+              "updatedAt": 1796617420000
+            },
+            {
+              "id": "MapMainRef02",
+              "text": "[[MAIN_REF_01]] 레퍼런스 전체 보기",
+              "children": [],
+              "createdAt": 1796617420000,
+              "updatedAt": 1796617420000
+            }
+          ],
+          "isFolded": true,
+          "createdAt": 1796617420000,
+          "updatedAt": 1796617420000
+        },
+        {
+          "id": "MapArea5Mdl0",
+          "text": "5-x · 모달 · 오버레이 (MODAL / OVERLAY)",
+          "children": [
+            {
+              "id": "MapSetPref01",
+              "text": "[[SET_PREF_01]] 환경설정 오버레이 (OVERLAY · 초안)",
+              "children": [
+                {
+                  "id": "MapPrefTrg00",
+                  "text": "진입 경로 (Triggered By)",
+                  "children": [
+                    {
+                      "id": "MapPrefTrg01",
+                      "text": "[[LYT_TOP_01_FILE]] · `FILE_PREF`",
+                      "children": [
+                        {
+                          "id": "q9iAg4sx8vQc",
+                          "text": "← `MENU_CLICK`",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1796617877990,
+                          "updatedAt": 1796617877990
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1796617420000,
+                      "updatedAt": 1796617877990
+                    },
+                    {
+                      "id": "MapPrefTrg02",
+                      "text": "[[LYT_ACT_01]] · `ACT_VAULT_SETTING`",
+                      "children": [
+                        {
+                          "id": "dmB8x5aEil4Q",
+                          "text": "← `ICON_CLICK`",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1796617877990,
+                          "updatedAt": 1796617877990
+                        },
+                        {
+                          "id": "C3FnAKzGRZM6",
+                          "text": "특이사항: `Vault` 탭 강제 포커스",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1796617877990,
+                          "updatedAt": 1796617877990
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1796617420000,
+                      "updatedAt": 1796617877990
+                    },
+                    {
+                      "id": "MapPrefTrg03",
+                      "text": "`GLOBAL` · `SHORTCUT_PREF`",
+                      "children": [
+                        {
+                          "id": "BbK7Z8Kg6n99",
+                          "text": "← `KEYBOARD (Ctrl+,)`",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1796617877990,
+                          "updatedAt": 1796617877990
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1796617420000,
+                      "updatedAt": 1796617877990
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1796617420000,
+                  "updatedAt": 1796617420000
+                },
+                {
+                  "id": "MapPrefCmp00",
+                  "text": "내부 컴포넌트 (Internal Components)",
+                  "children": [
+                    {
+                      "id": "MapPref51Thm",
+                      "text": "5-1 · `PREF_THEME` (Appearance · 테마 설정)",
+                      "children": [
+                        {
+                          "id": "WC9HMPB8KS2A",
+                          "text": "컨트롤: `SELECT` (기본 `dark`)",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1796617877990,
+                          "updatedAt": 1796617877990
+                        },
+                        {
+                          "id": "9YjUgxvAYCUS",
+                          "text": "바인딩: `userConfig.theme`",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1796617877990,
+                          "updatedAt": 1796617877990
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1796617420000,
+                      "updatedAt": 1796617877990
+                    },
+                    {
+                      "id": "MapPref52Sav",
+                      "text": "5-2 · `PREF_AUTOSAVE` (Editor · 자동 저장)",
+                      "children": [
+                        {
+                          "id": "nahbR40VTkXa",
+                          "text": "컨트롤: `TOGGLE` (기본 `true`)",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1796617877990,
+                          "updatedAt": 1796617877990
+                        },
+                        {
+                          "id": "gI9Cme5VC5xd",
+                          "text": "바인딩: `userConfig.autoSave`",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1796617877990,
+                          "updatedAt": 1796617877990
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1796617420000,
+                      "updatedAt": 1796617877990
+                    },
+                    {
+                      "id": "MapPref53Mdl",
+                      "text": "5-3 · `PREF_AI_MODEL` (AI Agent · 기본 에이전트 모델)",
+                      "children": [
+                        {
+                          "id": "pQFLtzsyxoO0",
+                          "text": "컨트롤: `SELECT` (기본 `default`)",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1796617877990,
+                          "updatedAt": 1796617877990
+                        },
+                        {
+                          "id": "ucKSuXvciJFW",
+                          "text": "바인딩: `agentConfig.model`",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1796617877990,
+                          "updatedAt": 1796617877990
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1796617420000,
+                      "updatedAt": 1796617877990
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1796617420000,
+                  "updatedAt": 1796617420000
+                },
+                {
+                  "id": "MapPrefBeh00",
+                  "text": "닫기 동작",
+                  "children": [
+                    {
+                      "id": "NnFTU7rqj2Yz",
+                      "text": "`Esc` 또는 우측 상단 `X` 클릭 시 변경사항 자동 저장 후 닫기",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1796617877990,
+                      "updatedAt": 1796617877990
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1796617420000,
+                  "updatedAt": 1796617877990
+                }
+              ],
+              "isFolded": true,
+              "createdAt": 1796617420000,
+              "updatedAt": 1796617420000
+            },
+            {
+              "id": "MapMdlExp001",
+              "text": "[[MDL_EXPORT_01]] PDF 내보내기 모달 (MODAL · 미작성)",
+              "children": [
+                {
+                  "id": "MapMdlExpTrg",
+                  "text": "진입 경로 (Triggered By)",
+                  "children": [
+                    {
+                      "id": "SrpdMITCfq9T",
+                      "text": "[[LYT_TOP_01_FILE]] · `FILE_EXPORT_PDF`",
+                      "children": [
+                        {
+                          "id": "1rHpTATm2qiS",
+                          "text": "← `MENU_CLICK`",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1796617877990,
+                          "updatedAt": 1796617877990
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1796617877990,
+                      "updatedAt": 1796617877990
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1796617420000,
+                  "updatedAt": 1796617877990
+                }
+              ],
+              "isFolded": true,
+              "createdAt": 1796617420000,
+              "updatedAt": 1796617420000
+            }
+          ],
+          "isFolded": true,
+          "createdAt": 1796617420000,
+          "updatedAt": 1796617420000
+        },
+        {
+          "id": "MapArea6Ai00",
+          "text": "6-x · AI · 인라인 모듈 (AI_MODULE · 예정)",
+          "children": [
+            {
+              "id": "MapAiCmp0001",
+              "text": "[[AI_CMP_01]] AI-Composer",
+              "children": [
+                {
+                  "id": "3ocAffa0FrPa",
+                  "text": "상태 전이: `_REQ` → `_RUN` → `_DONE`",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1796617877990,
+                  "updatedAt": 1796617877990
+                }
+              ],
+              "isFolded": true,
+              "createdAt": 1796617420000,
+              "updatedAt": 1796617877990
+            },
+            {
+              "id": "MapAiInl0002",
+              "text": "[[AI_INL_01]] Inline-AI",
+              "children": [],
+              "createdAt": 1796617420000,
+              "updatedAt": 1796617420000
+            }
+          ],
+          "isFolded": true,
+          "createdAt": 1796617420000,
+          "updatedAt": 1796617420000
+        }
+      ],
+      "isFolded": false,
+      "createdAt": 1796617420000,
+      "updatedAt": 1796617420000
+    },
+    {
+      "id": "MapSec02Cmd0",
+      "text": "2. 중앙 커맨드 레지스트리 ([[_COMMANDS]]) · 단축키 인덱스",
+      "children": [
+        {
+          "id": "MapKeyList00",
+          "text": "단축키 (Shortcuts)",
+          "children": [
+            {
+              "id": "MapKeyAltF01",
+              "text": "`Alt+F`",
+              "children": [
+                {
+                  "id": "N7j2L2FpKhwc",
+                  "text": "→ [[LYT_TOP_01_FILE]] (`TOP_MENU_FILE`)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1796617877990,
+                  "updatedAt": 1796617877990
+                }
+              ],
+              "createdAt": 1796617420000,
+              "updatedAt": 1796617877990
+            },
+            {
+              "id": "MapKeyCtrlN2",
+              "text": "`Ctrl+N`",
+              "children": [
+                {
+                  "id": "adQn1ULFBJkx",
+                  "text": "→ `cmd:workspace.createNote` (`FILE_NEW_NOTE`)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1796617877990,
+                  "updatedAt": 1796617877990
+                }
+              ],
+              "createdAt": 1796617420000,
+              "updatedAt": 1796617877990
+            },
+            {
+              "id": "MapKeyCtrlCm",
+              "text": "`Ctrl+,`",
+              "children": [
+                {
+                  "id": "dn9RlPsm5Yo5",
+                  "text": "→ `cmd:ui.openPreferences` → [[SET_PREF_01]]",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1796617877990,
+                  "updatedAt": 1796628316924
+                }
+              ],
+              "createdAt": 1796617420000,
+              "updatedAt": 1796617877990
+            }
+          ],
+          "createdAt": 1796617420000,
+          "updatedAt": 1796617420000
+        },
+        {
+          "id": "MapCmdList00",
+          "text": "등록 커맨드 (`cmd:*` · SSOT)",
+          "children": [
+            {
+              "id": "MapCmdNewNt1",
+              "text": "`cmd:workspace.createNote`",
+              "children": [
+                {
+                  "id": "mXFM1hzJhPsz",
+                  "text": "← [[LYT_TOP_01_FILE]] (`FILE_NEW_NOTE`)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1796617877990,
+                  "updatedAt": 1796617877990
+                }
+              ],
+              "createdAt": 1796617420000,
+              "updatedAt": 1796617877990
+            },
+            {
+              "id": "lQRNWpk9fk1y",
+              "text": "`cmd:export.openPdfModal`",
+              "children": [
+                {
+                  "id": "dod6YY5mbGTA",
+                  "text": "← [[LYT_TOP_01_FILE]] (`FILE_EXPORT_PDF`)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1796628316924,
+                  "updatedAt": 1796628316924
+                },
+                {
+                  "id": "YpbUSIQU4QBB",
+                  "text": "→ MODAL [[MDL_EXPORT_01]]",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1796628316924,
+                  "updatedAt": 1796628316924
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1796628316924,
+              "updatedAt": 1796628316924
+            },
+            {
+              "id": "XSltWH5wcCEB",
+              "text": "`cmd:ui.openPreferences` (`Ctrl+,`)",
+              "children": [
+                {
+                  "id": "w0hU8xWsRYJ4",
+                  "text": "← [[LYT_TOP_01_FILE]] (`FILE_PREF`) · [[LYT_ACT_01]] (`ACT_VAULT_SETTING`, `initialTab=\"Vault\"`) · `GLOBAL`",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1796628316924,
+                  "updatedAt": 1796628316924
+                },
+                {
+                  "id": "kN9IzcHs1zCZ",
+                  "text": "→ OVERLAY [[SET_PREF_01]]",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1796628316924,
+                  "updatedAt": 1796628316924
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1796628316924,
+              "updatedAt": 1796628316924
+            },
+            {
+              "id": "MapCmdQuit02",
+              "text": "`cmd:app.quit`",
+              "children": [
+                {
+                  "id": "PzglMgmP4zwj",
+                  "text": "← [[LYT_TOP_01_FILE]] (`FILE_EXIT`)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1796617877990,
+                  "updatedAt": 1796617877990
+                }
+              ],
+              "createdAt": 1796617420000,
+              "updatedAt": 1796617877990
+            }
+          ],
+          "createdAt": 1796617420000,
+          "updatedAt": 1796628316924
+        }
+      ],
+      "createdAt": 1796617420000,
+      "updatedAt": 1796628316924
+    },
+    {
+      "id": "MapSec03Stat",
+      "text": "3. 명세 작성 및 정합성 현황",
+      "children": [
+        {
+          "id": "MapStatDone0",
+          "text": "작성 완료 (초안)",
+          "children": [
+            {
+              "id": "MapStD01Schm",
+              "text": "[[_SCHEMA]] (정본 규약서)",
+              "children": [],
+              "createdAt": 1796617420000,
+              "updatedAt": 1796617420000
+            },
+            {
+              "id": "XBPupT4WRWax",
+              "text": "[[_COMMANDS]] (중앙 커맨드 레지스트리 SSOT)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1796628316924,
+              "updatedAt": 1796628316924
+            },
+            {
+              "id": "MapStD02Top1",
+              "text": "[[LYT_TOP_01]] (상단 메뉴 바)",
+              "children": [],
+              "createdAt": 1796617420000,
+              "updatedAt": 1796617420000
+            },
+            {
+              "id": "MapStD03File",
+              "text": "[[LYT_TOP_01_FILE]] (파일 메뉴)",
+              "children": [],
+              "createdAt": 1796617420000,
+              "updatedAt": 1796617420000
+            },
+            {
+              "id": "MapStD04Pref",
+              "text": "[[SET_PREF_01]] (환경설정 오버레이)",
+              "children": [],
+              "createdAt": 1796617420000,
+              "updatedAt": 1796617420000
+            }
+          ],
+          "createdAt": 1796617420000,
+          "updatedAt": 1796617420000
+        },
+        {
+          "id": "MapStatTodo0",
+          "text": "참조 중 · 미작성 (후속 작성 대상)",
+          "children": [
+            {
+              "id": "MapStT01Rec0",
+              "text": "[[LYT_TOP_01_FILE_REC]] (최근 파일 서브메뉴)",
+              "children": [],
+              "createdAt": 1796617420000,
+              "updatedAt": 1796617420000
+            },
+            {
+              "id": "MapStT02Exp0",
+              "text": "[[MDL_EXPORT_01]] (PDF 내보내기 모달)",
+              "children": [],
+              "createdAt": 1796617420000,
+              "updatedAt": 1796617420000
+            },
+            {
+              "id": "MapStT03Act0",
+              "text": "[[LYT_ACT_01]] (좌측 액티비티 바)",
+              "children": [],
+              "createdAt": 1796617420000,
+              "updatedAt": 1796617420000
+            }
+          ],
+          "createdAt": 1796617420000,
+          "updatedAt": 1796617420000
+        }
+      ],
+      "createdAt": 1796617420000,
+      "updatedAt": 1796617420000
+    }
+  ],
+  "defaultView": "bullets",
+  "createdAt": 1796617420000,
+  "updatedAt": 1796628316925
+}
