@@ -719,6 +719,130 @@
       "note": "https://agentic-design.ai/patterns/ui-ux-patterns/human-on-the-loop (중복 탭 2개 통합)",
       "createdAt": 1796269800000,
       "updatedAt": 1796271281765
+    },
+    {
+      "id": "ourNeed00001",
+      "text": "🎯 우리 제품 핵심 니즈 — 단순 출처 표시를 넘어 '피그마 코멘트형 논리 근거 스레드'로",
+      "note": "기존 출처(Citation) 레퍼런스의 한계를 넘어, 여러 자료가 조합된 논리적 연관 관계까지 한눈에 검증하기 위한 우측 패널 구현 니즈 정리",
+      "children": [
+        {
+          "id": "ourNeedP0001",
+          "text": "1. 기존 출처(Citation) 방식의 한계 — 왜 단순 링크·인용문만으로는 부족한가?",
+          "children": [
+            {
+              "id": "ourNeedP1001",
+              "text": "㉮ 흔한 기존 레퍼런스 : 인라인 AI 호출이나 출처 표시([1], [2])에 마우스를 올리거나 클릭하면 → 원본 사이트로 이동하거나, 사이드 패널에 단순 인용문만 띄워주는 방식은 이미 많음",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1796615000000,
+              "updatedAt": 1796615000000
+            },
+            {
+              "id": "ourNeedP1002",
+              "text": "㉯ 진짜 문제 (논리적 연관 관계 부재) : 한 문장이 [2번 자료] + [3번 자료]를 조합해 나왔다고 하이라이팅만 되어 있어도, '2번의 어떤 내용과 3번의 어떤 내용이 어떤 논리로 엮여 이 문장이 나왔는지'는 전혀 표현되지 않음",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1796615000000,
+              "updatedAt": 1796615000000
+            },
+            {
+              "id": "ourNeedP1003",
+              "text": "㉰ 사용자 부담 : 결국 사람이 2번·3번 자료를 각각 따로 열어보고 머릿속으로 조합 논리를 직접 역추론해야 해서 검증 피로도가 큼",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1796615000000,
+              "updatedAt": 1796615000000
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1796615000000,
+          "updatedAt": 1796615000000
+        },
+        {
+          "id": "ourNeedS0001",
+          "text": "2. 해결 방향 — 우리 화면 우측 패널에 '피그마(Figma) 코멘트' 동일 스펙 구현",
+          "children": [
+            {
+              "id": "ourNeedS1001",
+              "text": "한줄 요약 : 아래 우리 화면의 우측 패널(빨간 박스 영역)에 피그마 코멘트 기능과 동일한 스펙을 구현해, AI(리서치·레퍼런스·리소스 매니저)가 각 문장·슬롯에 '자료 조합 논리 + 근거 이미지/발췌'를 코멘트 스레드로 남기게 함",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1796615000000,
+              "updatedAt": 1796615000000
+            },
+            {
+              "id": "ourNeedImg01",
+              "text": "[적용 위치] 현재 우리 화면의 우측 패널 영역 (빨간 박스 — 이곳에 피그마형 근거 코멘트 스펙 이식)",
+              "children": [],
+              "isFolded": false,
+              "file": {
+                "target": "our-right-panel-target.png"
+              },
+              "createdAt": 1796615000000,
+              "updatedAt": 1796615000000
+            },
+            {
+              "id": "ourNeedImg02",
+              "text": "[벤치마크 스펙] 피그마 코멘트 UI — 캔버스 핀(#4) + 이미지/설명 팝오버 + 우측 댓글 목록·검색·완료(✓) 관리",
+              "children": [],
+              "isFolded": false,
+              "file": {
+                "target": "figma-comment-spec-ref.jpg"
+              },
+              "createdAt": 1796615000000,
+              "updatedAt": 1796615000000
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1796615000000,
+          "updatedAt": 1796615000000
+        },
+        {
+          "id": "ourNeedD0001",
+          "text": "3. 구현 스펙 포인트 (피그마 코멘트 → 우리 근거·논리 스레드 1:1 매핑)",
+          "children": [
+            {
+              "id": "ourNeedD1001",
+              "text": "㉮ 캔버스 핀 + 우측 스레드 목록 연동 : 피그마처럼 문서 곳곳(특정 문장·슬롯)에 근거 핀(#1, #2, #3)을 찍고, 우측 패널에서 전체 코멘트를 검색·필터링하며 클릭 시 해당 위치로 바로 이동",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1796615000000,
+              "updatedAt": 1796615000000
+            },
+            {
+              "id": "ourNeedD1002",
+              "text": "㉯ AI가 남기는 '논리 조합 코멘트' : 단순 출처 나열이 아니라, 리서치·레퍼런스·리소스 매니저가 '2번 자료의 [발췌/캡처]와 3번 자료의 [발췌/캡처]를 ○○ 논리로 조합해 이 문장을 썼다'는 설명과 근거 이미지를 댓글 형태로 직접 남김",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1796615000000,
+              "updatedAt": 1796615000000
+            },
+            {
+              "id": "ourNeedD1003",
+              "text": "㉰ 스레드 위에서 즉시 답변 & 수정 : 피그마 댓글 아래 '답변' 창처럼, 사용자가 그 근거 스레드에 바로 대댓글('3번 대신 5번 자료 기준으로 다시 써줘')을 달아 논리 검증과 문장 수정을 한 자리에서 완결",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1796615000000,
+              "updatedAt": 1796615000000
+            },
+            {
+              "id": "ourNeedD1004",
+              "text": "㉱ 검토 완료(✓ Resolve) 관리 : 논리와 출처 확인이 끝난 문장은 피그마처럼 완료(✓) 처리해 접어두고, 아직 미검증된 근거 스레드만 남겨 실수 방지",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1796615000000,
+              "updatedAt": 1796615000000
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1796615000000,
+          "updatedAt": 1796615000000
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "h1",
+      "createdAt": 1796615000000,
+      "updatedAt": 1796615000000
     }
   ],
   "defaultView": "bullets",

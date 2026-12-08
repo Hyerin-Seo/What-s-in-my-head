@@ -4,6 +4,7 @@
 분류:
   - 🛖Scaffold_Manager_주요_레퍼런스
 주제:
+  - AX 전용 레퍼런스 도감
   - AI UX Teardowns
   - 제품 역설계 해부
   - AI UX 패턴 라이브러리
@@ -13,10 +14,10 @@
   - Trust & Citations
   - Tradeoff 분석 프레임워크
 상태: 검토 중
-요약: "ChatGPT·Claude·Gemini·Perplexity·Manus·Qwen 등 17개 이상 최전선 AI 제품을 45+편의 스크린샷 기반 Teardown으로 해부하고, 모든 화면마다 What works / Push on / Product bet / Tradeoff(Decision·Benefit·Cost) / Takeaway / Copy vs Skip 구조로 설계 의사결정을 뽑아 Pattern(라이브 데모 150+)과 Prompts·SKILL.md까지 직결하는 AI 제품 디자인 레퍼런스 허브"
+요약: "일반 이미지·색감·UI/UX 레퍼런스 사이트는 많지만 정작 'AX(AI 경험) 전용'으로 체계화된 곳이 없던 빈자리를 채워주는 희소한 AX 전문 허브. ChatGPT·Claude·Gemini·Perplexity·Manus·Qwen 등 17개 이상 최전선 AI 제품을 45+편의 스크린샷 기반 Teardown으로 해부하고, 모든 화면마다 What works / Push on / Product bet / Tradeoff(Decision·Benefit·Cost) / Takeaway / Copy vs Skip 구조로 설계 의사결정을 뽑아 Pattern(라이브 데모 150+)과 Prompts·SKILL.md까지 직결"
 작성일: 2026-12-03
 마감:
-커버:
+커버: "[[AIUXPlayground_01_Home_Overview.png]]"
 상위:
 링크:
   - https://aiuxplayground.com/teardowns
@@ -36,7 +37,13 @@
 평가: 강추
 ---
 
-# 🔍 (web&강추) AI UX Playground — 특히 `/teardowns` 페이지가 감동인 AI 제품 설계 역설계 허브
+![[AIUXPlayground_01_Home_Overview.png]]
+
+# 🔍 (web&강추) AI UX Playground — 희소한 'AX 전용' 도감이자 `/teardowns`가 감동인 AI 제품 역설계 허브
+
+> [!important] 🌟 **왜 이 사이트가 유독 희소하고 앞으로 아주 많이 참고해야 하는가? (일반 UI/UX 도감 vs AX 전용 도감)**
+> **Dribbble·Behance·Mobbin처럼 '이미지·색감·일반 앱 UI/UX'를 모아둔 디자인 사이트는 차고 넘치지만, 정작 AI 시대의 핵심인 'AX(AI Experience — 컴포저·에이전트 승인·출처 신뢰·사고 과정·동적 결과물)'만 전문적으로 체계화해 둔 레퍼런스 사이트는 거의 없었다.**
+> AI UX Playground는 바로 그 빈자리를 가장 실무적으로 채워주는 **희소한 AX 전문 백과사전**이라, 우리 제품(VibeDocStudio)의 AI 인터랙션 기획·설계 전 과정에서 상시 1순위로 꺼내 볼 핵심 창고다.
 
 > [!abstract] 💡 **핵심 가치 선언 (Core Value Promise)**
 > **"단순 스크린샷 갤러리(Mobbin 식 캡처 모음)에서 끝나지 않는다. 최전선 AI 제품 17+종의 실제 화면을 '문제 축(Composer · Artifacts · HITL · Citations · Memory)'별로 쪼개고, 화면 1장마다 `What works → Push on → Product bet → Tradeoff(Decision/Benefit/Cost) → Takeaway → Copy vs Skip` 6단 해부 스키마로 제품 의사결정 자체를 꺼내 보여주는 압도적 레퍼런스."**
@@ -84,6 +91,8 @@ flowchart LR
 
 ## 🔥 2. 왜 특히 `/teardowns` 페이지가 감동인가? (핵심 강조)
 
+![[AIUXPlayground_02_Teardowns.png]]
+
 일반 UI 레퍼런스 아카이브(Mobbin, Pageflows 등)는 **"화면 캡처를 예쁘게 모아둔 창고"**에 머무르지만, **`aiuxplayground.com/teardowns`**는 **실제 의사결정 분석서(Product Design Teardown)** 수준으로 끌어올렸습니다. 감동 포인트는 정확히 4가지입니다.
 
 ### ① '앱별 나열'이 아니라 '12개 AI UX 문제 축(Job/Surface)' 중심의 교차 비교
@@ -117,7 +126,17 @@ flowchart LR
 
 ---
 
-## 📋 3. `/teardowns` 핵심 문제 축 & 바로가기 인덱스
+## 🧩 3. `/patterns` — 150+ AX 패턴 & 프레임워크 도감
+
+![[AIUXPlayground_03_Patterns.png]]
+
+* **11개 AX 전용 카테고리**: `Trust` · `Chatbot` · `Agents` · `Onboarding` · `Inputs` · `Outputs` · `Design Tools` · `Commerce` · `Collab` · `Audio` · `Performance`
+* **거시적 프레임워크(`Frameworks`) + 미시적 패턴(`Patterns`)**:
+  * 상단에 `Agentic UX`, `Chat UX`, `Trust Scaffolding` 같은 큰 설계 틀을 두고, 아래에 `Citation(nasa.gov +1)`, `Thought(사고 과정 노출)`, `Permission(Read mail: Allowed / Send mail: Ask first)`, `Suggest / Confirm / Execute` 같은 세부 패턴을 브라우저 내 라이브 데모와 함께 제공합니다.
+
+---
+
+## 📋 4. `/teardowns` 핵심 문제 축 & 바로가기 인덱스
 
 VibeDocStudio / 에이전트 제품 설계 시 바로 꺼내 볼 핵심 Teardown 축 정리입니다.
 
@@ -132,7 +151,7 @@ VibeDocStudio / 에이전트 제품 설계 시 바로 꺼내 볼 핵심 Teardown
 
 ---
 
-## 🎯 4. VibeDocStudio / Scaffold Manager 적용 시사점
+## 🎯 5. VibeDocStudio / Scaffold Manager 적용 시사점
 
 ```text
 ┌──────────────────────────────┬────────────────────────────────────────┬──────────────────────────────┐
@@ -154,3 +173,8 @@ VibeDocStudio / 에이전트 제품 설계 시 바로 꺼내 볼 핵심 Teardown
 
 ### 3) `Learn(Teardown → Pattern)` → `Build(Prompts · SKILL.md · UI Kits)` 구조의 동형성
 * 사이트 전체가 **"실제 화면 증거(Teardown) → 추상 패턴(Pattern) → 에이전트 실행 규격(`SKILL.md`/Prompt)"**의 3단 사다리로 이어져 있습니다. 이는 우리가 구축하려는 **원본 레퍼런스 → 스캐폴드/컴포넌트 패턴 → ADD/에이전트 스킬** 파이프라인과 정확히 같은 방향입니다.
+
+### 4) `Agentic Design` · `The Shape of AI`와의 AX 3종 세트 활용
+* **이론·용어 규격**: `Agentic Design` (엔지니어링·아키텍처 표준 용어)
+* **시각적 큰 그림**: `The Shape of AI` (6대 AI UX 패턴 분류)
+* **실전 제품 해부·즉시 복제**: **`AI UX Playground`** (일반 UI/UX 도감에는 없는 AX 실무 밀착형 · 상시 즐겨찾기 1순위)
