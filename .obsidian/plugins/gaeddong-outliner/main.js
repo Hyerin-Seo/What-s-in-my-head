@@ -9526,9 +9526,10 @@ function findFreePath(app, folder, base, extension) {
 	for (let n = 1; app.vault.getAbstractFileByPath(path); n++) path = joinPath(folder, `${base} ${n}.${extension}`);
 	return path;
 }
-/** 폴더에 새 .outline 파일을 만든다. */
-async function createOutlineFile(app, folder) {
-	const path = findFreePath(app, folder, NEW_OUTLINE_BASE, OUTLINE_EXTENSION);
+/** 폴더에 새 .outline 파일을 만든다. 제목이 비면 "제목 없음", 같은 이름이 있으면 번호를 붙인다. */
+async function createOutlineFile(app, folder, requestedTitle = "") {
+	const base = toOutlineBaseName(requestedTitle) ?? NEW_OUTLINE_BASE;
+	const path = findFreePath(app, folder, base, OUTLINE_EXTENSION);
 	const title = path.slice(path.lastIndexOf("/") + 1, -(OUTLINE_EXTENSION.length + 1));
 	return app.vault.create(path, writeOutlineText(createDefaultProject(title), title));
 }
@@ -19321,6 +19322,57 @@ function clearOutlineMetadata(app, path) {
 	}
 }
 //#endregion
+//#region src/host/dialogs/TitleModal.ts
+/**
+* @file TitleModal.ts
+* @description 새 파일을 만들기 전에 제목을 받는 옵시디언 입력 창
+*
+* 옵시디언에서는 파일 이름이 곧 제목이다. 제목 없이 먼저 만들고 나중에 이름을 바꾸면
+* 옆에 붙는 파일(짝꿍 노트 등)이 옛 이름으로 한 번 생겼다가 따라와야 한다. 처음부터 제목을 받는다.
+*/
+var TitleModal = class extends obsidian.Modal {
+	heading;
+	value = "";
+	answer = null;
+	resolve = null;
+	constructor(app, heading) {
+		super(app);
+		this.heading = heading;
+	}
+	/** 창을 띄우고 적은 제목을 돌려준다. 비우고 만들면 빈 문자열, 그냥 닫으면 null(취소). */
+	ask() {
+		return new Promise((resolve) => {
+			this.resolve = resolve;
+			this.open();
+		});
+	}
+	submit() {
+		this.answer = this.value;
+		this.close();
+	}
+	onOpen() {
+		this.titleEl.setText(this.heading);
+		new obsidian.Setting(this.contentEl).setName("제목").addText((text) => {
+			text.setPlaceholder("비워 두면 \"제목 없음\"").onChange((value) => {
+				this.value = value;
+			});
+			text.inputEl.addEventListener("keydown", (event) => {
+				if (event.key === "Enter" && !event.isComposing) {
+					event.preventDefault();
+					this.submit();
+				}
+			});
+			window.setTimeout(() => text.inputEl.focus(), 0);
+		});
+		new obsidian.Setting(this.contentEl).addButton((button) => button.setButtonText("취소").onClick(() => this.close())).addButton((button) => button.setButtonText("만들기").setCta().onClick(() => this.submit()));
+	}
+	onClose() {
+		this.contentEl.empty();
+		this.resolve?.(this.answer);
+		this.resolve = null;
+	}
+};
+//#endregion
 //#region src/host/dialogs/ConfirmModal.ts
 /**
 * @file ConfirmModal.ts
@@ -19995,9 +20047,12 @@ function registerOutlineCommands(plugin) {
 		const active = app.workspace.getActiveFile();
 		return app.fileManager.getNewFileParent(active?.path ?? "");
 	};
+	/** 제목부터 받고 그 이름으로 만든다. 창을 그냥 닫으면 아무것도 만들지 않는다. */
 	const createAndOpen = async (folder) => {
+		const title = await new TitleModal(app, "새 아웃라인").ask();
+		if (title === null) return;
 		try {
-			const file = await createOutlineFile(app, folder);
+			const file = await createOutlineFile(app, folder, title);
 			await app.workspace.getLeaf(false).openFile(file);
 		} catch (err) {
 			console.error("아웃라인 만들기 실패:", err);

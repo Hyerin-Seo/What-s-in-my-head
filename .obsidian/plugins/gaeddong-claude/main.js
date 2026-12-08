@@ -131,6 +131,8 @@ function templateBodyText(text) {
 
 /** 옵시디언이 본문에 그려주는 이미지 확장자 (obsidian.asar 의 목록과 같게) */
 const IMG_EXT = ["bmp", "png", "jpg", "jpeg", "gif", "svg", "webp", "avif"];
+/** 노트 옆 첨부·미리보기 그림을 두는 하위 폴더 (인박스 첨부 · 커버 · 책 폴더가 같이 씁니다) */
+const ATT_SUBDIR = "이미지";
 
 function humanSize(n) {
   if (!(n > 0)) return "0 B";
@@ -402,6 +404,84 @@ function withKindKeys(data, kind) {
   return withEol(text.slice(0, end + 1) + add.join("\n") + text.slice(end), nl);
 }
 
+/* ── 짝꿍 — 캔버스·아웃라인 옆에 세운 노트와 미리보기 그림 ──────────
+   캔버스·아웃라인은 속성을 못 가져서, 같은 폴더에 **같은 이름의 .md** 를 세워 보드에 띄웁니다
+   (para 가 세움). 그 노트의 커버는 `이미지/<같은 이름> (… 미리보기).svg` 입니다 (cover 가 그림).
+   셋은 **이름으로만** 이어져 있어서, 이름 규칙은 여기 한 곳에만 둡니다.
+
+   캔버스·아웃라인 이름을 바꾸면 노트와 그림도 같은 이름으로 따라가야 합니다. 예전엔 안 따라가서
+   `제목 없음.md` 가 남고, 짝꿍이 없어 보이는 새 이름 아웃라인 옆에 노트가 또 생겼습니다
+   (2026-12-08, 새 아웃라인 → 이름 고치기 → 똑같은 노트 둘). */
+const PAIR_EXT = ["canvas", "outline"];
+const CANVAS_COVER_TAIL = " (캔버스 미리보기).svg";
+const OUTLINE_COVER_TAIL = " (아웃라인 미리보기).svg";
+
+/** 짝꿍 노트를 세우는 파일인가 (캔버스·아웃라인) */
+function isPairDoc(file) {
+  return file instanceof TFile && PAIR_EXT.includes(file.extension);
+}
+
+/** "가/나/이름.확장자" → { dir: "가/나", base: "이름", ext: "확장자" } — 옛 경로도 다뤄야 해서 파일 객체 대신 경로를 받습니다 */
+function splitPath(path) {
+  const slash = path.lastIndexOf("/");
+  const name = path.slice(slash + 1);
+  const dot = name.lastIndexOf(".");
+  return {
+    dir: slash < 0 ? "" : path.slice(0, slash),
+    base: dot > 0 ? name.slice(0, dot) : name,
+    ext: dot > 0 ? name.slice(dot + 1) : "",
+  };
+}
+
+function pathIn(dir, name) {
+  return normalizePath(dir ? dir + "/" + name : name);
+}
+
+/** 캔버스·아웃라인의 짝꿍 노트 경로 — 같은 폴더, 같은 이름의 .md */
+function pairNotePath(docPath) {
+  const p = splitPath(docPath);
+  return pathIn(p.dir, p.base + ".md");
+}
+
+/** 캔버스·아웃라인의 미리보기 그림 경로 — 같은 폴더의 `이미지/` 안 */
+function pairCoverPath(docPath) {
+  const p = splitPath(docPath);
+  const tail = p.ext === "outline" ? OUTLINE_COVER_TAIL : CANVAS_COVER_TAIL;
+  return pathIn(p.dir, ATT_SUBDIR + "/" + p.base + tail);
+}
+
+/**
+ * 캔버스·아웃라인이 `oldDocPath` 에서 `newDocPath` 로 옮겨졌을 때 짝꿍 노트와 미리보기 그림을 데려옵니다.
+ * - 옛 자리에 없으면 건너뜁니다 — 원래 없었거나, 폴더째 옮겨져 이미 같이 갔습니다.
+ * - 새 자리에 이미 파일이 있으면 덮어쓰지 않고 `blocked` 로 돌려줍니다. 노트가 막히면 그림도 두고 갑니다 —
+ *   그림은 그 노트의 커버라서 혼자 떨어지면 엉뚱한 노트의 그림이 됩니다.
+ * - `renameFile` 로 옮기므로 다른 노트의 링크와 `커버` 줄도 옵시디언이 같이 고칩니다.
+ *   그림을 먼저 옮깁니다 — 노트가 제자리에 있을 때 `커버` 줄이 고쳐지게.
+ */
+async function followPair(app, oldDocPath, newDocPath) {
+  const note = { from: pairNotePath(oldDocPath), to: pairNotePath(newDocPath) };
+  const cover = { from: pairCoverPath(oldDocPath), to: pairCoverPath(newDocPath) };
+  const at = (path) => app.vault.getAbstractFileByPath(path);
+
+  if (note.from === note.to) return { moved: [], blocked: [] };
+  if (at(note.from) instanceof TFile && at(note.to)) return { moved: [], blocked: [note.to] };
+
+  const moved = [];
+  const blocked = [];
+  for (const { from, to } of [cover, note]) {
+    const file = at(from);
+    if (!(file instanceof TFile)) continue;
+    if (at(to)) { blocked.push(to); continue; }
+    const dir = splitPath(to).dir;
+    if (dir && !at(dir)) {
+      try { await app.vault.createFolder(dir); } catch (e) { /* 그사이 생겼으면 그대로 */ }
+    }
+    await app.fileManager.renameFile(file, to);
+    moved.push(to);
+  }
+  return { moved, blocked };
+}
+
 /* ── 모듈 바탕 ────────────────────────────────────────────
    기능 하나가 Mod 하나입니다. Mod 는 Plugin 이 아니라서 옵시디언 API 를 직접 못 부릅니다.
    본체에 위임하되 **명령 id 앞에 모듈 id 를 붙입니다** — 넷을 한 플러그인에 넣으면
@@ -531,6 +611,7 @@ class ParaMod extends Mod {
     this.born = new WeakMap();
     this.itemTimers = new Map();   // 책 폴더 세우기 — 파일 객체로 붙잡습니다   // 막 태어난 노트 → 태어난 시각 (파일 객체로 붙잡아 이름이 바뀌어도 따라감)
     this.canvasTimers = new Map();
+    this.pairTimers = new Map();   // 새 경로 → { from: 맨 처음 경로, timer } — 연달아 바꿔도 한 번에 따라갑니다
     this.strayTimers = new Map();
     this.topUpTimers = new Map();
 
@@ -570,6 +651,8 @@ class ParaMod extends Mod {
       this.registerEvent(this.app.vault.on("rename", (file) => this.queueItemFolder(file)));
       // 캔버스는 속성을 가질 수 없어 어느 보드에도 못 뜹니다 — 옆에 노트를 세웁니다
       this.registerEvent(this.app.vault.on("create", (file) => this.queueCanvas(file)));
+      // 캔버스·아웃라인 이름을 바꾸거나 옮기면 그 노트와 미리보기 그림이 같은 이름으로 따라갑니다
+      this.registerEvent(this.app.vault.on("rename", (file, oldPath) => this.queuePairFollow(file, oldPath)));
       // 경로를 두 번 붙여 생긴 빈 구역 폴더 — 남의 플러그인이 흘리고 갑니다
       this.registerEvent(this.app.vault.on("create", (file) => this.queueStrayFolder(file)));
       // 양식에서 태어난 노트 — 양식이 비워 둔 작성일·분류를 자리와 오늘로 채웁니다
@@ -712,7 +795,7 @@ class ParaMod extends Mod {
       name: "이 캔버스/아웃라인을 노트로 세우기 (보드에 뜨게)",
       checkCallback: (checking) => {
         const file = this.app.workspace.getActiveFile();
-        if (!file || (file.extension !== "canvas" && file.extension !== "outline")) return false;
+        if (!isPairDoc(file)) return false;
         if (!checking) this.wrapCanvas(file, "cmd");
         return true;
       },
@@ -770,7 +853,7 @@ class ParaMod extends Mod {
 
     this.registerEvent(
       this.app.workspace.on("file-menu", (menu, file) => {
-        if (!(file instanceof TFile) || (file.extension !== "canvas" && file.extension !== "outline")) return;
+        if (!isPairDoc(file)) return;
         if (!this.canvasPlan(file)) return;      // 이미 세워져 있거나 구역 폴더 밖
         menu.addItem((i) =>
           i.setSection("action")
@@ -1016,6 +1099,8 @@ class ParaMod extends Mod {
     this.stampTimers.clear();
     for (const t of this.canvasTimers.values()) clearTimeout(t);
     this.canvasTimers.clear();
+    for (const p of this.pairTimers.values()) clearTimeout(p.timer);
+    this.pairTimers.clear();
     for (const t of this.strayTimers.values()) clearTimeout(t);
     this.strayTimers.clear();
     for (const t of this.topUpTimers.values()) clearTimeout(t);
@@ -2096,18 +2181,13 @@ class ParaMod extends Mod {
      채우는 것은 속성 붙이기와 같은 기준입니다 — **자리가 말해주는 것만**. 그림을
      열어 보고 무슨 내용인지 짐작하지 않습니다. */
 
-  canvasNotePath(file) {
-    const dir = file.parent ? file.parent.path : "";
-    return normalizePath((dir ? dir + "/" : "") + file.basename + ".md");
-  }
-
   /** 노트로 세울 캔버스/아웃라인인가 — 아니면 null */
   canvasPlan(file) {
-    if (!(file instanceof TFile) || (file.extension !== "canvas" && file.extension !== "outline")) return null;
+    if (!isPairDoc(file)) return null;
     if (this.isExcluded(file.path)) return null;
     const zoneKey = this.zoneOfPath(file.path);
     if (!zoneKey) return null;                       // 구역 폴더 밖
-    const notePath = this.canvasNotePath(file);
+    const notePath = pairNotePath(file.path);
     if (this.app.vault.getAbstractFileByPath(notePath)) return null;   // 이미 세워져 있다
     const kind = this.kindForZone(zoneKey);
     const state = zoneKey === "0.inbox" ? "미처리"
@@ -2177,7 +2257,7 @@ class ParaMod extends Mod {
   /** 캔버스를 만들면 옆에 노트를 세웁니다 (다 써질 때까지 잠깐 기다립니다) */
   queueCanvas(file) {
     if (!this.settings.wrapCanvas) return;
-    if (!(file instanceof TFile) || (file.extension !== "canvas" && file.extension !== "outline")) return;
+    if (!isPairDoc(file)) return;
     const path = file.path;
     clearTimeout(this.canvasTimers.get(path));
     this.canvasTimers.set(path, setTimeout(() => {
@@ -2185,6 +2265,49 @@ class ParaMod extends Mod {
       const f = this.app.vault.getAbstractFileByPath(path);
       if (f instanceof TFile) this.wrapCanvas(f, "auto");
     }, 1500));
+  }
+
+  /** 캔버스·아웃라인의 이름이 바뀌거나 옮겨졌을 때 — 짝꿍 노트·그림을 데려옵니다.
+      옵시디언이 링크를 다 고친 뒤에 옮기려고 잠깐 기다립니다. 그새 또 바뀌면 맨 처음 경로에서 마지막 경로로 한 번에. */
+  queuePairFollow(file, oldPath) {
+    if (!this.settings.wrapCanvas || !isPairDoc(file)) return;
+
+    // 만들자마자(노트를 세우기 전에) 이름을 바꿨으면 세우기를 새 이름으로 미룹니다
+    if (this.canvasTimers.has(oldPath)) {
+      clearTimeout(this.canvasTimers.get(oldPath));
+      this.canvasTimers.delete(oldPath);
+      this.queueCanvas(file);
+    }
+
+    const pending = this.pairTimers.get(oldPath);
+    if (pending) {
+      clearTimeout(pending.timer);
+      this.pairTimers.delete(oldPath);
+    }
+    const from = pending ? pending.from : oldPath;
+    const to = file.path;
+    this.pairTimers.set(to, {
+      from,
+      timer: setTimeout(() => {
+        this.pairTimers.delete(to);
+        this.followPairNow(from, to);
+      }, 1500),
+    });
+  }
+
+  async followPairNow(from, to) {
+    if (from === to || this.isExcluded(to)) return;
+    try {
+      const { moved, blocked } = await followPair(this.app, from, to);
+      if (blocked.includes(pairNotePath(to))) {
+        new Notice("🔗 " + splitPath(to).base + "\n같은 이름의 노트가 이미 있어 옛 노트를 옮기지 않았습니다 — "
+          + pairNotePath(from) + " 를 확인하세요.", 10000);
+      } else if (moved.length && this.settings.notice) {
+        new Notice("🔗 " + splitPath(to).base + "\n노트와 미리보기 그림이 이름을 따라왔습니다.", 5000);
+      }
+    } catch (e) {
+      console.error("[Claude] 짝꿍 노트 따라가기 실패", from, "→", to, e);
+    }
   }
 
   /** 노트 없이 혼자 있는 캔버스 — 어느 보드에도 안 뜹니다 */
@@ -3553,7 +3676,6 @@ ParaMod.prototype.displaySettings = function (c) {
    ══════════════════════════════════════════════════════════ */
 
 const INBOX = "0.📥 인박스";
-const ATT_SUBDIR = "이미지";
 
 
 const IMG = IMG_EXT;          // 공통 목록 하나를 넷이 같이 씁니다
@@ -4788,8 +4910,8 @@ function setCoverLine(data, value) {
    화면일 뿐 파일이 아니라 커버로 못 씁니다. 그래서 캔버스 파일(노드 자리 · 크기 · 색 ·
    연결선)을 읽어 **같은 모양의 SVG 를 직접 그려** `이미지/<캔버스 이름> (캔버스 미리보기).svg`
    로 두고 그걸 커버에 넣습니다. 글자는 안 그립니다 — 미리보기와 같은 블록 지도입니다.
-   3:2 판에 여백을 두고 통째로 넣습니다 (칸반 카드가 `cover` 로 잘라도 가장자리가 안 잘리게). */
-const CANVAS_COVER_TAIL = " (캔버스 미리보기).svg";
+   3:2 판에 여백을 두고 통째로 넣습니다 (칸반 카드가 `cover` 로 잘라도 가장자리가 안 잘리게).
+   그림 이름은 위 **짝꿍** 규칙(`pairCoverPath`)을 따릅니다. */
 const CANVAS_COLORS = { "1": "#e93147", "2": "#ec7500", "3": "#e0ac00", "4": "#08b94e", "5": "#00bfbc", "6": "#7852ee" };
 function canvasColor(c) {
   if (!c) return null;
@@ -4859,7 +4981,6 @@ function canvasPreviewSvg(json) {
    캔버스와 같은 방식으로 `.outline` 파일(JSON 트리)을 읽어 미리보기처럼 **제목 + 불릿 목록**을
    SVG 로 그립니다. 캔버스와 달리 글자를 그립니다 — 아웃라인은 글자가 곧 모양입니다.
    접힌 노드의 자식은 안 그리고(미리보기와 같음), 판에 들어가는 줄까지만 그린 뒤 아래를 흐립니다. */
-const OUTLINE_COVER_TAIL = " (아웃라인 미리보기).svg";
 const SVG_FONT = "'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif";
 function xmlEsc(s) {
   return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -5056,12 +5177,6 @@ class CoverMod extends Mod {
     return null;
   }
 
-  canvasCoverPath(cv) {
-    const dir = cv.parent && cv.parent.path && cv.parent.path !== "/" ? cv.parent.path + "/" : "";
-    return normalizePath(dir + ATT_SUBDIR + "/" + cv.basename +
-      (cv.extension === "outline" ? OUTLINE_COVER_TAIL : CANVAS_COVER_TAIL));
-  }
-
   /** 캔버스·아웃라인 미리보기 그림을 만들거나 새로 그립니다. 그릴 게 없으면(빈 파일) null */
   async canvasCover(cv) {
     if (!(cv instanceof TFile)) return null;
@@ -5071,7 +5186,7 @@ class CoverMod extends Mod {
       svg = cv.extension === "outline" ? outlinePreviewSvg(raw, cv.basename) : canvasPreviewSvg(raw);
     } catch (e) { return null; }
     if (!svg) return null;
-    const path = this.canvasCoverPath(cv);
+    const path = pairCoverPath(cv.path);
     const had = this.app.vault.getAbstractFileByPath(path);
     if (had instanceof TFile) {
       if ((await this.app.vault.read(had)) !== svg) await this.app.vault.modify(had, svg);
@@ -5086,7 +5201,7 @@ class CoverMod extends Mod {
 
   queueCanvas(file) {
     if (!this.settings.auto || this.settings.canvas === false) return;
-    if (!(file instanceof TFile) || (file.extension !== "canvas" && file.extension !== "outline")) return;
+    if (!isPairDoc(file)) return;
     const key = "canvas:" + file.path;
     clearTimeout(this.timers.get(key));
     this.timers.set(key, setTimeout(() => {
@@ -5099,12 +5214,11 @@ class CoverMod extends Mod {
   /** 캔버스를 고쳤을 때 — 그림이 이미 있으면 새로 그리고, 없으면 옆 노트의 빈 커버를 채웁니다 */
   async refreshCanvas(cv) {
     if (this.isExcluded(cv.path)) return;
-    if (this.app.vault.getAbstractFileByPath(this.canvasCoverPath(cv)) instanceof TFile) {
+    if (this.app.vault.getAbstractFileByPath(pairCoverPath(cv.path)) instanceof TFile) {
       await this.canvasCover(cv);
       return;
     }
-    const dir = cv.parent && cv.parent.path && cv.parent.path !== "/" ? cv.parent.path + "/" : "";
-    const note = this.app.vault.getAbstractFileByPath(normalizePath(dir + cv.basename + ".md"));
+    const note = this.app.vault.getAbstractFileByPath(pairNotePath(cv.path));
     if (note instanceof TFile) this.fill(note, "auto");
   }
 
