@@ -1,6 +1,6 @@
 ---
 유형:
-구역: 1.project
+구역: 3.resource
 분류:
   - 👨‍🔧디자인_목업시스템_설계_및_구현_사양
 주제:
@@ -8,13 +8,13 @@
 요약:
 작성일: 2026-12-08
 마감:
-커버: "[[1.🎯(Project) 프로젝트/🤑2027.02.03 출시/1.기획&설계/OOUX 패턴 기반 설계/브리프 리스트업/이미지/제목 없음 (아웃라인 미리보기).svg]]"
+커버: "[[OOUX_A Foundation for Interaction Design (아웃라인 미리보기).svg]]"
 상위:
 링크:
 담당:
 작성자:
 ---
- 아웃라인 열기 → [[에이전트 베이스 메모앱_OOUX 객체 추출을 위한 사전 브리프 리스트업.outline]]
+📑 아웃라인 열기 → [[OOUX_A Foundation for Interaction Design.outline]]
 
 %%
 보드에 뜨는 카드가 이 노트입니다. 아웃라인은 속성을 가질 수 없어서 — 프론트매터를
@@ -23,4 +23,4 @@
 무엇을 작성/정리한 것인지 `요약` 에 한 줄 적어 두면 3주 뒤에 도움이 됩니다.
 %%
 
-![[에이전트 베이스 메모앱_OOUX 객체 추출을 위한 사전 브리프 리스트업.outline]]
+![[OOUX_A Foundation for Interaction Design.outline]]
