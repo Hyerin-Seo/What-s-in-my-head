@@ -1,0 +1,475 @@
+{
+  "version": "1.0.0",
+  "id": "uxLawsOutl01",
+  "title": "UX-UI의 10가지 심리학 법칙 (핵심 요약 & 새 화면 설계 포인트)",
+  "rootNodes": [
+    {
+      "id": "uxMetaLink01",
+      "text": "🔗 상위 링크 (원본 서적) : [[📖 UX-UI의 10가지 심리학 법칙]]",
+      "children": [
+        {
+          "id": "uxMetaPurp01",
+          "text": "📌 활용 목적 : 새 화면을 백지에서 갈아엎고 디벨롭할 때, 1~12장 핵심 요약 · 6대 디자인 원칙 · 5가지 핵심 고려 포인트를 상시 참고하고 계속 확장하기 위한 마스터 아웃라인",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1796791825000,
+          "updatedAt": 1796791825000
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "bullet",
+      "createdAt": 1796791825000,
+      "updatedAt": 1796791825000
+    },
+    {
+      "id": "uxMapRoot001",
+      "text": "🗺️ 1장~12장 전체 한눈에 보기 (4개 테마)",
+      "children": [
+        {
+          "id": "uxTheme00001",
+          "text": "1. 인지·학습 장벽 낮추기 (1장 · 3장 · 4장)",
+          "children": [
+            {
+              "id": "uxCh01Sum001",
+              "text": "1장 제이콥의 법칙 : 익숙한 그릇(단축키·Diff 색·피그마식 코멘트)은 관례를 따르고, AI 협업·근거 검증·내용(.vdoc)×서식(.vstyle) 분리 같은 AX 본질만 과감히 혁신하라.",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796791825000,
+              "updatedAt": 1796791825000
+            },
+            {
+              "id": "uxCh03Sum001",
+              "text": "3장 밀러의 법칙 : 핵심은 개수가 아니라 익숙한 덩어리(Chunking). 서로 다른 AI 팀원은 억지로 합치지 말고, 닮은 이름(리소스·리서치·레퍼런스)을 깨서 역할·색상·아바타가 뚜렷한 페르소나로 각인시켜라.",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796791825000,
+              "updatedAt": 1796791825000
+            },
+            {
+              "id": "uxCh04Sum001",
+              "text": "4장 힉의 법칙 : 기능을 삭제하지 말고 단계 분리 · 점진적 공개(Progressive Disclosure) · 추천 기본값(80점 1안)으로 지금 눈앞의 선택지만 3개 이하로 줄여라.",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796791825000,
+              "updatedAt": 1796791825000
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "h2",
+          "createdAt": 1796791825000,
+          "updatedAt": 1796791825000
+        },
+        {
+          "id": "uxTheme00002",
+          "text": "2. 눈과 손이 편한 시각·조작 설계 (2장 · 7장 · 8장)",
+          "children": [
+            {
+              "id": "uxCh02Sum001",
+              "text": "2장 피츠의 법칙 : 모든 버튼을 키우지 말고 덜 쓰는 건 화면 가장자리로 접어 비우고, 지금 필요한 3개만 커서 옆(거리 ≈ 0)에 띄우며, 주황색 강조는 한 화면에 1~2개만 써라.",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796791825000,
+              "updatedAt": 1796791825000
+            },
+            {
+              "id": "uxCh07Sum001",
+              "text": "7장 심미적 사용성 효과 : 작업실 UI는 조용한 정갈함(Quiet Chrome)으로 신뢰를 얻고, .vstyle A4 결과물의 심미성으로 사용자의 최종 문서 평가까지 끌어올려라. (단, 예쁨 뒤에 숨은 UX 버그는 행동 지표로 분리 검증)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796791825000,
+              "updatedAt": 1796791825000
+            },
+            {
+              "id": "uxCh08Sum001",
+              "text": "8장 폰 레스토프 효과 : 본질은 '더 세게 칠하기'가 아니라 나머지를 과감히 낮춰(De-emphasis) 단 하나만 고립시키는 절제. 흑백 실눈 테스트(Squint Test)로 진짜 1순위만 보이는지 검증하라.",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796791825000,
+              "updatedAt": 1796791825000
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "h2",
+          "createdAt": 1796791825000,
+          "updatedAt": 1796791825000
+        },
+        {
+          "id": "uxTheme00003",
+          "text": "3. AI 창작 툴만의 3대 난제 돌파 (5장 · 9장 · 10장)",
+          "children": [
+            {
+              "id": "uxCh05Sum001",
+              "text": "5장 포스텔의 법칙 : 엉망인 자료와 대충 던진 말투는 세상 가장 너그럽게 받되(UI 맥락 + 1안 미리보기로 무한 되묻기 차단), 최종 캔버스와 제출 문서(.vdoc/.vstyle/PDF)는 1픽셀도 안 깨지는 엄격한 규격으로 내보내라.",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796791825000,
+              "updatedAt": 1796791825000
+            },
+            {
+              "id": "uxCh09Sum001",
+              "text": "9장 테슬러의 법칙 (딸깍 vs 포토샵 해법) : 파싱·서식 정렬 같은 기계적 복잡성(Accidental)은 AI가 100% 흡수하고, 논리·근거 채택 같은 창작적 복잡성(Essential)만 정밀한 조종간(Low Floor, High Ceiling · 수정 가능한 중간 산출물)으로 사용자 손에 남겨라.",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796791825000,
+              "updatedAt": 1796791825000
+            },
+            {
+              "id": "uxCh10Sum001",
+              "text": "10장 도허티 임계 (몰입 Flow 사수) : 로컬 UI는 무조건 400ms 이내 즉각 반응하고, AI의 10초 대기는 화면을 얼리지 않는 비동기(Non-blocking) · 스트리밍 · 사람 언어 생중계로 풀어내어 사용자가 조타석의 몰입(Flow State)에서 튕겨 나가지 않게 하라.",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796791825000,
+              "updatedAt": 1796791825000
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "h2",
+          "createdAt": 1796791825000,
+          "updatedAt": 1796791825000
+        },
+        {
+          "id": "uxTheme00004",
+          "text": "4. 감정·원칙·습관으로 완성하기 (6장 · 11장 · 12장)",
+          "children": [
+            {
+              "id": "uxCh06Sum001",
+              "text": "6장 피크엔드 법칙 : 첫 60초 안에 원클릭 근거 채움 + .vstyle 변신 긍정 피크를 주고, 원본 훼손·개발자 로그 같은 부정 피크는 원천 봉쇄하며, 마지막은 GREAT DOC 최종 검수 안심 카드로 개운하게 끝내라.",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796791825000,
+              "updatedAt": 1796791825000
+            },
+            {
+              "id": "uxCh11Sum001",
+              "text": "11장 디자인 원칙 : 1~10장을 압축한 VibeDocStudio 6대 디자인 원칙. 기획 갈등 시 취향 논쟁을 10초 만에 끝내는 나침반이자 AI 디자인 리뷰 기준표.",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796791825000,
+              "updatedAt": 1796791825000
+            },
+            {
+              "id": "uxCh12Sum001",
+              "text": "12장 행동 설계 8대 키워드 : 불규칙 보상 · 무한 루프(Stopping Cue) · 사회적 인정 · 기본값 · 마찰 설계 · 상호성(Give First) · 개인화 · 다크 패턴 — 쓸수록 내 손에 익는 작업실의 습관 엔진.",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796791825000,
+              "updatedAt": 1796791825000
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "h2",
+          "createdAt": 1796791825000,
+          "updatedAt": 1796791825000
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "h1",
+      "createdAt": 1796791825000,
+      "updatedAt": 1796791825000
+    },
+    {
+      "id": "uxPrincRoot1",
+      "text": "🧭 VibeDocStudio 6대 디자인 원칙 (11장 총결산)",
+      "children": [
+        {
+          "id": "uxPrinc00001",
+          "text": "원칙 1. 익숙한 그릇, 낯선 혁신 (Familiar Shell, Radical Engine) — 1장·3장",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1796791825000,
+          "updatedAt": 1796791825000
+        },
+        {
+          "id": "uxPrinc00002",
+          "text": "원칙 2. 기계적 수고는 딸깍, 창작의 조타석은 사람에게 (Automate the Mechanical, Hand Over the Cockpit) — 9장·5장",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1796791825000,
+          "updatedAt": 1796791825000
+        },
+        {
+          "id": "uxPrinc00003",
+          "text": "원칙 3. 다 꺼내놓지 말고, 지금 필요한 단 하나만 고립시켜라 (De-emphasize to Isolate) — 2장·4장·8장",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1796791825000,
+          "updatedAt": 1796791825000
+        },
+        {
+          "id": "uxPrinc00004",
+          "text": "원칙 4. 작업실은 조용하게, 결과물은 압도적으로 (Quiet Chrome, Loud Artifact) — 7장·8장",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1796791825000,
+          "updatedAt": 1796791825000
+        },
+        {
+          "id": "uxPrinc00005",
+          "text": "원칙 5. AI의 10초 대기도 '몰입(Flow)'의 일부로 설계하라 (Never Break the Flow) — 10장·5장",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1796791825000,
+          "updatedAt": 1796791825000
+        },
+        {
+          "id": "uxPrinc00006",
+          "text": "원칙 6. 첫 60초에 감동하고, 마지막은 안심으로 끝내라 (Peak Early, End Safe) — 6장·7장",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1796791825000,
+          "updatedAt": 1796791825000
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "h1",
+      "createdAt": 1796791825000,
+      "updatedAt": 1796791825000
+    },
+    {
+      "id": "uxPtsRoot001",
+      "text": "🎯 새 화면 갈아엎을 때 꼭 고려해야 할 핵심 포인트 5가지",
+      "children": [
+        {
+          "id": "uxPt00000001",
+          "text": "1. 화면 그리기 전에 '9장(테슬러)' 경계부터 칼같이 나누기",
+          "children": [
+            {
+              "id": "uxPt01Sub001",
+              "text": "와이어프레임보다 먼저 모든 기능을 ① AI가 100% 흡수할 기계적 복잡성 / ② 눈앞에 둘 핵심 조종간(Direct Manipulation) / ③ 접어둘 고급 설정(Progressive Disclosure) 3칸으로 분류할 것.",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796791825000,
+              "updatedAt": 1796791825000
+            },
+            {
+              "id": "uxPt01Sub002",
+              "text": "이 경계가 확정되면 2장(피츠)·4장(힉)·8장(폰 레스토프)이 연쇄적으로 깔끔하게 풀림.",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796791825000,
+              "updatedAt": 1796791825000
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1796791825000,
+          "updatedAt": 1796791825000
+        },
+        {
+          "id": "uxPt00000002",
+          "text": "2. 작업실은 '조용한 무대(Quiet Chrome)', 주인공은 무조건 '중앙 A4 문서' (7장·8장)",
+          "children": [
+            {
+              "id": "uxPt02Sub001",
+              "text": "패널과 버튼의 채도를 과감히 낮추고(De-emphasis), 색상은 의미가 있는 곳(Primary CTA 1~2개 · Diff 빨강/초록 · AI 페르소나 3색 · 근거 형광펜)에만 절제해 사용.",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796791825000,
+              "updatedAt": 1796791825000
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1796791825000,
+          "updatedAt": 1796791825000
+        },
+        {
+          "id": "uxPt00000003",
+          "text": "3. AI 대기 10초 동안 '화면을 절대 얼리지 말기' (10장·5장)",
+          "children": [
+            {
+              "id": "uxPt03Sub001",
+              "text": "버튼 클릭 후 0.1초 이내 즉각 반응(Optimistic UI) + 백그라운드 비동기 실행(Non-blocking) + 스트리밍 + 사람 언어 중계를 기본 구조로 채택.",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796791825000,
+              "updatedAt": 1796791825000
+            },
+            {
+              "id": "uxPt03Sub002",
+              "text": "애매할 때 채팅으로 꼬리 질문을 던져 몰입을 깨지 말고, 되돌리기 공짜인 1안 미리보기(Show, Don't Ask)를 먼저 제시.",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796791825000,
+              "updatedAt": 1796791825000
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1796791825000,
+          "updatedAt": 1796791825000
+        },
+        {
+          "id": "uxPt00000004",
+          "text": "4. '첫 60초'와 '마지막 10초'를 별도 시나리오로 각별히 설계하기 (6장·12장)",
+          "children": [
+            {
+              "id": "uxPt04Sub001",
+              "text": "첫 진입 : 복잡한 설정 대신 Give First(상호성)로 60초 안에 '자료 투입 → 근거 채움 → .vstyle 변신' 쾌감을 먼저 체험시키기.",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796791825000,
+              "updatedAt": 1796791825000
+            },
+            {
+              "id": "uxPt04Sub002",
+              "text": "마지막 순간 : 명확한 Stopping Cue(GREAT DOC 검수 완료 카드)로 안심하고 닫게 만들어 재방문 동기 형성.",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796791825000,
+              "updatedAt": 1796791825000
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1796791825000,
+          "updatedAt": 1796791825000
+        },
+        {
+          "id": "uxPt00000005",
+          "text": "5. 단계별로 6대 원칙 + AI 피드백 루프 상시 가동하기 (8~11장)",
+          "children": [
+            {
+              "id": "uxPt05Sub001",
+              "text": "구상 단계 : 와이어프레임 3~4컷 + 타임라인 메모로 8장(위계·고립) · 9장(복잡성 분배) 리뷰.",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796791825000,
+              "updatedAt": 1796791825000
+            },
+            {
+              "id": "uxPt05Sub002",
+              "text": "구현 직후 : 15~30초 화면 녹화 영상 또는 localhost 직접 탐색으로 10장(400ms·몰입)과 흑백 실눈 테스트 검수.",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1796791825000,
+              "updatedAt": 1796791825000
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1796791825000,
+          "updatedAt": 1796791825000
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "h1",
+      "createdAt": 1796791825000,
+      "updatedAt": 1796791825000
+    },
+    {
+      "id": "uxKeyRoot001",
+      "text": "🔑 검색 · AI 대화용 핵심 키워드 치트시트",
+      "children": [
+        {
+          "id": "uxKeyGrp0001",
+          "text": "8장 (고립·시각 위계) : Focal Point · Squint Test · De-emphasis · Quiet Chrome · Emphasis Dilution · Banner Blindness · Contextual Highlighting · Spotlight UI · Grayscale Test",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1796791825000,
+          "updatedAt": 1796791825000
+        },
+        {
+          "id": "uxKeyGrp0002",
+          "text": "9장 (복잡성·조타석) : Essential vs. Accidental Complexity · Desirable Friction · Human Agency · Glass-box AI · Low Floor, High Ceiling · Direct Manipulation vs. Delegation · Mixed-Initiative UI · Editable Intermediate Artifacts",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1796791825000,
+          "updatedAt": 1796791825000
+        },
+        {
+          "id": "uxKeyGrp0003",
+          "text": "10장 (몰입·AI 대기) : Flow State · Perceived Performance · Attention Residue · Optimistic UI · Token Streaming · Skeleton Screen · Non-blocking Async · Thinking Trace UX · Labor Illusion",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1796791825000,
+          "updatedAt": 1796791825000
+        },
+        {
+          "id": "uxKeyGrp0004",
+          "text": "12장 (행동 설계 8대 레버) : Intermittent Variable Rewards · Infinite Loops / Stopping Cue · Social Affirmation · Smart Defaults · (Lack of) Friction · Reciprocity (Give First) · Personalization · Dark Patterns",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1796791825000,
+          "updatedAt": 1796791825000
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "h1",
+      "createdAt": 1796791825000,
+      "updatedAt": 1796791825000
+    },
+    {
+      "id": "uxDevRoot001",
+      "text": "📝 앞으로 디벨롭 & 실전 적용 메모 (Living Notes)",
+      "children": [
+        {
+          "id": "uxDevTodo001",
+          "text": "새 화면 기능 전체를 'AI 흡수 / 직접 조작 조종간 / 접힌 고급 설정' 3칸으로 분류하기 (9장)",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "todo",
+          "createdAt": 1796791825000,
+          "updatedAt": 1796791825000
+        },
+        {
+          "id": "uxDevTodo002",
+          "text": "새 와이어프레임 초안 나오면 6대 원칙 + 흑백 실눈 테스트로 AI 리뷰 돌리기 (8장·11장)",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "todo",
+          "createdAt": 1796791825000,
+          "updatedAt": 1796791825000
+        },
+        {
+          "id": "uxDevTodo003",
+          "text": "첫 60초 온보딩 피크 & GREAT DOC 완료 카드 시나리오 구체화하기 (6장·12장)",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "todo",
+          "createdAt": 1796791825000,
+          "updatedAt": 1796791825000
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "h1",
+      "createdAt": 1796791825000,
+      "updatedAt": 1796791825000
+    }
+  ],
+  "defaultView": "bullets",
+  "createdAt": 1796791825000,
+  "updatedAt": 1796791825000
+}
