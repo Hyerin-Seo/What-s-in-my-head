@@ -1,10 +1,7 @@
 {
   "version": "1.0.0",
   "id": "outline-mxgbhig9",
-  "title": "1. 전자책 작성 정의",
-  "defaultView": "bullets",
-  "createdAt": 1796832178857,
-  "updatedAt": 1796833612918,
+  "title": "전자책 출판 정의",
   "rootNodes": [
     {
       "id": "w5DRvNUxAVNu",
@@ -47,21 +44,14 @@
               "updatedAt": 1796832374860
             }
           ],
+          "isFolded": false,
           "createdAt": 1796832280406,
-          "updatedAt": 1796832369473,
-          "isFolded": false
+          "updatedAt": 1796832369473
         },
         {
           "id": "ddpuuGllGz4O",
           "text": "2차 디벨롭",
           "children": [
-            {
-              "id": "Kdgw2CUC58eV",
-              "text": "",
-              "children": [],
-              "createdAt": 1796833606981,
-              "updatedAt": 1796833608586
-            },
             {
               "id": "vH4wXOFFv02Z",
               "text": "① 목표 셋업: 주제가 아니라 '변환 약속' + '돈 계산'으로 못 박기",
@@ -89,7 +79,9 @@
                   "children": [],
                   "nodeType": "bullet",
                   "createdAt": 1796832481261,
-                  "updatedAt": 1796832489765
+                  "updatedAt": 1796873126229,
+                  "isCompleted": true,
+                  "completedAt": 1796873126229
                 },
                 {
                   "id": "RwPnI9IRiaoJ",
@@ -97,7 +89,9 @@
                   "children": [],
                   "nodeType": "bullet",
                   "createdAt": 1796832481261,
-                  "updatedAt": 1796832489765
+                  "updatedAt": 1796873126229,
+                  "isCompleted": true,
+                  "completedAt": 1796873126229
                 },
                 {
                   "id": "ePfjPdTkggsZ",
@@ -105,13 +99,15 @@
                   "children": [],
                   "nodeType": "bullet",
                   "createdAt": 1796832481261,
-                  "updatedAt": 1796832489765
+                  "updatedAt": 1796873126229,
+                  "isCompleted": true,
+                  "completedAt": 1796873126229
                 }
               ],
+              "isFolded": false,
               "nodeType": "bullet",
               "createdAt": 1796832481261,
-              "updatedAt": 1796832481261,
-              "isFolded": false
+              "updatedAt": 1796832481261
             },
             {
               "id": "j345swfIxhMm",
@@ -142,15 +138,68 @@
                 {
                   "id": "A90uuPgForfF",
                   "text": "Anti-Target (이 책을 사면 안 되는 사람) 명시",
-                  "children": [],
+                  "children": [
+                    {
+                      "id": "d764NHLDumab",
+                      "text": "경쟁 도서 수집 사이트",
+                      "children": [
+                        {
+                          "id": "jIjbD013Offp",
+                          "text": "아마존",
+                          "children": [
+                            {
+                              "id": "pJ756R1UDrE7",
+                              "text": "디깅깅깅",
+                              "children": [],
+                              "createdAt": 1796873415714,
+                              "updatedAt": 1796873420757
+                            }
+                          ],
+                          "createdAt": 1796872239857,
+                          "updatedAt": 1796872243497
+                        },
+                        {
+                          "id": "R3Lls3dlL0xC",
+                          "text": "교보문고",
+                          "children": [],
+                          "createdAt": 1796872243653,
+                          "updatedAt": 1796872246581
+                        },
+                        {
+                          "id": "RSlnHme76WbC",
+                          "text": "...",
+                          "children": [],
+                          "createdAt": 1796872246848,
+                          "updatedAt": 1796872248545
+                        }
+                      ],
+                      "createdAt": 1796872218241,
+                      "updatedAt": 1796872239712
+                    },
+                    {
+                      "id": "F0dlwsQdJOkc",
+                      "text": "분야별 커뮤니티",
+                      "children": [
+                        {
+                          "id": "FCPLlvDF4qaz",
+                          "text": "",
+                          "children": [],
+                          "createdAt": 1796872256267,
+                          "updatedAt": 1796872256460
+                        }
+                      ],
+                      "createdAt": 1796872251181,
+                      "updatedAt": 1796872255811
+                    }
+                  ],
                   "note": "\"누구에게 팔 것인가\"만큼 \"누구는 건너뛰어야 하는가\"를 범위에 못 박아 기획 비대화와 잘못 산 독자의 악평(별점 테러)을 막습니다.",
                   "createdAt": 1796832691024,
                   "updatedAt": 1796832691024
                 }
               ],
+              "isFolded": false,
               "createdAt": 1796832691024,
-              "updatedAt": 1796832691024,
-              "isFolded": true
+              "updatedAt": 1796832691024
             },
             {
               "id": "UYVIEBrpVdfq",
@@ -186,9 +235,9 @@
                   "updatedAt": 1796832691024
                 }
               ],
+              "isFolded": false,
               "createdAt": 1796832691024,
-              "updatedAt": 1796832691024,
-              "isFolded": true
+              "updatedAt": 1796832691024
             },
             {
               "id": "XipWGGm08UeQ",
@@ -238,9 +287,9 @@
                   "updatedAt": 1796832691024
                 }
               ],
+              "isFolded": false,
               "createdAt": 1796832691024,
-              "updatedAt": 1796832691024,
-              "isFolded": true
+              "updatedAt": 1796832691024
             },
             {
               "id": "2SmI3VcYG2uy",
@@ -358,10 +407,12 @@
                   "updatedAt": 1796833003424
                 }
               ],
+              "isFolded": false,
               "createdAt": 1796832840914,
               "updatedAt": 1796832847040
             }
           ],
+          "isFolded": false,
           "createdAt": 1796832380067,
           "updatedAt": 1796832384704
         }
@@ -375,6 +426,24 @@
       "children": [],
       "createdAt": 1796832274635,
       "updatedAt": 1796832278844
+    },
+    {
+      "id": "OAgLI2CumrTH",
+      "text": "3차 답변안",
+      "children": [
+        {
+          "id": "1iiPujCyvnmm",
+          "text": "② 출간 후 통과 기준(예시): (직접 출간) 텀블벅 펀딩 500% 이상 달성 · 구매 리뷰 평점 4.7/5.0 이상 / (출판사 투고) 출간기획서 투고 후 출판사 2곳 이상 계약 제안 · 출간 2주 내 세부 분야 베스트셀러 마크 획득",
+          "children": [],
+          "createdAt": 1796875002287,
+          "updatedAt": 1796875075442
+        }
+      ],
+      "createdAt": 1796874995672,
+      "updatedAt": 1796875001706
     }
-  ]
+  ],
+  "defaultView": "bullets",
+  "createdAt": 1796832178857,
+  "updatedAt": 1796875131775
 }
