@@ -26,6 +26,12 @@
 - RFP 초안 작성
 - 기능 명세서 작성
 
+### 최종 산출
+- ERD 작성 + Entity Wiki
+- Agent Action Wiki
+- 프로젝트 로드맵
+- 
+
 ## 중간 산출물
 
 작업 진척도 : 20%

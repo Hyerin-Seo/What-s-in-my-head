@@ -1,0 +1,380 @@
+{
+  "version": "1.0.0",
+  "id": "outline-mxgbhig9",
+  "title": "1. 전자책 작성 정의",
+  "defaultView": "bullets",
+  "createdAt": 1796832178857,
+  "updatedAt": 1796833612918,
+  "rootNodes": [
+    {
+      "id": "w5DRvNUxAVNu",
+      "text": "목표·범위·성공 기준을 어떻게 정하는가?",
+      "children": [
+        {
+          "id": "Whkexz4UBrOz",
+          "text": "1차 셋업",
+          "children": [
+            {
+              "id": "GiIFScD4Q51I",
+              "text": "\"매대에서 지갑을 열게 만드는 팔리는 책\"",
+              "children": [],
+              "nodeType": "bullet",
+              "createdAt": 1796832374860,
+              "updatedAt": 1796832374860
+            },
+            {
+              "id": "7sWcYgZyLZc5",
+              "text": "목표 (Goal): \"원고 완성\"이 아니라 \"특정 매대(카테고리)에서 선택받는 상품 기획·출간\"",
+              "children": [],
+              "nodeType": "bullet",
+              "createdAt": 1796832374860,
+              "updatedAt": 1796832374860
+            },
+            {
+              "id": "2NRM9KDbd6TR",
+              "text": "범위 (Scope): 모든 걸 담는 책이 아니라, ① 어느 서점 코너에 놓일지(장르/카테고리) + ② 독자의 어떤 결핍·욕구 1가지를 건드릴지로 경계를 자르는 것",
+              "children": [],
+              "nodeType": "bullet",
+              "createdAt": 1796832374860,
+              "updatedAt": 1796832374860
+            },
+            {
+              "id": "Fj8v4M0so4Px",
+              "text": "성공 기준 (Success Criteria): \"흥행\"을 감이 아니라 통과 신호로 못 박는 것",
+              "children": [],
+              "nodeType": "bullet",
+              "createdAt": 1796832374860,
+              "updatedAt": 1796832374860
+            }
+          ],
+          "createdAt": 1796832280406,
+          "updatedAt": 1796832369473,
+          "isFolded": false
+        },
+        {
+          "id": "ddpuuGllGz4O",
+          "text": "2차 디벨롭",
+          "children": [
+            {
+              "id": "Kdgw2CUC58eV",
+              "text": "",
+              "children": [],
+              "createdAt": 1796833606981,
+              "updatedAt": 1796833608586
+            },
+            {
+              "id": "vH4wXOFFv02Z",
+              "text": "① 목표 셋업: 주제가 아니라 '변환 약속' + '돈 계산'으로 못 박기",
+              "children": [
+                {
+                  "id": "AgmHifxuWZe1",
+                  "text": "핵심 약속 공식 (Rob Fitzpatrick 『Write Useful Books』 · Scribe Media)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "note": "책의 목표를 \"무엇을 다룬다\"가 아니라 독자의 Before → After 한 문장으로 고정합니다.",
+                  "createdAt": 1796832481261,
+                  "updatedAt": 1796832489765
+                },
+                {
+                  "id": "xxXek7q0LI5L",
+                  "text": "\"이 책은 [특정 고통을 겪는 구체적 독자]가 [흔한 오해/희생] 없이 [측정 가능한 결과]를 얻도록 돕는다.\"",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1796832481261,
+                  "updatedAt": 1796832489765
+                },
+                {
+                  "id": "l54ybEQHxJ5v",
+                  "text": "손익·판매 역산 (국내 편집장 · Kindlepreneur)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1796832481261,
+                  "updatedAt": 1796832489765
+                },
+                {
+                  "id": "RwPnI9IRiaoJ",
+                  "text": "종이책/출판사 투고: 일반 단행본 초판은 보통 1,500~3,000부, 손익분기점(BEP)은 초판의 약 70~80% 소진으로 잡습니다. 처음부터 종합 1위가 아니라 출간 1~2주 초반 화력으로 '세부 분야 Top 10 / 1위' 진입을 1차 목표로 설계합니다.",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1796832481261,
+                  "updatedAt": 1796832489765
+                },
+                {
+                  "id": "ePfjPdTkggsZ",
+                  "text": "전자책/KDP: 목표 카테고리의 경쟁작 일평균 판매량과 가격·인세율을 곱해 \"이 시장에 들어가서 상위권에 들면 월 얼마가 남는가\"를 집필 전에 먼저 계산합니다.",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1796832481261,
+                  "updatedAt": 1796832489765
+                }
+              ],
+              "nodeType": "bullet",
+              "createdAt": 1796832481261,
+              "updatedAt": 1796832481261,
+              "isFolded": false
+            },
+            {
+              "id": "j345swfIxhMm",
+              "text": "② 범위 셋업: '경쟁 도서(Comp Titles) 3~5권'과 '제외 독자(Anti-Target)'",
+              "children": [
+                {
+                  "id": "A5JMLb7VrbiZ",
+                  "text": "Comp Titles 3~5권 매트릭스 (전통 출판 · 국내 출간기획서 표준)",
+                  "children": [],
+                  "note": "\"경쟁작이 없다\"는 말은 수요가 검증되지 않았다는 탈락 신호입니다. 초대형 메가 히트작(통계적 예외)은 제외하고, 최근 3~5년 내 실제 팔린 현실적 상위권/중견 베스트셀러 3~5권을 고릅니다.",
+                  "createdAt": 1796832691024,
+                  "updatedAt": 1796832691024
+                },
+                {
+                  "id": "XAjOx3vErEEI",
+                  "text": "강점·약점 추출: 각 책의 ① 팔린 이유(Hits)와 ② 독자 리뷰(특히 별점 3~4점)에서 반복되는 불만·한계(Misses/Flaws)를 뽑아냅니다.",
+                  "children": [],
+                  "createdAt": 1796832691024,
+                  "updatedAt": 1796832691024
+                },
+                {
+                  "id": "D5bSbVf4qlXp",
+                  "text": "범위 절단: 기존 상위권 책의 리뷰에서 드러난 '빈틈 1개'를 메우는 것까지만 내 책의 범위로 자릅니다.",
+                  "children": [],
+                  "createdAt": 1796832691024,
+                  "updatedAt": 1796832691024
+                },
+                {
+                  "id": "A90uuPgForfF",
+                  "text": "Anti-Target (이 책을 사면 안 되는 사람) 명시",
+                  "children": [],
+                  "note": "\"누구에게 팔 것인가\"만큼 \"누구는 건너뛰어야 하는가\"를 범위에 못 박아 기획 비대화와 잘못 산 독자의 악평(별점 테러)을 막습니다.",
+                  "createdAt": 1796832691024,
+                  "updatedAt": 1796832691024
+                }
+              ],
+              "createdAt": 1796832691024,
+              "updatedAt": 1796832691024,
+              "isFolded": true
+            },
+            {
+              "id": "UYVIEBrpVdfq",
+              "text": "③ 시장 데이터 검증 셋업: '검증된 수요 + 이길 수 있는 경쟁' 확인",
+              "children": [
+                {
+                  "id": "5u4brRVNDwun",
+                  "text": "데이터 기반 3대 관문 (Kindlepreneur · 서점 데이터)",
+                  "children": [],
+                  "note": "데이터 기반 전자책 고수들은 집필 전에 아래 3개 관문을 숫자로 체크합니다.",
+                  "createdAt": 1796832691024,
+                  "updatedAt": 1796832691024
+                },
+                {
+                  "id": "bTcYzM506PH1",
+                  "text": "수요(Demand): 해당 키워드/세부 카테고리 검색 1페이지에 꾸준히 팔리는 책이 여러 권 있는가? (예: 아마존 ABSR 10만 이내 복수 존재, 국내 교보·예스24 세부 분야 상위권 및 판매지수 유지 여부)",
+                  "children": [],
+                  "createdAt": 1796832691024,
+                  "updatedAt": 1796832691024
+                },
+                {
+                  "id": "zhJDDaiR4Zq0",
+                  "text": "경쟁 강도(Beatable Competition): 잘 팔리는 상위권 책 중에 리뷰 수가 아직 적거나(예: 50~100개 미만), 구성·최신성·표지 등에 명백한 약점이 있는 책이 섞여 있는가? (리뷰 수천 개짜리 초대형 저자들만 꽉 차 있으면 키워드를 더 뾰족한 롱테일로 쪼갭니다.)",
+                  "children": [],
+                  "createdAt": 1796832691024,
+                  "updatedAt": 1796832691024
+                },
+                {
+                  "id": "U2KG109XZ3F1",
+                  "text": "고통/지출 흔적: 커뮤니티·지식인·카페 등에서 사람들이 같은 고민을 반복 호소하고, 이미 책·강의·템플릿에 돈을 쓰고 있는가?",
+                  "children": [],
+                  "createdAt": 1796832691024,
+                  "updatedAt": 1796832691024
+                }
+              ],
+              "createdAt": 1796832691024,
+              "updatedAt": 1796832691024,
+              "isFolded": true
+            },
+            {
+              "id": "XipWGGm08UeQ",
+              "text": "④ 집필 전 사전 반응 테스트 셋업 (Write & Pray 금지)",
+              "children": [
+                {
+                  "id": "V5VLla5AOkc9",
+                  "text": "가짜 문(Fake Door) 사전 테스트",
+                  "children": [],
+                  "note": "원고를 다 쓰기 전에 '가짜 문(Fake Door)'으로 제목·부제와 콘셉트를 먼저 시장에 던져 반응을 검증합니다.",
+                  "createdAt": 1796832691024,
+                  "updatedAt": 1796832691024
+                },
+                {
+                  "id": "U2yvVlQ5N31a",
+                  "text": "제목/부제 A/B 테스트 (Tim Ferriss 방식): 본문 집필 전에 제목·부제 조합 3세트 + 핵심 약속 + 목차만 넣은 1장짜리 랜딩페이지를 만들고, 소액 광고($50~$100 수준)로 클릭률(CTR)과 사전 알림 이메일 전환율을 봅니다. 안 눌리면 원고 쓰기 전에 콘셉트를 갈아엎습니다.",
+                  "children": [],
+                  "createdAt": 1796832691024,
+                  "updatedAt": 1796832691024
+                },
+                {
+                  "id": "H9cM1k65o7EP",
+                  "text": "국내 전자책 실전 검증 (크몽·텀블벅 고수 방식)",
+                  "children": [],
+                  "createdAt": 1796832691024,
+                  "updatedAt": 1796832691024
+                },
+                {
+                  "id": "LaneEO9FH4M7",
+                  "text": "무료 미끼 배포: 1페이지 요약본/체크리스트를 타깃 커뮤니티·SNS에 뿌려 댓글·DM·저장 반응을 숫자로 확인합니다.",
+                  "children": [],
+                  "createdAt": 1796832691024,
+                  "updatedAt": 1796832691024
+                },
+                {
+                  "id": "KlJNhCrETeZh",
+                  "text": "텀블벅 '공개 예정': 기획·목차·상세페이지만 먼저 올려 오픈 전 '알림 신청 수'를 보고 수요가 붙는지 판정합니다.",
+                  "children": [],
+                  "createdAt": 1796832691024,
+                  "updatedAt": 1796832691024
+                },
+                {
+                  "id": "SwVSrGTK43qP",
+                  "text": "시드 독자(Seed Readers) 목차·서문 테스트: 타깃 독자 몇 명에게 목차와 서문만 먼저 읽히고 \"어디서 지루했나 / 진짜 문제를 푸는가\"를 검증한 뒤 본문 집필로 넘어갑니다.",
+                  "children": [],
+                  "createdAt": 1796832691024,
+                  "updatedAt": 1796832691024
+                }
+              ],
+              "createdAt": 1796832691024,
+              "updatedAt": 1796832691024,
+              "isFolded": true
+            },
+            {
+              "id": "2SmI3VcYG2uy",
+              "text": "발전된 기준 적용 예시",
+              "children": [
+                {
+                  "id": "Ma5TuUvJrttc",
+                  "text": "목표 (Goal) | \"팔릴 만한 흥행작을 쓰겠다\" =>",
+                  "children": [
+                    {
+                      "id": "Xvfc7NVtofzO",
+                      "text": "독자 변환 약속(Core Promise) 1문장 + 손익·판매 수치 역산",
+                      "children": [
+                        {
+                          "id": "wlnl3Ht6QqnH",
+                          "text": "변환 약속(예시): \"이 책은 매일 보고서·기획안 때문에 야근하는 2~5년 차 비개발 직장인이 코딩이나 복잡한 프롬프트 암기 없이, AI 워크플로 7종으로 주간 문서 작성 시간을 절반으로 줄이도록 돕는다.\"",
+                          "children": [],
+                          "createdAt": 1796833071469,
+                          "updatedAt": 1796833071469
+                        },
+                        {
+                          "id": "1gKuKeg0dka4",
+                          "text": "손익·판매 역산(예시 · 출판사 투고 기준): 초판 2,000부 기준 BEP 1,500부 소진 목표 / 출간 첫 2주 집중 노출로 교보·예스24 '컴퓨터/IT·업무 활용' 세부 분야 Top 10 진입",
+                          "children": [],
+                          "createdAt": 1796833071469,
+                          "updatedAt": 1796833071469
+                        },
+                        {
+                          "id": "MJfPPdnNfirv",
+                          "text": "손익·판매 역산(예시 · 텀블벅/크몽 전자책 기준): 정가 19,000원 × 300부 판매 = 매출 570만 원(수수료 제외 순수익 약 450~500만 원)을 집필 투입 시간 대비 최소 수익선으로 설정",
+                          "children": [],
+                          "createdAt": 1796833071469,
+                          "updatedAt": 1796833071469
+                        }
+                      ],
+                      "createdAt": 1796832868788,
+                      "updatedAt": 1796832882549
+                    }
+                  ],
+                  "createdAt": 1796832847338,
+                  "updatedAt": 1796832888996
+                },
+                {
+                  "id": "QzFtnn4dg1v1",
+                  "text": "범위 (Scope) | \"직장인 대상 AI/업무술 책\" =>",
+                  "children": [
+                    {
+                      "id": "BG1rOgC43GKu",
+                      "text": "경쟁 도서(Comp Titles) 3~5권 빈틈 매트릭스 + Anti-Target(제외 독자) 명시",
+                      "children": [
+                        {
+                          "id": "3wNFwXKHt0lo",
+                          "text": "경쟁 도서 빈틈 분석(예시): 최근 3년 내 'AI 업무 활용' 상위권 도서 4권의 3~4점 리뷰를 분석한 결과, \"툴 기능 소개와 단발성 프롬프트 나열만 있고 내 회사 보고서 양식에 바로 붙여 쓰는 순서가 없다\"는 불만이 반복됨",
+                          "children": [],
+                          "createdAt": 1796833071469,
+                          "updatedAt": 1796833071469
+                        },
+                        {
+                          "id": "UsV2HBMkfQIt",
+                          "text": "범위 절단(예시): AI 개념·툴 비교·이미지/영상 생성은 과감히 빼고, 오직 '회의록 → 주간보고 → 기획안 → 임원 요약' 4단계 문서 실무 워크플로와 복사해 쓰는 템플릿 15종까지만 다룸",
+                          "children": [],
+                          "createdAt": 1796833071469,
+                          "updatedAt": 1796833071469
+                        },
+                        {
+                          "id": "R1wRnOghLuki",
+                          "text": "Anti-Target(예시): AI 모델 원리·개발·API 자동화를 배우려는 개발자, 혹은 챗GPT 가입법부터 떠먹여 주길 바라는 완전 입문자는 이 책의 대상에서 제외",
+                          "children": [],
+                          "createdAt": 1796833071469,
+                          "updatedAt": 1796833071469
+                        }
+                      ],
+                      "createdAt": 1796832941606,
+                      "updatedAt": 1796833071469
+                    }
+                  ],
+                  "createdAt": 1796832896658,
+                  "updatedAt": 1796832969949
+                },
+                {
+                  "id": "T48rAfplqghf",
+                  "text": "성공 기준 (Success) | \"출간 후 잘 팔리면 좋겠다\" => ",
+                  "children": [
+                    {
+                      "id": "HVuO9HRFPknp",
+                      "text": "2단계 게이트: ① 집필 전 시장·반응 통과 기준 → ② 출간 후 순위·BEP 기준",
+                      "children": [
+                        {
+                          "id": "93qUdQfVVmrr",
+                          "text": "① 집필 전 Go/No-Go 게이트(예시): 본문 작성 전 '보고서 AI 치트키 1페이지'를 직장인 커뮤니티·SNS에 무료 배포해 저장·댓글 150건 이상 확보 + 텀블벅 공개 예정/랜딩 알림 신청 300명 달성 시 본문 집필 착수 (미달 시 제목·콘셉트 피벗)",
+                          "children": [],
+                          "createdAt": 1796833071469,
+                          "updatedAt": 1796833071469
+                        },
+                        {
+                          "id": "5HjEwpXK1si5",
+                          "text": "① 시드 독자 검증(예시): 타깃 2~5년 차 직장인 5명에게 목차·1장 초안만 먼저 테스트해, 5명 중 4명 이상이 \"내일 당장 업무에 써먹을 수 있다\"고 응답할 것",
+                          "children": [],
+                          "createdAt": 1796833071469,
+                          "updatedAt": 1796833071469
+                        },
+                        {
+                          "id": "3N7tuCIYD5pO",
+                          "text": "② 출간 후 통과 기준(예시): (직접 출간) 텀블벅 펀딩 500% 이상 달성 · 구매 리뷰 평점 4.7/5.0 이상 / (출판사 투고) 출간기획서 투고 후 출판사 2곳 이상 계약 제안 · 출간 2주 내 세부 분야 베스트셀러 마크 획득",
+                          "children": [],
+                          "createdAt": 1796833071469,
+                          "updatedAt": 1796833071469
+                        }
+                      ],
+                      "createdAt": 1796832945536,
+                      "updatedAt": 1796833071469
+                    }
+                  ],
+                  "createdAt": 1796832929580,
+                  "updatedAt": 1796833003424
+                }
+              ],
+              "createdAt": 1796832840914,
+              "updatedAt": 1796832847040
+            }
+          ],
+          "createdAt": 1796832380067,
+          "updatedAt": 1796832384704
+        }
+      ],
+      "isFolded": false,
+      "updatedAt": 1796832273654
+    },
+    {
+      "id": "v5oUcfz5HcTM",
+      "text": "설득 대상자(독자)를 정하고, 전달할 핵심 메시지와 불러일으킬 감각(임팩트·재미)을 설정",
+      "children": [],
+      "createdAt": 1796832274635,
+      "updatedAt": 1796832278844
+    }
+  ]
+}
