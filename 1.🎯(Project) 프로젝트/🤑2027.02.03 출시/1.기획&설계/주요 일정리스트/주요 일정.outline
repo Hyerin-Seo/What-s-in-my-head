@@ -2,9 +2,6 @@
   "version": "1.0.0",
   "id": "outline-mxikh4iv",
   "title": "주요 일정",
-  "defaultView": "bullets",
-  "createdAt": 1796968209703,
-  "updatedAt": 1797316183420,
   "rootNodes": [
     {
       "id": "e7dh6cKrBqvX",
@@ -26,14 +23,239 @@
                   "updatedAt": 1797315482187
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797315482187,
-              "updatedAt": 1797315482187,
-              "isFolded": true
+              "updatedAt": 1797315482187
+            },
+            {
+              "id": "Oq5fx67AGjgH",
+              "text": "[??.??] [선행 난제 · PoC] N×M 복잡성 제어용 OS 커널 시스템 패턴 검증 및 아키텍처 확정",
+              "children": [
+                {
+                  "id": "HuY10AyC0sY6",
+                  "text": "ID| POC-02",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797316146574,
+                  "updatedAt": 1797316146574
+                },
+                {
+                  "id": "aSpjSfctY4Bg",
+                  "text": "선결 과제",
+                  "children": [
+                    {
+                      "id": "dqwcnZA1bEq6",
+                      "text": "PLN-01",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1797316146574,
+                      "updatedAt": 1797316146574
+                    },
+                    {
+                      "id": "qQBmGmmG5nox",
+                      "text": "POC-01",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1797316146574,
+                      "updatedAt": 1797316146574
+                    }
+                  ],
+                  "nodeType": "bullet",
+                  "createdAt": 1797316146574,
+                  "updatedAt": 1797316146574
+                },
+                {
+                  "id": "UKgSF1fTBlEq",
+                  "text": "유형 | 최우선 선행 스파이크 (에이전트 전문화(N) × IDE 복합 인터랙션(M) 결합도 제어 · 엔진/Playground 선공급 선결)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797316146574,
+                  "updatedAt": 1797316146574
+                },
+                {
+                  "id": "X5ojEwwG2q7U",
+                  "text": "선공급 조건 | 경량 Document Engineering 판 깔기 · 멀티 에이전트(ACP) 등록 표준화 PoC",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797316146574,
+                  "updatedAt": 1797316146574
+                },
+                {
+                  "id": "OON80RILlfcC",
+                  "text": "합류 산출물 | ① Kernal Base 3-Layer 계층 경계(프론트·백·파일·하네스·OS 커널·Runtime) 및 N×M → N+M 중재 구조 정리 ② 기존 오픈소스·구현체 차용 가능 여부 판정표 ③ 공용 Command 인터페이스·'에이전트 비동기 병렬 처리'(다중 에이전트 동시 실행·논블로킹 UI·리소스 락·취소/합류) 기반 커널 아키텍처 패턴 및 UX·하네스 탈부착 규격 확정",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797316146574,
+                  "updatedAt": 1797316146574
+                },
+                {
+                  "id": "GseqzPDgXNvZ",
+                  "text": "[todo] 확인하기 (1) OS 커널 패턴 개념·원리 정리 (2) 실제 구현·패턴화·아키텍처화 검증 (3) 차용 가능한 기존 구현체·오픈소스 조사",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797316146574,
+                  "updatedAt": 1797316146574
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797316146574,
+              "updatedAt": 1797317249191
+            },
+            {
+              "id": "Pwspb2FU57HW",
+              "text": "[??.??] [선행 조사 · 소싱] 전 엔진(13종) 오픈소스 차용(Borrow vs Build) · 라이선스 · 교체 경계 판정",
+              "children": [
+                {
+                  "id": "wMGwinbg2WO7",
+                  "text": "ID| PLN-04",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797316179568,
+                  "updatedAt": 1797316179568
+                },
+                {
+                  "id": "UHSxJ0xJIOvN",
+                  "text": "선결 과제",
+                  "children": [
+                    {
+                      "id": "69CXuITMfgel",
+                      "text": "PLN-01",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1797316179568,
+                      "updatedAt": 1797316179568
+                    },
+                    {
+                      "id": "sRlBnPAT37wq",
+                      "text": "POC-01",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1797316179568,
+                      "updatedAt": 1797316179568
+                    },
+                    {
+                      "id": "aqxuZ2AuY0kB",
+                      "text": "POC-02",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1797316179568,
+                      "updatedAt": 1797316179568
+                    }
+                  ],
+                  "nodeType": "bullet",
+                  "createdAt": 1797316179568,
+                  "updatedAt": 1797316179568
+                },
+                {
+                  "id": "mvcRrBUe0qhH",
+                  "text": "유형 | 선행 조사 / 기술 소싱 (초기 구현 비용 최소화 · 추후 단독 교체 가능한 Adapter 경계 확보)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797316179568,
+                  "updatedAt": 1797316179568
+                },
+                {
+                  "id": "wLjFakq7jXsS",
+                  "text": "선공급 조건 | 경량 Document Engineering 판 깔기 · OS 커널 패턴(N×M 제어) 확정 · ACP 표준화 PoC",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797316179568,
+                  "updatedAt": 1797316179568
+                },
+                {
+                  "id": "jDSE1d0RvksU",
+                  "text": "합류 산출물 | 13개 엔진(커널·FS·인덱싱·크롤러·터미널·Tiptap/Handle·아웃라이너·PDF/Web Overlay·Diff/Undo·캔버스·ACP·Export·관측/서버) Borrow/Wrap/Build 판정표 + 상용 라이선스(MIT/Apache · GPL/AGPL 배제) 감사 + 추후 교체용 Adapter 경계 기준",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797316179568,
+                  "updatedAt": 1797316179568
+                },
+                {
+                  "id": "rGQK1j4dBw3s",
+                  "text": "[todo] 확인하기 (모듈별 오픈소스 후보군 조사, 상용 라이선스(GPL/AGPL 배제) 검증 및 커스터마이징 제어 한계)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797316179568,
+                  "updatedAt": 1797316179568
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797316179568,
+              "updatedAt": 1797317249192
+            },
+            {
+              "id": "nLVj1U88IIXv",
+              "text": "[??.??] [최우선 난제 · PoC] 멀티 에이전트(ACP) 구독 토큰 공유 검증 및 어댑터 등록 표준화",
+              "children": [
+                {
+                  "id": "d8BmkHoHB5MK",
+                  "text": "ID| POC-01",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797316146574,
+                  "updatedAt": 1797316146574
+                },
+                {
+                  "id": "At5akWKryBYS",
+                  "text": "선결 과제",
+                  "children": [
+                    {
+                      "id": "jmXhSP9c0xFn",
+                      "text": "PLN-01",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1797316146574,
+                      "updatedAt": 1797316146574
+                    }
+                  ],
+                  "nodeType": "bullet",
+                  "createdAt": 1797316146574,
+                  "updatedAt": 1797316146574
+                },
+                {
+                  "id": "mujhEfPT2bWb",
+                  "text": "유형 | 최우선 선행 스파이크 (서비스 핵심 AX 차별 포인트 검증 · Web Crawler보다 선행)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797316146574,
+                  "updatedAt": 1797316146574
+                },
+                {
+                  "id": "CHGssblBY0nH",
+                  "text": "선공급 조건 | 경량 Document Engineering 판 깔기",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797316146574,
+                  "updatedAt": 1797316146574
+                },
+                {
+                  "id": "i872oTEyayhD",
+                  "text": "합류 산출물 | agy-acp 외 주요 유료 구독(GPT · Claude · Grok 등) 및 오픈웨이트/로컬(Llama 등) 에이전트 어댑터 지원·토큰 공유 가능 여부·약관 경계 판정표 + 플러그인형 '등록 표준화 규격(Adapter Registry Spec)' + 1차 지원 프로바이더 컷라인",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797316146574,
+                  "updatedAt": 1797316146574
+                },
+                {
+                  "id": "6vK4uQpqKt9K",
+                  "text": "[todo] 확인하기 (GPT · Claude · Grok 등 주요 구독 에이전트별 공식/비공식 ACP 연동·인증 방식, ToS 경계 및 등록 표준화 스키마)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797316146574,
+                  "updatedAt": 1797316146574
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797316146574,
+              "updatedAt": 1797317249192
             }
           ],
+          "isFolded": false,
           "createdAt": 1797315482187,
-          "updatedAt": 1797315967130,
-          "isFolded": false
+          "updatedAt": 1797315967130
         },
         {
           "id": "SUu3lJmRoRu2",
@@ -120,157 +342,15 @@
                       "updatedAt": 1797316146574
                     }
                   ],
+                  "isFolded": true,
                   "nodeType": "bullet",
                   "createdAt": 1797316146574,
-                  "updatedAt": 1797316146574,
-                  "isFolded": true
-                },
-                {
-                  "id": "Oq5fx67AGjgH",
-                  "text": "[??.??] [선행 난제 · PoC] N×M 복잡성 제어용 OS 커널 시스템 패턴 검증 및 아키텍처 확정",
-                  "children": [
-                    {
-                      "id": "HuY10AyC0sY6",
-                      "text": "ID| POC-02",
-                      "children": [],
-                      "nodeType": "bullet",
-                      "createdAt": 1797316146574,
-                      "updatedAt": 1797316146574
-                    },
-                    {
-                      "id": "aSpjSfctY4Bg",
-                      "text": "선결 과제",
-                      "children": [
-                        {
-                          "id": "dqwcnZA1bEq6",
-                          "text": "PLN-01",
-                          "children": [],
-                          "nodeType": "bullet",
-                          "createdAt": 1797316146574,
-                          "updatedAt": 1797316146574
-                        },
-                        {
-                          "id": "qQBmGmmG5nox",
-                          "text": "POC-01",
-                          "children": [],
-                          "nodeType": "bullet",
-                          "createdAt": 1797316146574,
-                          "updatedAt": 1797316146574
-                        }
-                      ],
-                      "nodeType": "bullet",
-                      "createdAt": 1797316146574,
-                      "updatedAt": 1797316146574
-                    },
-                    {
-                      "id": "UKgSF1fTBlEq",
-                      "text": "유형 | 최우선 선행 스파이크 (에이전트 전문화(N) × IDE 복합 인터랙션(M) 결합도 제어 · 엔진/Playground 선공급 선결)",
-                      "children": [],
-                      "nodeType": "bullet",
-                      "createdAt": 1797316146574,
-                      "updatedAt": 1797316146574
-                    },
-                    {
-                      "id": "X5ojEwwG2q7U",
-                      "text": "선공급 조건 | 경량 Document Engineering 판 깔기 · 멀티 에이전트(ACP) 등록 표준화 PoC",
-                      "children": [],
-                      "nodeType": "bullet",
-                      "createdAt": 1797316146574,
-                      "updatedAt": 1797316146574
-                    },
-                    {
-                      "id": "OON80RILlfcC",
-                      "text": "합류 산출물 | ① Kernal Base 3-Layer 계층 경계(프론트·백·파일·하네스·OS 커널·Runtime) 및 N×M → N+M 중재 구조 정리 ② 기존 오픈소스·구현체 차용 가능 여부 판정표 ③ 공용 Command 인터페이스·'에이전트 비동기 병렬 처리'(다중 에이전트 동시 실행·논블로킹 UI·리소스 락·취소/합류) 기반 커널 아키텍처 패턴 및 UX·하네스 탈부착 규격 확정",
-                      "children": [],
-                      "nodeType": "bullet",
-                      "createdAt": 1797316146574,
-                      "updatedAt": 1797316146574
-                    },
-                    {
-                      "id": "GseqzPDgXNvZ",
-                      "text": "[todo] 확인하기 (1) OS 커널 패턴 개념·원리 정리 (2) 실제 구현·패턴화·아키텍처화 검증 (3) 차용 가능한 기존 구현체·오픈소스 조사",
-                      "children": [],
-                      "nodeType": "bullet",
-                      "createdAt": 1797316146574,
-                      "updatedAt": 1797316146574
-                    }
-                  ],
-                  "nodeType": "bullet",
-                  "createdAt": 1797316146574,
-                  "updatedAt": 1797316146574,
-                  "isFolded": true
-                },
-                {
-                  "id": "nLVj1U88IIXv",
-                  "text": "[??.??] [최우선 난제 · PoC] 멀티 에이전트(ACP) 구독 토큰 공유 검증 및 어댑터 등록 표준화",
-                  "children": [
-                    {
-                      "id": "d8BmkHoHB5MK",
-                      "text": "ID| POC-01",
-                      "children": [],
-                      "nodeType": "bullet",
-                      "createdAt": 1797316146574,
-                      "updatedAt": 1797316146574
-                    },
-                    {
-                      "id": "At5akWKryBYS",
-                      "text": "선결 과제",
-                      "children": [
-                        {
-                          "id": "jmXhSP9c0xFn",
-                          "text": "PLN-01",
-                          "children": [],
-                          "nodeType": "bullet",
-                          "createdAt": 1797316146574,
-                          "updatedAt": 1797316146574
-                        }
-                      ],
-                      "nodeType": "bullet",
-                      "createdAt": 1797316146574,
-                      "updatedAt": 1797316146574
-                    },
-                    {
-                      "id": "mujhEfPT2bWb",
-                      "text": "유형 | 최우선 선행 스파이크 (서비스 핵심 AX 차별 포인트 검증 · Web Crawler보다 선행)",
-                      "children": [],
-                      "nodeType": "bullet",
-                      "createdAt": 1797316146574,
-                      "updatedAt": 1797316146574
-                    },
-                    {
-                      "id": "CHGssblBY0nH",
-                      "text": "선공급 조건 | 경량 Document Engineering 판 깔기",
-                      "children": [],
-                      "nodeType": "bullet",
-                      "createdAt": 1797316146574,
-                      "updatedAt": 1797316146574
-                    },
-                    {
-                      "id": "i872oTEyayhD",
-                      "text": "합류 산출물 | agy-acp 외 주요 유료 구독(GPT · Claude · Grok 등) 및 오픈웨이트/로컬(Llama 등) 에이전트 어댑터 지원·토큰 공유 가능 여부·약관 경계 판정표 + 플러그인형 '등록 표준화 규격(Adapter Registry Spec)' + 1차 지원 프로바이더 컷라인",
-                      "children": [],
-                      "nodeType": "bullet",
-                      "createdAt": 1797316146574,
-                      "updatedAt": 1797316146574
-                    },
-                    {
-                      "id": "6vK4uQpqKt9K",
-                      "text": "[todo] 확인하기 (GPT · Claude · Grok 등 주요 구독 에이전트별 공식/비공식 ACP 연동·인증 방식, ToS 경계 및 등록 표준화 스키마)",
-                      "children": [],
-                      "nodeType": "bullet",
-                      "createdAt": 1797316146574,
-                      "updatedAt": 1797316146574
-                    }
-                  ],
-                  "nodeType": "bullet",
-                  "createdAt": 1797316146574,
-                  "updatedAt": 1797316146574,
-                  "isFolded": true
+                  "updatedAt": 1797316146574
                 }
               ],
+              "isFolded": false,
               "createdAt": 1797315482187,
-              "updatedAt": 1797315482187,
-              "isFolded": false
+              "updatedAt": 1797315482187
             },
             {
               "id": "55IumiIJj4PI",
@@ -284,14 +364,14 @@
                   "updatedAt": 1797315835833
                 }
               ],
+              "isFolded": false,
               "createdAt": 1797315835833,
-              "updatedAt": 1797315835833,
-              "isFolded": false
+              "updatedAt": 1797315835833
             }
           ],
+          "isFolded": false,
           "createdAt": 1797315482187,
-          "updatedAt": 1797315967130,
-          "isFolded": false
+          "updatedAt": 1797315967130
         },
         {
           "id": "RABQIHrhP1Ct",
@@ -307,89 +387,6 @@
                   "children": [],
                   "createdAt": 1797315482187,
                   "updatedAt": 1797315482187
-                },
-                {
-                  "id": "Pwspb2FU57HW",
-                  "text": "[??.??] [선행 조사 · 소싱] 전 엔진(13종) 오픈소스 차용(Borrow vs Build) · 라이선스 · 교체 경계 판정",
-                  "children": [
-                    {
-                      "id": "wMGwinbg2WO7",
-                      "text": "ID| PLN-04",
-                      "children": [],
-                      "nodeType": "bullet",
-                      "createdAt": 1797316179568,
-                      "updatedAt": 1797316179568
-                    },
-                    {
-                      "id": "UHSxJ0xJIOvN",
-                      "text": "선결 과제",
-                      "children": [
-                        {
-                          "id": "69CXuITMfgel",
-                          "text": "PLN-01",
-                          "children": [],
-                          "nodeType": "bullet",
-                          "createdAt": 1797316179568,
-                          "updatedAt": 1797316179568
-                        },
-                        {
-                          "id": "sRlBnPAT37wq",
-                          "text": "POC-01",
-                          "children": [],
-                          "nodeType": "bullet",
-                          "createdAt": 1797316179568,
-                          "updatedAt": 1797316179568
-                        },
-                        {
-                          "id": "aqxuZ2AuY0kB",
-                          "text": "POC-02",
-                          "children": [],
-                          "nodeType": "bullet",
-                          "createdAt": 1797316179568,
-                          "updatedAt": 1797316179568
-                        }
-                      ],
-                      "nodeType": "bullet",
-                      "createdAt": 1797316179568,
-                      "updatedAt": 1797316179568
-                    },
-                    {
-                      "id": "mvcRrBUe0qhH",
-                      "text": "유형 | 선행 조사 / 기술 소싱 (초기 구현 비용 최소화 · 추후 단독 교체 가능한 Adapter 경계 확보)",
-                      "children": [],
-                      "nodeType": "bullet",
-                      "createdAt": 1797316179568,
-                      "updatedAt": 1797316179568
-                    },
-                    {
-                      "id": "wLjFakq7jXsS",
-                      "text": "선공급 조건 | 경량 Document Engineering 판 깔기 · OS 커널 패턴(N×M 제어) 확정 · ACP 표준화 PoC",
-                      "children": [],
-                      "nodeType": "bullet",
-                      "createdAt": 1797316179568,
-                      "updatedAt": 1797316179568
-                    },
-                    {
-                      "id": "jDSE1d0RvksU",
-                      "text": "합류 산출물 | 13개 엔진(커널·FS·인덱싱·크롤러·터미널·Tiptap/Handle·아웃라이너·PDF/Web Overlay·Diff/Undo·캔버스·ACP·Export·관측/서버) Borrow/Wrap/Build 판정표 + 상용 라이선스(MIT/Apache · GPL/AGPL 배제) 감사 + 추후 교체용 Adapter 경계 기준",
-                      "children": [],
-                      "nodeType": "bullet",
-                      "createdAt": 1797316179568,
-                      "updatedAt": 1797316179568
-                    },
-                    {
-                      "id": "rGQK1j4dBw3s",
-                      "text": "[todo] 확인하기 (모듈별 오픈소스 후보군 조사, 상용 라이선스(GPL/AGPL 배제) 검증 및 커스터마이징 제어 한계)",
-                      "children": [],
-                      "nodeType": "bullet",
-                      "createdAt": 1797316179568,
-                      "updatedAt": 1797316179568
-                    }
-                  ],
-                  "nodeType": "bullet",
-                  "createdAt": 1797316179568,
-                  "updatedAt": 1797316179568,
-                  "isFolded": true
                 },
                 {
                   "id": "HpCsbsh9Jz4z",
@@ -461,10 +458,10 @@
                       "updatedAt": 1797316179568
                     }
                   ],
+                  "isFolded": true,
                   "nodeType": "bullet",
                   "createdAt": 1797316179568,
-                  "updatedAt": 1797316179568,
-                  "isFolded": true
+                  "updatedAt": 1797316179568
                 },
                 {
                   "id": "7oXUIGpw3mGl",
@@ -528,15 +525,15 @@
                       "updatedAt": 1797316179568
                     }
                   ],
+                  "isFolded": true,
                   "nodeType": "bullet",
                   "createdAt": 1797316179568,
-                  "updatedAt": 1797316179568,
-                  "isFolded": true
+                  "updatedAt": 1797316179568
                 }
               ],
+              "isFolded": false,
               "createdAt": 1797315482187,
-              "updatedAt": 1797315482187,
-              "isFolded": false
+              "updatedAt": 1797315482187
             },
             {
               "id": "jM5Pvjz6UMLu",
@@ -550,14 +547,14 @@
                   "updatedAt": 1797315835833
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797315835833,
-              "updatedAt": 1797315835833,
-              "isFolded": true
+              "updatedAt": 1797315835833
             }
           ],
+          "isFolded": false,
           "createdAt": 1797315482187,
-          "updatedAt": 1797315967130,
-          "isFolded": false
+          "updatedAt": 1797315967130
         },
         {
           "id": "eQGqky6efbRR",
@@ -575,9 +572,9 @@
                   "updatedAt": 1797315835833
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797315835833,
-              "updatedAt": 1797315835833,
-              "isFolded": true
+              "updatedAt": 1797315835833
             },
             {
               "id": "4EtWDl0Z4dWS",
@@ -591,14 +588,14 @@
                   "updatedAt": 1797315835833
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797315835833,
-              "updatedAt": 1797315835833,
-              "isFolded": true
+              "updatedAt": 1797315835833
             }
           ],
+          "isFolded": false,
           "createdAt": 1797315835833,
-          "updatedAt": 1797315967130,
-          "isFolded": false
+          "updatedAt": 1797315967130
         },
         {
           "id": "Jf3jPNzTB7Xs",
@@ -616,9 +613,9 @@
                   "updatedAt": 1797315835833
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797315835833,
-              "updatedAt": 1797315835833,
-              "isFolded": true
+              "updatedAt": 1797315835833
             },
             {
               "id": "d5hHePnYfjzm",
@@ -632,14 +629,14 @@
                   "updatedAt": 1797315835833
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797315835833,
-              "updatedAt": 1797315835833,
-              "isFolded": true
+              "updatedAt": 1797315835833
             }
           ],
+          "isFolded": false,
           "createdAt": 1797315835833,
-          "updatedAt": 1797315967130,
-          "isFolded": false
+          "updatedAt": 1797315967130
         },
         {
           "id": "6ST9PgTytR4q",
@@ -657,14 +654,14 @@
                   "updatedAt": 1797315835833
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797315835833,
-              "updatedAt": 1797315835833,
-              "isFolded": true
+              "updatedAt": 1797315835833
             }
           ],
+          "isFolded": false,
           "createdAt": 1797315835833,
-          "updatedAt": 1797315967130,
-          "isFolded": false
+          "updatedAt": 1797315967130
         },
         {
           "id": "WHtXTAs69RsY",
@@ -682,9 +679,9 @@
                   "updatedAt": 1797315835833
                 }
               ],
+              "isFolded": false,
               "createdAt": 1797315835833,
-              "updatedAt": 1797315835833,
-              "isFolded": true
+              "updatedAt": 1797315835833
             },
             {
               "id": "SaqIunfv3ot8",
@@ -698,14 +695,14 @@
                   "updatedAt": 1797315835833
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797315835833,
-              "updatedAt": 1797315835833,
-              "isFolded": true
+              "updatedAt": 1797315835833
             }
           ],
+          "isFolded": false,
           "createdAt": 1797315835833,
-          "updatedAt": 1797315967130,
-          "isFolded": false
+          "updatedAt": 1797315967130
         },
         {
           "id": "HkZcb6ZQwkkr",
@@ -723,14 +720,14 @@
                   "updatedAt": 1797315835833
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797315835833,
-              "updatedAt": 1797315835833,
-              "isFolded": true
+              "updatedAt": 1797315835833
             }
           ],
+          "isFolded": false,
           "createdAt": 1797315835833,
-          "updatedAt": 1797315967131,
-          "isFolded": false
+          "updatedAt": 1797315967131
         },
         {
           "id": "goFY363w2C1n",
@@ -748,14 +745,14 @@
                   "updatedAt": 1797315835833
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797315835833,
-              "updatedAt": 1797315835833,
-              "isFolded": true
+              "updatedAt": 1797315835833
             }
           ],
+          "isFolded": false,
           "createdAt": 1797315835833,
-          "updatedAt": 1797315967131,
-          "isFolded": false
+          "updatedAt": 1797315967131
         },
         {
           "id": "iN7QUqEf3CAw",
@@ -773,14 +770,14 @@
                   "updatedAt": 1797315835833
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797315835833,
-              "updatedAt": 1797315835833,
-              "isFolded": true
+              "updatedAt": 1797315835833
             }
           ],
+          "isFolded": false,
           "createdAt": 1797315835833,
-          "updatedAt": 1797315967131,
-          "isFolded": false
+          "updatedAt": 1797315967131
         },
         {
           "id": "QNvM16RA5cFr",
@@ -798,9 +795,9 @@
                   "updatedAt": 1797315835833
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797315835833,
-              "updatedAt": 1797315835833,
-              "isFolded": true
+              "updatedAt": 1797315835833
             },
             {
               "id": "kbfEiJ7kaGue",
@@ -814,14 +811,14 @@
                   "updatedAt": 1797315835833
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797315835833,
-              "updatedAt": 1797315835833,
-              "isFolded": true
+              "updatedAt": 1797315835833
             }
           ],
+          "isFolded": false,
           "createdAt": 1797315835833,
-          "updatedAt": 1797315967131,
-          "isFolded": false
+          "updatedAt": 1797315967131
         },
         {
           "id": "Rzgh5oY6tKQ5",
@@ -839,9 +836,9 @@
                   "updatedAt": 1797315835833
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797315835833,
-              "updatedAt": 1797315835833,
-              "isFolded": true
+              "updatedAt": 1797315835833
             },
             {
               "id": "Vjjs3z0yWjX1",
@@ -855,14 +852,14 @@
                   "updatedAt": 1797315835833
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797315835833,
-              "updatedAt": 1797315835833,
-              "isFolded": true
+              "updatedAt": 1797315835833
             }
           ],
+          "isFolded": false,
           "createdAt": 1797315835833,
-          "updatedAt": 1797315967131,
-          "isFolded": false
+          "updatedAt": 1797315967131
         },
         {
           "id": "bZ9w8FAEKuQ8",
@@ -880,14 +877,14 @@
                   "updatedAt": 1797315835833
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797315835833,
-              "updatedAt": 1797315835833,
-              "isFolded": true
+              "updatedAt": 1797315835833
             }
           ],
+          "isFolded": false,
           "createdAt": 1797315835833,
-          "updatedAt": 1797315967131,
-          "isFolded": false
+          "updatedAt": 1797315967131
         },
         {
           "id": "4GMFAKnamHqF",
@@ -905,14 +902,14 @@
                   "updatedAt": 1797315835833
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797315835833,
-              "updatedAt": 1797315835833,
-              "isFolded": true
+              "updatedAt": 1797315835833
             }
           ],
+          "isFolded": false,
           "createdAt": 1797315835833,
-          "updatedAt": 1797315967131,
-          "isFolded": false
+          "updatedAt": 1797315967131
         },
         {
           "id": "pOC0LhOyHUw1",
@@ -930,14 +927,14 @@
                   "updatedAt": 1797315835833
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797315835833,
-              "updatedAt": 1797315835833,
-              "isFolded": true
+              "updatedAt": 1797315835833
             }
           ],
+          "isFolded": false,
           "createdAt": 1797315835833,
-          "updatedAt": 1797315967131,
-          "isFolded": false
+          "updatedAt": 1797315967131
         },
         {
           "id": "5CWh2IkmCQlC",
@@ -955,14 +952,14 @@
                   "updatedAt": 1797315835833
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797315835833,
-              "updatedAt": 1797315835833,
-              "isFolded": true
+              "updatedAt": 1797315835833
             }
           ],
+          "isFolded": false,
           "createdAt": 1797315835833,
-          "updatedAt": 1797315967131,
-          "isFolded": false
+          "updatedAt": 1797315967131
         },
         {
           "id": "jrxrSBe5a4ZP",
@@ -980,14 +977,14 @@
                   "updatedAt": 1797315835833
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797315835833,
-              "updatedAt": 1797315835833,
-              "isFolded": true
+              "updatedAt": 1797315835833
             }
           ],
+          "isFolded": false,
           "createdAt": 1797315835833,
-          "updatedAt": 1797315967131,
-          "isFolded": false
+          "updatedAt": 1797315967131
         },
         {
           "id": "RWebikQBY8z4",
@@ -1005,14 +1002,14 @@
                   "updatedAt": 1797315835833
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797315835833,
-              "updatedAt": 1797315835833,
-              "isFolded": true
+              "updatedAt": 1797315835833
             }
           ],
+          "isFolded": false,
           "createdAt": 1797315835833,
-          "updatedAt": 1797315967131,
-          "isFolded": false
+          "updatedAt": 1797315967131
         },
         {
           "id": "7R7l7zxltxJn",
@@ -1030,14 +1027,14 @@
                   "updatedAt": 1797315835833
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797315835833,
-              "updatedAt": 1797315835833,
-              "isFolded": true
+              "updatedAt": 1797315835833
             }
           ],
+          "isFolded": false,
           "createdAt": 1797315835833,
-          "updatedAt": 1797315967131,
-          "isFolded": false
+          "updatedAt": 1797315967131
         },
         {
           "id": "Tdo0irJtJNGm",
@@ -1055,14 +1052,14 @@
                   "updatedAt": 1797315835833
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797315835833,
-              "updatedAt": 1797315835833,
-              "isFolded": true
+              "updatedAt": 1797315835833
             }
           ],
+          "isFolded": false,
           "createdAt": 1797315835833,
-          "updatedAt": 1797315967131,
-          "isFolded": false
+          "updatedAt": 1797315967131
         },
         {
           "id": "ZA7Wf7hzuXBf",
@@ -1080,14 +1077,14 @@
                   "updatedAt": 1797315835833
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797315835833,
-              "updatedAt": 1797315835833,
-              "isFolded": true
+              "updatedAt": 1797315835833
             }
           ],
+          "isFolded": false,
           "createdAt": 1797315835833,
-          "updatedAt": 1797315967132,
-          "isFolded": false
+          "updatedAt": 1797315967132
         },
         {
           "id": "i4R9inkTtliY",
@@ -1105,14 +1102,14 @@
                   "updatedAt": 1797315835833
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797315835833,
-              "updatedAt": 1797315835833,
-              "isFolded": true
+              "updatedAt": 1797315835833
             }
           ],
+          "isFolded": false,
           "createdAt": 1797315835833,
-          "updatedAt": 1797315967132,
-          "isFolded": false
+          "updatedAt": 1797315967132
         },
         {
           "id": "5WUTRKlQwRcc",
@@ -1130,14 +1127,14 @@
                   "updatedAt": 1797315835833
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797315835833,
-              "updatedAt": 1797315835833,
-              "isFolded": true
+              "updatedAt": 1797315835833
             }
           ],
+          "isFolded": false,
           "createdAt": 1797315835833,
-          "updatedAt": 1797315967132,
-          "isFolded": false
+          "updatedAt": 1797315967132
         },
         {
           "id": "LWL7bJVME78Z",
@@ -1169,9 +1166,9 @@
           "updatedAt": 1797315967132
         }
       ],
+      "isFolded": false,
       "createdAt": 1797315955702,
-      "updatedAt": 1797315960950,
-      "isFolded": false
+      "updatedAt": 1797315960950
     },
     {
       "id": "NftJFyH4DUVE",
@@ -1242,9 +1239,9 @@
                   "updatedAt": 1796970498275
                 }
               ],
+              "isFolded": false,
               "createdAt": 1796970498275,
-              "updatedAt": 1796970498275,
-              "isFolded": false
+              "updatedAt": 1796970498275
             },
             {
               "id": "NldkXDujWsc2",
@@ -1254,9 +1251,9 @@
               "updatedAt": 1796968538812
             }
           ],
+          "isFolded": true,
           "createdAt": 1796968417131,
-          "updatedAt": 1796972923025,
-          "isFolded": true
+          "updatedAt": 1796972923025
         },
         {
           "id": "qlOPU2kAfWIB",
@@ -1295,14 +1292,14 @@
                   "updatedAt": 1796972869734
                 }
               ],
+              "isFolded": true,
               "createdAt": 1796972869734,
-              "updatedAt": 1796972869734,
-              "isFolded": true
+              "updatedAt": 1796972869734
             }
           ],
+          "isFolded": true,
           "createdAt": 1796972686243,
-          "updatedAt": 1796972923025,
-          "isFolded": true
+          "updatedAt": 1796972923025
         },
         {
           "id": "tt3IRU7kaglv",
@@ -1334,14 +1331,14 @@
                   "updatedAt": 1796970336763
                 }
               ],
+              "isFolded": false,
               "createdAt": 1796970316079,
-              "updatedAt": 1796970324484,
-              "isFolded": false
+              "updatedAt": 1796970324484
             }
           ],
+          "isFolded": true,
           "createdAt": 1796968454279,
-          "updatedAt": 1796972923025,
-          "isFolded": true
+          "updatedAt": 1796972923025
         },
         {
           "id": "xciiyWxcG3JJ",
@@ -1373,14 +1370,14 @@
                   "updatedAt": 1796970498275
                 }
               ],
+              "isFolded": true,
               "createdAt": 1796970498275,
-              "updatedAt": 1796970498275,
-              "isFolded": true
+              "updatedAt": 1796970498275
             }
           ],
+          "isFolded": true,
           "createdAt": 1796968470714,
-          "updatedAt": 1796972923025,
-          "isFolded": true
+          "updatedAt": 1796972923025
         },
         {
           "id": "lWP0JtbZQdgd",
@@ -1405,14 +1402,14 @@
                   "updatedAt": 1796970498275
                 }
               ],
+              "isFolded": true,
               "createdAt": 1796970498275,
-              "updatedAt": 1796970498275,
-              "isFolded": true
+              "updatedAt": 1796970498275
             }
           ],
+          "isFolded": true,
           "createdAt": 1796968493636,
-          "updatedAt": 1796972923025,
-          "isFolded": true
+          "updatedAt": 1796972923025
         },
         {
           "id": "TvpzZSl8a5ru",
@@ -1438,15 +1435,15 @@
                   "updatedAt": 1796970356467
                 }
               ],
+              "isFolded": true,
               "nodeType": "bullet",
               "createdAt": 1796970356467,
-              "updatedAt": 1796970356467,
-              "isFolded": true
+              "updatedAt": 1796970356467
             }
           ],
+          "isFolded": true,
           "createdAt": 1796968735080,
-          "updatedAt": 1796972923025,
-          "isFolded": true
+          "updatedAt": 1796972923025
         },
         {
           "id": "jori3DzeA0hS",
@@ -1460,9 +1457,9 @@
               "updatedAt": 1796970201998
             }
           ],
+          "isFolded": true,
           "createdAt": 1796968721004,
-          "updatedAt": 1796972923025,
-          "isFolded": true
+          "updatedAt": 1796972923025
         },
         {
           "id": "KNrySZDJv81S",
@@ -1476,9 +1473,9 @@
               "updatedAt": 1796970206636
             }
           ],
+          "isFolded": true,
           "createdAt": 1796968465948,
-          "updatedAt": 1796972923025,
-          "isFolded": true
+          "updatedAt": 1796972923025
         },
         {
           "id": "k54hCySyOYVC",
@@ -1488,9 +1485,9 @@
           "updatedAt": 1796973099730
         }
       ],
+      "isFolded": true,
       "createdAt": 1796968429320,
-      "updatedAt": 1796973329345,
-      "isFolded": true
+      "updatedAt": 1796973329345
     },
     {
       "id": "5pwu9S6kWMo0",
@@ -1533,9 +1530,9 @@
                   "updatedAt": 1797314085248
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797314085248,
-              "updatedAt": 1797314085248,
-              "isFolded": true
+              "updatedAt": 1797314085248
             },
             {
               "id": "RsNy2TVyfmaC",
@@ -1559,9 +1556,9 @@
               "updatedAt": 1797312871595
             }
           ],
+          "isFolded": true,
           "createdAt": 1797312871595,
-          "updatedAt": 1797315835833,
-          "isFolded": true
+          "updatedAt": 1797315835833
         },
         {
           "id": "4FqP3eSiWx8O",
@@ -1586,14 +1583,14 @@
                   "updatedAt": 1797314085248
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797314085248,
-              "updatedAt": 1797314085248,
-              "isFolded": true
+              "updatedAt": 1797314085248
             }
           ],
+          "isFolded": true,
           "createdAt": 1797312115890,
-          "updatedAt": 1797315835833,
-          "isFolded": true
+          "updatedAt": 1797315835833
         },
         {
           "id": "1vuoMTvIusgK",
@@ -1653,14 +1650,14 @@
                   "updatedAt": 1797314719827
                 }
               ],
+              "isFolded": true,
               "createdAt": 1796973552215,
-              "updatedAt": 1796973552215,
-              "isFolded": true
+              "updatedAt": 1796973552215
             }
           ],
+          "isFolded": true,
           "createdAt": 1796973552215,
-          "updatedAt": 1797315835833,
-          "isFolded": true
+          "updatedAt": 1797315835833
         },
         {
           "id": "GO1L0lfLTAT0",
@@ -1692,9 +1689,9 @@
                   "updatedAt": 1797314085248
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797314085248,
-              "updatedAt": 1797314085248,
-              "isFolded": true
+              "updatedAt": 1797314085248
             },
             {
               "id": "IWZbe4Rg93xH",
@@ -1711,9 +1708,9 @@
               "updatedAt": 1797312871595
             }
           ],
+          "isFolded": true,
           "createdAt": 1797312871595,
-          "updatedAt": 1797315835833,
-          "isFolded": true
+          "updatedAt": 1797315835833
         },
         {
           "id": "xfFTxxGaljgw",
@@ -1752,14 +1749,14 @@
                   "updatedAt": 1797314085248
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797314085248,
-              "updatedAt": 1797314085248,
-              "isFolded": true
+              "updatedAt": 1797314085248
             }
           ],
+          "isFolded": true,
           "createdAt": 1797312421461,
-          "updatedAt": 1797315835833,
-          "isFolded": true
+          "updatedAt": 1797315835833
         },
         {
           "id": "KB421iP6dhEA",
@@ -1805,9 +1802,9 @@
                   "updatedAt": 1797314085248
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797314085248,
-              "updatedAt": 1797314085248,
-              "isFolded": true
+              "updatedAt": 1797314085248
             },
             {
               "id": "M7wngnLADcHU",
@@ -1831,9 +1828,9 @@
               "updatedAt": 1797312871595
             }
           ],
+          "isFolded": true,
           "createdAt": 1797312871595,
-          "updatedAt": 1797315835833,
-          "isFolded": true
+          "updatedAt": 1797315835833
         },
         {
           "id": "CcB1BKGU4q1B",
@@ -1865,14 +1862,14 @@
                   "updatedAt": 1797314085248
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797314085248,
-              "updatedAt": 1797314085248,
-              "isFolded": true
+              "updatedAt": 1797314085248
             }
           ],
+          "isFolded": true,
           "createdAt": 1797312107256,
-          "updatedAt": 1797315835833,
-          "isFolded": true
+          "updatedAt": 1797315835833
         },
         {
           "id": "lDpV7DIIRTO4",
@@ -1918,9 +1915,9 @@
                   "updatedAt": 1797314085248
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797314085248,
-              "updatedAt": 1797314085248,
-              "isFolded": true
+              "updatedAt": 1797314085248
             },
             {
               "id": "gfDbwjQQTFfs",
@@ -1944,9 +1941,9 @@
               "updatedAt": 1797312871595
             }
           ],
+          "isFolded": true,
           "createdAt": 1797312871595,
-          "updatedAt": 1797315835833,
-          "isFolded": true
+          "updatedAt": 1797315835833
         },
         {
           "id": "4n5OsNsKNReM",
@@ -1985,9 +1982,9 @@
                   "updatedAt": 1797314085248
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797314085248,
-              "updatedAt": 1797314085248,
-              "isFolded": true
+              "updatedAt": 1797314085248
             },
             {
               "id": "4sbGM7zGYQvX",
@@ -2011,9 +2008,9 @@
               "updatedAt": 1797312871595
             }
           ],
+          "isFolded": true,
           "createdAt": 1797312871595,
-          "updatedAt": 1797315835833,
-          "isFolded": true
+          "updatedAt": 1797315835833
         },
         {
           "id": "UQ48fi8TACWa",
@@ -2045,9 +2042,9 @@
                   "updatedAt": 1797314085248
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797314085248,
-              "updatedAt": 1797314085248,
-              "isFolded": true
+              "updatedAt": 1797314085248
             },
             {
               "id": "JFRO8o6hjSMC",
@@ -2071,9 +2068,9 @@
               "updatedAt": 1797315097877
             }
           ],
+          "isFolded": true,
           "createdAt": 1797313072435,
-          "updatedAt": 1797315835833,
-          "isFolded": true
+          "updatedAt": 1797315835833
         },
         {
           "id": "DLbtgEchQJtG",
@@ -2126,9 +2123,9 @@
                   "updatedAt": 1797314085248
                 }
               ],
+              "isFolded": true,
               "createdAt": 1796973946091,
-              "updatedAt": 1796973946091,
-              "isFolded": true
+              "updatedAt": 1796973946091
             },
             {
               "id": "o0qS79I6Qj0n",
@@ -2138,9 +2135,9 @@
               "updatedAt": 1796974701036
             }
           ],
+          "isFolded": true,
           "createdAt": 1796973946091,
-          "updatedAt": 1797315835833,
-          "isFolded": true
+          "updatedAt": 1797315835833
         },
         {
           "id": "GLbDRLtOE6Or",
@@ -2186,14 +2183,14 @@
                   "updatedAt": 1796973552215
                 }
               ],
+              "isFolded": true,
               "createdAt": 1796973552215,
-              "updatedAt": 1796973552215,
-              "isFolded": true
+              "updatedAt": 1796973552215
             }
           ],
+          "isFolded": true,
           "createdAt": 1796973552215,
-          "updatedAt": 1797315835833,
-          "isFolded": true
+          "updatedAt": 1797315835833
         },
         {
           "id": "oFgDWB9RL32v",
@@ -2239,14 +2236,14 @@
                   "updatedAt": 1797314719827
                 }
               ],
+              "isFolded": true,
               "createdAt": 1796973552215,
-              "updatedAt": 1796973552215,
-              "isFolded": true
+              "updatedAt": 1796973552215
             }
           ],
+          "isFolded": true,
           "createdAt": 1796973552215,
-          "updatedAt": 1797315835833,
-          "isFolded": true
+          "updatedAt": 1797315835833
         },
         {
           "id": "qSDkio1vpn8c",
@@ -2292,9 +2289,9 @@
                   "updatedAt": 1797314085248
                 }
               ],
+              "isFolded": true,
               "createdAt": 1796973552215,
-              "updatedAt": 1796973552215,
-              "isFolded": true
+              "updatedAt": 1796973552215
             },
             {
               "id": "gAQYRH4wA27E",
@@ -2304,9 +2301,9 @@
               "updatedAt": 1796974701036
             }
           ],
+          "isFolded": true,
           "createdAt": 1796973552215,
-          "updatedAt": 1797315835833,
-          "isFolded": true
+          "updatedAt": 1797315835833
         },
         {
           "id": "WoNz8wlzf2KB",
@@ -2345,9 +2342,9 @@
                   "updatedAt": 1797314719827
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797314085248,
-              "updatedAt": 1797314085248,
-              "isFolded": true
+              "updatedAt": 1797314085248
             },
             {
               "id": "1jdSalRy6oIF",
@@ -2371,9 +2368,9 @@
               "updatedAt": 1797312871595
             }
           ],
+          "isFolded": true,
           "createdAt": 1797312871595,
-          "updatedAt": 1797315835833,
-          "isFolded": true
+          "updatedAt": 1797315835833
         },
         {
           "id": "d4S47NobikH8",
@@ -2412,9 +2409,9 @@
                   "updatedAt": 1796973552215
                 }
               ],
+              "isFolded": true,
               "createdAt": 1796973552215,
-              "updatedAt": 1796973552215,
-              "isFolded": true
+              "updatedAt": 1796973552215
             },
             {
               "id": "25dt7u9tO4mw",
@@ -2424,9 +2421,9 @@
               "updatedAt": 1796974701036
             }
           ],
+          "isFolded": true,
           "createdAt": 1796973552215,
-          "updatedAt": 1797315835833,
-          "isFolded": true
+          "updatedAt": 1797315835833
         },
         {
           "id": "OFZvJfDw6rqr",
@@ -2472,9 +2469,9 @@
                   "updatedAt": 1797313072435
                 }
               ],
+              "isFolded": true,
               "createdAt": 1796973946091,
-              "updatedAt": 1796973946091,
-              "isFolded": true
+              "updatedAt": 1796973946091
             },
             {
               "id": "NMnQwZVR3Hiz",
@@ -2484,9 +2481,9 @@
               "updatedAt": 1796974701036
             }
           ],
+          "isFolded": false,
           "createdAt": 1796973552215,
-          "updatedAt": 1797315835833,
-          "isFolded": false
+          "updatedAt": 1797315835833
         },
         {
           "id": "nyKe9r1a8Yqy",
@@ -2525,9 +2522,9 @@
                   "updatedAt": 1796973946091
                 }
               ],
+              "isFolded": true,
               "createdAt": 1796973946091,
-              "updatedAt": 1796973946091,
-              "isFolded": true
+              "updatedAt": 1796973946091
             },
             {
               "id": "ng4LDDj59L3g",
@@ -2537,9 +2534,9 @@
               "updatedAt": 1796974701036
             }
           ],
+          "isFolded": true,
           "createdAt": 1796973946091,
-          "updatedAt": 1797315835833,
-          "isFolded": true
+          "updatedAt": 1797315835833
         },
         {
           "id": "wEEUuOjk1CZ0",
@@ -2578,9 +2575,9 @@
                   "updatedAt": 1796973946091
                 }
               ],
+              "isFolded": true,
               "createdAt": 1796973946091,
-              "updatedAt": 1796973946091,
-              "isFolded": true
+              "updatedAt": 1796973946091
             },
             {
               "id": "SyTZ5bF3k5mT",
@@ -2590,9 +2587,9 @@
               "updatedAt": 1796974701036
             }
           ],
+          "isFolded": true,
           "createdAt": 1796973946091,
-          "updatedAt": 1797315835833,
-          "isFolded": true
+          "updatedAt": 1797315835833
         },
         {
           "id": "gWtNpbI5vxac",
@@ -2631,9 +2628,9 @@
                   "updatedAt": 1797313072435
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797313072435,
-              "updatedAt": 1797313072435,
-              "isFolded": true
+              "updatedAt": 1797313072435
             },
             {
               "id": "QCm7zgRJEhy0",
@@ -2643,9 +2640,9 @@
               "updatedAt": 1797313072435
             }
           ],
+          "isFolded": true,
           "createdAt": 1797313072435,
-          "updatedAt": 1797315835833,
-          "isFolded": true
+          "updatedAt": 1797315835833
         },
         {
           "id": "iLokvUyrFsh6",
@@ -2684,9 +2681,9 @@
                   "updatedAt": 1796973946091
                 }
               ],
+              "isFolded": true,
               "createdAt": 1796973946091,
-              "updatedAt": 1796973946091,
-              "isFolded": true
+              "updatedAt": 1796973946091
             },
             {
               "id": "Ct7Bc8fjvvQc",
@@ -2696,9 +2693,9 @@
               "updatedAt": 1796974701036
             }
           ],
+          "isFolded": true,
           "createdAt": 1796973946091,
-          "updatedAt": 1797315835833,
-          "isFolded": true
+          "updatedAt": 1797315835833
         },
         {
           "id": "jmQkKAyV3JSW",
@@ -2733,9 +2730,9 @@
               "updatedAt": 1796974701036
             }
           ],
+          "isFolded": true,
           "createdAt": 1796973946091,
-          "updatedAt": 1797315835833,
-          "isFolded": true
+          "updatedAt": 1797315835833
         },
         {
           "id": "IbosFazx3q1k",
@@ -2770,9 +2767,9 @@
               "updatedAt": 1797313072435
             }
           ],
+          "isFolded": true,
           "createdAt": 1797313072435,
-          "updatedAt": 1797315835833,
-          "isFolded": true
+          "updatedAt": 1797315835833
         },
         {
           "id": "pYxOr6QxmA7D",
@@ -2797,14 +2794,14 @@
                   "updatedAt": 1797314085248
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797314085248,
-              "updatedAt": 1797314085248,
-              "isFolded": true
+              "updatedAt": 1797314085248
             }
           ],
+          "isFolded": true,
           "createdAt": 1797312142159,
-          "updatedAt": 1797315835833,
-          "isFolded": true
+          "updatedAt": 1797315835833
         },
         {
           "id": "5QZtQTlzgFWA",
@@ -2829,9 +2826,9 @@
                   "updatedAt": 1797314085248
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797314085248,
-              "updatedAt": 1797314085248,
-              "isFolded": true
+              "updatedAt": 1797314085248
             },
             {
               "id": "2F5A7p8XuPVs",
@@ -2869,9 +2866,9 @@
               "updatedAt": 1797313150208
             }
           ],
+          "isFolded": true,
           "createdAt": 1797312168276,
-          "updatedAt": 1797315835833,
-          "isFolded": true
+          "updatedAt": 1797315835833
         },
         {
           "id": "amAEOmR2S88D",
@@ -2896,14 +2893,14 @@
                   "updatedAt": 1797314085248
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797314085248,
-              "updatedAt": 1797314085248,
-              "isFolded": true
+              "updatedAt": 1797314085248
             }
           ],
+          "isFolded": true,
           "createdAt": 1797312063099,
-          "updatedAt": 1797315835833,
-          "isFolded": true
+          "updatedAt": 1797315835833
         },
         {
           "id": "p7khewjYO2Xx",
@@ -2963,14 +2960,14 @@
                   "updatedAt": 1797314085248
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797314085248,
-              "updatedAt": 1797314085248,
-              "isFolded": true
+              "updatedAt": 1797314085248
             }
           ],
+          "isFolded": true,
           "createdAt": 1797312004023,
-          "updatedAt": 1797315835833,
-          "isFolded": true
+          "updatedAt": 1797315835833
         },
         {
           "id": "BH8F4JrFejNc",
@@ -3013,9 +3010,9 @@
                       "updatedAt": 1797314085248
                     }
                   ],
+                  "isFolded": true,
                   "createdAt": 1797314085248,
-                  "updatedAt": 1797314085248,
-                  "isFolded": true
+                  "updatedAt": 1797314085248
                 },
                 {
                   "id": "4ee3lyTnL1WJ",
@@ -3050,10 +3047,10 @@
                   "updatedAt": 1797312374920
                 }
               ],
+              "isFolded": true,
               "nodeType": "bullet",
               "createdAt": 1797312374920,
-              "updatedAt": 1797312374920,
-              "isFolded": true
+              "updatedAt": 1797312374920
             },
             {
               "id": "pSMiNDD02n3c",
@@ -3078,9 +3075,9 @@
                       "updatedAt": 1797314085248
                     }
                   ],
+                  "isFolded": true,
                   "createdAt": 1797314085248,
-                  "updatedAt": 1797314085248,
-                  "isFolded": true
+                  "updatedAt": 1797314085248
                 },
                 {
                   "id": "oaNxCTsLvrsf",
@@ -3123,10 +3120,10 @@
                   "updatedAt": 1797312374920
                 }
               ],
+              "isFolded": true,
               "nodeType": "bullet",
               "createdAt": 1797312374920,
-              "updatedAt": 1797312374920,
-              "isFolded": true
+              "updatedAt": 1797312374920
             },
             {
               "id": "D94EwdxGref4",
@@ -3151,9 +3148,9 @@
                       "updatedAt": 1797314085248
                     }
                   ],
+                  "isFolded": true,
                   "createdAt": 1797314085248,
-                  "updatedAt": 1797314085248,
-                  "isFolded": true
+                  "updatedAt": 1797314085248
                 },
                 {
                   "id": "QKWt1d76hBJ5",
@@ -3188,15 +3185,15 @@
                   "updatedAt": 1797312374920
                 }
               ],
+              "isFolded": true,
               "nodeType": "bullet",
               "createdAt": 1797312374920,
-              "updatedAt": 1797312374920,
-              "isFolded": true
+              "updatedAt": 1797312374920
             }
           ],
+          "isFolded": false,
           "createdAt": 1797312369811,
-          "updatedAt": 1797315482187,
-          "isFolded": false
+          "updatedAt": 1797315482187
         },
         {
           "id": "CGVjbzkh2M65",
@@ -3232,9 +3229,9 @@
                       "updatedAt": 1797314085248
                     }
                   ],
+                  "isFolded": true,
                   "createdAt": 1797314085248,
-                  "updatedAt": 1797314085248,
-                  "isFolded": true
+                  "updatedAt": 1797314085248
                 },
                 {
                   "id": "H7NwzBKtutya",
@@ -3269,10 +3266,10 @@
                   "updatedAt": 1797312322865
                 }
               ],
+              "isFolded": true,
               "nodeType": "bullet",
               "createdAt": 1797312322865,
-              "updatedAt": 1797312322865,
-              "isFolded": true
+              "updatedAt": 1797312322865
             },
             {
               "id": "92dTvmdOoB2m",
@@ -3304,9 +3301,9 @@
                       "updatedAt": 1797314085248
                     }
                   ],
+                  "isFolded": true,
                   "createdAt": 1797314085248,
-                  "updatedAt": 1797314085248,
-                  "isFolded": true
+                  "updatedAt": 1797314085248
                 },
                 {
                   "id": "T7sMUlEh9Qqk",
@@ -3341,10 +3338,10 @@
                   "updatedAt": 1797312322865
                 }
               ],
+              "isFolded": true,
               "nodeType": "bullet",
               "createdAt": 1797312322865,
-              "updatedAt": 1797312322865,
-              "isFolded": true
+              "updatedAt": 1797312322865
             },
             {
               "id": "1SU1WexB8WhB",
@@ -3369,9 +3366,9 @@
                       "updatedAt": 1797314085248
                     }
                   ],
+                  "isFolded": true,
                   "createdAt": 1797314085248,
-                  "updatedAt": 1797314085248,
-                  "isFolded": true
+                  "updatedAt": 1797314085248
                 },
                 {
                   "id": "1OFxesMihd32",
@@ -3406,15 +3403,15 @@
                   "updatedAt": 1797312322865
                 }
               ],
+              "isFolded": true,
               "nodeType": "bullet",
               "createdAt": 1797312322865,
-              "updatedAt": 1797312322865,
-              "isFolded": true
+              "updatedAt": 1797312322865
             }
           ],
+          "isFolded": false,
           "createdAt": 1797312315498,
-          "updatedAt": 1797315482187,
-          "isFolded": false
+          "updatedAt": 1797315482187
         },
         {
           "id": "ND5cTp57ilnJ",
@@ -3428,9 +3425,9 @@
               "updatedAt": 1797314085248
             }
           ],
+          "isFolded": true,
           "createdAt": 1797295884916,
-          "updatedAt": 1797315482187,
-          "isFolded": true
+          "updatedAt": 1797315482187
         },
         {
           "id": "gVQClU1ohfm8",
@@ -3440,9 +3437,9 @@
           "updatedAt": 1797298493214
         }
       ],
+      "isFolded": false,
       "createdAt": 1796969864614,
-      "updatedAt": 1796973333305,
-      "isFolded": false
+      "updatedAt": 1796973333305
     },
     {
       "id": "btC37u7hPole",
@@ -3499,9 +3496,9 @@
                   "updatedAt": 1797298636597
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797298636597,
-              "updatedAt": 1797298636597,
-              "isFolded": true
+              "updatedAt": 1797298636597
             },
             {
               "id": "SssOLfAqnxsH",
@@ -3511,9 +3508,9 @@
               "updatedAt": 1797298636597
             }
           ],
+          "isFolded": true,
           "createdAt": 1797298636597,
-          "updatedAt": 1797298636597,
-          "isFolded": true
+          "updatedAt": 1797298636597
         },
         {
           "id": "cddtZ8DE6csd",
@@ -3552,9 +3549,9 @@
                   "updatedAt": 1797298636597
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797298636597,
-              "updatedAt": 1797298636597,
-              "isFolded": true
+              "updatedAt": 1797298636597
             },
             {
               "id": "8TuBwqb6gfGk",
@@ -3564,9 +3561,9 @@
               "updatedAt": 1797298636597
             }
           ],
+          "isFolded": true,
           "createdAt": 1797298636597,
-          "updatedAt": 1797298636597,
-          "isFolded": true
+          "updatedAt": 1797298636597
         },
         {
           "id": "75CuqMbePeeQ",
@@ -3619,14 +3616,14 @@
                   "updatedAt": 1797298636597
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797298636597,
-              "updatedAt": 1797298636597,
-              "isFolded": true
+              "updatedAt": 1797298636597
             }
           ],
+          "isFolded": true,
           "createdAt": 1797298636597,
-          "updatedAt": 1797298636597,
-          "isFolded": true
+          "updatedAt": 1797298636597
         },
         {
           "id": "Mcp56YgcayBP",
@@ -3672,14 +3669,14 @@
                   "updatedAt": 1797298636597
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797298636597,
-              "updatedAt": 1797298636597,
-              "isFolded": true
+              "updatedAt": 1797298636597
             }
           ],
+          "isFolded": true,
           "createdAt": 1797298636597,
-          "updatedAt": 1797298636597,
-          "isFolded": true
+          "updatedAt": 1797298636597
         },
         {
           "id": "A2n5O4Pf4Vq8",
@@ -3725,14 +3722,14 @@
                   "updatedAt": 1797298636597
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797298636597,
-              "updatedAt": 1797298636597,
-              "isFolded": true
+              "updatedAt": 1797298636597
             }
           ],
+          "isFolded": true,
           "createdAt": 1797298636597,
-          "updatedAt": 1797298636597,
-          "isFolded": true
+          "updatedAt": 1797298636597
         },
         {
           "id": "14624UjpSNQH",
@@ -3785,14 +3782,14 @@
                   "updatedAt": 1797298636597
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797298636597,
-              "updatedAt": 1797298636597,
-              "isFolded": true
+              "updatedAt": 1797298636597
             }
           ],
+          "isFolded": true,
           "createdAt": 1797298636597,
-          "updatedAt": 1797298636597,
-          "isFolded": true
+          "updatedAt": 1797298636597
         },
         {
           "id": "v1LT7wUXxCnJ",
@@ -3845,14 +3842,14 @@
                   "updatedAt": 1797298636597
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797298636597,
-              "updatedAt": 1797298636597,
-              "isFolded": true
+              "updatedAt": 1797298636597
             }
           ],
+          "isFolded": true,
           "createdAt": 1797298636597,
-          "updatedAt": 1797298636597,
-          "isFolded": true
+          "updatedAt": 1797298636597
         },
         {
           "id": "56Z3EBIMaxBo",
@@ -3898,14 +3895,14 @@
                   "updatedAt": 1797298636597
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797298636597,
-              "updatedAt": 1797298636597,
-              "isFolded": true
+              "updatedAt": 1797298636597
             }
           ],
+          "isFolded": true,
           "createdAt": 1797298636597,
-          "updatedAt": 1797298636597,
-          "isFolded": true
+          "updatedAt": 1797298636597
         },
         {
           "id": "98FseDF2l0KA",
@@ -3944,9 +3941,9 @@
                   "updatedAt": 1797298636597
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797298636597,
-              "updatedAt": 1797298636597,
-              "isFolded": true
+              "updatedAt": 1797298636597
             },
             {
               "id": "aAKszr5XD0km",
@@ -3956,9 +3953,9 @@
               "updatedAt": 1797298636597
             }
           ],
+          "isFolded": true,
           "createdAt": 1797298636597,
-          "updatedAt": 1797298636597,
-          "isFolded": true
+          "updatedAt": 1797298636597
         },
         {
           "id": "kQaKuFRirrit",
@@ -3997,14 +3994,14 @@
                   "updatedAt": 1797298636597
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797298636597,
-              "updatedAt": 1797298636597,
-              "isFolded": true
+              "updatedAt": 1797298636597
             }
           ],
+          "isFolded": true,
           "createdAt": 1797298636597,
-          "updatedAt": 1797298636597,
-          "isFolded": true
+          "updatedAt": 1797298636597
         },
         {
           "id": "GhR1oDsXd55k",
@@ -4050,9 +4047,9 @@
                   "updatedAt": 1797298636597
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797298636597,
-              "updatedAt": 1797298636597,
-              "isFolded": true
+              "updatedAt": 1797298636597
             },
             {
               "id": "qEma5s4DxxaC",
@@ -4062,9 +4059,9 @@
               "updatedAt": 1797298636597
             }
           ],
+          "isFolded": true,
           "createdAt": 1797298636597,
-          "updatedAt": 1797298636597,
-          "isFolded": true
+          "updatedAt": 1797298636597
         },
         {
           "id": "XgEBJsRgOFas",
@@ -4110,14 +4107,14 @@
                   "updatedAt": 1797298636597
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797298636597,
-              "updatedAt": 1797298636597,
-              "isFolded": true
+              "updatedAt": 1797298636597
             }
           ],
+          "isFolded": true,
           "createdAt": 1797298636597,
-          "updatedAt": 1797298636597,
-          "isFolded": true
+          "updatedAt": 1797298636597
         },
         {
           "id": "1tgCCp2OOzJ2",
@@ -4156,9 +4153,9 @@
                   "updatedAt": 1797298636597
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797298636597,
-              "updatedAt": 1797298636597,
-              "isFolded": true
+              "updatedAt": 1797298636597
             },
             {
               "id": "dRKTXmRm5Kvx",
@@ -4168,9 +4165,9 @@
               "updatedAt": 1797298636597
             }
           ],
+          "isFolded": true,
           "createdAt": 1797298636597,
-          "updatedAt": 1797298636597,
-          "isFolded": true
+          "updatedAt": 1797298636597
         },
         {
           "id": "J2E4Xt31tQpG",
@@ -4209,9 +4206,9 @@
                   "updatedAt": 1797298636597
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797298636597,
-              "updatedAt": 1797298636597,
-              "isFolded": true
+              "updatedAt": 1797298636597
             },
             {
               "id": "jH9lah4a2755",
@@ -4221,9 +4218,9 @@
               "updatedAt": 1797298636597
             }
           ],
+          "isFolded": true,
           "createdAt": 1797298636597,
-          "updatedAt": 1797298636597,
-          "isFolded": true
+          "updatedAt": 1797298636597
         },
         {
           "id": "P23pOvpphBxs",
@@ -4251,9 +4248,9 @@
               "updatedAt": 1797298636597
             }
           ],
+          "isFolded": true,
           "createdAt": 1797298636597,
-          "updatedAt": 1797298636597,
-          "isFolded": true
+          "updatedAt": 1797298636597
         },
         {
           "id": "oNQ12far3mpR",
@@ -4292,9 +4289,9 @@
                   "updatedAt": 1797299019951
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797299019951,
-              "updatedAt": 1797299019951,
-              "isFolded": true
+              "updatedAt": 1797299019951
             },
             {
               "id": "JAPTKaICDtQh",
@@ -4315,9 +4312,9 @@
                   "updatedAt": 1797299019951
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797299019951,
-              "updatedAt": 1797299019951,
-              "isFolded": true
+              "updatedAt": 1797299019951
             },
             {
               "id": "5tTgEivnPp9P",
@@ -4338,9 +4335,9 @@
                   "updatedAt": 1797299019951
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797299019951,
-              "updatedAt": 1797299019951,
-              "isFolded": true
+              "updatedAt": 1797299019951
             },
             {
               "id": "bT3hcX5hR73G",
@@ -4361,9 +4358,9 @@
                   "updatedAt": 1797299019951
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797299019951,
-              "updatedAt": 1797299019951,
-              "isFolded": true
+              "updatedAt": 1797299019951
             },
             {
               "id": "AR2kG2OE3Pim",
@@ -4384,14 +4381,14 @@
                   "updatedAt": 1797299019951
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797299019951,
-              "updatedAt": 1797299019951,
-              "isFolded": true
+              "updatedAt": 1797299019951
             }
           ],
+          "isFolded": true,
           "createdAt": 1797298873600,
-          "updatedAt": 1797299019951,
-          "isFolded": true
+          "updatedAt": 1797299019951
         },
         {
           "id": "YQitfg7xGBCm",
@@ -4430,9 +4427,9 @@
                   "updatedAt": 1797299704379
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797299704379,
-              "updatedAt": 1797299704379,
-              "isFolded": true
+              "updatedAt": 1797299704379
             },
             {
               "id": "eWm4oPSL9uyg",
@@ -4467,9 +4464,9 @@
                   "updatedAt": 1797302438233
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797302438233,
-              "updatedAt": 1797302438233,
-              "isFolded": true
+              "updatedAt": 1797302438233
             },
             {
               "id": "9Cxog5XFT0BG",
@@ -4504,9 +4501,9 @@
                   "updatedAt": 1797299704379
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797299704379,
-              "updatedAt": 1797299704379,
-              "isFolded": true
+              "updatedAt": 1797299704379
             },
             {
               "id": "yjky5vH9dC3S",
@@ -4541,9 +4538,9 @@
                   "updatedAt": 1797304223409
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797304223409,
-              "updatedAt": 1797310839268,
-              "isFolded": true
+              "updatedAt": 1797310839268
             },
             {
               "id": "qRrPuezohO5B",
@@ -4578,9 +4575,9 @@
                   "updatedAt": 1797310839268
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797304223409,
-              "updatedAt": 1797310839268,
-              "isFolded": true
+              "updatedAt": 1797310839268
             },
             {
               "id": "Y1Q9M3nEA8EE",
@@ -4615,9 +4612,9 @@
                   "updatedAt": 1797310839268
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797310839268,
-              "updatedAt": 1797310839268,
-              "isFolded": true
+              "updatedAt": 1797310839268
             },
             {
               "id": "xH8AyPjpZmre",
@@ -4652,9 +4649,9 @@
                   "updatedAt": 1797310839268
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797302438233,
-              "updatedAt": 1797310839268,
-              "isFolded": true
+              "updatedAt": 1797310839268
             },
             {
               "id": "G77YpfZqeTPQ",
@@ -4689,9 +4686,9 @@
                   "updatedAt": 1797310839268
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797309255896,
-              "updatedAt": 1797310839268,
-              "isFolded": true
+              "updatedAt": 1797310839268
             },
             {
               "id": "nRQBaBsWoRWP",
@@ -4726,9 +4723,9 @@
                   "updatedAt": 1797309255896
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797309255896,
-              "updatedAt": 1797310839268,
-              "isFolded": true
+              "updatedAt": 1797310839268
             },
             {
               "id": "4zZX3oEIxVtK",
@@ -4756,9 +4753,9 @@
                   "updatedAt": 1797310839268
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797309255896,
-              "updatedAt": 1797310839268,
-              "isFolded": true
+              "updatedAt": 1797310839268
             },
             {
               "id": "4d4v0sntrQkJ",
@@ -4786,9 +4783,9 @@
                   "updatedAt": 1797309409688
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797309255896,
-              "updatedAt": 1797310839268,
-              "isFolded": true
+              "updatedAt": 1797310839268
             },
             {
               "id": "1h5qpUhDFilJ",
@@ -4823,9 +4820,9 @@
                   "updatedAt": 1797309255896
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797306809321,
-              "updatedAt": 1797310839268,
-              "isFolded": true
+              "updatedAt": 1797310839268
             },
             {
               "id": "35I5QZaZ93Kx",
@@ -4853,9 +4850,9 @@
                   "updatedAt": 1797310839268
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797304223409,
-              "updatedAt": 1797310839268,
-              "isFolded": true
+              "updatedAt": 1797310839268
             },
             {
               "id": "42SwLCSaM1Bk",
@@ -4883,9 +4880,9 @@
                   "updatedAt": 1797310839268
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797304223409,
-              "updatedAt": 1797310839268,
-              "isFolded": true
+              "updatedAt": 1797310839268
             },
             {
               "id": "8T6VodQe97oo",
@@ -4920,9 +4917,9 @@
                   "updatedAt": 1797302438233
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797302438233,
-              "updatedAt": 1797310839268,
-              "isFolded": true
+              "updatedAt": 1797310839268
             },
             {
               "id": "8R1vSdN68zwX",
@@ -4957,9 +4954,9 @@
                   "updatedAt": 1797310839268
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797299704379,
-              "updatedAt": 1797304223409,
-              "isFolded": true
+              "updatedAt": 1797304223409
             },
             {
               "id": "yBTecU9xVrim",
@@ -4994,9 +4991,9 @@
                   "updatedAt": 1797299704379
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797299704379,
-              "updatedAt": 1797312354982,
-              "isFolded": true
+              "updatedAt": 1797312354982
             },
             {
               "id": "nYQ9XhYwuVEr",
@@ -5031,9 +5028,9 @@
                   "updatedAt": 1797300978648
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797300978648,
-              "updatedAt": 1797304223409,
-              "isFolded": true
+              "updatedAt": 1797304223409
             },
             {
               "id": "GO0dAOlgAO9g",
@@ -5075,9 +5072,9 @@
                   "updatedAt": 1797311261371
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797311261371,
-              "updatedAt": 1797311261371,
-              "isFolded": true
+              "updatedAt": 1797311261371
             },
             {
               "id": "Q3ww7XGDzE35",
@@ -5112,9 +5109,9 @@
                   "updatedAt": 1797311261371
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797311261371,
-              "updatedAt": 1797311261371,
-              "isFolded": true
+              "updatedAt": 1797311261371
             },
             {
               "id": "H7BC2epbNxJk",
@@ -5149,9 +5146,9 @@
                   "updatedAt": 1797299704379
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797299704379,
-              "updatedAt": 1797299704379,
-              "isFolded": true
+              "updatedAt": 1797299704379
             },
             {
               "id": "LoPJYiKOaPDd",
@@ -5186,9 +5183,9 @@
                   "updatedAt": 1797300181296
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797300181296,
-              "updatedAt": 1797300181296,
-              "isFolded": true
+              "updatedAt": 1797300181296
             },
             {
               "id": "u8402GlJ4EvK",
@@ -5223,9 +5220,9 @@
                   "updatedAt": 1797299989492
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797299989492,
-              "updatedAt": 1797299989492,
-              "isFolded": true
+              "updatedAt": 1797299989492
             },
             {
               "id": "4y4dla2GLHwT",
@@ -5260,9 +5257,9 @@
                   "updatedAt": 1797299704379
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797299704379,
-              "updatedAt": 1797299704379,
-              "isFolded": true
+              "updatedAt": 1797299704379
             },
             {
               "id": "I40Sa2KSufVR",
@@ -5290,19 +5287,19 @@
                   "updatedAt": 1797299704379
                 }
               ],
+              "isFolded": true,
               "createdAt": 1797299704379,
-              "updatedAt": 1797299704379,
-              "isFolded": true
+              "updatedAt": 1797299704379
             }
           ],
+          "isFolded": false,
           "createdAt": 1797299073853,
-          "updatedAt": 1797310839268,
-          "isFolded": false
+          "updatedAt": 1797310839268
         }
       ],
+      "isFolded": true,
       "createdAt": 1796973316983,
-      "updatedAt": 1797313048019,
-      "isFolded": true
+      "updatedAt": 1797313048019
     },
     {
       "id": "XnOkbu50ExiE",
@@ -5464,13 +5461,16 @@
               "updatedAt": 1796969975641
             }
           ],
+          "isFolded": true,
           "createdAt": 1796969967939,
-          "updatedAt": 1796970076763,
-          "isFolded": true
+          "updatedAt": 1796970076763
         }
       ],
       "createdAt": 1796969871202,
       "updatedAt": 1796969876792
     }
-  ]
+  ],
+  "defaultView": "bullets",
+  "createdAt": 1796968209703,
+  "updatedAt": 1797317249192
 }
