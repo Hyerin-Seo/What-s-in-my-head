@@ -1,0 +1,97 @@
+{
+  "version": "1.0.0",
+  "id": "j0M8il9TyxZ1",
+  "title": "26-11-27",
+  "rootNodes": [
+    {
+      "id": "t2vLEbHpoZHJ",
+      "text": "26-11-27 Claude 쿼리 요청 이력 (1개 세션 · 총 8건)",
+      "children": [
+        {
+          "id": "d7qpeLbRqGq9",
+          "text": "세션 1 | <pasted_content id=\"b7f6\"> (8건 · 13:24~15:42 · #a233971c)",
+          "children": [
+            {
+              "id": "cx5LPu604BsN",
+              "text": "[13:24] <pasted_content id=\"b7f6\">",
+              "children": [],
+              "isFolded": false,
+              "note": "<pasted_content id=\"b7f6\">\n## 요구사항 및 개발 필요성 정리: **\"자료를 함께 씹어먹는\" 심층 공동 분석 체계**\n\n---\n\n### 1. 현재의 핵심 문제 (Problem Statement)\n\n현재 시스템은 에이전트의 잠재적 자료 이해력 자체는 높지만, **사용자가 자료를 깊이 파고드는 실제 워크플로우와 '기본 동작 눈높이'가 어긋나 있습니다.**\n\n1. **기본 질의의 평면적·단편적 응답 (Ad-hoc Search Trap)**\n   - 기본 문답에서는 원천 PDF를 `vibefs`(`ws_read_pdf`) 기반의 단순 키워드 검색으로 매번 더듬어 읽습니다.\n   - 그 결과 질문한 단어 주변만 좁게 발췌할 뿐, **문서 전체의 골격·조항 간 교차 의존성·표/별첨 속 숨은 제약 조건·문맥적 함의**를 입체적으로 짚어주는 통찰이 '기본값'으로 나오지 않습니다.\n   - 사용자가 \"전체 관점에서 입체적으로 분석해줘\"라고 매번 별도 프롬프트를 설계해 끌어올려야만 수준이 올라갑니다.\n\n2. **이해와 통찰의 휘발성 (Ephemeral Knowledge)**\n   - 치열한 문답을 통해 끌어낸 해석, 조건 비교, 리스크 포인트가 채팅창 안에 흩어졌다가 사라집니다.\n   - 이를 재사용 가능한 **지속적 지식 자산(Knowledge Asset)**으로 구조화해 보관하려면 사용자가 매번 따로 정리를 지시해야 하는 구조적 마찰이 존재합니다.\n\n3. **사용자와 에이전트 간의 눈높이 비대칭 (Visual & Cognitive Gap)**\n   - 사용자는 자료를 완전히 장악하기 위해 목차·본문·표를 오가며 입체적으로 보고 있지만, 에이전트는:\n     - **인지적으로:** 사전에 정제된 지식 지도(TOC·카드·교차링크·표 자산) 없이 단발성 검색에 의존하고 있으며,\n     - **시각적으로:** 현재 백엔드 전달 누락으로 사용자의 열린 페이지·마킹 컨텍스트(`activeResourceViewer`, `resourceMarks`)조차 공유받지 못해 \"지금 내가 보고 있는 바로 그 지점\"을 함께 보지 못합니다.\n\n---\n\n### 2. 개발 필요성 (Why This Matters)\n\n- **이미 구축된 심층 분석 엔진의 활용 단절 해소**\n  - 백엔드에는 문서를 **0층 Archive(원문 앵커) → 1층 Card(요약·동의어·핵심질문·교차링크) → 2층 Index(섹션 TOC·표/그림 Asset 색인)**로 사전 구조화하고 품질 게이트까지 검증하는 `/api/knowledge` (`kdeck/1`, [router.py](file:///c:/AI_Projects/WorkspaceRoot/VibeDocStudio/apps/api/app/resource/index/router.py), [toolbox.py](file:///c:/AI_Projects/WorkspaceRoot/VibeDocStudio/apps/api/app/resource/index/use_cases/toolbox.py)) 체계가 이미 존재합니다.\n  - 그러나 현재 Playground v2에는 이 체계를 일상 분석 흐름에 연결하는 다리가 없어, 실제 자료 분석에서는 원시 파일 탐색(`vibefs`)만 사용되고 있습니다.\n\n- **두 리소스 체계의 역할 결합 (심층 이해 × 시각적 공동 독해)**\n  - **`/api/knowledge` (지식 덱):** 대용량 자료를 입체적으로 해부하고, 동의어·질문·교차 관계·표 자산을 영구 보관하는 **두뇌(장기 기억·구조 지도)**\n  - **`vibefs` + 뷰어 마킹 (`resource.mark`):** 원본 페이지의 정확한 `bbox`를 짚고 화면 위에 즉시 하이라이트·근거를 표시하는 **눈과 손(실시간 공동 독해)**\n  - 두 체계가 하나로 결합되어야 비로소 **\"전체 맥락을 꿰뚫고 있으면서, 지금 보고 있는 화면 위에서 바로 근거를 짚어주는 같은 눈높이의 분석 파트너\"**가 완성됩니다.\n\n---\n\n### 3. 핵심 요구사항 (Requirements)\n\n#### R1. 기본값으로서의 입체적·통찰적 자료 이해 (Deep Analysis by Default)\n- 별도의 \"깊게 분석해줘\" 지시 없이 일반 질문을 던져도, 에이전트는 자료 전체의 구조와 교차 관계를 바탕으로 응답해야 합니다.\n- 단순 문자열 매칭(`사업수행계획서` vs `수행 계획서` vs `착수계`)에 갇히지 않고, 지식 덱의 **TOC · `aliases` · `questions` · `related` 교차링크 · `Asset`(표/그림)**을 통해 **직접 언급 + 연관 조항 + 누락 주의점**까지 한 번에 짚어내는 눈높이를 기본 태도로 고정합니다.\n\n#### R2. 지속적 지식 자산의 자동 구조화 및 축적 (Persistent Knowledge Assets)\n- 심층 분석 대상 자료는 1회성 읽기로 소모되지 않고, 재사용 가능한 지식 덱(`Archive · Card · Index · Asset`)으로 영구 자산화되어야 합니다.\n- 추후 다른 문서를 작성(`.outline`, `.vdoc`)하거나 세션을 다시 열더라도, 처음부터 PDF를 다시 훑는 대신 **축적된 지식 자산을 즉시 호출**해 일관된 깊이로 이어갈 수 있어야 합니다.\n- 나아가 문답 과정에서 검증된 사용자·에이전트의 핵심 해석, 주의 조건, 마킹 근거가 **지식 자산(카드/주석/근거 링크)으로 자연스럽게 환류·보관**될 수 있는 구조를 지향합니다.\n\n#### R3. 사용자-에이전트 간 동일한 시각·인지 눈높이 동기화 (Shared Co-Reading)\n- **시각 상태 동기화:** 사용자가 보고 있는 리소스 파일, 현재 페이지, 직접 표시한 영역·마킹(`activeResourceViewer`, `resourceMarks`)이 매 턴 유실 없이 백엔드 `workbench` 컨텍스트로 전달되어야 합니다.\n- **지식 → 시각 브리지:** 에이전트가 지식 덱(`knowledge.*`)에서 찾아낸 근거 카드의 페이지·원문 앵커를 `ws_read_pdf(with_boxes=true)` 및 `resource.mark`와 연결해, **입체적 답변과 동시에 원본 PDF/이미지 화면 위에 근거 영역을 직접 마킹**할 수 있어야 합니다.\n\n#### R4. 마찰 없는 리소스 승격 및 자동 컨텍스트 결합 (Zero-Friction UX)\n- 사용자가 볼트 내 PDF/자료 폴더를 **심층 분석용 지식 덱으로 손쉽게 승격(Promote)**하고, 색인 상태(구조 색인 / LLM 심층 강화 / 카드·자산 수)를 바로 확인할 수 있어야 합니다.\n- 해당 자료에 지식 덱이 존재하면 AI Composer가 `<context kind=\"deck\">`을 자동으로 결합하여, 사용자가 내부 시스템 구조를 신경 쓰지 않아도 **자료를 열어두고 질문하는 순간부터 심층 분석 모드가 기본 작동**하도록 합니다.\n\n---\n\n### 4. 변화 요약 (Before → After)\n\n| 구분 | 현재 (Before) | 목표 (After) |\n| :--- | :--- | :--- |\n| **기본 질의 깊이** | 키워드 추측 검색 기반의 단편적 발췌 | 지식 덱(TOC·카드·교차링크·표 자산) 기반의 입체적·통찰적 기본 응답 |\n| **이해의 지속성** | 채팅창 내 휘발 · 별도 정리 요청 필요 | `kdeck/1` 영구 지식 자산으로 축적 · 세션/문서 간 재사용 |\n| **화면·시각 동기화** | `activeResourceViewer`/`resourceMarks` 백엔드 누락 | 현재 페이지·사용자 마킹 실시간 공유 + 근거 영역 라이브 마킹 |\n| **리소스 체계 연결** | `vibefs`(원시 파일)와 `/api/knowledge`(지식 덱) 단절 | 지식 덱(심층 두뇌) × 원본 뷰어 마킹(실시간 눈·손) 단일 워크플로우 통합 |\n\n---\n\n### 5. 구현 방향 요약 (3개 축)\n1. **눈높이 동기화 기반 정비:** 백엔드 `workbench` 컨텍스트 전달 누락 수정(`activeResourceViewer`, `resourceMarks` 보존 및 프롬프트 주입) + 다중 페이지 `bbox\n...(생략)",
+              "createdAt": 1797474938576,
+              "updatedAt": 1797474938576
+            },
+            {
+              "id": "nn9iIZ1ilVjz",
+              "text": "[13:28] 자 한가지만 더 추가를 하자 지금 대부분은 잘 리스트업이 된 것 같은데 '사용자가 이 지식덱을 어떻게 관리할 수 있는지' 에 관한 유저플로우는 다 빠져있는 것 같네",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797474938576,
+              "updatedAt": 1797474938576
+            },
+            {
+              "id": "WUYFWNWA7CqB",
+              "text": "[13:32] 자 내가 저걸 일일이 다 검토를 할 수는 없어. 중요한 포인트만 일단 짚어줄게",
+              "children": [],
+              "isFolded": false,
+              "note": "자 내가 저걸 일일이 다 검토를 할 수는 없어. 중요한 포인트만 일단 짚어줄게\n\n이미지에 표시한 위치는 세군데야\n\n 1) 지식 덱은 resource 처럼 지식 덱 분석을 요청한 바로 그 디렉토리의 별도의 폴더로 따로 생성되어야한다는 점이야\n 2) 두번째는 원본이 되는 자료에 지식 덱의 연결 정보와 사용 ON/OFF 가 표시되어야한다는 것이고\n 3) 세번째는 특별한 '스킬'로써 사용자가 특별히 요청을 할 때만 작동을 해야한다는거야 SKILL 로써",
+              "createdAt": 1797474938576,
+              "updatedAt": 1797474938576
+            },
+            {
+              "id": "UT2DFs6DfcYE",
+              "text": "[13:37] @\"C:\\Users\\knee2\\Downloads\\COLLECTION_FOR_MANGODOC\\각종 서식 모음\\2.공공SW사업-제안요청서-작성을-위한-요구사항-가이드-20210219.pdf\"",
+              "children": [],
+              "isFolded": false,
+              "note": "@\"C:\\Users\\knee2\\Downloads\\COLLECTION_FOR_MANGODOC\\각종 서식 모음\\2.공공SW사업-제안요청서-작성을-위한-요구사항-가이드-20210219.pdf\"\n오케이 아주 훌륭해. 그러면 실험용 자료를 넣어줄테니까 직접 인텔리전스의 대응력을 확인할 수 있는 테스트케이스를 구성하고 작업을 진두지휘하면서 작업을 진행해줘\n\n따로 worktree 분기를 만들어서 작업을 진행해주고 다 통과되고 문제없으면 보고해줘",
+              "createdAt": 1797474938576,
+              "updatedAt": 1797474938576
+            },
+            {
+              "id": "R06oYXs1IdUZ",
+              "text": "[15:23] 여기 왜 이런 에러가 떠있는거지?",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797474938576,
+              "updatedAt": 1797474938576
+            },
+            {
+              "id": "Lsbw9bJwYsE2",
+              "text": "[15:32] 오케이 그러면 본 프로젝트로 합치고 worktree는 정리해줘",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797474938576,
+              "updatedAt": 1797474938576
+            },
+            {
+              "id": "dDbh9o6esFKe",
+              "text": "[15:41] deep-coread -> 이게 뭐야? 이전에 하던게 남아있는건가?",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797474938576,
+              "updatedAt": 1797474938576
+            },
+            {
+              "id": "4iurrAp92BJo",
+              "text": "[15:42] 응 다 합쳤으면 정리해줘",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797474938576,
+              "updatedAt": 1797474938576
+            }
+          ],
+          "isFolded": false,
+          "note": "프로젝트 경로 키: C--AI-Projects-WorkspaceRoot-VibeDocStudio",
+          "createdAt": 1797474938576,
+          "updatedAt": 1797474938576
+        }
+      ],
+      "isFolded": false,
+      "note": "2026-12-16 Claude 로그 0건 — 가장 최근 Claude 이력 날짜(2026-11-27)로 샘플 생성",
+      "createdAt": 1797474938576,
+      "updatedAt": 1797474938576
+    }
+  ],
+  "defaultView": "bullets",
+  "createdAt": 1797474941420,
+  "updatedAt": 1797474941420
+}
