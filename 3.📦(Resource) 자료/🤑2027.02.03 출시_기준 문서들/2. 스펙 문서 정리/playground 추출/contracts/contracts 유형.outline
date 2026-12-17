@@ -1,0 +1,1000 @@
+{
+  "version": "1.0.0",
+  "id": "hxB1yGdJeo0H",
+  "title": "contracts 유형",
+  "rootNodes": [
+    {
+      "id": "RcmdudWt4ZFE",
+      "text": "contracts 유형_v1",
+      "children": [
+        {
+          "id": "uliyJdaeu662",
+          "text": "1. 콘텐츠 · 문서 포맷 (User Content)",
+          "children": [
+            {
+              "id": "AoK0wJwEardb",
+              "text": "DocumentFormat (.outline · .md · .style · .syntax)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797408206220,
+              "updatedAt": 1797408206220
+            },
+            {
+              "id": "ORVGD0z2po03",
+              "text": "ResourceHandle (.ref · .vclip · PDF · 이미지 · 코드)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797408206220,
+              "updatedAt": 1797408206220
+            },
+            {
+              "id": "6uD3DEhp2yy6",
+              "text": "FileSystem (볼트 VFS · 락 · FsJournal)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797408206220,
+              "updatedAt": 1797409614169
+            },
+            {
+              "id": "dt1luMKtOvj9",
+              "text": "Evidence (근거 · 인용 정본)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797408206220,
+              "updatedAt": 1797408206220
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1797408206220,
+          "updatedAt": 1797409614169
+        },
+        {
+          "id": "IHBKkaDpHUdW",
+          "text": "2. 앱 영속화 · 세션 · 인증 (App Persistence)",
+          "children": [
+            {
+              "id": "cGzxvuNmJ9PB",
+              "text": "Configuration (JSON Schema 설정 · 계층 병합)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797409614169,
+              "updatedAt": 1797409614169
+            },
+            {
+              "id": "QlU0pQgohleX",
+              "text": "StateStore (경량 KV 복원 · Scope×Target)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797409614169,
+              "updatedAt": 1797409614169
+            },
+            {
+              "id": "iCOYKj5VeiZU",
+              "text": "AgentSessionStore (경량 인덱스 + Append-Only 로그)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797409614169,
+              "updatedAt": 1797409614169
+            },
+            {
+              "id": "YzcoQBHGpU1V",
+              "text": "Auth & SecretStorage (세션 갱신 · OS Keychain 격리)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797409614169,
+              "updatedAt": 1797409614169
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1797409614169,
+          "updatedAt": 1797409614169
+        },
+        {
+          "id": "ObGYFTnvlALq",
+          "text": "3. 클라이언트 쉘 · UI",
+          "children": [
+            {
+              "id": "XDCf949gIeDR",
+              "text": "ShellLayout (프레임 · 슬롯)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797408206220,
+              "updatedAt": 1797408206220
+            },
+            {
+              "id": "xRgmST7Jaxnp",
+              "text": "EditorAdapter (탭 편집기 · 구조 패널)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797408206220,
+              "updatedAt": 1797408206220
+            },
+            {
+              "id": "236BPSEdLyBb",
+              "text": "ExplorerExtension (트리 표현 · 컨텍스트 액션)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797408206220,
+              "updatedAt": 1797408206220
+            },
+            {
+              "id": "vO4QS7SuCWbb",
+              "text": "SettingsContribution (설정 섹션)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797408206220,
+              "updatedAt": 1797408206220
+            },
+            {
+              "id": "kr2npxOPSMhH",
+              "text": "A2UICatalog (에이전트 위젯 · 승인 카드)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797408206220,
+              "updatedAt": 1797408206220
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1797408206220,
+          "updatedAt": 1797409614169
+        },
+        {
+          "id": "7cbIb5x6oMm7",
+          "text": "4. 커널 · 신호",
+          "children": [
+            {
+              "id": "EVlW2dVpbN2S",
+              "text": "KernelEffect (표준 이펙트 5종)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797408206220,
+              "updatedAt": 1797408206220
+            },
+            {
+              "id": "ZjxHoIGaLsgO",
+              "text": "WorkbenchCommand (쉘 → 커널 명령)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797408206220,
+              "updatedAt": 1797408206220
+            },
+            {
+              "id": "tgjaN73DVDEJ",
+              "text": "StagingProposal (Staged Diff · 승인)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797408206220,
+              "updatedAt": 1797408206220
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1797408206220,
+          "updatedAt": 1797409614169
+        },
+        {
+          "id": "SD7IAEmYTY06",
+          "text": "5. 에이전트 · 오케스트레이션",
+          "children": [
+            {
+              "id": "wRmzaPIKs4V4",
+              "text": "AgentManifest (선언 · 스킬 · 툴셋)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797408206220,
+              "updatedAt": 1797408206220
+            },
+            {
+              "id": "Z8Qh2qkt0Q8B",
+              "text": "McpDriverTool (도메인 MCP 도구)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797408206220,
+              "updatedAt": 1797408206220
+            },
+            {
+              "id": "3hnU1XjT5Ybu",
+              "text": "A2AHandoff (에이전트 간 위임)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797408206220,
+              "updatedAt": 1797408206220
+            },
+            {
+              "id": "FMXORIXLVixV",
+              "text": "MechanicalGate (Pre/Post 검증 게이트)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797408206220,
+              "updatedAt": 1797408206220
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1797408206220,
+          "updatedAt": 1797409614169
+        },
+        {
+          "id": "pShrbsSLqSpC",
+          "text": "6. 외부 수집 · 호스트",
+          "children": [
+            {
+              "id": "c4Al3GFmKH4T",
+              "text": "WebIngestion (웹클립 · URL 임포트)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797408206220,
+              "updatedAt": 1797408206220
+            },
+            {
+              "id": "eXJBO3xXmGLa",
+              "text": "LocalHostBridge (로컬 마운트 · OS 연동)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797408206220,
+              "updatedAt": 1797408206220
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1797408206220,
+          "updatedAt": 1797409614169
+        },
+        {
+          "id": "38E7Zu9O7mts",
+          "text": "7. 횡단 공통",
+          "children": [
+            {
+              "id": "v1u39KddyMZI",
+              "text": "ErrorTaxonomy (에러 코드 · 한도)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797408206220,
+              "updatedAt": 1797408206220
+            },
+            {
+              "id": "BpzbrSNpaEvf",
+              "text": "TrustScope (권한 · 테넌트 경계)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797408206220,
+              "updatedAt": 1797408206220
+            },
+            {
+              "id": "LpsDAEGtd08c",
+              "text": "Observability (OTel 트레이스 · 계측)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797408206220,
+              "updatedAt": 1797408206220
+            },
+            {
+              "id": "6wLitxd42Pej",
+              "text": "ExtensionLifecycle (지연 로딩 · 격리 · 회수)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797408206220,
+              "updatedAt": 1797408206220
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1797408206220,
+          "updatedAt": 1797409614169
+        },
+        {
+          "id": "baYnvsc3zpBu",
+          "text": "8. 제외 · 폐기 (Contract 비대상)",
+          "children": [
+            {
+              "id": "AtMnKPz9AnvF",
+              "text": ".vdoc 슬롯 계열",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797408206220,
+              "updatedAt": 1797408206220
+            },
+            {
+              "id": "b9DanVw8Rw7z",
+              "text": ".vasset 허브 계열",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797408206220,
+              "updatedAt": 1797408206220
+            },
+            {
+              "id": "upIpfxqdlzlX",
+              "text": "DerivedCache (내부 구현 — 삭제 시 재빌드)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797409614169,
+              "updatedAt": 1797409614169
+            }
+          ],
+          "isFolded": true,
+          "createdAt": 1797408206220,
+          "updatedAt": 1797409614169
+        }
+      ],
+      "isFolded": true,
+      "createdAt": 1797407834628,
+      "updatedAt": 1797410186500
+    },
+    {
+      "id": "p3xELy0oT7s2",
+      "text": "contracts 유형_v2",
+      "children": [
+        {
+          "id": "9VfWoy6NdBuA",
+          "text": "원본 출처",
+          "children": [
+            {
+              "id": "fXSGrwkiW45R",
+              "text": "[[vscode_contract_원문]]",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797422639695,
+              "updatedAt": 1797422639695
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1797422639695,
+          "updatedAt": 1797422639695
+        },
+        {
+          "id": "1QLpwrDAeJj6",
+          "text": "1. Base Primitives (src/vs/base)",
+          "children": [
+            {
+              "id": "LUwZJadC3NT1",
+              "text": "URI (통합 리소스 주소: file:// · remote · custom scheme)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797410330525,
+              "updatedAt": 1797410330525
+            },
+            {
+              "id": "6ymB77BCZTQZ",
+              "text": "IDisposable (자원 해제 · 수명주기)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797410330525,
+              "updatedAt": 1797410330525
+            },
+            {
+              "id": "k2yIOe67mJ5s",
+              "text": "Event / Emitter (표준 구독 · 발행)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797410330525,
+              "updatedAt": 1797410330525
+            },
+            {
+              "id": "kjd6o3juF9kT",
+              "text": "CancellationToken (비동기 작업 취소)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797410330525,
+              "updatedAt": 1797410330525
+            },
+            {
+              "id": "DA7pM8maAA1L",
+              "text": "[[01. base-primitives-contract]]",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797426739817,
+              "updatedAt": 1797426739817
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1797410330525,
+          "updatedAt": 1797426739817
+        },
+        {
+          "id": "rmer0dsfuYQA",
+          "text": "2. Platform Services (src/vs/platform — UI 무관 코어)",
+          "children": [
+            {
+              "id": "Nt54mAM5Atvb",
+              "text": "IFileService / FileSystemProvider (FS · FileType · watch)",
+              "children": [
+                {
+                  "id": "xenQ98nZCFCK",
+                  "text": "[OBS] Vault & FileManager (링크 보존 리네임 · processFrontMatter · 첨부/휴지통 정책)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797421125142,
+                  "updatedAt": 1797421125142
+                },
+                {
+                  "id": "e6PseI6KrpQv",
+                  "text": "[[02. filesystem-vault-contract]]",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797426739817,
+                  "updatedAt": 1797426739817
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1797410330525,
+              "updatedAt": 1797426739817
+            },
+            {
+              "id": "YiLnLCCtygp7",
+              "text": "IWorkspaceContextService (WorkspaceFolder · 단일/다중 루트)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797410330525,
+              "updatedAt": 1797410330525
+            },
+            {
+              "id": "YOyJic2WeCFT",
+              "text": "IConfigurationService (JSON Schema 설정 · Default/User/Workspace)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797410330525,
+              "updatedAt": 1797410330525
+            },
+            {
+              "id": "busupzmcrsZk",
+              "text": "IStorageService / Memento (KV 복원 · StorageScope × StorageTarget)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797410330525,
+              "updatedAt": 1797410330525
+            },
+            {
+              "id": "bCWLPXfs6qHH",
+              "text": "ISecretStorageService (OS Keychain / safeStorage · 동기화 금지)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797410330525,
+              "updatedAt": 1797410330525
+            },
+            {
+              "id": "Fj7mEObP3rvh",
+              "text": "ICommandService (전역 명령 등록 · 실행)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797410330525,
+              "updatedAt": 1797410330525
+            },
+            {
+              "id": "T6QaCtIuBprD",
+              "text": "IKeybindingService (단축키 → Command 매핑)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797410330525,
+              "updatedAt": 1797410330525
+            },
+            {
+              "id": "HTo7wcEI7jOo",
+              "text": "IContextKeyService (when 절 조건 컨텍스트)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797410330525,
+              "updatedAt": 1797410330525
+            },
+            {
+              "id": "ZNUmDFULoG1b",
+              "text": "IInstantiationService (DI 서비스 컨테이너)",
+              "children": [],
+              "isFolded": false,
+              "isCompleted": false,
+              "createdAt": 1797410330525,
+              "updatedAt": 1797419933460
+            },
+            {
+              "id": "XzIVdFWX8kkc",
+              "text": "IEnvironmentService / IProductService (런타임 경로 · 제품 메타)",
+              "children": [],
+              "isFolded": false,
+              "isCompleted": false,
+              "createdAt": 1797410330525,
+              "updatedAt": 1797419670500
+            },
+            {
+              "id": "Z11s0sD2Jk8n",
+              "text": "ILogService / ITelemetryService (로그 · 계측)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797410330525,
+              "updatedAt": 1797410330525
+            },
+            {
+              "id": "Hmq2qAJ20hVi",
+              "text": "IDialogService / INotificationService (다이얼로그 · 알림)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797410330525,
+              "updatedAt": 1797410330525
+            },
+            {
+              "id": "VOojQ7bzCHBZ",
+              "text": "[OBS] MetadataCache & LinkGraph (frontmatter · headings · tags · blocks · resolved/unresolvedLinks · Backlinks · Transclusion)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797421125142,
+              "updatedAt": 1797421125142
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1797410330525,
+          "updatedAt": 1797421125142
+        },
+        {
+          "id": "WUImDYw6SgYh",
+          "text": "3. Workbench Services (src/vs/workbench/services — UI · 편집기 · 세션)",
+          "children": [
+            {
+              "id": "uWEDICTgbkGu",
+              "text": "IWorkbenchLayoutService (프레임 파트 · 슬롯 배치)",
+              "children": [
+                {
+                  "id": "nwva6mfoCs9B",
+                  "text": "[AGY] Auxiliary Pane (Subagents · Tasks · Artifacts · Files Changed · Terminals 관측 패널)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797420884517,
+                  "updatedAt": 1797420884517
+                }
+              ],
+              "isFolded": false,
+              "isCompleted": false,
+              "createdAt": 1797410330525,
+              "updatedAt": 1797420884517
+            },
+            {
+              "id": "wTSELktvqrZa",
+              "text": "IEditorService / IEditorGroupsService (탭 · 분할 그룹)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797410330525,
+              "updatedAt": 1797410330525
+            },
+            {
+              "id": "NBMyelUWNHCs",
+              "text": "ITextFileService / CustomEditorProvider (텍스트 · 커스텀 문서 편집기)",
+              "children": [
+                {
+                  "id": "j9sHYZxaNe7m",
+                  "text": "[OBS] MarkdownView · PostProcessor · EditorSuggest (Live Preview · 코드블록 · 위키링크/태그/멘션 자동완성 · 호버 프리뷰)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797421125142,
+                  "updatedAt": 1797421133661
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1797410330525,
+              "updatedAt": 1797421125142
+            },
+            {
+              "id": "ZYBGsyk7B1uY",
+              "text": "IViewsService / IPaneCompositeService (사이드바 · 패널 · 트리 뷰)",
+              "children": [],
+              "isFolded": false,
+              "isCompleted": false,
+              "createdAt": 1797410330525,
+              "updatedAt": 1797419556378
+            },
+            {
+              "id": "uFjwE49e1SXa",
+              "text": "IActivitybarService / IStatusbarService (액티비티 바 · 상태 바)",
+              "children": [],
+              "isFolded": false,
+              "isCompleted": false,
+              "createdAt": 1797410330525,
+              "updatedAt": 1797419556378
+            },
+            {
+              "id": "qu0kjfOAjjPb",
+              "text": "IThemeService (컬러 · 파일/제품 아이콘 테마)",
+              "children": [],
+              "isFolded": false,
+              "isCompleted": false,
+              "createdAt": 1797410330525,
+              "updatedAt": 1797419556378
+            },
+            {
+              "id": "TOtg7ACfIjgz",
+              "text": "IAuthenticationService (OAuth 공급자 · 계정 세션 · 토큰 갱신)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797410330525,
+              "updatedAt": 1797410330525
+            },
+            {
+              "id": "Zfy36LAB04HF",
+              "text": "ISearchService / IQuickInputService (전역 검색 · 커맨드 팔레트)",
+              "children": [],
+              "isFolded": false,
+              "isCompleted": false,
+              "createdAt": 1797410330525,
+              "updatedAt": 1797419556378
+            },
+            {
+              "id": "JzlrOWgYeGwr",
+              "text": "IExtensionService (확장 호스트 격리 · 지연 활성화 · RPC)",
+              "children": [],
+              "isFolded": false,
+              "isCompleted": true,
+              "completedAt": 1797419348658,
+              "createdAt": 1797410330525,
+              "updatedAt": 1797419348658
+            },
+            {
+              "id": "W3bFJF9P3Eyf",
+              "text": "ILifecycleService (부팅 · 셧다운 · 복원 생명주기)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797410330525,
+              "updatedAt": 1797410330525
+            },
+            {
+              "id": "PfRVFqs9SjeZ",
+              "text": "[OBS] MarkdownRenderer (공용 마크다운 · 위키링크 · 임베드 렌더 서비스)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797421125142,
+              "updatedAt": 1797421125142
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1797410330525,
+          "updatedAt": 1797421125142
+        },
+        {
+          "id": "KHEzNtAM5bw4",
+          "text": "4. Manifest & Contribution Points (선언 · 등록 규격)",
+          "children": [
+            {
+              "id": "XUWLS0AVX0Yl",
+              "text": "activationEvents (지연 로딩 트리거)",
+              "children": [],
+              "isFolded": false,
+              "isCompleted": true,
+              "completedAt": 1797419348658,
+              "createdAt": 1797410330525,
+              "updatedAt": 1797419348658
+            },
+            {
+              "id": "hFYyJr786wml",
+              "text": "contributes (commands · menus · keybindings · views · customEditors · configuration · themes)",
+              "children": [],
+              "isFolded": false,
+              "isCompleted": false,
+              "createdAt": 1797410330525,
+              "updatedAt": 1797419556378
+            },
+            {
+              "id": "WdLwrCo8Vc8C",
+              "text": "ExtensionContext (subscriptions · workspaceState · globalState · secrets · storageUri)",
+              "children": [],
+              "isFolded": false,
+              "isCompleted": true,
+              "completedAt": 1797419348658,
+              "createdAt": 1797410330525,
+              "updatedAt": 1797419348658
+            }
+          ],
+          "isFolded": false,
+          "isCompleted": false,
+          "createdAt": 1797410330525,
+          "updatedAt": 1797419556378
+        },
+        {
+          "id": "KYvZlTWDHbFz",
+          "text": "5. Runtime · Execution · Diagnostics (실행 · 컴파일 · 디버깅)",
+          "children": [
+            {
+              "id": "RZoiVl6JuF7E",
+              "text": "ITaskService (빌드 · 컴파일 · 테스트 태스크 실행)",
+              "children": [
+                {
+                  "id": "tCND8gT3fYuo",
+                  "text": "[AGY] Background Tasks & Scheduler (데몬 관리 · 타이머 · Cron 자동화)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797420884517,
+                  "updatedAt": 1797420884517
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1797420181012,
+              "updatedAt": 1797420884517
+            },
+            {
+              "id": "RFzUV03OxADA",
+              "text": "ITerminalService (통합 터미널 · 쉘 프로세스 실행)",
+              "children": [
+                {
+                  "id": "KKavwqKUpaY4",
+                  "text": "[AGY] Terminal Sandbox & Command Allow/Denylist (격리 쉘 · 명령 허용/차단 정책)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797420884517,
+                  "updatedAt": 1797420884517
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1797420181012,
+              "updatedAt": 1797420884517
+            },
+            {
+              "id": "iO9rxZzUM8j8",
+              "text": "IDebugService (DAP 디버그 세션 · 브레이크포인트 · 콜스택)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797420181012,
+              "updatedAt": 1797420181012
+            },
+            {
+              "id": "1VUM5DDr85O1",
+              "text": "IMarkerService (진단 마커: 컴파일 에러 · 린트 · 경고 — platform 계층)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797420181012,
+              "updatedAt": 1797420181012
+            },
+            {
+              "id": "GS5jHji2TCL9",
+              "text": "IOutputService (빌드 · 런타임 · 에이전트 출력 채널 스트림)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797420181012,
+              "updatedAt": 1797420181012
+            },
+            {
+              "id": "e9m4tpqbgs91",
+              "text": "ISCMService (소스 제어 · 변경분 추적 · Diff)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797420181012,
+              "updatedAt": 1797420181012
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1797420181012,
+          "updatedAt": 1797420181012
+        },
+        {
+          "id": "JRs3NqwnDopc",
+          "text": "6. Agent & AI Services (src/vs/workbench/contrib/chat · mcp)",
+          "children": [
+            {
+              "id": "Al6DQf7K6Z0A",
+              "text": "IChatService / ChatSessionStore (채팅 세션 생명주기 · .jsonl + state.vscdb 인덱스)",
+              "children": [
+                {
+                  "id": "CG0OTY3LHHkU",
+                  "text": "[AGY] ConversationService (Connect HTTP+JSON · projectId × environmentId 명시 스코핑)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797420884517,
+                  "updatedAt": 1797420884517
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1797420181012,
+              "updatedAt": 1797420884517
+            },
+            {
+              "id": "eV7JhF8mDMgN",
+              "text": "IChatAgentService (에이전트 등록 · 능력 메타 · 프롬프트 디스패치)",
+              "children": [
+                {
+                  "id": "kbc5CD1PY9rj",
+                  "text": "[AGY] Subagent · Workflow · Swarm (workspace: inherit/share/branch 격리 · 비동기 메시징)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797420884517,
+                  "updatedAt": 1797420884517
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1797420181012,
+              "updatedAt": 1797420884517
+            },
+            {
+              "id": "Usxo8ticbqLb",
+              "text": "IChatEditingService / IChatEditingSession (다중 파일 편집 세션 · Checkpoint · Diff 승인/거절)",
+              "children": [
+                {
+                  "id": "EXrJLzdPsWmS",
+                  "text": "[AGY] Artifacts & Feedback Loop (UserFacing 아티팩트 · RequestFeedback 승인 · Diff Overlay)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797420884517,
+                  "updatedAt": 1797420884517
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1797420181012,
+              "updatedAt": 1797420884517
+            },
+            {
+              "id": "bXge6jpVHglr",
+              "text": "ILanguageModelsService (멀티 LLM 공급자 · 모델 선택 · 스트리밍)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797420181012,
+              "updatedAt": 1797420181012
+            },
+            {
+              "id": "J7m9IRflRoxA",
+              "text": "ILanguageModelToolsService (도구 레지스트리 · 승인 게이트 · 실행 라우팅)",
+              "children": [
+                {
+                  "id": "zX6iKz4of0RO",
+                  "text": "[AGY] Tool Execution Policy & Permission Grants (Global → Project 2계층 · File/Net/Browser 정책)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797420884517,
+                  "updatedAt": 1797420884517
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1797420181012,
+              "updatedAt": 1797420884517
+            },
+            {
+              "id": "HpfulwysVass",
+              "text": "IMcpService (MCP 서버 발견 · 생명주기 · 도구/리소스 브리지)",
+              "children": [
+                {
+                  "id": "YSLoboTGi5x8",
+                  "text": "[AGY] MCP Apps (SEP-1865 ui:// 리소스 · inline/aux_pane/global iframe · visibility: [\"app\"])",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797420884517,
+                  "updatedAt": 1797420884517
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1797420181012,
+              "updatedAt": 1797420884517
+            },
+            {
+              "id": "zmPqE3fAP6Gm",
+              "text": "IPromptsService (프롬프트 파일 · Instructions · Rules · Skills 로딩)",
+              "children": [
+                {
+                  "id": "VvV9D5s0P9Xf",
+                  "text": "[AGY] Customization System (Rules · Progressive SKILL.md · plugin.json 번들 · 계층 우선순위)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797420884517,
+                  "updatedAt": 1797420884517
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1797420181012,
+              "updatedAt": 1797420884517
+            },
+            {
+              "id": "WhCRQ2NM2d5M",
+              "text": "[AGY] Lifecycle Hooks (hooks.json — SessionStart · Pre/PostToolUse · Pre/PostInvocation · Stop)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797420884517,
+              "updatedAt": 1797420884517
+            },
+            {
+              "id": "x9bOW4NZpNWS",
+              "text": "[AGY] Generative UI Surface (채팅 인라인 · 독립 HTML 인터랙티브 위젯)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797420884517,
+              "updatedAt": 1797420884517
+            },
+            {
+              "id": "wFB16HfybOnz",
+              "text": "[AGY] Shared Headless Runtime & SDK (IDE · App 2.0 · CLI · Python SDK 단일 런타임 공유)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797420884517,
+              "updatedAt": 1797420884517
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1797420181012,
+          "updatedAt": 1797420884517
+        }
+      ],
+      "isFolded": false,
+      "createdAt": 1797410190451,
+      "updatedAt": 1797420181012
+    },
+    {
+      "id": "4kS7SShiVtu8",
+      "text": "harvest Contracts",
+      "children": [
+        {
+          "id": "TZuxKeJqSFdR",
+          "text": "[JLAB] IRenderService / IRendererProvider (IRenderMimeRegistry 파사드 · mimeType × surface × rank)",
+          "children": [
+            {
+              "id": "nS5GhREiJTuK",
+              "text": "MarkdownRenderer (text/markdown — 서술형 · 인라인 · 위키링크 · 코드블록)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797422374257,
+              "updatedAt": 1797422374257
+            },
+            {
+              "id": "GVqWZfKpOwlK",
+              "text": "OutlineRenderer (vnd.vibe.outline — 계층 트리 · 접기 · 노드 메모 · 트리 Diff)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797422374257,
+              "updatedAt": 1797422374257
+            },
+            {
+              "id": "mA6QVHqXHkTZ",
+              "text": "PdfRenderer (application/pdf — 페이지 캔버스 · #p5 #bbox · 마킹 오버레이)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797422374257,
+              "updatedAt": 1797422374257
+            },
+            {
+              "id": "pxfinAVP95Zc",
+              "text": "WebClipRenderer (vnd.vibe.vclip — 스냅샷 · 캡처 타일 · 마킹)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797422374257,
+              "updatedAt": 1797422374257
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1797422374257,
+          "updatedAt": 1797422374257
+        },
+        {
+          "id": "3rNBMjKeI993",
+          "text": "[VSC] ITestService / ITestResultService (TestController · TestItem 트리 · TestRun · Pass/Fail/Coverage · 선택 재실행)",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1797422374257,
+          "updatedAt": 1797422374257
+        },
+        {
+          "id": "Y39ILMmfjTkE",
+          "text": "조합 대응 확인 (신규 Contract 불필요)",
+          "children": [
+            {
+              "id": "Z102sw0cVXn1",
+              "text": "Lint → IConfigurationService + ITaskService / [AGY] Lifecycle Hooks(PostToolUse) + IMarkerService",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797422374257,
+              "updatedAt": 1797422374257
+            },
+            {
+              "id": "vSztpmspex9f",
+              "text": "TOML → 직렬화 포맷 (IConfigurationService · [AGY] Customization System · ITextFileService)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797422374257,
+              "updatedAt": 1797422374257
+            },
+            {
+              "id": "U06Snbu5HV78",
+              "text": "Agent-Tool Test 자동화 → ILanguageModelToolsService / IMcpService + [AGY] Terminal Sandbox + ITestService + [AGY] Lifecycle Hooks",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797422374257,
+              "updatedAt": 1797422374257
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1797422374257,
+          "updatedAt": 1797422374257
+        }
+      ],
+      "isFolded": true,
+      "createdAt": 1797422329633,
+      "updatedAt": 1797422374257
+    }
+  ],
+  "defaultView": "bullets",
+  "createdAt": 1797407834628,
+  "updatedAt": 1797426739817
+}

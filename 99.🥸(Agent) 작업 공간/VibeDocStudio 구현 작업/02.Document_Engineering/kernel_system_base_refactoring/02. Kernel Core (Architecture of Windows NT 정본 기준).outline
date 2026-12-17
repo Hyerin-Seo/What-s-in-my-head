@@ -1,0 +1,694 @@
+{
+  "version": "1.0.0",
+  "id": "PJblz4T7xUD1",
+  "title": "02. Kernel Core (Architecture of Windows NT 정본 기준)",
+  "rootNodes": [
+    {
+      "id": "Y7TSNPjDReTv",
+      "text": "1. Executive (커널 상단 전담 매니저 — ntoskrnl.exe 상단)",
+      "children": [
+        {
+          "id": "efIgIaDEqey7",
+          "text": "1-1. Object Manager (객체 · 핸들 통합 관리자) |",
+          "children": [
+            {
+              "id": "VYIMUN1WquWH",
+              "text": "역할 | 모든 워크스페이스 자원(파일 · 불릿 · PDF 영역 · 세션 · 락)을 단일 객체 핸들(SpatialAnchor)로 통합 관리",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797348132557,
+              "updatedAt": 1797348132557
+            },
+            {
+              "id": "VQmhnLAXfAoC",
+              "text": "핵심 책임 |",
+              "children": [
+                {
+                  "id": "4o65QT58CJs4",
+                  "text": "자원 네임스페이스 해석 및 핸들(ID · 경로 · baseHash) 발급",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797348132557,
+                  "updatedAt": 1797348132557
+                },
+                {
+                  "id": "HDz5zRiFAeFg",
+                  "text": "객체 참조 수명 추적 및 종료 시 잔여 핸들/락 일괄 회수",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797348132557,
+                  "updatedAt": 1797348132557
+                },
+                {
+                  "id": "aaCn2nvTJP6g",
+                  "text": "모든 하위 매니저가 공통 보안/네임스페이스 규칙을 재사용하도록 단일 관문 제공",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797348132557,
+                  "updatedAt": 1797348132557
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1797348132557,
+              "updatedAt": 1797348132557
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1797348132557,
+          "updatedAt": 1797348132557
+        },
+        {
+          "id": "9igXjdwzNeoU",
+          "text": "1-2. I/O Manager (IRP 파이프라인 — 표준 입출력 · 쓰기 중재자) |",
+          "children": [
+            {
+              "id": "A0HFqvKyNTlK",
+              "text": "역할 | 모든 Command(읽기 · 쓰기 · 패치 · 수집)를 표준 패킷(IRP)으로 포장해 필터·드라이버 스택 통과",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797348132557,
+              "updatedAt": 1797348132557
+            },
+            {
+              "id": "na1UvV3RWPoS",
+              "text": "표준 파이프라인 |",
+              "children": [
+                {
+                  "id": "QAQyVlSM3g6w",
+                  "text": "① Pre-Filter: Security Reference Monitor 보안/권한 검사",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797348132557,
+                  "updatedAt": 1797348132557
+                },
+                {
+                  "id": "krPSF9zlpBAW",
+                  "text": "② Lock 획득: 대상 경로·서브트리 락(shared_read | exclusive) + baseHash 검증",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797348132557,
+                  "updatedAt": 1797348132557
+                },
+                {
+                  "id": "P7ySsos3xaMQ",
+                  "text": "③ Driver 실행: FormatDriver · StorageDriver · IngestionDriver 호출",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797348132557,
+                  "updatedAt": 1797348132557
+                },
+                {
+                  "id": "QSRwdtVseT8h",
+                  "text": "④ Commit & Journal: FsJournal 롤백 스냅샷 기록(batchId 발급) 또는 Staged Proposal 저장",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797348132557,
+                  "updatedAt": 1797348132557
+                },
+                {
+                  "id": "HnxlZdhwKxsp",
+                  "text": "⑤ Post-Filter: FormatDriver.validate()(compileCheck · citationCheck · 린트) 자동 실행",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797348132557,
+                  "updatedAt": 1797348132557
+                },
+                {
+                  "id": "lk6UM8c2qwGJ",
+                  "text": "⑥ Effect 분리: for_llm(모델용 텍스트)과 effects[](KernelEffect) 분리 반환",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797348132557,
+                  "updatedAt": 1797348132557
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1797348132557,
+              "updatedAt": 1797348132557
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1797348132557,
+          "updatedAt": 1797348132557
+        },
+        {
+          "id": "XSuDkgyc8UF3",
+          "text": "1-3. Memory Manager (컨텍스트 격리 & 예산 관리자) |",
+          "children": [
+            {
+              "id": "OyKpbsJPNnVC",
+              "text": "역할 | 각 에이전트 프로세스에 독립된 컨텍스트 공간(가상 메모리)과 토큰 예산을 할당·격리",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797348132557,
+              "updatedAt": 1797348132557
+            },
+            {
+              "id": "7zrbtvxrAymz",
+              "text": "핵심 책임 |",
+              "children": [
+                {
+                  "id": "kgiD26nchDRX",
+                  "text": "0턴 결정적 사전 주입: 입력 SpatialAnchor 본문 · exists · baseHash · 폴더 스냅샷을 0토큰으로 선주입",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797348132557,
+                  "updatedAt": 1797348132557
+                },
+                {
+                  "id": "grdqdW6yqa7A",
+                  "text": "프로세스 메모리 격리: Subagent(Research 등)의 대량 컨텍스트가 Lead 컨텍스트를 오염시키지 못하게 차단",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797348132557,
+                  "updatedAt": 1797348132557
+                },
+                {
+                  "id": "doPjgera7ivp",
+                  "text": "토큰 · 라운드 · 타임아웃 예산 제어 (초과 시 CONTEXT_BUDGET_EXCEEDED · TOOL_LIMIT_EXCEEDED)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797348132557,
+                  "updatedAt": 1797348132557
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1797348132557,
+              "updatedAt": 1797348132557
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1797348132557,
+          "updatedAt": 1797348132557
+        },
+        {
+          "id": "Y2gGehLNXT0Z",
+          "text": "1-4. Cache Manager (열독 · 파생 인덱스 캐시 관리자) |",
+          "children": [
+            {
+              "id": "ZBKTx8yHtGny",
+              "text": "역할 | 동일 턴·세션 내 중복 파일 조회와 불필요한 토큰 소비 차단",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797348132557,
+              "updatedAt": 1797348132557
+            },
+            {
+              "id": "ee6aastcnLK2",
+              "text": "핵심 책임 |",
+              "children": [
+                {
+                  "id": "ZA4WGCWyfDz1",
+                  "text": "Turn Read Cache: 이미 열독·선주입된 경로+해시 재조회 시 원문 대신 1줄 캐시 포인터 반환",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797348132557,
+                  "updatedAt": 1797348132557
+                },
+                {
+                  "id": "jY2mvUJKVjz9",
+                  "text": "문서 파생 구조(아웃라인 트리 지도 · 메타 인덱스) 캐싱 및 쓰기 시 자동 무효화",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797348132557,
+                  "updatedAt": 1797348132557
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1797348132557,
+              "updatedAt": 1797348132557
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1797348132557,
+          "updatedAt": 1797348132557
+        },
+        {
+          "id": "WVOAfi0RR6Ss",
+          "text": "1-5. Process Manager (에이전트 Run · Session 수명 관리자) |",
+          "children": [
+            {
+              "id": "f4tvHcJ4Nbv1",
+              "text": "역할 | 설치된 에이전트(AgentManifest)를 실행 프로세스(Lead · Subagent)로 생성 · 감시 · 종료",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797348132557,
+              "updatedAt": 1797348132557
+            },
+            {
+              "id": "8nSpqJxCrynD",
+              "text": "핵심 책임 |",
+              "children": [
+                {
+                  "id": "ue1laS1ojJ1R",
+                  "text": "세션/Run 상태 머신 관리(queued · running · awaiting_approval · needs_review · interrupted · completed · error)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797348132557,
+                  "updatedAt": 1797348132557
+                },
+                {
+                  "id": "yhkJOpYIC19Z",
+                  "text": "부모 Lead ↔ 자식 Subagent 프로세스 트리 추적 (Spawn / Join)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797348132557,
+                  "updatedAt": 1797348132557
+                },
+                {
+                  "id": "DMVtlAOGw5Qd",
+                  "text": "탐색 예산(Explore Budget) 및 무한 루프 감지",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797348132557,
+                  "updatedAt": 1797348132557
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1797348132557,
+              "updatedAt": 1797348132557
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1797348132557,
+          "updatedAt": 1797348132557
+        },
+        {
+          "id": "BUX9izYa8QEw",
+          "text": "1-6. Security Reference Monitor (SRM — 보안 · 권한 · 승인 관문) |",
+          "children": [
+            {
+              "id": "AyuEKP48XlAu",
+              "text": "역할 | 모든 I/O와 객체 접근 직전에 마운트 경계 · 권한 정책 · 승인 여부를 강제 판정",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797348132557,
+              "updatedAt": 1797348132557
+            },
+            {
+              "id": "pXhhJtKfG9PM",
+              "text": "핵심 책임 |",
+              "children": [
+                {
+                  "id": "eoenRWuZJjO2",
+                  "text": "Mount Boundary Guard: mountRoots 밖 경로 접근 시 즉시 MOUNT_DENIED 차단",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797348132557,
+                  "updatedAt": 1797348132557
+                },
+                {
+                  "id": "AHmoXABlHXLG",
+                  "text": "Policy Gate: PermissionMode(ask | auto-stage | plan) × RiskLevel(read | stage | write) 판정",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797348132557,
+                  "updatedAt": 1797348132557
+                },
+                {
+                  "id": "f5g4UDtH7eHT",
+                  "text": "Approval Gate: 승인 필요 시 실행 일시정지 → ApprovalRequest 송출 → ApprovalDecision 수신 후 재개/거부",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797348132557,
+                  "updatedAt": 1797348132557
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1797348132557,
+              "updatedAt": 1797348132557
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1797348132557,
+          "updatedAt": 1797348132557
+        },
+        {
+          "id": "SuQmhfSIC5dD",
+          "text": "1-7. Configuration Manager (Registry — 등록 장부 관리자) |",
+          "children": [
+            {
+              "id": "04RkNlv5REL4",
+              "text": "역할 | 설치된 에이전트 · 드라이버 · 스킬의 매니페스트 장부(Registry)를 로드 · 검증 · 조회",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797348132557,
+              "updatedAt": 1797348132557
+            },
+            {
+              "id": "zMgfAjQnP03l",
+              "text": "핵심 책임 |",
+              "children": [
+                {
+                  "id": "trt6zyiFLM3w",
+                  "text": "AgentManifest 스키마 검증 및 등록 목록 관리",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797348132557,
+                  "updatedAt": 1797348132557
+                },
+                {
+                  "id": "zuAhGMBNCKas",
+                  "text": "확장자별 FormatDriver · LlmDriver · StorageDriver 바인딩 조회",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797348132557,
+                  "updatedAt": 1797348132557
+                },
+                {
+                  "id": "DGVNrLlXAbXM",
+                  "text": "온디맨드 SKILL.md 메타 목차(이름 + 1줄 설명) 제공",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797348132557,
+                  "updatedAt": 1797348132557
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1797348132557,
+              "updatedAt": 1797348132557
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1797348132557,
+          "updatedAt": 1797348132557
+        },
+        {
+          "id": "cprIo5qcg7ZU",
+          "text": "1-8. LPC / ALPC (IPC — 프로세스 간 통신 & 이벤트 브로커) |",
+          "children": [
+            {
+              "id": "fkrAvd01iNJ9",
+              "text": "역할 | 격리된 에이전트 프로세스 간 위임 통신과 외부 백엔드 브로커로의 실시간 이펙트 송출",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797348132557,
+              "updatedAt": 1797348132557
+            },
+            {
+              "id": "a3AX1eCtFJiU",
+              "text": "핵심 책임 |",
+              "children": [
+                {
+                  "id": "pxeHK9qOan9i",
+                  "text": "Lead ↔ Subagent 간 HandoffPacket 위임 · 진행 보고 · 압축 요약/산출물 좌표 합류",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797348132557,
+                  "updatedAt": 1797348132557
+                },
+                {
+                  "id": "PgREV0GBumjV",
+                  "text": "모든 프로세스가 생성한 KernelEffect 5종을 TransportDriver로 즉시 송출 (클라이언트 비의존)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797348132557,
+                  "updatedAt": 1797348132557
+                },
+                {
+                  "id": "Fc1eceJ7vGVe",
+                  "text": "실행 원장(RunTrace: runId · parentRunId · tool · ms · tokens · effects) 관측 기록",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797348132557,
+                  "updatedAt": 1797348132557
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1797348132557,
+              "updatedAt": 1797348132557
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1797348132557,
+          "updatedAt": 1797348132557
+        },
+        {
+          "id": "M4AzDPlYjbOD",
+          "text": "1-9. Plug and Play (PnP) Manager (동적 도구 · 드라이버 마운트) |",
+          "children": [
+            {
+              "id": "8j6L1jU9WL7p",
+              "text": "역할 | 매 세션/요청마다 필요한 드라이버와 도구만 동적으로 장착 · 해제",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797348132557,
+              "updatedAt": 1797348132557
+            },
+            {
+              "id": "bXM7rtDXecTo",
+              "text": "핵심 책임 |",
+              "children": [
+                {
+                  "id": "A7qgfxa9dy77",
+                  "text": "첨부 SpatialAnchor 확장자 및 AgentManifest.uses 선언 기반으로 허용 도구만 마운트",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797348132557,
+                  "updatedAt": 1797348132557
+                },
+                {
+                  "id": "tAaNPQSiBbcs",
+                  "text": "1 기능 = 1 정본 도구 보장 (중복 파일 읽기/조회 도구 충돌 차단)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797348132557,
+                  "updatedAt": 1797348132557
+                },
+                {
+                  "id": "9X3o2UCb7MaJ",
+                  "text": "새 에이전트 · 확장자 드라이버 추가 시 커널 수정 없이 동적 등록/탈착",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797348132557,
+                  "updatedAt": 1797348132557
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1797348132557,
+              "updatedAt": 1797348132557
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1797348132557,
+          "updatedAt": 1797348132557
+        },
+        {
+          "id": "mZcX2NnXEtAL",
+          "text": "1-10. Intent Router [AI 전용 확장] |",
+          "children": [
+            {
+              "id": "AC1GhAfyoog8",
+              "text": "역할 | 자연어 요청을 분석해 실행 모드와 필요한 에이전트/드라이버를 Process · PnP Manager에 지시",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797348132557,
+              "updatedAt": 1797348132557
+            },
+            {
+              "id": "EMvR30DiF0dG",
+              "text": "2단 판정 |",
+              "children": [
+                {
+                  "id": "bXtoSEizhmjF",
+                  "text": "1차 하드 시그널(O(1)): 첨부 SpatialAnchor 타입 기반 즉시 바인딩",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797348132557,
+                  "updatedAt": 1797348132557
+                },
+                {
+                  "id": "ONJayXYCwgjO",
+                  "text": "2차 경량 분류(Pre-Router): direct_chat(도구 0개) · workspace_single(Lead 단독) · orchestrated_a2a(Lead + Subagent) 판정",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797348132557,
+                  "updatedAt": 1797348132557
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1797348132557,
+              "updatedAt": 1797348132557
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1797348132557,
+          "updatedAt": 1797348132557
+        },
+        {
+          "id": "ubVw9C1LFC7x",
+          "text": "※ Windows NT Executive 제외 항목 |",
+          "children": [
+            {
+              "id": "3UGYbH3ddC10",
+              "text": "Power Manager | 물리 배터리/절전 불필요 (토큰 · 비용 예산은 Memory/Process Manager에 포함)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797348132557,
+              "updatedAt": 1797348132557
+            },
+            {
+              "id": "aPoo5ASIM2po",
+              "text": "Windowing / GDI (win32k.sys) | 헤드리스 커널 원칙 — UI 렌더링은 clients/ 전담, 커널은 KernelEffect만 송출",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797348132557,
+              "updatedAt": 1797348132557
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1797348132557,
+          "updatedAt": 1797348132557
+        }
+      ],
+      "isFolded": false,
+      "createdAt": 1797348132557,
+      "updatedAt": 1797348132557
+    },
+    {
+      "id": "FRg4RmcfYIyy",
+      "text": "2. Kernel (하단 저수준 코어 — ntoskrnl.exe 하단)",
+      "children": [
+        {
+          "id": "khWEFS3QU2xA",
+          "text": "2-1. Thread / Slot Scheduler (실행 스케줄러) |",
+          "children": [
+            {
+              "id": "KU56jC9NiHQA",
+              "text": "maxConcurrentRuns 동시 실행 슬롯 제어 및 FIFO 대기열(pump)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797348132557,
+              "updatedAt": 1797348132557
+            },
+            {
+              "id": "ThpymEZWmFVE",
+              "text": "승인 대기(awaiting_approval) 상태는 슬롯 미점유 — 타 작업 블로킹 방지",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797348132557,
+              "updatedAt": 1797348132557
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1797348132557,
+          "updatedAt": 1797348132557
+        },
+        {
+          "id": "Dir4tN4dtYi8",
+          "text": "2-2. Synchronization & Lock Core (동기화 · 락 코어) |",
+          "children": [
+            {
+              "id": "AuoeFHjt8WYT",
+              "text": "파일 · 서브트리 단위 공유 읽기(shared_read) 및 독점 쓰기(exclusive) 락 직렬화",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797348132557,
+              "updatedAt": 1797348132557
+            },
+            {
+              "id": "lxLS5FwYuFq1",
+              "text": "baseHash 낙관적 동시성 검증 및 만료 락 자동 회수",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797348132557,
+              "updatedAt": 1797348132557
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1797348132557,
+          "updatedAt": 1797348132557
+        },
+        {
+          "id": "KFLzow7Mx8oo",
+          "text": "2-3. Exception & Cancellation Dispatch (예외 · 취소 전파) |",
+          "children": [
+            {
+              "id": "5jyePCHvIGul",
+              "text": "부모 Run 취소(interrupt) 시 하위 Subagent 프로세스 일괄 취소 전파",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797348132557,
+              "updatedAt": 1797348132557
+            },
+            {
+              "id": "z6tAWd82QsWg",
+              "text": "배치 쓰기 실패 시 FsJournal 기반 자동 롤백 및 표준 ErrorCode 변환",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797348132557,
+              "updatedAt": 1797348132557
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1797348132557,
+          "updatedAt": 1797348132557
+        }
+      ],
+      "isFolded": false,
+      "createdAt": 1797348132557,
+      "updatedAt": 1797348132557
+    },
+    {
+      "id": "oF5IFQAZIYdO",
+      "text": "3. Device Drivers (하부 드라이버 계층 — 확장자 · 저장소 · 수집 · 전송)",
+      "children": [
+        {
+          "id": "MmcIwTaPkSST",
+          "text": "3-1. Format Drivers | .outline · .md · .ref · .base 확장자별 파싱 · 패치 · 컴파일 검증 코덱",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1797348132557,
+          "updatedAt": 1797348132557
+        },
+        {
+          "id": "kgvnUHmToo96",
+          "text": "3-2. Storage Drivers | LocalFsDriver(로컬 볼트) ↔ CloudVaultDriver(S3 · 분산 DB)",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1797348132557,
+          "updatedAt": 1797348132557
+        },
+        {
+          "id": "UxeUo5Rw1eOB",
+          "text": "3-3. Ingestion Drivers | 웹 크롤러 · PDF/DocStruct 구조 복구 엔진",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1797348132557,
+          "updatedAt": 1797348132557
+        },
+        {
+          "id": "uUwp1fWUQkc1",
+          "text": "3-4. Transport Drivers | LocalSseDriver(로컬 SSE · 메모리 큐) ↔ DistributedBrokerDriver(Redis/Kafka · WebSocket · 모바일 푸시)",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1797348132557,
+          "updatedAt": 1797348132557
+        }
+      ],
+      "isFolded": false,
+      "createdAt": 1797348132557,
+      "updatedAt": 1797348132557
+    },
+    {
+      "id": "8mJGjYtZOs8W",
+      "text": "4. HAL (Hardware Abstraction Layer — hal.dll 대응)",
+      "children": [
+        {
+          "id": "hVhL6Tn6KW14",
+          "text": "4-1. LLM Drivers | agy acp · Gemini API · Claude · GPT · 로컬 오픈웨이트 모델 차이를 단일 run_turn() 계약으로 흡수",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1797348132557,
+          "updatedAt": 1797348132557
+        }
+      ],
+      "isFolded": false,
+      "createdAt": 1797348132557,
+      "updatedAt": 1797348132557
+    }
+  ],
+  "defaultView": "bullets",
+  "createdAt": 1797348132557,
+  "updatedAt": 1797348132557
+}

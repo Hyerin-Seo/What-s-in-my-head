@@ -1,0 +1,349 @@
+{
+  "version": "1.0.0",
+  "id": "jxDAVVGJ4FOv",
+  "title": "02. Kernel Core (커널 속면 메커니즘)",
+  "rootNodes": [
+    {
+      "id": "UcumMfRV1Hm0",
+      "text": "1. 요청 처리 6단계 파이프라인 (End-to-End Request Pipeline)",
+      "children": [
+        {
+          "id": "HXqdpoSLWzqn",
+          "text": "Stage 1. 0턴 결정적 사전 주입 (Zero-Turn Context Pre-fetch) |",
+          "children": [
+            {
+              "id": "zx6rB0F4W0q0",
+              "text": "목적 | 사용자가 @멘션·드래그로 이미 지정한 대상을 모델이 도구로 재탐색하는 낭비 제거 (실측 Turn 1의 R1~R3 15회 중복 탐색 해소)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797346830542,
+              "updatedAt": 1797346830542
+            },
+            {
+              "id": "8aq7NqVHa5MM",
+              "text": "동작 | 커널 코드(0토큰 · ~10ms)가 입력 SpatialAnchor[]를 FormatDriver로 선해소 → 대상 본문 · exists 플래그 · baseHash · 소속 폴더 1장 스냅샷을 첫 턴 컨텍스트에 자동 주입",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797346830542,
+              "updatedAt": 1797346830542
+            },
+            {
+              "id": "q1JCjWRbZCgz",
+              "text": "중복 방어 | 선주입된 경로·해시는 Turn Read Cache에 기록해 모델이 같은 대상을 재조회 시 1줄 캐시 포인터 반환",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797346830542,
+              "updatedAt": 1797346830542
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1797346830542,
+          "updatedAt": 1797346830542
+        },
+        {
+          "id": "Od6IIJ6t7EfX",
+          "text": "Stage 2. 2단 라우팅 & 동적 도구 마운트 (Routing & Dynamic Mount) |",
+          "children": [
+            {
+              "id": "ACw6DmfA3cjV",
+              "text": "1차 하드 시그널 라우팅 (코드 O(1)) | 첨부된 SpatialAnchor의 확장자·표면 기준으로 해당 FormatDriver 도구만 탑재 (미첨부 .vdoc/.ref 도구 미탑재 → 초기 56K → ~10~15K 토큰 감축)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797346830542,
+              "updatedAt": 1797346830542
+            },
+            {
+              "id": "Zd8wFQJSk9dH",
+              "text": "2차 경량 의도 분류 (Pre-Router) | 자유 발화 시 초경량 모델(예: Gemini-3.5-flash-lite)로 3모드 판정 — direct_chat(도구 0개) · workspace_single(Lead 단독) · orchestrated_a2a(Lead + Subagent 위임 핸들 활성화)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797346830542,
+              "updatedAt": 1797346830542
+            },
+            {
+              "id": "xyaJpyoVDkkI",
+              "text": "도구 단일화 원칙 (1 기능 = 1 정본 도구) | 마운트 세션에서 중복 파일 도구(agy 내장 read_file vs ws_read · ws_glob vs vf_stat) 충돌 차단, 온디맨드 SKILL.md는 이름+1줄 목차만 선주입",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797346830542,
+              "updatedAt": 1797346830542
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1797346830542,
+          "updatedAt": 1797346830542
+        },
+        {
+          "id": "tCUNNJGbbWBl",
+          "text": "Stage 3. 진입 관문 — 보안 훅 & 동시성 락 (IRP Pre-Filter & Lock Manager) |",
+          "children": [
+            {
+              "id": "mi0BgIpEWO4z",
+              "text": "Pre-Tool Hook (Security Reference Monitor) | 마운트 경계 밖 경로 즉시 DENY(MOUNT_DENIED) · PermissionMode(ask | auto-stage | plan) × RiskLevel(read | stage | write) 정책 검사",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797346830542,
+              "updatedAt": 1797346830542
+            },
+            {
+              "id": "vvYsQKueuAEd",
+              "text": "리소스 락 (Lock Manager) | 파일·서브트리 단위 공유 읽기(shared_read) · 독점 쓰기(exclusive) 락 관리 — 병렬 프로세스 동시 수정 시 선행 직렬화 + baseHash 낙관적 검증 이중 방어",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797346830542,
+              "updatedAt": 1797346830542
+            },
+            {
+              "id": "3bebRZyRPCwi",
+              "text": "현행 대응 (As-Is) | apps/api/state/assistant/workspace/hook.jsonl (마운트 가드) + baseHash 사후 검증 → 커널 선행 락 레이어 보강",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797346830542,
+              "updatedAt": 1797346830542
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1797346830542,
+          "updatedAt": 1797346830542
+        },
+        {
+          "id": "ISqr7E7ewIJt",
+          "text": "Stage 4. 실행 & Subagent 프로세스 오케스트레이션 (Process Scheduler & IPC) |",
+          "children": [
+            {
+              "id": "AIpM18VMKJoK",
+              "text": "단일 Lead 루프 (자유 탐색 완주력 유지) | 밀결합 워크스페이스 작업(vault-fs · outline · md)은 Lead 컨텍스트 안에서 자유 탐색·자가 수정 완주 + 탐색 예산(Explore Budget) 및 라운드 상한 감시",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797346830542,
+              "updatedAt": 1797346830542
+            },
+            {
+              "id": "AwwRyJN0SPni",
+              "text": "Subagent 프로세스 격리 (Spawn / Join) | 컨텍스트 오염이 큰 무거운 작업(Research 크롤링 · Reference 대량 분석 · Ingestion 파싱)은 독립 프로세스(독립 컨텍스트 + 전용 도구)로 spawn",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797346830542,
+              "updatedAt": 1797346830542
+            },
+            {
+              "id": "foIoA0oGemDr",
+              "text": "컨텍스트 격리 규칙 | Subagent가 내부에서 20만 토큰을 태워도 Lead 컨텍스트에는 HandoffPacket 응답(압축 요약 + 산출물 좌표)만 반환",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797346830542,
+              "updatedAt": 1797346830542
+            },
+            {
+              "id": "CwN5o9uRLYhT",
+              "text": "병렬 슬롯 · 취소 전파 | maxConcurrentRuns 슬롯 제어 · FIFO 대기열(승인 대기는 슬롯 미점유) · 부모 run 중단 시 자식 Subagent 일괄 cancellation 전파",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797346830542,
+              "updatedAt": 1797346830542
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1797346830542,
+          "updatedAt": 1797346830542
+        },
+        {
+          "id": "BSXpoK5ueXpb",
+          "text": "Stage 5. 트랜잭션 쓰기 · Undo 저널 · 자동 Post-Hook 검증 (Commit & Verify) |",
+          "children": [
+            {
+              "id": "FPkzO71EF4Rj",
+              "text": "원자적 쓰기 & FsJournal | 모든 파일 변경 Command는 실행 전 롤백 스냅샷을 FsJournal에 기록하고 batchId 발급 (오류 시 자동 롤백, 완료 후 1클릭 Undo)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797346830542,
+              "updatedAt": 1797346830542
+            },
+            {
+              "id": "Wvr5clwQct7F",
+              "text": "Staged Proposal 분리 | write 위험도 또는 auto-stage 모드 변경안은 원본 덮어쓰기 대신 proposals/ 저장소에 baseHash와 함께 스테이징",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797346830542,
+              "updatedAt": 1797346830542
+            },
+            {
+              "id": "hnUrnTJ0NnrP",
+              "text": "자동 Post-Hook 검증 | ol_propose_patch 등 쓰기 직후 커널이 FormatDriver.validate()(compileCheck · citationCheck · 린트)를 자동 실행 — LLM에게 별도 클라이언트 도구 왕복(Turn 3)을 시키지 않음",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797346830542,
+              "updatedAt": 1797346830542
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1797346830542,
+          "updatedAt": 1797346830542
+        },
+        {
+          "id": "pCKBT7NIg49E",
+          "text": "Stage 6. 이펙트 브로커 & 관측 (KernelEffect Broker & Telemetry) |",
+          "children": [
+            {
+              "id": "wAnViSJxhJ5o",
+              "text": "실시간 이펙트 송출 | 모든 도구·Subagent 실행 결과를 for_llm(모델용 텍스트)과 effects[](프론트용 KernelEffect 5종)로 분리해 턴 종료를 기다리지 않고 TransportDriver로 즉시 송출",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797346830542,
+              "updatedAt": 1797346830542
+            },
+            {
+              "id": "KaADaSbfCS72",
+              "text": "클라이언트 비의존성 | 커널은 데스크톱·웹·모바일 중 누가 붙었는지 모르고 백엔드 브로커로만 발행",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797346830542,
+              "updatedAt": 1797346830542
+            },
+            {
+              "id": "b2NaCclUbBR3",
+              "text": "실행 관측 로그 | runId · parentRunId · agentId · tool · ms · tokens · effects를 구조화 원장(RunTrace)으로 기록",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797346830542,
+              "updatedAt": 1797346830542
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1797346830542,
+          "updatedAt": 1797346830542
+        }
+      ],
+      "isFolded": false,
+      "createdAt": 1797346830542,
+      "updatedAt": 1797346830542
+    },
+    {
+      "id": "Mb3bONgRqAzJ",
+      "text": "2. 커널 내부 상태 관리자 (Kernel Subsystems — Windows Executive 대응)",
+      "children": [
+        {
+          "id": "hoSVzT953LLZ",
+          "text": "Registry Manager (Configuration Manager 대응) | 설치된 AgentManifest · FormatDriver · Storage/LlmDriver의 로드 · 검증 · 버전 조회 (장부 관리 전담)",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1797346830542,
+          "updatedAt": 1797346830542
+        },
+        {
+          "id": "8YcHxfArpLCF",
+          "text": "Process & Session Table (Process Manager 대응) | 활성 Run/Session 상태 머신(queued · running · awaiting_approval · needs_review · interrupted · completed · error) 및 부모-자식 프로세스 트리 관리",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1797346830542,
+          "updatedAt": 1797346830542
+        },
+        {
+          "id": "7SjgWECJ7XUP",
+          "text": "Resource Lock & Journal Table (Object · I/O Manager 대응) | 경로·노드별 활성 Lock 토큰 테이블 · FsJournal 배치 이력 · Staged Proposal 저장소 관리",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1797346830542,
+          "updatedAt": 1797346830542
+        },
+        {
+          "id": "wY1OvT0i2T2C",
+          "text": "Turn Read Cache (Cache Manager 대응) | 동일 턴·세션 내 이미 열독한 파일·서브트리의 해시 캐시 (불필요한 중복 토큰 소비 방지)",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1797346830542,
+          "updatedAt": 1797346830542
+        }
+      ],
+      "isFolded": false,
+      "createdAt": 1797346830542,
+      "updatedAt": 1797346830542
+    },
+    {
+      "id": "dr8pr4glGayj",
+      "text": "3. 현행 VibeDocStudio 코드와의 대응 지점 (As-Is 대조)",
+      "children": [
+        {
+          "id": "xo3Zd2f8yx7C",
+          "text": "현행 존재 (계승·정리 대상) |",
+          "children": [
+            {
+              "id": "JlmAE3VyFE5O",
+              "text": "apps/api/app/assistant/use_cases/assistant_service.py :: _drive() | Stage 4 감독 루프 및 Stage 6 이펙트 송출 모태",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797346830542,
+              "updatedAt": 1797346830542
+            },
+            {
+              "id": "iV1Pg6An1GZL",
+              "text": "apps/api/vibefs/ (hook · fs_journal · proposals) | Stage 3 보안 훅 · Stage 5 Undo/스테이징 모태",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797346830542,
+              "updatedAt": 1797346830542
+            },
+            {
+              "id": "iNVL4x9ufgDe",
+              "text": "packages/harness-kit/ | Registry 로더 및 게이트 검증 유틸",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797346830542,
+              "updatedAt": 1797346830542
+            },
+            {
+              "id": "igzyvA2IoXKh",
+              "text": "packages/ai-kernel/src/sessionRegistry.ts | 프론트 측 작업관리자 상태 머신·슬롯 규칙 참조 모델",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797346830542,
+              "updatedAt": 1797346830542
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1797346830542,
+          "updatedAt": 1797346830542
+        },
+        {
+          "id": "sWpHO960boMG",
+          "text": "현행 공백 (신규 구축 필요) |",
+          "children": [
+            {
+              "id": "Mu0AiSqHLGDQ",
+              "text": "Stage 1 · 2 | 0턴 @Anchor 사전 주입 · 경량 라우터 · 동적 팩 마운트 · 중복 도구 차단",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797346830542,
+              "updatedAt": 1797346830542
+            },
+            {
+              "id": "akkeiibnOKOh",
+              "text": "Stage 3 · 4 | 선행 경로/노드 락 테이블 · 독립 컨텍스트 Subagent spawn/join",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797346830542,
+              "updatedAt": 1797346830542
+            },
+            {
+              "id": "t8d1KuwK7bSw",
+              "text": "Stage 5 · 6 | 패치 직후 자동 Post-Hook compileCheck 흡수 · 실시간 KernelEffect 5종 브로커",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797346830542,
+              "updatedAt": 1797346830542
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1797346830542,
+          "updatedAt": 1797346830542
+        }
+      ],
+      "isFolded": false,
+      "createdAt": 1797346830542,
+      "updatedAt": 1797346830542
+    }
+  ],
+  "defaultView": "bullets",
+  "createdAt": 1797346830542,
+  "updatedAt": 1797346830542
+}

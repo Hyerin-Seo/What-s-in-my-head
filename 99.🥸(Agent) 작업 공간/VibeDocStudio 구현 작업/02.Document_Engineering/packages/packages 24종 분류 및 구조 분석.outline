@@ -1,0 +1,1079 @@
+{
+  "version": "1.0.0",
+  "id": "5JIp5ECmvp5P",
+  "title": "packages 24종 분류 및 구조 분석",
+  "rootNodes": [
+    {
+      "id": "VlW6KSFvxjQe",
+      "text": "As-Is 구조적 혼잡 원인 (3가지)",
+      "children": [
+        {
+          "id": "y9EynZCLdhjE",
+          "text": "1. 언어·런타임 혼재 | 프론트 TS(19개) · 백엔드 Python(3개) · 순수 데이터(1개) · TS+Py 혼합(1개)이 1뎁스에 평면 나열",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1797336663192,
+          "updatedAt": 1797336663192
+        },
+        {
+          "id": "Rb7PYyJZ5Yqf",
+          "text": "2. 과잉 미시 분할 | 파일 2~4개짜리 초소형 패키지(selection-core 2 · ai-inline 2 · ai-scope 3 · ai-composer 4 · canvas-state 4)가 독립 패키지로 난립",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1797336663192,
+          "updatedAt": 1797336663192
+        },
+        {
+          "id": "3FEXRctI3EBJ",
+          "text": "3. 기술 레이어 중심 분류의 한계 | docs/specs/package-layers.md가 foundation/schema/domain/ui/adapter 기술 층으로만 구분해 실제 기능 도메인 덩어리가 가려짐",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1797336663192,
+          "updatedAt": 1797336663192
+        }
+      ],
+      "isFolded": false,
+      "createdAt": 1797336663192,
+      "updatedAt": 1797336663192
+    },
+    {
+      "id": "qyb07WI2XEHt",
+      "text": "기능·도메인 기준 5대 묶음 (총 24개)",
+      "children": [
+        {
+          "id": "GzyuxAVYZ7vk",
+          "text": "1. Agent & Harness 축 (9개)",
+          "children": [
+            {
+              "id": "XLWPt7DegFWm",
+              "text": "공용 스펙 데이터 (언어 무관, 1개)",
+              "children": [
+                {
+                  "id": "hHEO9rRkOTxF",
+                  "text": "harness-packs |",
+                  "children": [
+                    {
+                      "id": "eZuF96C74ft8",
+                      "text": "성격 | 스펙 데이터 팩 (JSON 60 · MD 28 · Py 7)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336663192
+                    },
+                    {
+                      "id": "GRkTwIElui5U",
+                      "text": "역할 | 백엔드(Python)와 프론트(TS)가 공용으로 읽는 규칙·도구·문구·수치 SSOT",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336663192
+                    },
+                    {
+                      "id": "x8iIT4cBXtLT",
+                      "text": "비고 | form-scaffold 하위에 실행 .py 7개 오배치, TS 프론트·docstruct-engine은 harness-kit을 거치지 않고 직접 참조",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336663192
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1797336663192,
+                  "updatedAt": 1797336894963
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1797336894347,
+              "updatedAt": 1797336894963
+            },
+            {
+              "id": "fTmW47yKSQRU",
+              "text": "백엔드 Python 엔진·런타임 (2개 · ※ agent-core는 React 설정 UI 혼재)",
+              "children": [
+                {
+                  "id": "0Im02HEM8EBa",
+                  "text": "harness-kit |",
+                  "children": [
+                    {
+                      "id": "fx2UceX5gcvT",
+                      "text": "성격 | Python 하네스 엔진 (Py 8)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336663192
+                    },
+                    {
+                      "id": "kjuixXg8HA9j",
+                      "text": "역할 | stdlib 전용 팩 로더 · 프롬프트 조립 · 측정 · 게이트 검증",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336663192
+                    },
+                    {
+                      "id": "OJI2dweCZmjq",
+                      "text": "사용처 | apps/api · packages/docstruct-engine",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336663192
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1797336663192,
+                  "updatedAt": 1797336895112
+                },
+                {
+                  "id": "MNCrmzu6l3Xr",
+                  "text": "agent-core |",
+                  "children": [
+                    {
+                      "id": "A18ZnWZuHv8q",
+                      "text": "성격 | Python 백엔드 런타임 + 프론트 React 설정 UI 혼종 (Py 41 · .ts 6 · .tsx 2)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336899426
+                    },
+                    {
+                      "id": "bs5c8B5SILpj",
+                      "text": "역할 | 호스트 비의존 Agent 실행 생명주기 · 승인 · LLM 하네스 · 설정 UI",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336663192
+                    },
+                    {
+                      "id": "aMRGbYZahoSi",
+                      "text": "비고 | 현재 apps/api · apps/studio 3곳만 부분 참조하는 반휴면 상태 (apps/api/app/assistant + app/llm과 역할 이중화)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336663192
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1797336663192,
+                  "updatedAt": 1797336895266
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1797336894517,
+              "updatedAt": 1797336895266
+            },
+            {
+              "id": "agxcBCRoEOOP",
+              "text": "프론트 Headless 로직·어댑터 (순수 .ts · React 0, 3개)",
+              "children": [
+                {
+                  "id": "3UmpJWh3eLpH",
+                  "text": "ai-kernel |",
+                  "children": [
+                    {
+                      "id": "ytKBat3GLV01",
+                      "text": "성격 | TS AI 코어 (TS 12, React 비의존)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336663192
+                    },
+                    {
+                      "id": "S7tR5AyHUYz7",
+                      "text": "역할 | AI Composer · 인라인 AI 공용 엔진 클라이언트 · 이벤트 · 6종 레지스트리(tools/contexts/actions/entities/drops/sessions) · 세션 루프",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336663192
+                    },
+                    {
+                      "id": "nvgdtc2PmLcN",
+                      "text": "사용처 | apps/playground · apps/studio · ai-composer · ai-inline · ai-react · ai-vault",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336663192
+                    }
+                  ],
+                  "isFolded": false,
+                  "createdAt": 1797336663192,
+                  "updatedAt": 1797336895405
+                },
+                {
+                  "id": "vU5b4RJY7k89",
+                  "text": "ai-scope |",
+                  "children": [
+                    {
+                      "id": "nkksTOd9sm79",
+                      "text": "성격 | TS AI 작업 범위 순수 함수 (TS 3)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336663192
+                    },
+                    {
+                      "id": "wDX6wq1yom4i",
+                      "text": "역할 | 선택 · 페이지 · 문서 · 끔 범위 판별 규칙",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336663192
+                    },
+                    {
+                      "id": "84qwnnDgVQnl",
+                      "text": "사용처 | apps/playground · apps/studio · ai-vault",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336663192
+                    }
+                  ],
+                  "isFolded": false,
+                  "createdAt": 1797336663192,
+                  "updatedAt": 1797336895552
+                },
+                {
+                  "id": "Bl2i1PHVRUXH",
+                  "text": "ai-vault |",
+                  "children": [
+                    {
+                      "id": "mL0plqc6JSUp",
+                      "text": "성격 | TS 볼트-AI 어댑터 (TS 13)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336663192
+                    },
+                    {
+                      "id": "mDk9ud40z0Oy",
+                      "text": "역할 | AI(Composer · 에셋 AI)를 볼트 파일 모델에 연결 — 컨텍스트 제공자 · 클라이언트 도구 · 변경안 대기열 · 런타임",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336663192
+                    },
+                    {
+                      "id": "NaCOkaqtBhea",
+                      "text": "비고 | apps/playground 전용이며 14개 내부 @vibe/* 패키지를 끌어다 쓰는 거대 접합부",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336663192
+                    }
+                  ],
+                  "isFolded": false,
+                  "createdAt": 1797336663192,
+                  "updatedAt": 1797336895700
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1797336894661,
+              "updatedAt": 1797336895700
+            },
+            {
+              "id": "1zion76tT45b",
+              "text": "프론트 React UI 컴포넌트 (.tsx, 3개)",
+              "children": [
+                {
+                  "id": "QIbDwAMo8b5F",
+                  "text": "ai-react |",
+                  "children": [
+                    {
+                      "id": "J31b9du5Gch2",
+                      "text": "성격 | 프론트 React 공용 AI 컴포넌트·훅 (.tsx 9 · .ts 3)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336899571
+                    },
+                    {
+                      "id": "SpqbQxEhO6pX",
+                      "text": "역할 | Composer와 인라인 AI가 공통으로 쓰는 React 훅 및 UI 조각",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336663192
+                    },
+                    {
+                      "id": "l3rhkaUwSrQm",
+                      "text": "사용처 | apps/playground · apps/studio · ai-composer · ai-inline",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336663192
+                    }
+                  ],
+                  "isFolded": false,
+                  "createdAt": 1797336663192,
+                  "updatedAt": 1797336895839
+                },
+                {
+                  "id": "HIQpEAOmDoRb",
+                  "text": "ai-composer |",
+                  "children": [
+                    {
+                      "id": "Zn0bHS6Quu2m",
+                      "text": "성격 | 프론트 React AI Composer 패널 (.tsx 3 · .ts 1)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336899720
+                    },
+                    {
+                      "id": "OYVBBPd5gEmS",
+                      "text": "역할 | 사이드 패널 다중 턴 대화 · 도구 호출 카드 · 권한 모드",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336663192
+                    },
+                    {
+                      "id": "0Us5KnSGhwP2",
+                      "text": "사용처 | apps/playground · apps/studio (백엔드 대응: apps/api/app/assistant)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336663192
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1797336663192,
+                  "updatedAt": 1797336895994
+                },
+                {
+                  "id": "c8LocuRu9m5u",
+                  "text": "ai-inline |",
+                  "children": [
+                    {
+                      "id": "ndT8XOwGOyYM",
+                      "text": "성격 | 프론트 React 인라인 AI 카드 (.tsx 1 · .ts 1 — InlineComposerCard.tsx 단독)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336899868
+                    },
+                    {
+                      "id": "fRmPOO9ZBBac",
+                      "text": "역할 | 문서 대상 옆에 붙는 단발 작성 카드 (도구 0개, 단일 스트림)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336663192
+                    },
+                    {
+                      "id": "23omypMCNuuw",
+                      "text": "사용처 | apps/studio 전용 (apps/playground 미사용)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336663192
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1797336663192,
+                  "updatedAt": 1797336896144
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1797336894816,
+              "updatedAt": 1797336896144
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1797336663192,
+          "updatedAt": 1797336894816
+        },
+        {
+          "id": "PN6RB4N5RURm",
+          "text": "2. Workspace & Vault Shell 축 (5개)",
+          "children": [
+            {
+              "id": "CpaODMN5vpLG",
+              "text": "프론트 Headless 코어·포맷 (순수 .ts · React 0, 3개)",
+              "children": [
+                {
+                  "id": "PoushK9IQzQ5",
+                  "text": "vault-core |",
+                  "children": [
+                    {
+                      "id": "kgjsPYSG9KkB",
+                      "text": "성격 | TS 볼트 코어 (TS 8, React 비의존)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336663192
+                    },
+                    {
+                      "id": "fEM9hzQAxFvL",
+                      "text": "역할 | 호스트 비의존 볼트 파일시스템 포트 · 자연 정렬 · 이벤트 버스 · 메모리 어댑터",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336663192
+                    },
+                    {
+                      "id": "Z0JV5tQqJ1qp",
+                      "text": "사용처 | apps/playground · ai-vault · file-explorer · markdown-editor · outline-sync · vault-formats",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336663192
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1797336663192,
+                  "updatedAt": 1797336896600
+                },
+                {
+                  "id": "eR37YnGWrE6c",
+                  "text": "vault-formats |",
+                  "children": [
+                    {
+                      "id": "L3U1wAD6enIE",
+                      "text": "성격 | TS 볼트 파일 포맷 코덱·캐시 (TS 9, React 비의존)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336663192
+                    },
+                    {
+                      "id": "Fexdz1v488tE",
+                      "text": "역할 | .vdoc · .outline · .vasset · .vsyntax · .vstyle 읽기/쓰기 · vault:// 포인터 · 이름 변경 리라이트 · 경로별 문서 캐시",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336663192
+                    },
+                    {
+                      "id": "k7nkkWdQqDii",
+                      "text": "사용처 | apps/playground · ai-vault · canvas-state · outline-sync",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336663192
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1797336663192,
+                  "updatedAt": 1797336896774
+                },
+                {
+                  "id": "oPCHW1H9ojEO",
+                  "text": "selection-core |",
+                  "children": [
+                    {
+                      "id": "IwnMzcPvvif6",
+                      "text": "성격 | TS 공용 다중 선택 모델 (TS 2, React 비의존)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336663192
+                    },
+                    {
+                      "id": "Jcz3xAmEN22k",
+                      "text": "역할 | 2D · 트리 · 목록 공용 선택 집합 · 앵커 · 범위 · 토글 · 마키 적중 판정",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336663192
+                    },
+                    {
+                      "id": "F99LkOq7aDrd",
+                      "text": "사용처 | apps/playground · canvas-state · file-explorer · slot-canvas",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336663192
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1797336663192,
+                  "updatedAt": 1797336896918
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1797336896310,
+              "updatedAt": 1797336896918
+            },
+            {
+              "id": "k3xexwQaOFql",
+              "text": "프론트 Headless + React UI 일체형 (.ts + .tsx, 2개)",
+              "children": [
+                {
+                  "id": "8MWNDLJ4hflk",
+                  "text": "workspace-layout |",
+                  "children": [
+                    {
+                      "id": "eg1GkhIikbPB",
+                      "text": "성격 | 프론트 Headless 레이아웃 엔진 + React UI (.ts 8 · .tsx 2)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336900012
+                    },
+                    {
+                      "id": "KAVDLdERRKht",
+                      "text": "역할 | 옵시디언급 이진 분할 트리 · 멀티탭 · 스택탭 · 4방향 도킹 레이아웃",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336663192
+                    },
+                    {
+                      "id": "1hwsTNaE3H7V",
+                      "text": "사용처 | apps/playground · apps/studio · ai-vault",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336663192
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1797336663192,
+                  "updatedAt": 1797336897064
+                },
+                {
+                  "id": "hmyYGfveg1bZ",
+                  "text": "file-explorer |",
+                  "children": [
+                    {
+                      "id": "wlOXaheULREn",
+                      "text": "성격 | 프론트 Headless 파일 탐색기 + React UI (.ts 6 · .tsx 1)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336900188
+                    },
+                    {
+                      "id": "Z0ZMXfgusaHT",
+                      "text": "역할 | vault-core에 바인딩된 옵시디언급 파일 탐색기",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336663192
+                    },
+                    {
+                      "id": "hqnBBkS1PmzM",
+                      "text": "사용처 | apps/playground · ai-vault",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336663192
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1797336663192,
+                  "updatedAt": 1797336897202
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1797336896453,
+              "updatedAt": 1797336897202
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1797336663192,
+          "updatedAt": 1797336896453
+        },
+        {
+          "id": "7bez1ApqHGXD",
+          "text": "3. Document Editors & Views 축 (3개 + 외부 outliner)",
+          "children": [
+            {
+              "id": "8RsvQ56iosYw",
+              "text": "프론트 Headless 동기화 엔진 (순수 .ts · React 0, 1개)",
+              "children": [
+                {
+                  "id": "INTSgy71rrSB",
+                  "text": "outline-sync |",
+                  "children": [
+                    {
+                      "id": "Mvz98IOZ7aym",
+                      "text": "성격 | TS .outline ↔ .vdoc 동기화 엔진 (TS 8, React 비의존)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336663192
+                    },
+                    {
+                      "id": "bD2PeF5l9oy5",
+                      "text": "역할 | 지시자 컴파일 · 역동기화 · 바인딩 · 드러내기 요청 버스",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336663192
+                    },
+                    {
+                      "id": "3RoEbU1rqCuI",
+                      "text": "사용처 | apps/playground · ai-vault (※ .outline 에디터 본체 @vibe/outliner는 외부 패키지)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336663192
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1797336663192,
+                  "updatedAt": 1797336897715
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1797336897390,
+              "updatedAt": 1797336897715
+            },
+            {
+              "id": "GOhuR7fLRyMV",
+              "text": "프론트 Headless + React UI 일체형 에디터·뷰어 (.ts + .tsx, 2개)",
+              "children": [
+                {
+                  "id": "zGMLSAQaNdlP",
+                  "text": "markdown-editor |",
+                  "children": [
+                    {
+                      "id": "UXoj260necfF",
+                      "text": "성격 | 프론트 CodeMirror 6 엔진 + React 에디터 UI (.ts 8 · .tsx 3)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336900331
+                    },
+                    {
+                      "id": "bOHGFuZVRukj",
+                      "text": "역할 | CodeMirror 6 기반 .md 에디터 (Live Preview · Source · Reading · Frontmatter · [[Wikilinks]] · Callouts · Transclusion)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336663192
+                    },
+                    {
+                      "id": "8WA9T6p3jk2Q",
+                      "text": "사용처 | apps/playground",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336663192
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1797336663192,
+                  "updatedAt": 1797336897884
+                },
+                {
+                  "id": "Wq8C3f6f9TXj",
+                  "text": "ref-canvas |",
+                  "children": [
+                    {
+                      "id": "ntOVLLeBkS1o",
+                      "text": "성격 | 프론트 Block IR 엔진 + React 레퍼런스 캔버스 UI (.ts 8 · .tsx 4)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336900469
+                    },
+                    {
+                      "id": "u8q76jsKdfPg",
+                      "text": "역할 | 정규화 .ref 캔버스 · Block IR (IIIF + Docling) · 레퍼런스 핀/레이어/합의 UI",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336663192
+                    },
+                    {
+                      "id": "SL2v5BH0YfDC",
+                      "text": "사용처 | apps/playground · ai-vault",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336663192
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1797336663192,
+                  "updatedAt": 1797336898044
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1797336897561,
+              "updatedAt": 1797336898044
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1797336663192,
+          "updatedAt": 1797336897561
+        },
+        {
+          "id": "6Rwcr5wdB9P1",
+          "text": "4. .vdoc 조판 / 슬롯 캔버스 축 (5개)",
+          "children": [
+            {
+              "id": "uuGyRF22ED5A",
+              "text": "프론트 Headless 스키마·토큰·상태 (순수 .ts · React 0, 3개)",
+              "children": [
+                {
+                  "id": "K7J7mAZ8lfwX",
+                  "text": "vdoc-schema |",
+                  "children": [
+                    {
+                      "id": "MjOhf54V4Ppr",
+                      "text": "성격 | TS 문서 모델·연산 코어 (TS 102)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336663192
+                    },
+                    {
+                      "id": "nTVj8495I8XN",
+                      "text": "역할 | .vdoc 스키마 · 순수 편집 연산 · 인스펙터 프리셋",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336663192
+                    },
+                    {
+                      "id": "4yZ3vk1VQcQN",
+                      "text": "사용처 | apps/api · apps/playground · apps/studio · 내부 패키지 6개",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336663192
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1797336663192,
+                  "updatedAt": 1797336898502
+                },
+                {
+                  "id": "YmutR25h5Llg",
+                  "text": "style-core |",
+                  "children": [
+                    {
+                      "id": "Wz56YuOWzh0f",
+                      "text": "성격 | TS 스타일 토큰 코어 (TS 28)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336663192
+                    },
+                    {
+                      "id": "hZsQwQBKUL92",
+                      "text": "역할 | 문서·조판 공용 스타일 토큰 정의",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336663192
+                    },
+                    {
+                      "id": "QpSU7QSxiEEr",
+                      "text": "사용처 | apps/playground · ai-vault · slot-canvas · vault-formats · vdoc-schema",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336663192
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1797336663192,
+                  "updatedAt": 1797336898663
+                },
+                {
+                  "id": "jVrRPbVm0wja",
+                  "text": "canvas-state |",
+                  "children": [
+                    {
+                      "id": "cq5m592x2OFz",
+                      "text": "성격 | TS 캔버스 UI 상태 저장소 (TS 4, React 비의존)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336663192
+                    },
+                    {
+                      "id": "lMFAmhZ1WC2b",
+                      "text": "역할 | 작업 모드 · 활성 쪽 · 다중 선택 · 호버 · 숨김 · 스크롤 · 에셋 미리보기",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336663192
+                    },
+                    {
+                      "id": "Obj8ciQhWVpP",
+                      "text": "사용처 | apps/playground · ai-vault",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336663192
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1797336663192,
+                  "updatedAt": 1797336898822
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1797336898199,
+              "updatedAt": 1797336898822
+            },
+            {
+              "id": "dM8l3TA0MbHB",
+              "text": "프론트 React UI 에디터·캔버스 (.ts + .tsx, 2개)",
+              "children": [
+                {
+                  "id": "NgUvNBQCWjzv",
+                  "text": "slot-editor |",
+                  "children": [
+                    {
+                      "id": "DvO9GYXq3N1I",
+                      "text": "성격 | 프론트 슬롯 리치 텍스트 에디터 (.ts 9 · .tsx 1)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336900609
+                    },
+                    {
+                      "id": "sHheUAwAny4V",
+                      "text": "역할 | 캔버스 내부 개별 슬롯 편집기",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336663192
+                    },
+                    {
+                      "id": "myQz1QrRZlex",
+                      "text": "사용처 | apps/studio · slot-canvas",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336663192
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1797336663192,
+                  "updatedAt": 1797336898990
+                },
+                {
+                  "id": "NRpBom4N57Sd",
+                  "text": "slot-canvas |",
+                  "children": [
+                    {
+                      "id": "ZrGuHweOZPgV",
+                      "text": "성격 | 프론트 페이지·슬롯 캔버스 UI (.tsx 36 · .ts 7)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336900751
+                    },
+                    {
+                      "id": "HANC0Sx34jWZ",
+                      "text": "역할 | .vdoc 페이지/슬롯 캔버스 렌더링 및 마키 선택",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336663192
+                    },
+                    {
+                      "id": "xSH2todRWCRD",
+                      "text": "사용처 | apps/playground · apps/studio · ai-vault",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797336663192,
+                      "updatedAt": 1797336663192
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1797336663192,
+                  "updatedAt": 1797336899144
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1797336898348,
+              "updatedAt": 1797336899144
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1797336663192,
+          "updatedAt": 1797336898348
+        },
+        {
+          "id": "lNYEMVJ6uqPL",
+          "text": "5. Python 문서 수집·파싱 엔진 축 (2개 · 순수 백엔드 .py 100%)",
+          "children": [
+            {
+              "id": "S8wuN5vlQp0h",
+              "text": "docstruct-engine |",
+              "children": [
+                {
+                  "id": "fPAaZCdG7Ow5",
+                  "text": "성격 | Python 문서 구조 복구 엔진 (Py 78)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797336663192,
+                  "updatedAt": 1797336663192
+                },
+                {
+                  "id": "9BNw3e46GoNZ",
+                  "text": "역할 | PageIR / DocIR 구조 복구 · 불변식 검사 · HTML/IR 재조정 · TEDS/NED 검증",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797336663192,
+                  "updatedAt": 1797336663192
+                },
+                {
+                  "id": "R8325amb5U92",
+                  "text": "사용처 | apps/api · packages/harness-packs(참조)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797336663192,
+                  "updatedAt": 1797336663192
+                }
+              ],
+              "isFolded": true,
+              "createdAt": 1797336663192,
+              "updatedAt": 1797336663192
+            },
+            {
+              "id": "2BDbLZREjpA5",
+              "text": "webpage-fidelity-engine |",
+              "children": [
+                {
+                  "id": "NJRiaBqnZinj",
+                  "text": "성격 | Python 웹페이지 추출·조립 엔진 (Py 35)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797336663192,
+                  "updatedAt": 1797336663192
+                },
+                {
+                  "id": "LctdpJNpx14z",
+                  "text": "역할 | 웹페이지 DOM/CSS 추출 · 사이트 프로파일 정규화 · 페이지네이션 · .vdoc 조립",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797336663192,
+                  "updatedAt": 1797336663192
+                },
+                {
+                  "id": "KjWueEySwdML",
+                  "text": "사용처 | apps/api",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797336663192,
+                  "updatedAt": 1797336663192
+                }
+              ],
+              "isFolded": true,
+              "createdAt": 1797336663192,
+              "updatedAt": 1797336663192
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1797336663192,
+          "updatedAt": 1797336899288
+        }
+      ],
+      "isFolded": false,
+      "createdAt": 1797336663192,
+      "updatedAt": 1797336663192
+    },
+    {
+      "id": "XuRI8QtidfYi",
+      "text": "To-Be 재편 및 정리 기준 (3가지)",
+      "children": [
+        {
+          "id": "GgctWrbntmJP",
+          "text": "1. 런타임 경계 분리 (TS vs Python vs Shared Spec) |",
+          "children": [
+            {
+              "id": "roU5cSumBEBc",
+              "text": "공유 스펙·계약 | harness-packs (실행 .py 7개 제거하여 순수 데이터 팩으로 정화)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797336663192,
+              "updatedAt": 1797336663192
+            },
+            {
+              "id": "aFj52OlBhJmq",
+              "text": "Python 엔진군 | harness-kit · docstruct-engine · webpage-fidelity-engine · (agent-core 거취 결정)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797336663192,
+              "updatedAt": 1797336663192
+            },
+            {
+              "id": "2E9wBIVH24i8",
+              "text": "프론트 TS 패키지군 | Workspace/Vault · Editors · AI 프론트 · (.vdoc 옵션 축)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797336663192,
+              "updatedAt": 1797336663192
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1797336663192,
+          "updatedAt": 1797336663192
+        },
+        {
+          "id": "TTFoHuU9TO6Z",
+          "text": "2. 과잉 미시 분할 통폐합 후보 |",
+          "children": [
+            {
+              "id": "DjCHRhFynlXi",
+              "text": "AI 프론트 6개 → 2~3개 축소 검토 | ai-scope(3) · ai-inline(2) · ai-composer(4) 단독 패키지 유지 실익 약함 (ai-kernel + ai-ui + ai-vault 검토)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797336663192,
+              "updatedAt": 1797336663192
+            },
+            {
+              "id": "OuAIwkYo5esV",
+              "text": "초소형 UI 상태·유틸 | selection-core(2) · canvas-state(4) 단독 패키지 유지 비용 대비 실익 재검토",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797336663192,
+              "updatedAt": 1797336663192
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1797336663192,
+          "updatedAt": 1797336663192
+        },
+        {
+          "id": "X1Grc5VVGGyO",
+          "text": "3. 스펙 축소 및 중복 해소 의사결정 포인트 |",
+          "children": [
+            {
+              "id": "ngXhcHkKogmF",
+              "text": ".vdoc 조판 축 격리 판단 | 마크다운·아웃라인 코어 IDE 기준, 4번 조판 축 5개 + outline-sync + webpage-fidelity-engine을 옵션/축소 라인으로 일괄 관리",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797336663192,
+              "updatedAt": 1797336663192
+            },
+            {
+              "id": "gJyTh2HD0Q8P",
+              "text": "agent-core 거취 결정 | 반휴면 상태인 agent-core를 폐기할지, apps/api/app/assistant + app/llm을 통합 이관할지 방향 확정 필요",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797336663192,
+              "updatedAt": 1797336663192
+            },
+            {
+              "id": "QrsVN7UkVLD7",
+              "text": "프론트/백엔드 네이밍 정렬 | 프론트(ai-composer + ai-inline) vs 백엔드(app/assistant) 명칭 불일치 정리 대상",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797336663192,
+              "updatedAt": 1797336663192
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1797336663192,
+          "updatedAt": 1797336663192
+        }
+      ],
+      "isFolded": false,
+      "createdAt": 1797336663192,
+      "updatedAt": 1797336663192
+    }
+  ],
+  "defaultView": "bullets",
+  "createdAt": 1797336663192,
+  "updatedAt": 1797338606673
+}

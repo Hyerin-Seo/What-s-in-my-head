@@ -1,0 +1,3913 @@
+{
+  "version": "1.0.0",
+  "id": "gpgEcW1XNWCV",
+  "title": "harness-packs 구성 요소 7종",
+  "rootNodes": [
+    {
+      "id": "5x5Mk32RpccJ",
+      "text": "7 종류의 기준 문서",
+      "children": [
+        {
+          "id": "nPU0g17ktefP",
+          "text": "1. 팩 목차·선언서",
+          "children": [
+            {
+              "id": "znIWhHr8YOHu",
+              "text": "실제 파일 예시 | pack.json",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797327319183,
+              "updatedAt": 1797327319183
+            },
+            {
+              "id": "OMXZI4kHvgkB",
+              "text": "하는 일 | 팩 이름, 설명, 의존 팩(dependsOn), 규칙 조립 순서(compose), 등록된 도구·메시지 파일 목록",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797327319183,
+              "updatedAt": 1797327319183
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1797327319183,
+          "updatedAt": 1797327469781
+        },
+        {
+          "id": "WmGps7UQjCdb",
+          "text": "2. 행동 규칙서",
+          "children": [
+            {
+              "id": "x5YspP7dgKnY",
+              "text": "실제 파일 예시 | rules/workspace.md",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797327319183,
+              "updatedAt": 1797327319183
+            },
+            {
+              "id": "guXh6Xwx2O1m",
+              "text": "실제 파일 예시 | rules/procedure.md",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797327319183,
+              "updatedAt": 1797327319183
+            },
+            {
+              "id": "QJotqxK2Pq1l",
+              "text": "실제 파일 예시 | rules/composer.md",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797327319183,
+              "updatedAt": 1797327319183
+            },
+            {
+              "id": "UGoBZZwWvFaT",
+              "text": "하는 일 | LLM 시스템 프롬프트에 그대로 주입되는 에이전트 행동 지침",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797327319183,
+              "updatedAt": 1797327319183
+            }
+          ],
+          "isFolded": true,
+          "createdAt": 1797327319183,
+          "updatedAt": 1797327469781
+        },
+        {
+          "id": "rSMpaGKV7kOk",
+          "text": "3. 도구 명세서",
+          "children": [
+            {
+              "id": "aSaBzqdIPPlK",
+              "text": "실제 파일 예시 | tools.server.json",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797327319183,
+              "updatedAt": 1797327319183
+            },
+            {
+              "id": "4VZ6vUK7PMtt",
+              "text": "실제 파일 예시 | tools.client.json",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797327319183,
+              "updatedAt": 1797327319183
+            },
+            {
+              "id": "4sTIWrlBpbma",
+              "text": "실제 파일 예시 | tools.aliases.json",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797327319183,
+              "updatedAt": 1797327319183
+            },
+            {
+              "id": "YREeN4WM8NVE",
+              "text": "하는 일 | 에이전트에게 도구의 이름·설명·입력 스키마를 알려주는 JSON 명세",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797327319183,
+              "updatedAt": 1797327319183
+            }
+          ],
+          "isFolded": true,
+          "createdAt": 1797327319183,
+          "updatedAt": 1797327469781
+        },
+        {
+          "id": "qQA9RNPf6sTC",
+          "text": "4. 린트·피드백 문구",
+          "children": [
+            {
+              "id": "wXwl0iGJHYlW",
+              "text": "실제 파일 예시 | messages.json",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797327319183,
+              "updatedAt": 1797327319183
+            },
+            {
+              "id": "6vn1BrFOXE0t",
+              "text": "하는 일 | 규칙 위반·차단·완료 시 에이전트/사용자에게 돌려주는 안내·교정 문구 템플릿 (예: outline 21종)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797327319183,
+              "updatedAt": 1797327319183
+            }
+          ],
+          "isFolded": true,
+          "createdAt": 1797327319183,
+          "updatedAt": 1797327469781
+        },
+        {
+          "id": "guWF1xhPW2mo",
+          "text": "5. 튜닝 수치·기준표",
+          "children": [
+            {
+              "id": "69Ymtb1htGs9",
+              "text": "실제 파일 예시 | settings.json · loop.json",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797327319183,
+              "updatedAt": 1797327319183
+            },
+            {
+              "id": "ilVl762tcREy",
+              "text": "실제 파일 예시 | layers.json · coverage.json",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797327319183,
+              "updatedAt": 1797327319183
+            },
+            {
+              "id": "PYd2FIC84t9a",
+              "text": "실제 파일 예시 | thresholds.json · proposal.json",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797327319183,
+              "updatedAt": 1797327319183
+            },
+            {
+              "id": "4rEtguMmAwKw",
+              "text": "하는 일 | 동시 실행 수(maxConcurrentRuns: 3), 최대 도구 왕복 횟수, 레퍼런스 층위(D1~D6) 기준, 후보 검증 게이트 순서 등",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797327319183,
+              "updatedAt": 1797327319183
+            }
+          ],
+          "isFolded": true,
+          "createdAt": 1797327319183,
+          "updatedAt": 1797327469781
+        },
+        {
+          "id": "M3WoUyI3UpF5",
+          "text": "6. 어휘·의도·액션·보안 정책",
+          "children": [
+            {
+              "id": "pplLrNfDZP5T",
+              "text": "실제 파일 예시 | intents.ko.json · lexicon/ko.json",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797327319183,
+              "updatedAt": 1797327319183
+            },
+            {
+              "id": "tgpyCi3OD0Fd",
+              "text": "실제 파일 예시 | inline-actions.json",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797327319183,
+              "updatedAt": 1797327319183
+            },
+            {
+              "id": "avwdPcosjiGD",
+              "text": "실제 파일 예시 | sandbox/policy.json",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797327319183,
+              "updatedAt": 1797327319183
+            },
+            {
+              "id": "00PvpN3Z3SPM",
+              "text": "하는 일 | 한국어 의도 감지 패턴('전체를 확인' 등), 인라인 빠른 지시 버튼 정의, 샌드박스 허용/차단 정책",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797327319183,
+              "updatedAt": 1797327319183
+            }
+          ],
+          "isFolded": true,
+          "createdAt": 1797327319183,
+          "updatedAt": 1797327469781
+        },
+        {
+          "id": "dmNyvwDydL1V",
+          "text": "7. 전용 프롬프트·스킬",
+          "children": [
+            {
+              "id": "7bGFSvdMyqJS",
+              "text": "실제 파일 예시 | prompts.json · prompts/*.md",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797327319183,
+              "updatedAt": 1797327319183
+            },
+            {
+              "id": "qpR3VMkSe8lc",
+              "text": "실제 파일 예시 | skills/*/SKILL.md",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797327319183,
+              "updatedAt": 1797327319183
+            },
+            {
+              "id": "NVsDyIZQ5BuR",
+              "text": "하는 일 | 표 판독 프롬프트(docstruct), UI 역설계·지식 덱 분석 스킬(reference, resource, form-scaffold)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797327319183,
+              "updatedAt": 1797327319183
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1797327319183,
+          "updatedAt": 1797327469781
+        }
+      ],
+      "createdAt": 1797327422249,
+      "updatedAt": 1797327475375,
+      "isFolded": true
+    },
+    {
+      "id": "dyXKaFx2Ulej",
+      "text": "as-is 문서 종류 리스트업",
+      "children": [
+        {
+          "id": "6w86d3dLmkT9",
+          "text": "outline (packages/harness-packs/outline — 7종 중 4종 보유 · 총 5개 파일)",
+          "children": [
+            {
+              "id": "bQOVnVtaNwGN",
+              "text": "✅ 1. 팩 목차·선언서 | ",
+              "children": [
+                {
+                  "id": "HmBtEkeESbde",
+                  "text": "pack.json (v1.1.0 · dependsOn — core, resource, reference, editor)",
+                  "children": [],
+                  "createdAt": 1797327678856,
+                  "updatedAt": 1797327679277
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1797327610837,
+              "updatedAt": 1797327678856
+            },
+            {
+              "id": "Q1iQmxaR9QCe",
+              "text": "✅ 2. 행동 규칙서 | ",
+              "children": [
+                {
+                  "id": "0DiBkcC1jJfY",
+                  "text": "rules/workspace.md (신규 vs 패치 분기 · TreePatchRequest · 통일 근거/이미지 규칙 · .vdoc 컴파일 O1~O8 · 에셋 추천)",
+                  "children": [
+                    {
+                      "id": "oQb7RZuQD8er",
+                      "text": "전제 | 차분 규칙 적용 범위",
+                      "children": [
+                        {
+                          "id": "vhHkxpk5pT51",
+                          "text": "기존 문서 작성·근거·레퍼런스 절차(editor · resource · reference)를 그대로 따르되, 대상이 .outline일 때만 아래 차분 규칙 적용",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797331683132,
+                          "updatedAt": 1797331683132
+                        }
+                      ],
+                      "isFolded": false,
+                      "createdAt": 1797331682933,
+                      "updatedAt": 1797331683132
+                    },
+                    {
+                      "id": "ZMlglcFHFFd8",
+                      "text": "1. 신규 생성 (ol_create) vs 기존 .outline 1:N 가지 추가",
+                      "children": [
+                        {
+                          "id": "ZFyfuq81GSqK",
+                          "text": "절대 원칙 | 기존 .outline 블릿 선택 또는 마스터 .outline 활성 시 ol_create 금지(서버 차단) → ol_propose_patch로 1:N <<doc:...>> 가지 추가",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797331683488,
+                          "updatedAt": 1797331683488
+                        },
+                        {
+                          "id": "vm0qPdYodBgQ",
+                          "text": "신규 허용 조건 | 프로젝트/폴더에 .outline이 전혀 없을 때만 ol_create(path, title, rootNodes) 사용 (vf_copy/vf_write 금지)",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797331683648,
+                          "updatedAt": 1797331683648
+                        }
+                      ],
+                      "isFolded": false,
+                      "createdAt": 1797331683332,
+                      "updatedAt": 1797331683648
+                    },
+                    {
+                      "id": "zCzpv0DfOZhj",
+                      "text": "2. 읽기 · 문법 확인",
+                      "children": [
+                        {
+                          "id": "fiwC2wYoTaZK",
+                          "text": "트리 조회 | 원본 JSON read_file 덤프 및 vf_write/vf_patch 덮어쓰기 금지 → ol_map → ol_read로 필요 서브트리만 읽기",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797331683969,
+                          "updatedAt": 1797331683969
+                        },
+                        {
+                          "id": "Do0JAwmdszKE",
+                          "text": "문법 사전 확인 | <<doc:...>> · <<view:...>> · <<resource:...>> 사용 전 outline.getSyntax로 볼트 문법 규칙과 .vasset 확인",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797331684138,
+                          "updatedAt": 1797331684138
+                        }
+                      ],
+                      "isFolded": false,
+                      "createdAt": 1797331683802,
+                      "updatedAt": 1797331684138
+                    },
+                    {
+                      "id": "QTHUYMYeUaJu",
+                      "text": "3. 패치 제안 (TreePatchRequest) — 일반 .outline 편집 적극 수행",
+                      "children": [
+                        {
+                          "id": "NgJ1lIM6bFUw",
+                          "text": "Staged 편집 | 추가·수정·재배치·삭제 요청 시 ol_propose_patch로 모든 연산(replace, insert_after, insert_before, move, delete, set_note, set_file) 적극 사용 (디스크 미덮어씀 · Unified Diff 승인/거절)",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797331684480,
+                          "updatedAt": 1797331684480
+                        },
+                        {
+                          "id": "slTAfVyz1EmW",
+                          "text": "연산 제약 | replace는 단일 노드 text만 변경 · 하위 트리 추가는 insert_after(inside=true, items) · 자식 있는 삭제는 recursively=true · docBindings에 묶인 <<doc:...>> 노드 삭제 금지",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797331684667,
+                          "updatedAt": 1797331684667
+                        }
+                      ],
+                      "isFolded": false,
+                      "createdAt": 1797331684304,
+                      "updatedAt": 1797331684667
+                    },
+                    {
+                      "id": "8lR7F6CDFJsv",
+                      "text": "4. 통일 리소스 · 근거 단일 정본 규칙 및 이미지 바로 꽂기 규칙",
+                      "children": [
+                        {
+                          "id": "whdJq9ikQGvL",
+                          "text": "문서·웹 스크랩 근거 (.vclip·.md·.pdf·.csv) | 편집 가능한 하위 불릿 <<resource: 대상 위치 | 실제 발췌문>> (또는 <<cite:...>>) 사용 → 클릭 시 페어 탭 오픈 및 인용 문구 자동 하이라이트",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797331685007,
+                          "updatedAt": 1797331685007
+                        },
+                        {
+                          "id": "u5LG0WxOP3DZ",
+                          "text": "이미지 리소스 (.png·.jpg·.webp·.svg 등) | .outline 네이티브 이미지 첨부(set_file / ol_attach_resource(mode=file))로 바로 꽂기 (다단 갤러리는 [img:캡션 -> resource:vault:<경로>] 병행, #bbox 영역 인용만 <<resource:...>> 예외 허용)",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797331685159,
+                          "updatedAt": 1797331685159
+                        },
+                        {
+                          "id": "vYZm1KtlZm45",
+                          "text": "절대 금지 우회 패턴 4종 (서버 린트 차단) | ① 기존 근거 태그 지우고 [[파일명.vclip]] 치환 ② .vclip을 set_file 또는 숨은 nodeEvidence 사이드카 저장 ③ ol_attach_resource에 .vclip mode=file/wikilink 사용 ④ 일반 이미지에 #bbox 없이 <<resource:...>> 링크만 사용",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797331685333,
+                          "updatedAt": 1797331685333
+                        }
+                      ],
+                      "isFolded": false,
+                      "createdAt": 1797331684837,
+                      "updatedAt": 1797331685333
+                    },
+                    {
+                      "id": "ijjNpiz2DliT",
+                      "text": "5. 컴파일 · 린트 측정",
+                      "children": [
+                        {
+                          "id": "AgP5wvTVGVk7",
+                          "text": "패치 제출 후 outline.compileCheck로 파싱 경고 · 미해석 이미지 · 컴파일 블록 수 · lintIssues 0건 여부 확인 후 보고",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797331685695,
+                          "updatedAt": 1797331685695
+                        }
+                      ],
+                      "isFolded": false,
+                      "createdAt": 1797331685490,
+                      "updatedAt": 1797331685695
+                    },
+                    {
+                      "id": "4HCUeVgOG2DY",
+                      "text": "6. outline 범위 → .vdoc 초안 (컴파일 분리 사양 — .vdoc 변환/파생 요청 전용)",
+                      "children": [
+                        {
+                          "id": "BZ0Squ0VDPpU",
+                          "text": "대원칙 | dc_new/dc_build 금지, .outline이 정본이고 .vdoc은 컴파일 결과",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797331686018,
+                          "updatedAt": 1797331686018
+                        },
+                        {
+                          "id": "c8Ea8g2qYs0x",
+                          "text": "O1 의도 | 선택 불릿(1차 스토리라인) 원본을 replace로 덮거나 지우지 않고 하위에 컴파일 가지 덧붙임",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797331686176,
+                          "updatedAt": 1797331686176
+                        },
+                        {
+                          "id": "OTmZCLhGyxEs",
+                          "text": "O2 근거 공백 | 사실 주장 추출 → 기존 리소스(ws_*→read_file) 우선 탐색 → 없는 것만 리서치(R1~R6) → 미확인은 [확인 필요]",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797331686347,
+                          "updatedAt": 1797331686347
+                        },
+                        {
+                          "id": "wMlIPH9iMrIA",
+                          "text": "O3 섹션 골격 & 고정 위치 | topmostSelectedId 바로 하위 맨 앞(insert_after, inside=true)에 <<doc:프로필>> 1개 고정 생성, 직계 자식은 <<view:section:역할>>만 배치",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797331686521,
+                          "updatedAt": 1797331686521
+                        },
+                        {
+                          "id": "BaqchW0h56wa",
+                          "text": "O4 컨테이너 → 배치 | opening 첫 자식은 <<view:title>>, 데이터 표는 <<view:table:header>> vs 폼은 <<view:table>>, 다단은 column/columns, 그림은 네이티브 첨부, 한 불릿 한 줄(줄바꿈 금지)",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797331686684,
+                          "updatedAt": 1797331686684
+                        },
+                        {
+                          "id": "THdgFjPPCr7z",
+                          "text": "O5 인용 | 사실 불릿 바로 아래 <<resource: 경로 #L시작-L끝 | 실제 문장>> 부착 (이 세션 read_file 열람 원천만 허용)",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797331686854,
+                          "updatedAt": 1797331686854
+                        },
+                        {
+                          "id": "OeJgaRkttfy1",
+                          "text": "O6 제출 · 측정 | 가지 전체를 ol_propose_patch 1회 Staged 제출 후 outline.compileCheck(diffId)로 hierarchyPassed·lintPassed·structure 검증 (오류 시 재패치)",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797331687045,
+                          "updatedAt": 1797331687045
+                        },
+                        {
+                          "id": "a3oNSUv1hqEc",
+                          "text": "O7 승인 후 컴파일 | 사용자 승인 전 컴파일 금지 → 승인 후 ol_map으로 <<doc>> id 확인해 outline.compileDoc(docNodeId) 실행",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797331687206,
+                          "updatedAt": 1797331687206
+                        },
+                        {
+                          "id": "pg2c3pt6YxDZ",
+                          "text": "O8 보고 | 섹션 표(섹션↔원본 불릿↔인용 수), 사용 리소스, Staged·compileCheck·compileDoc 실측 수치 및 [확인 필요] 목록 보고",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797331687379,
+                          "updatedAt": 1797331687379
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797331685859,
+                      "updatedAt": 1797331687379
+                    },
+                    {
+                      "id": "uRD2GsrhCXP0",
+                      "text": "7. 에셋 추천 · 적용 (assets.search · assets.stagePreview)",
+                      "children": [
+                        {
+                          "id": "cKlDFiktdoj2",
+                          "text": "추천 요청 시 assets.search(query, flowMode)로 v2 에셋 Top-N 조회 후 답변에 <<agui:asset-picks: ...>> 카드 포함",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797331687693,
+                          "updatedAt": 1797331687693
+                        },
+                        {
+                          "id": "U5RRFxEVnniN",
+                          "text": "특정 에셋 적용 요청 시 assets.stagePreview(assetId)로 즉시 프리뷰 표시",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797331687886,
+                          "updatedAt": 1797331687886
+                        }
+                      ],
+                      "isFolded": false,
+                      "createdAt": 1797331687535,
+                      "updatedAt": 1797331687886
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1797327693055,
+                  "updatedAt": 1797331687535
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1797327610990,
+              "updatedAt": 1797327693055
+            },
+            {
+              "id": "SX2ADsdHnOWM",
+              "text": "✅ 3. 도구 명세서 | 총 11종 (서버 6종 · 클라이언트 5종)",
+              "children": [
+                {
+                  "id": "tUXUJUr8yxeB",
+                  "text": "tools.server.json",
+                  "children": [
+                    {
+                      "id": "ECMzEF0Zv8qs",
+                      "text": "ol_map | ",
+                      "children": [
+                        {
+                          "id": "EcKQXklfxwdH",
+                          "text": "desc | .outline 파일의 압축 트리 지도를 반환한다 (nodeId · depth · <<doc/view/asset>> 태그 · 첨부/근거 수 · 요약). raw .outline JSON 대신 항상 이것을 먼저 읽는다.",
+                          "children": [],
+                          "createdAt": 1797327805233,
+                          "updatedAt": 1797328405596
+                        },
+                        {
+                          "id": "FdBhI8c9XwYn",
+                          "text": "input | ",
+                          "children": [
+                            {
+                              "id": "vjGIRboV0hdW",
+                              "text": "path(string·선택·기본=활성 .outline)",
+                              "children": [],
+                              "createdAt": 1797328185091,
+                              "updatedAt": 1797328406655
+                            },
+                            {
+                              "id": "JJi2jxbKnUeC",
+                              "text": "rootNodeId(string·선택·기본=전체)",
+                              "children": [],
+                              "createdAt": 1797328189429,
+                              "updatedAt": 1797328406802
+                            },
+                            {
+                              "id": "sf4Jo0RjFJVj",
+                              "text": "maxDepth(integer·선택·기본=4)",
+                              "children": [],
+                              "createdAt": 1797328192701,
+                              "updatedAt": 1797328406971
+                            }
+                          ],
+                          "isFolded": false,
+                          "createdAt": 1797328165507,
+                          "updatedAt": 1797328185090
+                        },
+                        {
+                          "id": "YLD4GZ1qevQQ",
+                          "text": "required",
+                          "children": [],
+                          "createdAt": 1797328195754,
+                          "updatedAt": 1797328203573
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797327723132,
+                      "updatedAt": 1797328165659
+                    },
+                    {
+                      "id": "RnDAXEl1vCKN",
+                      "text": "ol_read |",
+                      "children": [
+                        {
+                          "id": "o9eJpIMCFJWy",
+                          "text": "desc | 지정한 .outline 노드(및 하위 서브트리)의 전체 텍스트(<<resource>>/<<cite>> 태그 포함) · 노트 · file 첨부 · docBinding · 서브트리 baseHash 를 조회한다.",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797327869220,
+                          "updatedAt": 1797328405746
+                        },
+                        {
+                          "id": "DjRqwmVw7Vtp",
+                          "text": "input |",
+                          "children": [
+                            {
+                              "id": "jEAHof148EsJ",
+                              "text": "path(string·선택·기본=활성 .outline)",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797328407286,
+                              "updatedAt": 1797328407286
+                            },
+                            {
+                              "id": "PPuZSoKfDrCv",
+                              "text": "nodeId(string·선택·기본=루트 전체)",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797328407464,
+                              "updatedAt": 1797328407464
+                            },
+                            {
+                              "id": "9l6Q4azAAuDX",
+                              "text": "depth(integer·선택·기본=3)",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797328407619,
+                              "updatedAt": 1797328407619
+                            }
+                          ],
+                          "isFolded": false,
+                          "createdAt": 1797328165802,
+                          "updatedAt": 1797328407619
+                        },
+                        {
+                          "id": "bDDkt0AUvkTs",
+                          "text": "required",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797328425454,
+                          "updatedAt": 1797328425454
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797327774877,
+                      "updatedAt": 1797328425454
+                    },
+                    {
+                      "id": "oUDFYAVWLsKE",
+                      "text": "ol_find |",
+                      "children": [
+                        {
+                          "id": "3EJXu8ZLSROP",
+                          "text": "desc | .outline 안에서 본문 · <<view>> 태그 · 첨부 유무로 노드를 검색한다.",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797327869553,
+                          "updatedAt": 1797328405894
+                        },
+                        {
+                          "id": "rdCAg5th5Wna",
+                          "text": "input |",
+                          "children": [
+                            {
+                              "id": "p6z1CeXPf74T",
+                              "text": "path(string·선택·기본=활성 .outline)",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797328407906,
+                              "updatedAt": 1797328407906
+                            },
+                            {
+                              "id": "uCtDZr5PmigK",
+                              "text": "query(string·선택·검색어)",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797328408065,
+                              "updatedAt": 1797328408065
+                            },
+                            {
+                              "id": "rGiHSuuzkR1e",
+                              "text": "tag(string·선택·지시어 필터)",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797328408217,
+                              "updatedAt": 1797328408217
+                            },
+                            {
+                              "id": "rAFO9Ago7rqm",
+                              "text": "hasFile(boolean·선택·첨부 유무)",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797328408363,
+                              "updatedAt": 1797328408363
+                            }
+                          ],
+                          "isFolded": false,
+                          "createdAt": 1797328165945,
+                          "updatedAt": 1797328408363
+                        },
+                        {
+                          "id": "0fLSl7GQeUtd",
+                          "text": "required",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797328425743,
+                          "updatedAt": 1797328425743
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797327775061,
+                      "updatedAt": 1797328425743
+                    },
+                    {
+                      "id": "Wm4btx8xHM8n",
+                      "text": "ol_create |",
+                      "children": [
+                        {
+                          "id": "vJgpToz8Cdx7",
+                          "text": "desc | 볼트 안에 새 .outline 파일을 처음 생성한다 (상위 폴더 자동 생성, 기존 파일 덮어쓰기 금지, vf_undo 되돌리기 지원). [차단 주의] outlineScope 활성 시 호출 거부 — 기존 .outline 최상단 선택 블록 하위에 ol_propose_patch(insert_after, inside=true) 로 <<doc>> 가지 추가.",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797327869863,
+                          "updatedAt": 1797328406042
+                        },
+                        {
+                          "id": "OXrhwEUNnYks",
+                          "text": "input |",
+                          "children": [
+                            {
+                              "id": "LSd074bFS6Ry",
+                              "text": "path(string·필수·볼트 상대 경로)",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797328408667,
+                              "updatedAt": 1797328408667
+                            },
+                            {
+                              "id": "YZhdtOA48Mm0",
+                              "text": "title(string·선택·기본=파일명)",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797328408814,
+                              "updatedAt": 1797328408814
+                            },
+                            {
+                              "id": "8BrPsdpexRmF",
+                              "text": "rootNodes(array<object>·선택·id 서버 자동발급)",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797328408967,
+                              "updatedAt": 1797328408967
+                            }
+                          ],
+                          "isFolded": false,
+                          "createdAt": 1797328166120,
+                          "updatedAt": 1797328408967
+                        },
+                        {
+                          "id": "K3rno912H5Q7",
+                          "text": "required",
+                          "children": [
+                            {
+                              "id": "5UVScbECs8MA",
+                              "text": "path",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797328426054,
+                              "updatedAt": 1797328426054
+                            }
+                          ],
+                          "isFolded": false,
+                          "createdAt": 1797328425895,
+                          "updatedAt": 1797328426054
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797327775233,
+                      "updatedAt": 1797328425895
+                    },
+                    {
+                      "id": "SazoktNulGyg",
+                      "text": "ol_propose_patch |",
+                      "children": [
+                        {
+                          "id": "yOoKKdzTXppj",
+                          "text": "desc | 기존 .outline 에 TreePatchRequest 배열을 검증·린트해 Staged 변경안으로 제출한다(원본 미덮어씀). replace={op,id,text}(items 불가) | insert_after={op,targetId,inside?,items} | insert_before={op,targetId,items} | move={op,ids,under,inside?} | delete={op,id,recursively?} | set_note | set_file={op,id,file}. 린트·근거 규칙은 outline 규칙 참조.",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797327870168,
+                          "updatedAt": 1797328406204
+                        },
+                        {
+                          "id": "kqjh4vs3MXYK",
+                          "text": "input |",
+                          "children": [
+                            {
+                              "id": "pyx4AmfpulFU",
+                              "text": "path(string·선택·기본=활성 파일)",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797328409263,
+                              "updatedAt": 1797328409263
+                            },
+                            {
+                              "id": "RPcSZRXXh5LY",
+                              "text": "summary(string·선택·변경안 한 줄 요약)",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797328409411,
+                              "updatedAt": 1797328409411
+                            },
+                            {
+                              "id": "0PRKN3kSrCFw",
+                              "text": "baseHash(string·선택·생략 시 자동)",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797328409564,
+                              "updatedAt": 1797328409564
+                            },
+                            {
+                              "id": "2DAHyCvPe3Hd",
+                              "text": "requests(array<object>·필수·TreePatchRequest 배열)",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797328409720,
+                              "updatedAt": 1797328409720
+                            }
+                          ],
+                          "isFolded": false,
+                          "createdAt": 1797328166423,
+                          "updatedAt": 1797328409720
+                        },
+                        {
+                          "id": "nYFvXv3Uhbon",
+                          "text": "required",
+                          "children": [
+                            {
+                              "id": "xvkYbif6YPVu",
+                              "text": "requests",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797328426382,
+                              "updatedAt": 1797328426382
+                            }
+                          ],
+                          "isFolded": false,
+                          "createdAt": 1797328426222,
+                          "updatedAt": 1797328426382
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797327775429,
+                      "updatedAt": 1797328426222
+                    },
+                    {
+                      "id": "g4flwQVMCw7w",
+                      "text": "ol_attach_resource |",
+                      "children": [
+                        {
+                          "id": "FH2lJJvWZW8F",
+                          "text": "desc | 볼트 리소스(.vclip·PDF·MD·CSV·이미지)를 .outline 노드에 Staged 연결. 이미지는 mode='file'(또는 img-token), 문서·.vclip 근거는 mode='resource'+quote 사용.",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797327870472,
+                          "updatedAt": 1797328406354
+                        },
+                        {
+                          "id": "3SAFX1iKTYf3",
+                          "text": "input |",
+                          "children": [
+                            {
+                              "id": "ikteTmIsF7lh",
+                              "text": "path(string·선택·기본=활성 파일)",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797328410050,
+                              "updatedAt": 1797328410050
+                            },
+                            {
+                              "id": "1fc5SCZvZuCD",
+                              "text": "nodeId(string·필수·대상 노드 id)",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797328410207,
+                              "updatedAt": 1797328410207
+                            },
+                            {
+                              "id": "0qpiaTYmoBpc",
+                              "text": "target(string·필수·볼트 상대 리소스 경로)",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797328410388,
+                              "updatedAt": 1797328410388
+                            },
+                            {
+                              "id": "0xZnetYdb8IW",
+                              "text": "mode(enum·선택 — ",
+                              "children": [
+                                {
+                                  "id": "85mo0l1lfpqQ",
+                                  "text": "resource | ",
+                                  "children": [],
+                                  "createdAt": 1797328905825,
+                                  "updatedAt": 1797328908119
+                                },
+                                {
+                                  "id": "Gm7fRrOi3YGy",
+                                  "text": "file | ",
+                                  "children": [],
+                                  "createdAt": 1797328908119,
+                                  "updatedAt": 1797328910227
+                                },
+                                {
+                                  "id": "siSMaEKbKB4Q",
+                                  "text": "img-token | ",
+                                  "children": [],
+                                  "createdAt": 1797328910228,
+                                  "updatedAt": 1797328912206
+                                },
+                                {
+                                  "id": "pa2zHIWTkj3V",
+                                  "text": "wikilink)",
+                                  "children": [],
+                                  "createdAt": 1797328912206,
+                                  "updatedAt": 1797328912206
+                                }
+                              ],
+                              "isFolded": false,
+                              "createdAt": 1797328410544,
+                              "updatedAt": 1797328905824
+                            },
+                            {
+                              "id": "khzKTfmNzHh5",
+                              "text": "quote(string·선택·mode=resource 원문 발췌)",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797328410696,
+                              "updatedAt": 1797328410696
+                            },
+                            {
+                              "id": "1Gcm0GEQwufz",
+                              "text": "anchor(string·선택·#p5, #L10-L12, #bbox 등)",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797328410849,
+                              "updatedAt": 1797328410849
+                            },
+                            {
+                              "id": "Pq7Skrwzwg79",
+                              "text": "caption(string·선택·img-token 캡션)",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797328410997,
+                              "updatedAt": 1797328410997
+                            },
+                            {
+                              "id": "Cfz0Z7g5EFfc",
+                              "text": "insertInside(boolean·선택·기본=true)",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797328411156,
+                              "updatedAt": 1797328411156
+                            }
+                          ],
+                          "isFolded": true,
+                          "createdAt": 1797328166705,
+                          "updatedAt": 1797328411156
+                        },
+                        {
+                          "id": "ZabfrYS4lb7B",
+                          "text": "required",
+                          "children": [
+                            {
+                              "id": "LMy6EFeX3am3",
+                              "text": "nodeId",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797328426719,
+                              "updatedAt": 1797328426719
+                            },
+                            {
+                              "id": "Eq3zvfAJY1vh",
+                              "text": "target",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797328426873,
+                              "updatedAt": 1797328426873
+                            }
+                          ],
+                          "isFolded": false,
+                          "createdAt": 1797328426552,
+                          "updatedAt": 1797328426873
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797327775637,
+                      "updatedAt": 1797328426552
+                    }
+                  ],
+                  "isFolded": true,
+                  "nodeType": "todo",
+                  "isCompleted": true,
+                  "completedAt": 1797329042495,
+                  "createdAt": 1797327624717,
+                  "updatedAt": 1797329042495
+                },
+                {
+                  "id": "RU6YAsNxybEi",
+                  "text": "tools.client.json",
+                  "children": [
+                    {
+                      "id": "iPfZrxVUQSAZ",
+                      "text": "outline.selectNodes (risk=ui) |",
+                      "children": [
+                        {
+                          "id": "JLmeTrvqL3ag",
+                          "text": "desc | 열린 .outline 에디터에서 지정 불릿 선택 및 화면 스크롤",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797327870784,
+                          "updatedAt": 1797327870784
+                        },
+                        {
+                          "id": "AFHSop69WVuu",
+                          "text": "input |",
+                          "children": [
+                            {
+                              "id": "tgWJWdcV4b4E",
+                              "text": "path(string·선택·기본=활성 .outline)",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797328411455,
+                              "updatedAt": 1797328411455
+                            },
+                            {
+                              "id": "uFiZ6CRVjUiB",
+                              "text": "nodeIds(array<string>·필수·선택할 nodeId 목록)",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797328411608,
+                              "updatedAt": 1797328411608
+                            },
+                            {
+                              "id": "ENbjcy85t6Jd",
+                              "text": "zoom(boolean·선택·기본=false)",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797328411763,
+                              "updatedAt": 1797328411763
+                            }
+                          ],
+                          "isFolded": false,
+                          "createdAt": 1797328167005,
+                          "updatedAt": 1797328411763
+                        },
+                        {
+                          "id": "IQLzMcOFRFkG",
+                          "text": "required",
+                          "children": [
+                            {
+                              "id": "86S5wqOflvBE",
+                              "text": "nodeIds",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797328427186,
+                              "updatedAt": 1797328427186
+                            }
+                          ],
+                          "isFolded": false,
+                          "createdAt": 1797328427025,
+                          "updatedAt": 1797328427186
+                        }
+                      ],
+                      "createdAt": 1797327717295,
+                      "updatedAt": 1797328427025
+                    },
+                    {
+                      "id": "Qsp7ZyZY61ez",
+                      "text": "outline.getSyntax (risk=read) |",
+                      "children": [
+                        {
+                          "id": "QHt0Es3yasp1",
+                          "text": "desc | 현재 볼트 ElementSyntaxRegistry 문법 규칙 및 사용 가능 .vasset 목록 반환",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797327871085,
+                          "updatedAt": 1797327871085
+                        },
+                        {
+                          "id": "lqwnBMgetYMm",
+                          "text": "input |",
+                          "children": [
+                            {
+                              "id": "wJkXC2h2FCTp",
+                              "text": "profileId(string·선택·문서 프로파일 필터 — a4, blog, web)",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797328412055,
+                              "updatedAt": 1797328412055
+                            }
+                          ],
+                          "isFolded": false,
+                          "createdAt": 1797328167152,
+                          "updatedAt": 1797328412055
+                        },
+                        {
+                          "id": "bNky5ej5Xdvn",
+                          "text": "required",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797328427372,
+                          "updatedAt": 1797328427372
+                        }
+                      ],
+                      "isFolded": false,
+                      "createdAt": 1797327776160,
+                      "updatedAt": 1797328427372
+                    },
+                    {
+                      "id": "dYqbU1xVp7Xj",
+                      "text": "outline.compileCheck (risk=read) |",
+                      "children": [
+                        {
+                          "id": "pU72NvcC1PoE",
+                          "text": "desc | .outline(또는 Staged 패치) 드라이런 컴파일 및 근거 태그 lintIssues 측정 리포트 반환",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797327871417,
+                          "updatedAt": 1797327871417
+                        },
+                        {
+                          "id": "NdYJDch5qUvb",
+                          "text": "input |",
+                          "children": [
+                            {
+                              "id": "MsYgRa8lFv6k",
+                              "text": "path(string·선택·기본=활성 .outline)",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797328412390,
+                              "updatedAt": 1797328412390
+                            },
+                            {
+                              "id": "DGg0OsYEMFXU",
+                              "text": "rootNodeId(string·선택·기본=첫 <<doc>> 또는 루트)",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797328412546,
+                              "updatedAt": 1797328412546
+                            },
+                            {
+                              "id": "1AA2AEeeDZiP",
+                              "text": "diffId(string·선택·생략 시 승인 대기 패치 전부 가상 적용)",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797328412704,
+                              "updatedAt": 1797328412704
+                            }
+                          ],
+                          "isFolded": false,
+                          "createdAt": 1797328167296,
+                          "updatedAt": 1797328412704
+                        },
+                        {
+                          "id": "GKLY2IGJbP97",
+                          "text": "required",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797328427536,
+                          "updatedAt": 1797328427536
+                        }
+                      ],
+                      "isFolded": false,
+                      "createdAt": 1797327776360,
+                      "updatedAt": 1797328427536
+                    },
+                    {
+                      "id": "bySZ9nl1hE5L",
+                      "text": "outline.previewCompile (risk=ui) |",
+                      "children": [
+                        {
+                          "id": "ChcMd71aGD8F",
+                          "text": "desc | 대상 노드를 .vdoc으로 프리뷰 컴파일하고 결과 요약 반환",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797327871775,
+                          "updatedAt": 1797327871775
+                        },
+                        {
+                          "id": "P0zBrDTPnTmD",
+                          "text": "input |",
+                          "children": [
+                            {
+                              "id": "yz8weC5sSeyR",
+                              "text": "path(string·선택·기본=활성 .outline)",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797328413011,
+                              "updatedAt": 1797328413011
+                            },
+                            {
+                              "id": "UR3CxnQysriG",
+                              "text": "rootNodeId(string·선택·대상 지시어 노드 id)",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797328413177,
+                              "updatedAt": 1797328413177
+                            }
+                          ],
+                          "isFolded": false,
+                          "createdAt": 1797328167452,
+                          "updatedAt": 1797328413177
+                        },
+                        {
+                          "id": "KBO0fv2Miphx",
+                          "text": "required",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797328427703,
+                          "updatedAt": 1797328427703
+                        }
+                      ],
+                      "isFolded": false,
+                      "createdAt": 1797327776520,
+                      "updatedAt": 1797328427703
+                    },
+                    {
+                      "id": "EZ0dP2z4TCY1",
+                      "text": "outline.compileDoc (risk=read) |",
+                      "children": [
+                        {
+                          "id": "1Po7wMhUeHHt",
+                          "text": "desc | 승인돼 .outline 에 저장된 <<doc>> 컴파일 가지를 .vdoc 으로 컴파일하고 양방향 바인딩(outlineRef ↔ docBindings)을 기록한다. 이미 묶인 .vdoc 이 있으면 그 파일만 다시 컴파일하며, 계층 문법 오류 시 컴파일하지 않고 오류 목록 반환.",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797327872101,
+                          "updatedAt": 1797328406498
+                        },
+                        {
+                          "id": "Sh36BaNpq8bH",
+                          "text": "input |",
+                          "children": [
+                            {
+                              "id": "1zPdKwmNr6Eo",
+                              "text": "path(string·선택·기본=활성 .outline)",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797328413482,
+                              "updatedAt": 1797328413482
+                            },
+                            {
+                              "id": "vpjzmPttoLrd",
+                              "text": "docNodeId(string·필수·컴파일할 <<doc>> 노드 id)",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797328413637,
+                              "updatedAt": 1797328413637
+                            },
+                            {
+                              "id": "aD5zxnkSXg4T",
+                              "text": "open(boolean·선택·기본=true)",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797328413842,
+                              "updatedAt": 1797328413842
+                            }
+                          ],
+                          "isFolded": false,
+                          "createdAt": 1797328167600,
+                          "updatedAt": 1797328413842
+                        },
+                        {
+                          "id": "cy6Sp0zopIIb",
+                          "text": "required",
+                          "children": [
+                            {
+                              "id": "ir5d74IMcrkA",
+                              "text": "docNodeId",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797328428031,
+                              "updatedAt": 1797328428031
+                            }
+                          ],
+                          "isFolded": false,
+                          "createdAt": 1797328427869,
+                          "updatedAt": 1797328428031
+                        }
+                      ],
+                      "isFolded": false,
+                      "createdAt": 1797327776693,
+                      "updatedAt": 1797328427869
+                    }
+                  ],
+                  "isFolded": true,
+                  "nodeType": "todo",
+                  "isCompleted": true,
+                  "completedAt": 1797330013092,
+                  "createdAt": 1797327624877,
+                  "updatedAt": 1797330013092
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1797327611138,
+              "updatedAt": 1797327624877
+            },
+            {
+              "id": "cUp4ZSh8AyFT",
+              "text": "✅ 4. 린트·피드백 문구 | messages.json (하드 가드레일 · 린트 차단 · 안내 메시지 21종)",
+              "children": [
+                {
+                  "id": "4kEPXOFRjSR8",
+                  "text": "1. 성공 보고 (2종)",
+                  "children": [
+                    {
+                      "id": "5pp8Kme2Brac",
+                      "text": "proposalQueued |",
+                      "children": [
+                        {
+                          "id": "vtpyECUoyFCA",
+                          "text": "desc | [Staged 제출 · proposalId] summary · 요청 건수 · 대상 · 사용자 승인 전까지 원본 미변경 안내",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797330125791,
+                          "updatedAt": 1797330125791
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797330125612,
+                      "updatedAt": 1797330125791
+                    },
+                    {
+                      "id": "U56iIxx5JQr7",
+                      "text": "createdOutline |",
+                      "children": [
+                        {
+                          "id": "yuAS5tCDbZgy",
+                          "text": "desc | [.outline 생성 · batchId] path · 제목 · 노드 수 · vf_undo 되돌리기 안내",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797330126088,
+                          "updatedAt": 1797330126088
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797330125941,
+                      "updatedAt": 1797330126088
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1797330125441,
+                  "updatedAt": 1797330125941
+                },
+                {
+                  "id": "L2V7Ak38UU5R",
+                  "text": "2. 범위·권한·원본 보호 (5종)",
+                  "children": [
+                    {
+                      "id": "clHRRByU5Ku3",
+                      "text": "rawWriteBlocked |",
+                      "children": [
+                        {
+                          "id": "Kr4Oi5kseGj4",
+                          "text": "desc | .outline 파일은 vf_write/vf_patch 직접 덮어쓰기 불가 (ol_create · ol_propose_patch · ol_attach_resource 사용 강제)",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797330126547,
+                          "updatedAt": 1797330126547
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797330126397,
+                      "updatedAt": 1797330126547
+                    },
+                    {
+                      "id": "h8f3JsDRIBEM",
+                      "text": "docBindingProtected |",
+                      "children": [
+                        {
+                          "id": "jG1yr1Si3MJB",
+                          "text": "desc | .vdoc 에 바인딩된 <<doc>> 노드는 삭제 불가",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797330126866,
+                          "updatedAt": 1797330126866
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797330126706,
+                      "updatedAt": 1797330126866
+                    },
+                    {
+                      "id": "FjOIHK4WejwS",
+                      "text": "outOfScope |",
+                      "children": [
+                        {
+                          "id": "Sf2axamoICaT",
+                          "text": "desc | 현재 아웃라인 작업 범위(scopeLabel) 밖의 노드 수정 불가",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797330127183,
+                          "updatedAt": 1797330127183
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797330127036,
+                      "updatedAt": 1797330127183
+                    },
+                    {
+                      "id": "NivcTrr1U6Ff",
+                      "text": "outOfScopeFile |",
+                      "children": [
+                        {
+                          "id": "uZytH00BoheP",
+                          "text": "desc | 현재 범위가 activePath 선택 불릿으로 고정돼 다른 파일 수정 불가 (Composer 설정바에서 범위 확장 필요)",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797330127487,
+                          "updatedAt": 1797330127487
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797330127337,
+                      "updatedAt": 1797330127487
+                    },
+                    {
+                      "id": "Y7n7rUK1fgsX",
+                      "text": "olCreateBlockedByOutlineScope |",
+                      "children": [
+                        {
+                          "id": "74dtGoTHUFio",
+                          "text": "desc | 블릿 범위 선택(outlineScope) 활성 시 별도 .outline 신규 생성 차단 (기존 파일 최상단 선택 블록 하위에 ol_propose_patch로 <<doc>> 가지 추가 강제)",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797330127789,
+                          "updatedAt": 1797330127789
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797330127641,
+                      "updatedAt": 1797330127789
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1797330126250,
+                  "updatedAt": 1797330127641
+                },
+                {
+                  "id": "wvti8AQqls0z",
+                  "text": "3. 패치 연산 오용 교정 (2종)",
+                  "children": [
+                    {
+                      "id": "I1beolPz4Tb5",
+                      "text": "replaceNestedNotAllowed |",
+                      "children": [
+                        {
+                          "id": "2zISzHuQknm9",
+                          "text": "desc | replace 는 단일 노드 text 만 변경하며 items/children 무시 (하위 트리 추가는 insert_after + inside=true 사용 강제)",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797330128239,
+                          "updatedAt": 1797330128239
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797330128092,
+                      "updatedAt": 1797330128239
+                    },
+                    {
+                      "id": "EhulWOlSG997",
+                      "text": "deleteChildrenNeedsRecursive |",
+                      "children": [
+                        {
+                          "id": "LRMNnuR4o3RV",
+                          "text": "desc | 하위 자식이 있는 노드 삭제 시 recursively=true 명시 필수",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797330128565,
+                          "updatedAt": 1797330128565
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797330128390,
+                      "updatedAt": 1797330128565
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1797330127940,
+                  "updatedAt": 1797330128390
+                },
+                {
+                  "id": "BmKiYYpL3UpC",
+                  "text": "4. 근거·이미지·문법 린트 (12종)",
+                  "children": [
+                    {
+                      "id": "RNeENMp6xVL6",
+                      "text": "lintResourceStripBlocked |",
+                      "children": [
+                        {
+                          "id": "mOflaEL7bdoR",
+                          "text": "desc | [LINT_RESOURCE_TAG_STRIPPED] 기존 <<resource>>/<<cite>> 근거 태그를 일반 위키링크나 파일 첨부로 덮어쓰기 차단",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797330129002,
+                          "updatedAt": 1797330129002
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797330128858,
+                      "updatedAt": 1797330129002
+                    },
+                    {
+                      "id": "WcaFmEY3R9LB",
+                      "text": "lintVclipSetFileBlocked |",
+                      "children": [
+                        {
+                          "id": "ABabRcsABdva",
+                          "text": "desc | [LINT_VCLIP_SET_FILE_ABUSE] .vclip 웹 리소스를 set_file 첨부 카드로 연결 차단 (<<resource>> 하위 불릿 강제)",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797330129298,
+                          "updatedAt": 1797330129298
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797330129149,
+                      "updatedAt": 1797330129298
+                    },
+                    {
+                      "id": "MKTx3DBK7ny1",
+                      "text": "lintVclipPlainWikilinkBlocked |",
+                      "children": [
+                        {
+                          "id": "ax2JX2uuYXNp",
+                          "text": "desc | [LINT_VCLIP_PLAIN_WIKILINK] .vclip 일반 위키링크 사용 차단 (페어 탭 문장 하이라이트용 <<resource>> 태그 강제)",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797330129597,
+                          "updatedAt": 1797330129597
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797330129450,
+                      "updatedAt": 1797330129597
+                    },
+                    {
+                      "id": "4DbbTHa2Wunn",
+                      "text": "lintSidecarEvidenceBlocked |",
+                      "children": [
+                        {
+                          "id": "4HzVOP1rvXPK",
+                          "text": "desc | [LINT_SIDECAR_ONLY_EVIDENCE] .outline 내 숨겨진 nodeEvidence 사이드카 사용 차단 (편집 가능한 <<resource>>/<<cite>> 불릿 강제)",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797330129893,
+                          "updatedAt": 1797330129893
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797330129744,
+                      "updatedAt": 1797330129893
+                    },
+                    {
+                      "id": "kZuhPeRHZC6v",
+                      "text": "lintMissingResourceTarget |",
+                      "children": [
+                        {
+                          "id": "cmXcQPjACini",
+                          "text": "desc | [LINT_MISSING_RESOURCE_TARGET] <<resource>> 가 가리키는 볼트 리소스 경로가 존재하지 않음",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797330130202,
+                          "updatedAt": 1797330130202
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797330130049,
+                      "updatedAt": 1797330130202
+                    },
+                    {
+                      "id": "o2UUMaiSRTIE",
+                      "text": "lintMalformedResourceTag |",
+                      "children": [
+                        {
+                          "id": "dfJ9JsT01DZx",
+                          "text": "desc | [LINT_MALFORMED_RESOURCE_TAG] <<resource>> 태그의 대상 경로가 비어 있음",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797330130507,
+                          "updatedAt": 1797330130507
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797330130359,
+                      "updatedAt": 1797330130507
+                    },
+                    {
+                      "id": "ic961yNGoyT9",
+                      "text": "lintVclipAttachModeBlocked |",
+                      "children": [
+                        {
+                          "id": "C8zUD5olzCJV",
+                          "text": "desc | [LINT_VCLIP_SET_FILE_ABUSE] .vclip 에 ol_attach_resource의 잘못된 mode 사용 차단 (mode=resource + quote 강제)",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797330130848,
+                          "updatedAt": 1797330130848
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797330130663,
+                      "updatedAt": 1797330130848
+                    },
+                    {
+                      "id": "BSvbCOSD5ggG",
+                      "text": "lintImageUseOutlineFile |",
+                      "children": [
+                        {
+                          "id": "wRByCpSjzCqt",
+                          "text": "desc | [LINT_IMAGE_USE_OUTLINE_FILE] 이미지 리소스에 <<resource>> 텍스트 링크 사용 차단 (네이티브 set_file/mode=file 강제 · #bbox 인용만 예외)",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797330131142,
+                          "updatedAt": 1797330131142
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797330130991,
+                      "updatedAt": 1797330131142
+                    },
+                    {
+                      "id": "jGxlcoR1zU8X",
+                      "text": "lintImageAttachModeBlocked |",
+                      "children": [
+                        {
+                          "id": "5wIV2k3m196Z",
+                          "text": "desc | [LINT_IMAGE_USE_OUTLINE_FILE] 이미지에 ol_attach_resource(mode=resource) 사용 차단 (mode=file 강제 · #bbox 인용만 예외)",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797330131455,
+                          "updatedAt": 1797330131455
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797330131296,
+                      "updatedAt": 1797330131455
+                    },
+                    {
+                      "id": "CddaRMjkvSLz",
+                      "text": "lintUnreadResourceBlocked |",
+                      "children": [
+                        {
+                          "id": "cdm2VI3jA7HD",
+                          "text": "desc | [LINT_UNREAD_RESOURCE_SOURCE] 이 세션에서 read_file 로 읽지 않은 리소스 인용 차단",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797330131757,
+                          "updatedAt": 1797330131757
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797330131611,
+                      "updatedAt": 1797330131757
+                    },
+                    {
+                      "id": "NSYvZQz9QQta",
+                      "text": "lintUnterminatedTag |",
+                      "children": [
+                        {
+                          "id": "VaibCx3mqNBY",
+                          "text": "desc | [LINT_UNTERMINATED_TAG] 닫는 >> 가 없는 <<resource>> 태그 차단 (발췌 내 > 기호 금지)",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797330132063,
+                          "updatedAt": 1797330132063
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797330131915,
+                      "updatedAt": 1797330132063
+                    },
+                    {
+                      "id": "fIrSYYISOXn1",
+                      "text": "lintMultilineBullet |",
+                      "children": [
+                        {
+                          "id": "6hMrU2r1GBKp",
+                          "text": "desc | [LINT_MULTILINE_BULLET] 불릿 하나에 줄바꿈 포함 차단 (한 불릿 한 줄 · 표/목록은 하위 children 분리 강제)",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797330132373,
+                          "updatedAt": 1797330132373
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797330132217,
+                      "updatedAt": 1797330132373
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1797330128712,
+                  "updatedAt": 1797330132217
+                },
+                {
+                  "id": "WCkS1DoWY3F0",
+                  "text": "⚙️ 실행 주체 | 실제 messages.json을 실행하는 파이썬 코드 위치",
+                  "children": [
+                    {
+                      "id": "7Rkzov3JtlMO",
+                      "text": "apps/api/vibefs/outline_tools.py (20종 처리) |",
+                      "children": [
+                        {
+                          "id": "sj7uwQUiCz7x",
+                          "text": "호출 시점 | LLM이 ol_create · ol_propose_patch · ol_attach_resource 호출 시 Staged 버퍼 적재 직전에 트리·태그·범위 검사",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797330343636,
+                          "updatedAt": 1797330343636
+                        },
+                        {
+                          "id": "QhUQ7zkGW2cG",
+                          "text": "차단 방식 | 위반 시 raise ValueError(_msg(...)) 형태로 messages.json 해당 문구를 꺼내 도구 호출 자체를 거부(Reject)",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797330343795,
+                          "updatedAt": 1797330343795
+                        }
+                      ],
+                      "isFolded": false,
+                      "createdAt": 1797330343476,
+                      "updatedAt": 1797330343795
+                    },
+                    {
+                      "id": "gVbdiFsPQWXg",
+                      "text": "apps/api/vibefs/fs_tools.py (1종 처리) |",
+                      "children": [
+                        {
+                          "id": "J8ZsgprSXwc9",
+                          "text": "차단 방식 | LLM이 vf_write · vf_patch로 .outline 원본 직접 덮어쓰기 시도 시 rawWriteBlocked로 차단",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797330344110,
+                          "updatedAt": 1797330344110
+                        }
+                      ],
+                      "isFolded": false,
+                      "createdAt": 1797330343958,
+                      "updatedAt": 1797330344110
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1797330237957,
+                  "updatedAt": 1797330343958
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1797327611283,
+              "updatedAt": 1797330128712
+            },
+            {
+              "id": "kb9bVEYkTtWr",
+              "text": "❌ 5. 튜닝 수치·기준표 | 없음 (core 설정에 위임)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797327611424,
+              "updatedAt": 1797327611424
+            },
+            {
+              "id": "MrlS28ATS5Ts",
+              "text": "❌ 6. 어휘·의도·액션·보안 정책 | 없음",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797327611569,
+              "updatedAt": 1797327611569
+            },
+            {
+              "id": "I22Kpm3oxfm9",
+              "text": "❌ 7. 전용 프롬프트·스킬 | 없음",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797327611713,
+              "updatedAt": 1797327611713
+            }
+          ],
+          "isFolded": true,
+          "createdAt": 1797327518158,
+          "updatedAt": 1797327611713
+        },
+        {
+          "id": "rGYNiuRedxUi",
+          "text": "reference (packages/harness-packs/reference — 7종 중 6종 보유 · 총 10개 파일)",
+          "children": [
+            {
+              "id": "Wxn0pglzcbuz",
+              "text": "✅ 1. 팩 목차·선언서 |",
+              "children": [
+                {
+                  "id": "3rarOrbluqEF",
+                  "text": "pack.json (v1.0.0 · dependsOn — core · tools — tools.json + aliases — tools.aliases.json · clientTools — tools.client.json · messages — messages.json)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797332263605,
+                  "updatedAt": 1797332263605
+                }
+              ],
+              "isFolded": true,
+              "createdAt": 1797332263429,
+              "updatedAt": 1797332263605
+            },
+            {
+              "id": "wUH4CvuUM9MR",
+              "text": "✅ 2. 행동 규칙서 |",
+              "children": [
+                {
+                  "id": "4T1DMo2V2QWG",
+                  "text": "rules/workspace.md (3줄 — 핵심 원칙)",
+                  "children": [
+                    {
+                      "id": "X5itmGumPSKL",
+                      "text": "레퍼런스 전용 | rf_* 만 사용, 내용은 버리고 결정만 옮김",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797332264131,
+                      "updatedAt": 1797332264131
+                    },
+                    {
+                      "id": "RXKIwI8dhwJt",
+                      "text": "패턴 대응 원칙 | 구성 요소(무엇·순서·형태)를 내 사실에 1:1 대응, 없는 요소는 '없음'으로 밝히고 레퍼런스 사실로 메우지 않음",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797332264293,
+                      "updatedAt": 1797332264293
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1797332263959,
+                  "updatedAt": 1797332264293
+                },
+                {
+                  "id": "fv4d740exsRg",
+                  "text": "rules/procedure.md (19줄 — 레퍼런스 6단계 절차 G1~G6)",
+                  "children": [
+                    {
+                      "id": "mo7E8xNKJgT9",
+                      "text": "G1 범위 | 어느 레퍼런스·범위(전체·쪽·섹션·핀)·층위인지 확정 (모호하면 rf_find, 무관하면 열지 않고 사유 보고)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797332264609,
+                      "updatedAt": 1797332264609
+                    },
+                    {
+                      "id": "DGppBqksQov4",
+                      "text": "G2 합의 | rf_map · rf_consensus 로 확정 카드 선확인 (이번 요청이 확정 카드와 다르면 이번 요청 우선으로 새 카드 제안)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797332264766,
+                      "updatedAt": 1797332264766
+                    },
+                    {
+                      "id": "1c595QsyRBUI",
+                      "text": "G3 읽기 | rf_read 로 실제 읽기(핀 우선 · offset 이어 읽기), 시각 캡처 있으면 rf_visual 1~4장 read_file 확인, 긴 문서 전역은 rf_outline · rf_coverage",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797332264915,
+                      "updatedAt": 1797332264915
+                    },
+                    {
+                      "id": "0Rp8QfI4aI9X",
+                      "text": "G4 해석 | 합의 없는 층위는 rf_interpret 로 해석 카드 제안 (rf_measure 측정값 + 읽은 앵커 evidence + 대안 alternatives)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797332265071,
+                      "updatedAt": 1797332265071
+                    },
+                    {
+                      "id": "NELQYsLf83Wd",
+                      "text": "G5 적용 | 표·섹션·스타일 형식 이식은 [에셋](assets.list/register/propose + style.upsertVariant/apply) 체인, 문장·어조 수정은 wb_propose(follows=cardId), 레퍼런스 문장·수치·고유명사 이식 금지",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797332265224,
+                      "updatedAt": 1797332265224
+                    },
+                    {
+                      "id": "WLQnRx0q4htE",
+                      "text": "G6 보고 | 따른/안 따른 층위·범위, 미열람 범위, 확정할 cardId 간결 보고 (안 따른 항목 언급 시에도 레퍼런스 수치·고유명사·문장 재인용 금지)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797332265375,
+                      "updatedAt": 1797332265375
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1797332264451,
+                  "updatedAt": 1797332265375
+                }
+              ],
+              "isFolded": true,
+              "createdAt": 1797332263797,
+              "updatedAt": 1797332264451
+            },
+            {
+              "id": "OspeDbaslngG",
+              "text": "✅ 3. 도구 명세서 | 총 14종 (서버 11종 · 클라이언트 3종 · 별칭 1종)",
+              "children": [
+                {
+                  "id": "uWYmY14ZHk9o",
+                  "text": "tools.json",
+                  "children": [
+                    {
+                      "id": "rQcx6FfSoY82",
+                      "text": "rf_map |",
+                      "children": [
+                        {
+                          "id": "28rXwsgIIgNY",
+                          "text": "desc | 켜진 레퍼런스 지도: 형태 · 쪽 · 섹션 · 덩어리 종류 · 핀 전부(층위 태그 · 메모) · 저장된 층위 측정 요약 · 시각 캡처 유무 · 합의 상태(층위별 확정 · 제안) · 지금까지 읽은 범위. 레퍼런스 작업은 여기서 시작한다.",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332266019,
+                          "updatedAt": 1797332266019
+                        },
+                        {
+                          "id": "uTfUuKbgVuvk",
+                          "text": "input |",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332266176,
+                          "updatedAt": 1797332266176
+                        },
+                        {
+                          "id": "xHQC2b3UGKZE",
+                          "text": "required",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332266324,
+                          "updatedAt": 1797332266324
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332265870,
+                      "updatedAt": 1797332266324
+                    },
+                    {
+                      "id": "DRmKFnlySRQE",
+                      "text": "rf_visual |",
+                      "children": [
+                        {
+                          "id": "QYLJfKWabY4I",
+                          "text": "desc | 웹 레퍼런스의 실제 렌더링 캡처 PNG 경로를 찾는다 (상단 히어로 · 섹션 번호 · 핀 좌표별 매칭). 돌려받은 경로 중 필요한 1~4장을 내장 read_file(Path=...) 로 직접 열어 레이아웃 · 여백 · 색감 · 강조 · 사진 비율을 눈으로 확인한다.",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332266627,
+                          "updatedAt": 1797332266627
+                        },
+                        {
+                          "id": "uTlEHyLGqFpo",
+                          "text": "input |",
+                          "children": [
+                            {
+                              "id": "BzYE2mFJ83rJ",
+                              "text": "ref(string·선택·refId (켜진 레퍼런스가 하나면 생략))",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797332266947,
+                              "updatedAt": 1797332266947
+                            },
+                            {
+                              "id": "ukuk72KJJqoy",
+                              "text": "section(string·선택·볼 섹션 번호(예: 1, 2) 또는 opening(상단 히어로))",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797332267104,
+                              "updatedAt": 1797332267104
+                            },
+                            {
+                              "id": "y7zFkqBOapBi",
+                              "text": "pin(string·선택·핀 id (그 핀 영역 주변 캡처를 고른다))",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797332267269,
+                              "updatedAt": 1797332267269
+                            },
+                            {
+                              "id": "LmLUAViogpaQ",
+                              "text": "limit(integer·선택·돌려줄 최대 캡처 수 (기본 4, 최대 8))",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797332267439,
+                              "updatedAt": 1797332267439
+                            }
+                          ],
+                          "isFolded": true,
+                          "createdAt": 1797332266787,
+                          "updatedAt": 1797332267439
+                        },
+                        {
+                          "id": "JpF1ekTXG6kp",
+                          "text": "required",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332267604,
+                          "updatedAt": 1797332267604
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332266471,
+                      "updatedAt": 1797332267604
+                    },
+                    {
+                      "id": "8sQvKeu1Bjvf",
+                      "text": "rf_outline |",
+                      "children": [
+                        {
+                          "id": "zusbABfGUp50",
+                          "text": "desc | 레퍼런스 개요: 섹션 → 덩어리 id(종류 · 쪽 · 앞부분). 잘리지 않고 offset 으로 이어 본다.",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332267948,
+                          "updatedAt": 1797332267948
+                        },
+                        {
+                          "id": "zJPJ3iGpt0dK",
+                          "text": "input |",
+                          "children": [
+                            {
+                              "id": "JyBzFxErfLwb",
+                              "text": "ref(string·선택·refId (켜진 레퍼런스가 하나면 생략))",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797332268334,
+                              "updatedAt": 1797332268334
+                            },
+                            {
+                              "id": "MjhNAsrU9hZn",
+                              "text": "section(string·선택·섹션 번호만 볼 때)",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797332268509,
+                              "updatedAt": 1797332268509
+                            },
+                            {
+                              "id": "W5MP1ZXTOBfR",
+                              "text": "page(string·선택·쪽 번호만 볼 때)",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797332268670,
+                              "updatedAt": 1797332268670
+                            },
+                            {
+                              "id": "s6QAYIPRez17",
+                              "text": "offset(integer·선택)",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797332268833,
+                              "updatedAt": 1797332268833
+                            }
+                          ],
+                          "isFolded": true,
+                          "createdAt": 1797332268165,
+                          "updatedAt": 1797332268833
+                        },
+                        {
+                          "id": "q74vN4duLtHC",
+                          "text": "required",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332269011,
+                          "updatedAt": 1797332269011
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332267757,
+                      "updatedAt": 1797332269011
+                    },
+                    {
+                      "id": "QIyZdbRGprLi",
+                      "text": "rf_skeleton |",
+                      "children": [
+                        {
+                          "id": "NGlsgHaPliaI",
+                          "text": "desc | 레퍼런스의 배치 뼈대: 첫머리 · 섹션마다 모양(H 소제목 · P 문단 · IMG 사진 · G<n> 사진 묶음 · LINK 링크 카드 · HR 구분선) · 대표 섹션 모양 · 섹션당 사진 · 문단 수. 블로그 · 칼럼처럼 배치가 결정인 레퍼런스로 새 글을 짓거나 구조를 잡기 전에 본다. 번호 붙은 장 · 절(Ⅰ · 가.)이 있는 서식 문서면 장 · 절 뼈대(번호 · 단계 · 제목 · 쪽 · 표 수 · 글머리)도 준다 — 설계 전에, 사용자가 범위를 정했으면 pages 와 함께 부른다.",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332269317,
+                          "updatedAt": 1797332269317
+                        },
+                        {
+                          "id": "20w21WticABx",
+                          "text": "input |",
+                          "children": [
+                            {
+                              "id": "iASRzJDW3xQf",
+                              "text": "ref(string·선택·refId (생략하면 첫 레퍼런스))",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797332269632,
+                              "updatedAt": 1797332269632
+                            },
+                            {
+                              "id": "FTQZG8atNT41",
+                              "text": "pages(string·선택·레퍼런스 쪽 범위 (예 1-23). 사용자가 범위를 정했으면 꼭 넘긴다)",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797332269791,
+                              "updatedAt": 1797332269791
+                            }
+                          ],
+                          "isFolded": true,
+                          "createdAt": 1797332269479,
+                          "updatedAt": 1797332269791
+                        },
+                        {
+                          "id": "JmwfaRR5XNhm",
+                          "text": "required",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332269943,
+                          "updatedAt": 1797332269943
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332269162,
+                      "updatedAt": 1797332269943
+                    },
+                    {
+                      "id": "1Oj4G2hCMtGw",
+                      "text": "rf_read |",
+                      "children": [
+                        {
+                          "id": "XDMR8GkORCWP",
+                          "text": "desc | 레퍼런스를 읽는다 — 앵커 ref:<refId>[#p<쪽>|#sec:<번호>|#blk:<덩어리>|#pin:<핀>]. 길면 끝에 이어 읽을 offset 이 나온다. 읽은 덩어리 · 핀이 기록되고, 해석 카드의 근거는 읽은 곳이어야 한다. 핀이 있으면 핀부터 읽는다.",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332270252,
+                          "updatedAt": 1797332270252
+                        },
+                        {
+                          "id": "DbpyjFh2KoYD",
+                          "text": "input |",
+                          "children": [
+                            {
+                              "id": "vrkZKhNUIbKq",
+                              "text": "anchor(string·필수)",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797332270591,
+                              "updatedAt": 1797332270591
+                            },
+                            {
+                              "id": "xnghPKGNdN1y",
+                              "text": "offset(integer·선택)",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797332270750,
+                              "updatedAt": 1797332270750
+                            }
+                          ],
+                          "isFolded": true,
+                          "createdAt": 1797332270422,
+                          "updatedAt": 1797332270750
+                        },
+                        {
+                          "id": "vylw4TWkapYv",
+                          "text": "required",
+                          "children": [
+                            {
+                              "id": "2LQNoEQn8uqI",
+                              "text": "anchor",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797332271086,
+                              "updatedAt": 1797332271086
+                            }
+                          ],
+                          "isFolded": true,
+                          "createdAt": 1797332270916,
+                          "updatedAt": 1797332271086
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332270099,
+                      "updatedAt": 1797332270916
+                    },
+                    {
+                      "id": "6ARuV9X63WUe",
+                      "text": "rf_find |",
+                      "children": [
+                        {
+                          "id": "FxceFYp2unnG",
+                          "text": "desc | 레퍼런스 안에서 위치를 찾는다 — 낱말(정규식) · 덩어리 종류(table · heading · list · paragraph) · 쪽. '그 표' 처럼 위치가 모호할 때 후보를 찾는다.",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332271412,
+                          "updatedAt": 1797332271412
+                        },
+                        {
+                          "id": "XnQxXXFeIdQH",
+                          "text": "input |",
+                          "children": [
+                            {
+                              "id": "h09oN3pvhvRO",
+                              "text": "query(string·선택)",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797332271738,
+                              "updatedAt": 1797332271738
+                            },
+                            {
+                              "id": "snMFMTwQAjuk",
+                              "text": "kind(string·선택)",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797332271895,
+                              "updatedAt": 1797332271895
+                            },
+                            {
+                              "id": "KOuhQjV9NnzQ",
+                              "text": "ref(string·선택)",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797332272056,
+                              "updatedAt": 1797332272056
+                            },
+                            {
+                              "id": "UYjaHiWIpMxa",
+                              "text": "page(string·선택)",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797332272212,
+                              "updatedAt": 1797332272212
+                            }
+                          ],
+                          "isFolded": true,
+                          "createdAt": 1797332271584,
+                          "updatedAt": 1797332272212
+                        },
+                        {
+                          "id": "Eg8O6kjzFceU",
+                          "text": "required",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332272367,
+                          "updatedAt": 1797332272367
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332271250,
+                      "updatedAt": 1797332272367
+                    },
+                    {
+                      "id": "JlLomMw3AqlB",
+                      "text": "rf_coverage |",
+                      "children": [
+                        {
+                          "id": "CeBQtzAYrdJi",
+                          "text": "desc | 레퍼런스를 얼마나 읽었나: 덩어리 N/M · 섹션별 · 핀 읽음/안 읽음 · 층위별 해석 카드 유무.",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332272708,
+                          "updatedAt": 1797332272708
+                        },
+                        {
+                          "id": "WPFWuQrontSz",
+                          "text": "input |",
+                          "children": [
+                            {
+                              "id": "XkLJXfHxyVp0",
+                              "text": "ref(string·선택)",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797332273076,
+                              "updatedAt": 1797332273076
+                            }
+                          ],
+                          "isFolded": true,
+                          "createdAt": 1797332272906,
+                          "updatedAt": 1797332273076
+                        },
+                        {
+                          "id": "4QxENsw14KIr",
+                          "text": "required",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332273255,
+                          "updatedAt": 1797332273255
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332272531,
+                      "updatedAt": 1797332273255
+                    },
+                    {
+                      "id": "MTQNMIG6uh7f",
+                      "text": "rf_measure |",
+                      "children": [
+                        {
+                          "id": "jnmvB5AkclFc",
+                          "text": "desc | 앵커의 글을 층위별 지표로 잰다 (레퍼런스 전체는 저장된 측정값). 앵커: 레퍼런스 앵커 · slot:<id> · page:<id> · doc.",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332273607,
+                          "updatedAt": 1797332273607
+                        },
+                        {
+                          "id": "d67tFPTwJnw0",
+                          "text": "input |",
+                          "children": [
+                            {
+                              "id": "9h7tBuqP0LGE",
+                              "text": "anchor(string·필수)",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797332273960,
+                              "updatedAt": 1797332273960
+                            },
+                            {
+                              "id": "9fLtdT9yGTYy",
+                              "text": "layers(string·선택·층위 세트: document · uiux (생략하면 레퍼런스의 세트))",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797332274129,
+                              "updatedAt": 1797332274129
+                            }
+                          ],
+                          "isFolded": true,
+                          "createdAt": 1797332273779,
+                          "updatedAt": 1797332274129
+                        },
+                        {
+                          "id": "wEQnKCnnMvKN",
+                          "text": "required",
+                          "children": [
+                            {
+                              "id": "WPEHvkrZqjah",
+                              "text": "anchor",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797332274478,
+                              "updatedAt": 1797332274478
+                            }
+                          ],
+                          "isFolded": true,
+                          "createdAt": 1797332274306,
+                          "updatedAt": 1797332274478
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332273432,
+                      "updatedAt": 1797332274306
+                    },
+                    {
+                      "id": "uVGgyuQkHs2X",
+                      "text": "rf_contrast |",
+                      "children": [
+                        {
+                          "id": "et7Cv7x5VsUJ",
+                          "text": "desc | 두 앵커를 층위별로 비교한다 (레퍼런스끼리 · 내 문서 칸과 레퍼런스 · 이전 판과 지금).",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332274825,
+                          "updatedAt": 1797332274825
+                        },
+                        {
+                          "id": "4UcSV0wHms00",
+                          "text": "input |",
+                          "children": [
+                            {
+                              "id": "i9QfOWfvrbSw",
+                              "text": "a(string·필수)",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797332275151,
+                              "updatedAt": 1797332275151
+                            },
+                            {
+                              "id": "txeYBCMHNFoN",
+                              "text": "b(string·필수)",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797332275324,
+                              "updatedAt": 1797332275324
+                            },
+                            {
+                              "id": "JjUwj6pWTi1B",
+                              "text": "layers(string·선택)",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797332275492,
+                              "updatedAt": 1797332275492
+                            }
+                          ],
+                          "isFolded": true,
+                          "createdAt": 1797332274992,
+                          "updatedAt": 1797332275492
+                        },
+                        {
+                          "id": "RWe71VmRDEZ5",
+                          "text": "required",
+                          "children": [
+                            {
+                              "id": "i0V90qzqsNnf",
+                              "text": "a",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797332275837,
+                              "updatedAt": 1797332275837
+                            },
+                            {
+                              "id": "cZw9y7y1PryM",
+                              "text": "b",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797332276003,
+                              "updatedAt": 1797332276003
+                            }
+                          ],
+                          "isFolded": true,
+                          "createdAt": 1797332275669,
+                          "updatedAt": 1797332276003
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332274652,
+                      "updatedAt": 1797332275669
+                    },
+                    {
+                      "id": "FHvoDletDzs1",
+                      "text": "rf_interpret |",
+                      "children": [
+                        {
+                          "id": "2O0vnAG5WPlY",
+                          "text": "desc | 해석 카드를 제안한다 (확정은 사용자가 한다). 카드 하나 = 한 레퍼런스의 한 범위에서 한 층위의 결정. cards: [{layer:\"D4\", scope:\"ref:<id>[#pin:…|#p2|#sec:3|#blk:…]\", adoption:\"follow|consult|exclude\", reading:\"이 범위는 ~ 하게 결정했다 (측정값 · 위치 근거)\", evidence:[\"ref:<id>#blk:…\"], alternatives:[{reading, evidence}]}]. 해석이 갈릴 수 있으면 alternatives 에 다른 해석을 낸다. 사용자가 요청에서 채택을 직접 말했으면(예: '어조만', '표는 빼고') 그대로 adoption 에 옮긴다. 근거 앵커는 rf_read 로 읽은 곳이어야 한다.",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332276340,
+                          "updatedAt": 1797332276340
+                        },
+                        {
+                          "id": "jzhkJOFD0vyI",
+                          "text": "input |",
+                          "children": [
+                            {
+                              "id": "U4PQbPS5iHNp",
+                              "text": "cards(array·필수)",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797332276678,
+                              "updatedAt": 1797332276678
+                            }
+                          ],
+                          "isFolded": true,
+                          "createdAt": 1797332276509,
+                          "updatedAt": 1797332276678
+                        },
+                        {
+                          "id": "4KkQ8zcpdnTF",
+                          "text": "required",
+                          "children": [
+                            {
+                              "id": "hvSZb1urXKyK",
+                              "text": "cards",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797332277045,
+                              "updatedAt": 1797332277045
+                            }
+                          ],
+                          "isFolded": true,
+                          "createdAt": 1797332276867,
+                          "updatedAt": 1797332277045
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332276160,
+                      "updatedAt": 1797332276867
+                    },
+                    {
+                      "id": "Vf227R0ztHne",
+                      "text": "rf_consensus |",
+                      "children": [
+                        {
+                          "id": "NB8SEWQq1ekL",
+                          "text": "desc | 합의 상태: 사용자가 확정한 해석 카드 + 이 대화에서 낸 미확정 카드 + 사용자가 끈 층위. 후보를 내기 전에 본다. 확정 카드가 요청을 덮으면 다시 해석하지 않고 그대로 따른다.",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332277399,
+                          "updatedAt": 1797332277399
+                        },
+                        {
+                          "id": "RqETWdTn4sJs",
+                          "text": "input |",
+                          "children": [
+                            {
+                              "id": "70KQLv0W6CE3",
+                              "text": "ref(string·선택)",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797332277744,
+                              "updatedAt": 1797332277744
+                            }
+                          ],
+                          "isFolded": true,
+                          "createdAt": 1797332277573,
+                          "updatedAt": 1797332277744
+                        },
+                        {
+                          "id": "yfMTI74c9IPE",
+                          "text": "required",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332277921,
+                          "updatedAt": 1797332277921
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332277216,
+                      "updatedAt": 1797332277921
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1797332265688,
+                  "updatedAt": 1797332277216
+                },
+                {
+                  "id": "MECx5UyNmFdq",
+                  "text": "tools.client.json",
+                  "children": [
+                    {
+                      "id": "Vf1SdMyFvrmK",
+                      "text": "references.list (risk=read) |",
+                      "children": [
+                        {
+                          "id": "0rG2VseD19Ne",
+                          "text": "desc | 이 프로젝트에 연결된 레퍼런스들 (refId, 참조 번호, 제목, 종류, 쪽 수, 사용 여부, 꺼 둔 층위, 핀 수)",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332278453,
+                          "updatedAt": 1797332278453
+                        },
+                        {
+                          "id": "fFxwAKvHvPbD",
+                          "text": "input |",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332278633,
+                          "updatedAt": 1797332278633
+                        },
+                        {
+                          "id": "4Ppmqj5ua2eR",
+                          "text": "required",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332278815,
+                          "updatedAt": 1797332278815
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332278282,
+                      "updatedAt": 1797332278815
+                    },
+                    {
+                      "id": "tPMZyDeNkteS",
+                      "text": "references.read (risk=read) |",
+                      "children": [
+                        {
+                          "id": "67L6BRpZFCv4",
+                          "text": "desc | 레퍼런스의 추출된 글 (제목 · 문단 · 목록 · 표, 블록 앵커 ref:<refId>#blk:<id> 포함). 결정 방식을 보려는 것이지 내용을 옮기려는 게 아니다. 긴 글은 maxChars 까지만",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332279183,
+                          "updatedAt": 1797332279183
+                        },
+                        {
+                          "id": "vTDt25l0si8T",
+                          "text": "input |",
+                          "children": [
+                            {
+                              "id": "QCGf4i0DzpcN",
+                              "text": "refId(string·필수)",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797332279546,
+                              "updatedAt": 1797332279546
+                            },
+                            {
+                              "id": "OzULUNjiyEhB",
+                              "text": "maxChars(number·선택·기본 8000)",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797332279731,
+                              "updatedAt": 1797332279731
+                            }
+                          ],
+                          "isFolded": true,
+                          "createdAt": 1797332279360,
+                          "updatedAt": 1797332279731
+                        },
+                        {
+                          "id": "0vZ8H9YXr4B1",
+                          "text": "required",
+                          "children": [
+                            {
+                              "id": "eylFOC1elNdY",
+                              "text": "refId",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797332280107,
+                              "updatedAt": 1797332280107
+                            }
+                          ],
+                          "isFolded": true,
+                          "createdAt": 1797332279915,
+                          "updatedAt": 1797332280107
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332278993,
+                      "updatedAt": 1797332279915
+                    },
+                    {
+                      "id": "0fQgLA369wPk",
+                      "text": "references.open (risk=ui) |",
+                      "children": [
+                        {
+                          "id": "qsLDaksGhoOU",
+                          "text": "desc | 레퍼런스를 캔버스 옆 분할보기로 연다 — 사용자에게 레퍼런스의 해당 결정을 나란히 보여줄 때",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332280453,
+                          "updatedAt": 1797332280453
+                        },
+                        {
+                          "id": "YuzfOT2LzUZb",
+                          "text": "input |",
+                          "children": [
+                            {
+                              "id": "UKpH2g4IHnad",
+                              "text": "refId(string·필수)",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797332280792,
+                              "updatedAt": 1797332280792
+                            }
+                          ],
+                          "isFolded": true,
+                          "createdAt": 1797332280626,
+                          "updatedAt": 1797332280792
+                        },
+                        {
+                          "id": "4ADodcsO5VSS",
+                          "text": "required",
+                          "children": [
+                            {
+                              "id": "uc9izkbgRRUb",
+                              "text": "refId",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1797332281138,
+                              "updatedAt": 1797332281138
+                            }
+                          ],
+                          "isFolded": true,
+                          "createdAt": 1797332280968,
+                          "updatedAt": 1797332281138
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332280284,
+                      "updatedAt": 1797332280968
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1797332278098,
+                  "updatedAt": 1797332280284
+                },
+                {
+                  "id": "rrWXLmJFNiZu",
+                  "text": "tools.aliases.json (8개 도구 파라미터 별칭 매핑)",
+                  "children": [
+                    {
+                      "id": "6DiFXQd6Mbmu",
+                      "text": "rf_read | target → anchor · path → anchor · id → anchor",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797332281495,
+                      "updatedAt": 1797332281495
+                    },
+                    {
+                      "id": "XFOctAQrrcMY",
+                      "text": "rf_measure | target → anchor · path → anchor",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797332281687,
+                      "updatedAt": 1797332281687
+                    },
+                    {
+                      "id": "cD75SlESfFrs",
+                      "text": "rf_find | pattern → query · text → query · refId → ref",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797332281866,
+                      "updatedAt": 1797332281866
+                    },
+                    {
+                      "id": "FldfZV5IE8fT",
+                      "text": "rf_outline | refId → ref · target → ref · anchor → ref",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797332282033,
+                      "updatedAt": 1797332282033
+                    },
+                    {
+                      "id": "zcmOHeow6GJn",
+                      "text": "rf_coverage | refId → ref",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797332282212,
+                      "updatedAt": 1797332282212
+                    },
+                    {
+                      "id": "wgk435LWqGDN",
+                      "text": "rf_consensus | refId → ref",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797332282394,
+                      "updatedAt": 1797332282394
+                    },
+                    {
+                      "id": "pCMuOcuus1NM",
+                      "text": "rf_contrast | left → a · right → b",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797332282564,
+                      "updatedAt": 1797332282564
+                    },
+                    {
+                      "id": "BDUmYOtbA1gL",
+                      "text": "rf_visual | refId → ref · pinId → pin",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797332282755,
+                      "updatedAt": 1797332282755
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1797332281315,
+                  "updatedAt": 1797332282755
+                }
+              ],
+              "isFolded": true,
+              "createdAt": 1797332265529,
+              "updatedAt": 1797332281315
+            },
+            {
+              "id": "Ejx8tXTfc8mI",
+              "text": "✅ 4. 린트·피드백 문구 | messages.json (8개 섹션 · 총 46종)",
+              "children": [
+                {
+                  "id": "n6EKTOMkSjCg",
+                  "text": "1. gates (13종 — 검증·누출·채택 게이트)",
+                  "children": [
+                    {
+                      "id": "5olGHTXJ2cFo",
+                      "text": "refAsSource |",
+                      "children": [
+                        {
+                          "id": "LFIwtF4AcYz6",
+                          "text": "desc | {tag}: 출처에 레퍼런스({src})를 넣었다. 레퍼런스는 사실 근거가 아니다 — layers 에 적는다.",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332283514,
+                          "updatedAt": 1797332283514
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332283322,
+                      "updatedAt": 1797332283514
+                    },
+                    {
+                      "id": "HEOtidCfJpSr",
+                      "text": "leakText |",
+                      "children": [
+                        {
+                          "id": "p3u0aWuig11s",
+                          "text": "desc | {tag}: 레퍼런스 {rid} 문장이 그대로 들어갔다: {fragments}",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332283865,
+                          "updatedAt": 1797332283865
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332283696,
+                      "updatedAt": 1797332283865
+                    },
+                    {
+                      "id": "dwu9fa0jECuF",
+                      "text": "leakNumbers |",
+                      "children": [
+                        {
+                          "id": "MzMDxLk7qUVS",
+                          "text": "desc | {tag}: 레퍼런스 {rid} 에만 있는 수치가 들어갔다: {nums}",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332284224,
+                          "updatedAt": 1797332284224
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332284042,
+                      "updatedAt": 1797332284224
+                    },
+                    {
+                      "id": "YIK2J4ZObZnH",
+                      "text": "leakNames |",
+                      "children": [
+                        {
+                          "id": "5kclqjL1gxYZ",
+                          "text": "desc | {tag}: 레퍼런스 {rid} 의 고유명사가 들어갔다: {names}",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332284587,
+                          "updatedAt": 1797332284587
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332284404,
+                      "updatedAt": 1797332284587
+                    },
+                    {
+                      "id": "WKyk7TIMjkcR",
+                      "text": "followsEmpty |",
+                      "children": [
+                        {
+                          "id": "eH1GPcRrPNnj",
+                          "text": "desc | {tag}: 레퍼런스가 켜져 있는데 follows 가 비었다 — 레퍼런스를 따랐다면 해석 카드 cardId 를 적는다 (rf_consensus · rf_interpret). 따르지 않았다면 답에 그렇게 밝힌다.",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332284949,
+                          "updatedAt": 1797332284949
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332284759,
+                      "updatedAt": 1797332284949
+                    },
+                    {
+                      "id": "KLEV1WWaVnyc",
+                      "text": "cardMissing |",
+                      "children": [
+                        {
+                          "id": "u9RWH7vBMZSC",
+                          "text": "desc | {tag}: 해석 카드 {cid} 가 없다 — rf_consensus 의 cardId 를 쓰거나 rf_interpret 로 먼저 낸다.",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332285318,
+                          "updatedAt": 1797332285318
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332285137,
+                      "updatedAt": 1797332285318
+                    },
+                    {
+                      "id": "FSaqSRWnFMjZ",
+                      "text": "excludedFollowed |",
+                      "children": [
+                        {
+                          "id": "uraJpJT44BGS",
+                          "text": "desc | {tag}: {cid} 는 '따르지 않음' 카드다 — follows 에 넣지 않는다.",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332285721,
+                          "updatedAt": 1797332285721
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332285497,
+                      "updatedAt": 1797332285721
+                    },
+                    {
+                      "id": "ugSCoTNytIq0",
+                      "text": "unknownLayer |",
+                      "children": [
+                        {
+                          "id": "dMUVjOuXNeSq",
+                          "text": "desc | {tag}: 층위 '{lid}' 는 레지스트리에 없다 ({known}).",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332286111,
+                          "updatedAt": 1797332286111
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332285915,
+                      "updatedAt": 1797332286111
+                    },
+                    {
+                      "id": "6u55XDBcizac",
+                      "text": "inactiveRef |",
+                      "children": [
+                        {
+                          "id": "zYHzjoY5JuuK",
+                          "text": "desc | {tag}: 층위의 레퍼런스 '{ref}' 가 활성 레퍼런스가 아니다.",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332286452,
+                          "updatedAt": 1797332286452
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332286279,
+                      "updatedAt": 1797332286452
+                    },
+                    {
+                      "id": "uSdTazhIPNKr",
+                      "text": "legacyLayers |",
+                      "children": [
+                        {
+                          "id": "fpYr75bmJ4kG",
+                          "text": "desc | {tag}: layers 대신 follows(해석 cardId)로 적는다 — {rid}:{lid} 를 레퍼런스 전체 범위로 본다.",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332286824,
+                          "updatedAt": 1797332286824
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332286646,
+                      "updatedAt": 1797332286824
+                    },
+                    {
+                      "id": "3sBUsbSpyKeT",
+                      "text": "followNote |",
+                      "children": [
+                        {
+                          "id": "72bmTUqUJUUH",
+                          "text": "desc | {tag}: 따름 {card} {lid} ({scope}) 거리 {before:.2f} → {after:.2f}",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332287194,
+                          "updatedAt": 1797332287194
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332287006,
+                      "updatedAt": 1797332287194
+                    },
+                    {
+                      "id": "eKcDwf5aRjBU",
+                      "text": "followDrift |",
+                      "children": [
+                        {
+                          "id": "f7MYdM9CNB09",
+                          "text": "desc | {tag}: 따른다고 한 {lid}({scope}) 에서 오히려 멀어졌다 ({before:.2f} → {after:.2f}).",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332287559,
+                          "updatedAt": 1797332287559
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332287362,
+                      "updatedAt": 1797332287559
+                    },
+                    {
+                      "id": "9QMLQNcxXhCz",
+                      "text": "excludeApproach |",
+                      "children": [
+                        {
+                          "id": "hlNThN6iZLpi",
+                          "text": "desc | {tag}: '따르지 않음' 층위 {lid}({scope}) 쪽으로 닮아 갔다 ({before:.2f} → {after:.2f}) — 그 층위는 지금 문서의 방식을 유지한다.",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332287917,
+                          "updatedAt": 1797332287917
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332287741,
+                      "updatedAt": 1797332287917
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1797332283116,
+                  "updatedAt": 1797332287741
+                },
+                {
+                  "id": "gk78csWusg4X",
+                  "text": "2. measure (4종 — 패턴 측정 출력 포맷)",
+                  "children": [
+                    {
+                      "id": "rdV2yq1h9lPx",
+                      "text": "head |",
+                      "children": [
+                        {
+                          "id": "rO6KOo7IjYuJ",
+                          "text": "desc | [패턴 측정{title}] 글자 {chars:,}",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332288496,
+                          "updatedAt": 1797332288496
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332288310,
+                      "updatedAt": 1797332288496
+                    },
+                    {
+                      "id": "2NL55OVsw2D7",
+                      "text": "titleSep |",
+                      "children": [
+                        {
+                          "id": "eneg5l0B0nAs",
+                          "text": "desc |  —",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332288895,
+                          "updatedAt": 1797332288895
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332288693,
+                      "updatedAt": 1797332288895
+                    },
+                    {
+                      "id": "mdknw4b9Fa0n",
+                      "text": "none |",
+                      "children": [
+                        {
+                          "id": "WFHpEbL5gozU",
+                          "text": "desc | (측정값 없음 — 정성 판단)",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332289293,
+                          "updatedAt": 1797332289293
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332289115,
+                      "updatedAt": 1797332289293
+                    },
+                    {
+                      "id": "8TdhS7Mg3o4k",
+                      "text": "tail |",
+                      "children": [
+                        {
+                          "id": "thw6HHaCK7CX",
+                          "text": "desc | 측정값은 근거일 뿐이다. 층위별 '결정'(무엇을 왜 그렇게 했나)은 원문을 읽고 말로 정리하라.",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332289667,
+                          "updatedAt": 1797332289667
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332289468,
+                      "updatedAt": 1797332289667
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1797332288128,
+                  "updatedAt": 1797332289468
+                },
+                {
+                  "id": "Krd0hsbgqeai",
+                  "text": "3. interpret (1종 — 해석 카드 저장 안내)",
+                  "children": [
+                    {
+                      "id": "JD14De6EXvwz",
+                      "text": "saved |",
+                      "children": [
+                        {
+                          "id": "sO0kAucUf9eE",
+                          "text": "desc | 저장 {saved}/{total} (상태: 제안 — 사용자가 화면에서 확정한다). 문서를 바꾸는 요청이면 wb_propose 후보의 follows 에 cardId 를 적는다. 해석이 갈리면 해석별로 다른 후보를 낸다.",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332290289,
+                          "updatedAt": 1797332290289
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332290107,
+                      "updatedAt": 1797332290289
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1797332289919,
+                  "updatedAt": 1797332290107
+                },
+                {
+                  "id": "lm2V6rTzMNLz",
+                  "text": "4. consensus (1종 — 합의 상태 헤더)",
+                  "children": [
+                    {
+                      "id": "C3c0rriHr3yL",
+                      "text": "head |",
+                      "children": [
+                        {
+                          "id": "SrppBSFL2knO",
+                          "text": "desc | [합의 상태 — 확정 카드는 다시 해석하지 않고 따른다 · 제안 카드는 사용자가 아직 확정하지 않았다]",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332290848,
+                          "updatedAt": 1797332290848
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332290653,
+                      "updatedAt": 1797332290848
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1797332290465,
+                  "updatedAt": 1797332290653
+                },
+                {
+                  "id": "VBWRVsufQkfO",
+                  "text": "5. compare (2종 — 층위별 비교 출력)",
+                  "children": [
+                    {
+                      "id": "fggSzjGGmoND",
+                      "text": "head |",
+                      "children": [
+                        {
+                          "id": "kcIxXVcMsEQN",
+                          "text": "desc | [층위별 비교] {a} vs {b}",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332291431,
+                          "updatedAt": 1797332291431
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332291252,
+                      "updatedAt": 1797332291431
+                    },
+                    {
+                      "id": "0CU0VIKQhFGa",
+                      "text": "same |",
+                      "children": [
+                        {
+                          "id": "RUobh1hkNFpA",
+                          "text": "desc | 차이 작음",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332291830,
+                          "updatedAt": 1797332291830
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332291642,
+                      "updatedAt": 1797332291830
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1797332291065,
+                  "updatedAt": 1797332291642
+                },
+                {
+                  "id": "7r4L3eOYR8hf",
+                  "text": "6. skeleton (12종 — 배치·장절 뼈대 출력 포맷)",
+                  "children": [
+                    {
+                      "id": "NgpWfgXqrV34",
+                      "text": "head |",
+                      "children": [
+                        {
+                          "id": "srWJxuV3O9K2",
+                          "text": "desc | [배치 뼈대] ref:{refId} — {title}",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332292383,
+                          "updatedAt": 1797332292383
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332292191,
+                      "updatedAt": 1797332292383
+                    },
+                    {
+                      "id": "4caylbKqvLNG",
+                      "text": "legend |",
+                      "children": [
+                        {
+                          "id": "lp0GWTxWimnO",
+                          "text": "desc | 토큰: H 소제목 · P 문단 · LIST 목록 · CAP 캡션 · IMG 사진 1장 · G<n> 사진 n장 나란히 · STK 스티커 · LINK 링크 카드 · HR 구분선 · BOX 상자",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332292743,
+                          "updatedAt": 1797332292743
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332292561,
+                      "updatedAt": 1797332292743
+                    },
+                    {
+                      "id": "zgW93KRlXkNm",
+                      "text": "opening |",
+                      "children": [
+                        {
+                          "id": "W1dOcXcjYwFE",
+                          "text": "desc | 첫머리: {tokens}",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332293128,
+                          "updatedAt": 1797332293128
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332292939,
+                      "updatedAt": 1797332293128
+                    },
+                    {
+                      "id": "JqTTdJyibb4U",
+                      "text": "section |",
+                      "children": [
+                        {
+                          "id": "w2s5DZVpmuB4",
+                          "text": "desc | §{no} {tokens}   ← 소제목: {title}",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332293502,
+                          "updatedAt": 1797332293502
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332293324,
+                      "updatedAt": 1797332293502
+                    },
+                    {
+                      "id": "rp4QBQwarXsY",
+                      "text": "summary |",
+                      "children": [
+                        {
+                          "id": "8VCxtZ3PbvJq",
+                          "text": "desc | 대표 섹션 모양: \"{signature}\" ({share}% 섹션) · 섹션당 사진 {photos}장 · 문단 {paras}개 · 사진 묶음 크기 {sizes} · 질문형 소제목 {questions}%",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332293895,
+                          "updatedAt": 1797332293895
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332293690,
+                      "updatedAt": 1797332293895
+                    },
+                    {
+                      "id": "lDiIHwyskImg",
+                      "text": "tail |",
+                      "children": [
+                        {
+                          "id": "FMrzNDl6vAV7",
+                          "text": "desc | 이 뼈대는 '결정' 이다 — 내 자료(리소스)의 사진 · 사실로 같은 리듬을 다시 짓는다. 문장 · 고유명사 · 사진은 옮기지 않는다.",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332294274,
+                          "updatedAt": 1797332294274
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332294082,
+                      "updatedAt": 1797332294274
+                    },
+                    {
+                      "id": "IWpE75XixRwS",
+                      "text": "sectionsHead |",
+                      "children": [
+                        {
+                          "id": "kmVLxdIffWGW",
+                          "text": "desc | [장 · 절 뼈대]{scope} 번호 체계 {scheme} · {count}개 — 서식 문서(보고서 · 공고 · 제안요청서)는 이 번호 · 단계 · 제목이 내 문서의 뼈대다. 재료가 없는 절도 빼지 말고 제목과 빈칸 표시로 남긴다:",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332294675,
+                          "updatedAt": 1797332294675
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332294474,
+                      "updatedAt": 1797332294675
+                    },
+                    {
+                      "id": "WyL3zyerFfaK",
+                      "text": "sectionRow |",
+                      "children": [
+                        {
+                          "id": "zIyZ4BiPo67i",
+                          "text": "desc | {indent}{label}  (p{page}{shape})",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332295067,
+                          "updatedAt": 1797332295067
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332294865,
+                      "updatedAt": 1797332295067
+                    },
+                    {
+                      "id": "eFEGYTBZMvtL",
+                      "text": "planHint |",
+                      "children": [
+                        {
+                          "id": "yoqDFyNh333l",
+                          "text": "desc | → 다음: 이 절들의 사실을 내 리소스에서 찾는다 — ws_plan(sections={call}) 를 한 번 부르고(각 query 에 그 절에 맞는 내 자료의 말을 채운다) 받은 줄을 read_file 로 읽는다.",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332295448,
+                          "updatedAt": 1797332295448
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332295256,
+                      "updatedAt": 1797332295448
+                    },
+                    {
+                      "id": "yNjYlyTjzOXC",
+                      "text": "shapeTables |",
+                      "children": [
+                        {
+                          "id": "tIbrK7dLG1Jc",
+                          "text": "desc |  · 표 {count}",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332295837,
+                          "updatedAt": 1797332295837
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332295647,
+                      "updatedAt": 1797332295837
+                    },
+                    {
+                      "id": "QHrrVwxWTwQL",
+                      "text": "shapeMarkers |",
+                      "children": [
+                        {
+                          "id": "Xo2xAYP1TcHy",
+                          "text": "desc |  · 글머리 {markers}",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332296220,
+                          "updatedAt": 1797332296220
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332296034,
+                      "updatedAt": 1797332296220
+                    },
+                    {
+                      "id": "aZQMkeVjoAOt",
+                      "text": "mapLine |",
+                      "children": [
+                        {
+                          "id": "nuIJ1wB6t4UX",
+                          "text": "desc |   배치: 섹션 {sections}개 · 대표 섹션 모양 \"{signature}\" ({share}%) · 첫머리 \"{opening}\" · 사진 {photos}장 · 링크 카드 {links}개 — 자세히 rf_skeleton(ref=\"{refId}\")",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332296653,
+                          "updatedAt": 1797332296653
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332296450,
+                      "updatedAt": 1797332296653
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1797332292027,
+                  "updatedAt": 1797332296450
+                },
+                {
+                  "id": "QRwqHqMHEwyE",
+                  "text": "7. media (8종 — 미디어 토큰 출력 포맷)",
+                  "children": [
+                    {
+                      "id": "kdfhc6xT4TV7",
+                      "text": "image |",
+                      "children": [
+                        {
+                          "id": "TH69BUehSQ1H",
+                          "text": "desc | [{role} 1장{width}]",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332297256,
+                          "updatedAt": 1797332297256
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332297055,
+                      "updatedAt": 1797332297256
+                    },
+                    {
+                      "id": "iXeJPu5auuXG",
+                      "text": "sticker |",
+                      "children": [
+                        {
+                          "id": "rXKC6gvMf80y",
+                          "text": "desc | 스티커",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332297646,
+                          "updatedAt": 1797332297646
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332297450,
+                      "updatedAt": 1797332297646
+                    },
+                    {
+                      "id": "ZdpIYfQ5Lo5Y",
+                      "text": "photo |",
+                      "children": [
+                        {
+                          "id": "jVKgGZF4CeTq",
+                          "text": "desc | 사진",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332298014,
+                          "updatedAt": 1797332298014
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332297831,
+                      "updatedAt": 1797332298014
+                    },
+                    {
+                      "id": "jl3sW8YcBkGv",
+                      "text": "width |",
+                      "children": [
+                        {
+                          "id": "QDsHs1wZcAt9",
+                          "text": "desc |  · 폭 {px}px",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332298389,
+                          "updatedAt": 1797332298389
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332298202,
+                      "updatedAt": 1797332298389
+                    },
+                    {
+                      "id": "0OutZTotlo9S",
+                      "text": "gallery |",
+                      "children": [
+                        {
+                          "id": "Iru0QNSluvtJ",
+                          "text": "desc | [사진 {count}장 나란히 · 폭 비율 {widths}]",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332298750,
+                          "updatedAt": 1797332298750
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332298561,
+                      "updatedAt": 1797332298750
+                    },
+                    {
+                      "id": "ogSsSDrnmMkZ",
+                      "text": "linkCard |",
+                      "children": [
+                        {
+                          "id": "kHwlTVt7dTIl",
+                          "text": "desc | [링크 카드{thumb}{domain}]",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332299128,
+                          "updatedAt": 1797332299128
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332298930,
+                      "updatedAt": 1797332299128
+                    },
+                    {
+                      "id": "o3rl4Hystgvy",
+                      "text": "thumb |",
+                      "children": [
+                        {
+                          "id": "sW887vortRhL",
+                          "text": "desc |  · 썸네일",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332299488,
+                          "updatedAt": 1797332299488
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332299312,
+                      "updatedAt": 1797332299488
+                    },
+                    {
+                      "id": "tNH9ul8EWWVr",
+                      "text": "divider |",
+                      "children": [
+                        {
+                          "id": "kj2LnzXKMr3a",
+                          "text": "desc | [구분선 · {variant}]",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332299869,
+                          "updatedAt": 1797332299869
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332299676,
+                      "updatedAt": 1797332299869
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1797332296838,
+                  "updatedAt": 1797332299676
+                },
+                {
+                  "id": "3hPXwCuvZDtO",
+                  "text": "8. visual (5종 — 시각 캡처 출력 포맷)",
+                  "children": [
+                    {
+                      "id": "xzsrZ5RqDkjz",
+                      "text": "head |",
+                      "children": [
+                        {
+                          "id": "gBzDkC1jtfei",
+                          "text": "desc | [시각 캡처] ref:{refId} — {title} (전체 {totalCount}장 · 폭 {width}px · 높이 {height}px)",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332300426,
+                          "updatedAt": 1797332300426
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332300231,
+                      "updatedAt": 1797332300426
+                    },
+                    {
+                      "id": "p49cRp0t8btj",
+                      "text": "row |",
+                      "children": [
+                        {
+                          "id": "1IakAOFQsseR",
+                          "text": "desc | - #{index} {path}  (y={scrollY}..{yEnd}px · {span})",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332300793,
+                          "updatedAt": 1797332300793
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332300621,
+                      "updatedAt": 1797332300793
+                    },
+                    {
+                      "id": "I4QxbYAGgW6L",
+                      "text": "none |",
+                      "children": [
+                        {
+                          "id": "ZnBfJNrcyQop",
+                          "text": "desc | ref:{refId} 에 저장된 렌더링 캡처가 없다 — 레퍼런스 [라이브] 의 '라이브 캡처' 로 찍거나 rf_skeleton · rf_read 로 본다.",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332301170,
+                          "updatedAt": 1797332301170
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332300982,
+                      "updatedAt": 1797332301170
+                    },
+                    {
+                      "id": "EWXLlpaSTD9C",
+                      "text": "tail |",
+                      "children": [
+                        {
+                          "id": "8yGpW4766mMj",
+                          "text": "desc | 위 경로 중 보고 싶은 1~4장을 내장 read_file(Path=절대 경로) 로 직접 열어 배치 · 색감 · 강조 스타일을 눈으로 확인하라.",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332301542,
+                          "updatedAt": 1797332301542
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332301355,
+                      "updatedAt": 1797332301542
+                    },
+                    {
+                      "id": "DP5RW7JrZotw",
+                      "text": "mapLine |",
+                      "children": [
+                        {
+                          "id": "1idipRX9ZZ9z",
+                          "text": "desc |   시각 캡처: {count}장 (폭 {width}px · 전체 {height}px) — 실제 화면 색감 · 여백 · 카드 배치는 rf_visual(ref=\"{refId}\")",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332301910,
+                          "updatedAt": 1797332301910
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332301718,
+                      "updatedAt": 1797332301910
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1797332300050,
+                  "updatedAt": 1797332301718
+                },
+                {
+                  "id": "qPEwuyXiz1fQ",
+                  "text": "⚙️ 실행 주체 | 실제 messages.json · layers.json · settings.json을 실행하는 파이썬 코드 위치",
+                  "children": [
+                    {
+                      "id": "LhcqL0b5tLIb",
+                      "text": "apps/api/vibefs/ref_tools.py (messages 16회 · settings 1회) |",
+                      "children": [
+                        {
+                          "id": "csQCFEmtydWu",
+                          "text": "역할 | rf_* 서버 도구 실행 및 skeleton·media·visual·measure·interpret·consensus 출력 문구 조립",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332302498,
+                          "updatedAt": 1797332302498
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332302308,
+                      "updatedAt": 1797332302498
+                    },
+                    {
+                      "id": "bXAZUdhNKw4d",
+                      "text": "packages/harness-kit/harness_kit/gates/reference.py (gates 검증기 · settings 1회) |",
+                      "children": [
+                        {
+                          "id": "2QdvbQT1crub",
+                          "text": "역할 | wb_propose 후보의 레퍼런스 누출(문장·수치·고유명사), follows 카드 유효성, 채택/비채택 거리 게이트 판정",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332302901,
+                          "updatedAt": 1797332302901
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332302704,
+                      "updatedAt": 1797332302901
+                    },
+                    {
+                      "id": "q966LP3rZZYV",
+                      "text": "packages/harness-kit/harness_kit/patterns.py (messages 2회 · layers 2회) |",
+                      "children": [
+                        {
+                          "id": "UtcsM4yEHjVn",
+                          "text": "역할 | layers.json 레지스트리 기반 층위별 정량 지표 측정 및 두 앵커 비교",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332303287,
+                          "updatedAt": 1797332303287
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332303089,
+                      "updatedAt": 1797332303287
+                    },
+                    {
+                      "id": "c4sVW7lzKb39",
+                      "text": "apps/api/vibefs/workbench.py (settings 1회) |",
+                      "children": [
+                        {
+                          "id": "vsryF7Bcy2Yz",
+                          "text": "역할 | 워크스페이스 읽기 헤더·예산 설정 참조",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332303659,
+                          "updatedAt": 1797332303659
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332303469,
+                      "updatedAt": 1797332303659
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1797332302115,
+                  "updatedAt": 1797332303469
+                }
+              ],
+              "isFolded": true,
+              "createdAt": 1797332282927,
+              "updatedAt": 1797332302115
+            },
+            {
+              "id": "zxEXgaK1IE6W",
+              "text": "✅ 5. 튜닝 수치·기준표 |",
+              "children": [
+                {
+                  "id": "guB7bXhwxtqZ",
+                  "text": "settings.json",
+                  "children": [
+                    {
+                      "id": "ck9sS00uQeWd",
+                      "text": "adoptions | follow(따름) · consult(참고만) · exclude(따르지 않음)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797332304223,
+                      "updatedAt": 1797332304223
+                    },
+                    {
+                      "id": "yaU0YYtdhTng",
+                      "text": "readBudget | 9000 (1회 읽기 글자 예산)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797332304410,
+                      "updatedAt": 1797332304410
+                    },
+                    {
+                      "id": "hMCbo1JVYALa",
+                      "text": "outlineRows | 80 (개요 페이지당 행 수)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797332304602,
+                      "updatedAt": 1797332304602
+                    },
+                    {
+                      "id": "uWfNAKOBv0vO",
+                      "text": "leakNgram | 14 (레퍼런스 문장 누출 탐지 n-gram 길이)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797332304780,
+                      "updatedAt": 1797332304780
+                    },
+                    {
+                      "id": "K92HXKtXEMSX",
+                      "text": "readHeader | [레퍼런스 — 이 글의 '결정 방식'만 참고한다. 고유명사 · 수치 · 문장은 내 문서로 옮기지 않는다]",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797332304967,
+                      "updatedAt": 1797332304967
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1797332304027,
+                  "updatedAt": 1797332304967
+                },
+                {
+                  "id": "SHylSHW6IcEm",
+                  "text": "layers.json (레퍼런스 층위 레지스트리)",
+                  "children": [
+                    {
+                      "id": "CGU05nmFY8Oy",
+                      "text": "default | document",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797332305354,
+                      "updatedAt": 1797332305354
+                    },
+                    {
+                      "id": "KhOQgOn6JLSe",
+                      "text": "sets (3개 층위 세트)",
+                      "children": [
+                        {
+                          "id": "gxDdYKCjfiVj",
+                          "text": "document | D1~D6 (6층위)",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332305735,
+                          "updatedAt": 1797332305735
+                        },
+                        {
+                          "id": "iCdCEc3Vl1Ed",
+                          "text": "uiux | U1~U7 (7층위)",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332305923,
+                          "updatedAt": 1797332305923
+                        },
+                        {
+                          "id": "EGsLeAVg4xvH",
+                          "text": "blog | B1~B6 (6층위)",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1797332306095,
+                          "updatedAt": 1797332306095
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797332305547,
+                      "updatedAt": 1797332306095
+                    },
+                    {
+                      "id": "4bScOLfeUs4I",
+                      "text": "adoptionCheck | followSlack=0.08 · excludeApproach=0.2 · excludeFloor=0.35 (채택 준수·비채택 침범 임계값)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797332306292,
+                      "updatedAt": 1797332306292
+                    },
+                    {
+                      "id": "06R6f0aFrv7z",
+                      "text": "kindAliases | paragraph · list · structured-table · interactive-table",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797332306473,
+                      "updatedAt": 1797332306473
+                    },
+                    {
+                      "id": "4BMYiw8q9mbU",
+                      "text": "countMetrics | 정량 측정 지표 23종",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797332306670,
+                      "updatedAt": 1797332306670
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1797332305161,
+                  "updatedAt": 1797332306670
+                }
+              ],
+              "isFolded": true,
+              "createdAt": 1797332303842,
+              "updatedAt": 1797332305161
+            },
+            {
+              "id": "3otRnhRwZGRh",
+              "text": "❌ 6. 어휘·의도·액션·보안 정책 | 없음",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797332306852,
+              "updatedAt": 1797332306852
+            },
+            {
+              "id": "72SzdipcedwV",
+              "text": "✅ 7. 전용 프롬프트·스킬 |",
+              "children": [
+                {
+                  "id": "EKJxQl6Uyyrt",
+                  "text": "skills/re_01_ui_dissector/SKILL.md",
+                  "children": [
+                    {
+                      "id": "LVAhLUHzYFiw",
+                      "text": "name | re_01_ui_dissector",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797332307421,
+                      "updatedAt": 1797332307421
+                    },
+                    {
+                      "id": "H4jSu1NJrvyt",
+                      "text": "desc | 외부 웹 서비스·앱의 프론트엔드 UI/DOM/CSS 토큰, 내부 문서 JSON 스키마, 압축 JS 번들 로직을 REA 기반으로 역설계하는 스킬",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797332307607,
+                      "updatedAt": 1797332307607
+                    },
+                    {
+                      "id": "OEu4OY6wwgDg",
+                      "text": "목차 | 1. 핵심 해체 명령어 (rea CLI / MCP 도구) · 2. 표본 저장 규격 (_dissections/<target>/)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797332307794,
+                      "updatedAt": 1797332307794
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1797332307238,
+                  "updatedAt": 1797332307794
+                }
+              ],
+              "isFolded": true,
+              "createdAt": 1797332307044,
+              "updatedAt": 1797332307238
+            }
+          ],
+          "createdAt": 1797331949813,
+          "updatedAt": 1797332307044,
+          "isFolded": false
+        }
+      ],
+      "createdAt": 1797327412796,
+      "updatedAt": 1797327517956,
+      "isFolded": false
+    }
+  ],
+  "defaultView": "bullets",
+  "createdAt": 1797327319183,
+  "updatedAt": 1797336562099
+}

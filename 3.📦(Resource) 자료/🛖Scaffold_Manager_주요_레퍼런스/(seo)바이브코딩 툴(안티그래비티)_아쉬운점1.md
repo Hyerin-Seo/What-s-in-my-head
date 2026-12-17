@@ -25,7 +25,7 @@
 
 ### 1. 적용 스타일 및 cite 의 부재(투명성, 직관성)
 
-![alt text](image.png)
+![alt text](99.🥸(Agent)%20작업%20공간/VibeDocStudio%20구현%20작업/_attachments/image.png)
 
 Referecne. DeepL -> 
 1. 모든 작업 요청에는 작업의 근거가 붙어나와야하며

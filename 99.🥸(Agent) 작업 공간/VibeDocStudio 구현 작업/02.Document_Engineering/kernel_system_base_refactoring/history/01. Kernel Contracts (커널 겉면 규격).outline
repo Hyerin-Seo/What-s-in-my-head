@@ -1,0 +1,1471 @@
+{
+  "version": "1.0.0",
+  "id": "AFqZLGf4KLHZ",
+  "title": "01. Kernel Contracts (커널 겉면 규격)",
+  "rootNodes": [
+    {
+      "id": "ZK5g9hiTyD0c",
+      "text": "1. 들어오는 규격 (Inbound Contracts — 커널 호출 입력)",
+      "children": [
+        {
+          "id": "hfaVxq6lOlRc",
+          "text": "1-1. SpatialAnchor (공간 앵커 좌표) |",
+          "children": [
+            {
+              "id": "cV2cDzwnuxxV",
+              "text": "역할 | 유저·에이전트가 가리키는 워크스페이스 대상의 단일 좌표 규격 (Windows RECT · HANDLE 대응)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797346830542,
+              "updatedAt": 1797346830542
+            },
+            {
+              "id": "bZ8GR4OJA5fX",
+              "text": "필드 | ",
+              "children": [
+                {
+                  "id": "zSruH4L8qlcM",
+                  "text": "surface(outline · markdown · ref · base · explorer) · ",
+                  "children": [],
+                  "createdAt": 1797346910666,
+                  "updatedAt": 1797346914814
+                },
+                {
+                  "id": "5DCYNbJg22az",
+                  "text": "path(볼트 상대경로) · ",
+                  "children": [],
+                  "createdAt": 1797346914814,
+                  "updatedAt": 1797346917717
+                },
+                {
+                  "id": "xFagFvAf0VB2",
+                  "text": "itemIds[](불릿ID · 영역ID · 블록ID) · ",
+                  "children": [],
+                  "createdAt": 1797346917717,
+                  "updatedAt": 1797346922364
+                },
+                {
+                  "id": "TGRzwUD67AyE",
+                  "text": "range(행/열 오프셋 또는 PDF page + bbox[x,y,w,h]) · ",
+                  "children": [],
+                  "createdAt": 1797346922365,
+                  "updatedAt": 1797346925704
+                },
+                {
+                  "id": "8hS2ji5FZiYV",
+                  "text": "baseHash(낙관적 동시성 지문)",
+                  "children": [],
+                  "createdAt": 1797346925704,
+                  "updatedAt": 1797346925704
+                }
+              ],
+              "isFolded": true,
+              "createdAt": 1797346830542,
+              "updatedAt": 1797346910666
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1797346830542,
+          "updatedAt": 1797346830542
+        },
+        {
+          "id": "gycZlc3popC5",
+          "text": "1-2. ContextRef & ContextMedia (컨텍스트 첨부) |",
+          "children": [
+            {
+              "id": "8j6ymI6gWKJZ",
+              "text": "역할 | @멘션 · 드래그 영역 · 참조 자료를 커널로 넘기는 표준 데이터 패킷 (클립보드 CF_DIB 대응)",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797346830542,
+              "updatedAt": 1797346830542
+            },
+            {
+              "id": "PR1Mj8SBThhP",
+              "text": "필드 |",
+              "children": [
+                {
+                  "id": "lGZ9bdQMc9KV",
+                  "text": "kind",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797346997826,
+                  "updatedAt": 1797346997826
+                },
+                {
+                  "id": "4SSFBdWKjoBV",
+                  "text": "id",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797346997969,
+                  "updatedAt": 1797346997969
+                },
+                {
+                  "id": "sbbt4kEKs3io",
+                  "text": "label",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797346998106,
+                  "updatedAt": 1797346998106
+                },
+                {
+                  "id": "4MbjqloCoEwq",
+                  "text": "role(target | reference)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797346998242,
+                  "updatedAt": 1797346998242
+                },
+                {
+                  "id": "kWI6RCSQ5Z8t",
+                  "text": "access(read | write)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797346998379,
+                  "updatedAt": 1797346998379
+                },
+                {
+                  "id": "B6s4Ikg5KEBb",
+                  "text": "handle(@파일1 · @불릿1)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797346998511,
+                  "updatedAt": 1797346998511
+                },
+                {
+                  "id": "IEla3ugXS0nY",
+                  "text": "anchor(SpatialAnchor)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797346998648,
+                  "updatedAt": 1797346998648
+                },
+                {
+                  "id": "yFJS6LWYconU",
+                  "text": "content(지연 해소 텍스트)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797346998779,
+                  "updatedAt": 1797346998779
+                },
+                {
+                  "id": "5NAmrz1wMwHb",
+                  "text": "media(mimeType · dataBase64 · vaultPath)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797346998922,
+                  "updatedAt": 1797346998922
+                }
+              ],
+              "isFolded": true,
+              "createdAt": 1797346830542,
+              "updatedAt": 1797346998922
+            }
+          ],
+          "isFolded": true,
+          "createdAt": 1797346830542,
+          "updatedAt": 1797346830542
+        },
+        {
+          "id": "gbMbyd5Nw69V",
+          "text": "1-3. Command (표준 실행 명령 — Windows IRP · WM_COMMAND 대응) |",
+          "children": [
+            {
+              "id": "ROmOMJPMki0K",
+              "text": "역할 | 유저 조작(마우스 · 단축키 · 메뉴)과 에이전트 도구 실행을 동일한 명령 객체로 통일하는 진입 규격",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797346830542,
+              "updatedAt": 1797346830542
+            },
+            {
+              "id": "X78Ts1kb3zbq",
+              "text": "필드 |",
+              "children": [
+                {
+                  "id": "sZYu9CV0BSu8",
+                  "text": "commandId",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797346999190,
+                  "updatedAt": 1797346999190
+                },
+                {
+                  "id": "aRbyKKfgZkwz",
+                  "text": "name(예: outline.patch · ref.createRegion · vault.write)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797346999333,
+                  "updatedAt": 1797346999333
+                },
+                {
+                  "id": "DgdAyewI7ZY6",
+                  "text": "actor(user | agent)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797346999473,
+                  "updatedAt": 1797346999473
+                },
+                {
+                  "id": "SLVQwJZDF30B",
+                  "text": "sessionId",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797346999615,
+                  "updatedAt": 1797346999615
+                },
+                {
+                  "id": "wb8ERzLAG1Qb",
+                  "text": "anchor(SpatialAnchor)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797346999753,
+                  "updatedAt": 1797346999753
+                },
+                {
+                  "id": "0hJ2BXx87IfQ",
+                  "text": "mode(create | overwrite | patch)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797346999896,
+                  "updatedAt": 1797346999896
+                },
+                {
+                  "id": "ZMmWnUiZcpoj",
+                  "text": "shareMode(exclusive | shared_read — 락 정책)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347000066,
+                  "updatedAt": 1797347000066
+                },
+                {
+                  "id": "vKgFES6ZjfQI",
+                  "text": "payload(dict)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347000215,
+                  "updatedAt": 1797347000215
+                }
+              ],
+              "isFolded": true,
+              "createdAt": 1797346830542,
+              "updatedAt": 1797347000215
+            }
+          ],
+          "isFolded": true,
+          "createdAt": 1797346830542,
+          "updatedAt": 1797346830542
+        },
+        {
+          "id": "ZH046C70huXO",
+          "text": "1-4. AgentManifest & HandoffPacket (에이전트 등록 명함 & A2A 위임) |",
+          "children": [
+            {
+              "id": "swVonDUq3YgW",
+              "text": "AgentManifest (설치 시 레지스트리 등록 명함) |",
+              "children": [
+                {
+                  "id": "r8XIRKoAJCWg",
+                  "text": "필드 |",
+                  "children": [
+                    {
+                      "id": "XKOjehb6KYIx",
+                      "text": "agentId",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797347000507,
+                      "updatedAt": 1797347000507
+                    },
+                    {
+                      "id": "fUP0R69iGYQI",
+                      "text": "name",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797347000646,
+                      "updatedAt": 1797347000646
+                    },
+                    {
+                      "id": "aU4UxPp3vTaQ",
+                      "text": "version",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797347000787,
+                      "updatedAt": 1797347000787
+                    },
+                    {
+                      "id": "1tAKemrIJCX2",
+                      "text": "description(1줄 라우팅용)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797347000923,
+                      "updatedAt": 1797347000923
+                    },
+                    {
+                      "id": "toralEpvQCt2",
+                      "text": "attachTargets[](바인딩 확장자/표면)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797347001058,
+                      "updatedAt": 1797347001058
+                    },
+                    {
+                      "id": "TfKVSNahF2Ix",
+                      "text": "uses.drivers[](허용 포맷·수집 드라이버)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797347001195,
+                      "updatedAt": 1797347001195
+                    },
+                    {
+                      "id": "OvqqRCzaBK5X",
+                      "text": "uses.skills[](온디맨드 SKILL.md 경로)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797347001334,
+                      "updatedAt": 1797347001334
+                    },
+                    {
+                      "id": "fod7G3YGkjIR",
+                      "text": "riskCeiling(read | stage | write)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797347001469,
+                      "updatedAt": 1797347001469
+                    },
+                    {
+                      "id": "frWn8ngqxpQw",
+                      "text": "maxRounds",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797347001604,
+                      "updatedAt": 1797347001604
+                    },
+                    {
+                      "id": "LSid2L9CWCNV",
+                      "text": "timeoutSec",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797347001739,
+                      "updatedAt": 1797347001739
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1797346830542,
+                  "updatedAt": 1797347001739
+                }
+              ],
+              "isFolded": true,
+              "createdAt": 1797346830542,
+              "updatedAt": 1797346830542
+            },
+            {
+              "id": "XoPAtMJmgcuL",
+              "text": "HandoffPacket (Lead ↔ Subagent 위임·응답 패킷 — ALPC IPC 대응) |",
+              "children": [
+                {
+                  "id": "J1saCAdDykXU",
+                  "text": "요청 필드 |",
+                  "children": [
+                    {
+                      "id": "BqIcS5x4dC9z",
+                      "text": "handoffId",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797347002014,
+                      "updatedAt": 1797347002014
+                    },
+                    {
+                      "id": "C3dDfpHXzhGJ",
+                      "text": "parentRunId",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797347002157,
+                      "updatedAt": 1797347002157
+                    },
+                    {
+                      "id": "nmbudMu5eqCb",
+                      "text": "targetAgentId",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797347002298,
+                      "updatedAt": 1797347002298
+                    },
+                    {
+                      "id": "ty2yxt8Fnukr",
+                      "text": "goal(작업 지시)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797347002437,
+                      "updatedAt": 1797347002437
+                    },
+                    {
+                      "id": "CWJi3tvcYxu4",
+                      "text": "scopeAnchors[](읽기/쓰기 허용 범위)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797347002609,
+                      "updatedAt": 1797347002609
+                    },
+                    {
+                      "id": "ifsz7ehDxabq",
+                      "text": "outputTarget(산출물 경로)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797347002740,
+                      "updatedAt": 1797347002740
+                    },
+                    {
+                      "id": "wLKSEjComEch",
+                      "text": "budget(maxTokens · maxRounds · timeoutSec)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797347002874,
+                      "updatedAt": 1797347002874
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1797346830542,
+                  "updatedAt": 1797347002874
+                },
+                {
+                  "id": "9BazmEnJNOs4",
+                  "text": "응답 필드 |",
+                  "children": [
+                    {
+                      "id": "FVLChIveptPQ",
+                      "text": "handoffId",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797347003164,
+                      "updatedAt": 1797347003164
+                    },
+                    {
+                      "id": "ZJImfgNRnaiU",
+                      "text": "status(done | partial | failed | cancelled)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797347003318,
+                      "updatedAt": 1797347003318
+                    },
+                    {
+                      "id": "3LdEpKph3QRm",
+                      "text": "summaryForLead(압축 요약)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797347003462,
+                      "updatedAt": 1797347003462
+                    },
+                    {
+                      "id": "ttbC15tInnFN",
+                      "text": "artifactAnchors[](생성·수정된 파일/노드 좌표)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797347003598,
+                      "updatedAt": 1797347003598
+                    },
+                    {
+                      "id": "bLsC5o6iRCNc",
+                      "text": "effects[](표준 이펙트 목록)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1797347003755,
+                      "updatedAt": 1797347003755
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1797346830542,
+                  "updatedAt": 1797347003755
+                }
+              ],
+              "isFolded": true,
+              "createdAt": 1797346830542,
+              "updatedAt": 1797346830542
+            }
+          ],
+          "isFolded": true,
+          "createdAt": 1797346830542,
+          "updatedAt": 1797346830542
+        },
+        {
+          "id": "ECuLGifrkA51",
+          "text": "1-5. Security & Approval (보안 · 권한 · 승인 · 락 — Windows SecurityBaseAPI · SynchAPI 대응) |",
+          "children": [
+            {
+              "id": "0d15DIKJkygu",
+              "text": "역할 | 세션 허용 범위(마운트·권한 모드) 선언, 사용자 승인 응답, 동시성 락 핸들 규격",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797347287406,
+              "updatedAt": 1797347287406
+            },
+            {
+              "id": "1rVgrGjF0yGx",
+              "text": "PermissionPolicy (세션 권한 토큰) |",
+              "children": [
+                {
+                  "id": "JG3iYF6EGF2S",
+                  "text": "permissionMode(ask | auto-stage | plan)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347287742,
+                  "updatedAt": 1797347287742
+                },
+                {
+                  "id": "PV0sbo3bfCSK",
+                  "text": "mountRoots[](접근 허용 볼트 경로 목록)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347287882,
+                  "updatedAt": 1797347287882
+                },
+                {
+                  "id": "NHOjCdqNiE7P",
+                  "text": "allowedRisk(read | stage | write)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347288022,
+                  "updatedAt": 1797347288022
+                },
+                {
+                  "id": "ROXBAiCu2Fwc",
+                  "text": "networkPolicy(deny | allowlist | allow)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347288155,
+                  "updatedAt": 1797347288155
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1797347287560,
+              "updatedAt": 1797347288155
+            },
+            {
+              "id": "0af1QjqCYfZD",
+              "text": "ApprovalDecision (사용자 승인 응답) |",
+              "children": [
+                {
+                  "id": "omCUtESFw5S8",
+                  "text": "approvalId",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347288426,
+                  "updatedAt": 1797347288426
+                },
+                {
+                  "id": "k6V029OVYWAI",
+                  "text": "decision(approve | reject | approve_all_in_session)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347288576,
+                  "updatedAt": 1797347288576
+                },
+                {
+                  "id": "ayCMexqYMROf",
+                  "text": "modifiedPayload?(수정 후 승인 시)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347288718,
+                  "updatedAt": 1797347288718
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1797347288289,
+              "updatedAt": 1797347288718
+            },
+            {
+              "id": "x88OR51FbdAB",
+              "text": "LockToken (동시성 락 핸들) |",
+              "children": [
+                {
+                  "id": "A2ggNe6udRGy",
+                  "text": "lockId",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347288988,
+                  "updatedAt": 1797347288988
+                },
+                {
+                  "id": "wrBFH3YK8w04",
+                  "text": "path",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347289128,
+                  "updatedAt": 1797347289128
+                },
+                {
+                  "id": "2ImWjOCprI9k",
+                  "text": "shareMode(shared_read | exclusive)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347289268,
+                  "updatedAt": 1797347289268
+                },
+                {
+                  "id": "dDT0nmO7YLFy",
+                  "text": "ownerRunId",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347289401,
+                  "updatedAt": 1797347289401
+                },
+                {
+                  "id": "KD2itXPEJkky",
+                  "text": "expiresAt",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347289537,
+                  "updatedAt": 1797347289537
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1797347288852,
+              "updatedAt": 1797347289537
+            }
+          ],
+          "isFolded": true,
+          "createdAt": 1797347287240,
+          "updatedAt": 1797347288852
+        }
+      ],
+      "isFolded": false,
+      "createdAt": 1797346830542,
+      "updatedAt": 1797347287240
+    },
+    {
+      "id": "hI0ls5KDaHGl",
+      "text": "2. 나가는 규격 (Outbound Contracts — 커널 출력 · SSE/Broker)",
+      "children": [
+        {
+          "id": "BNZLwVTiLtzC",
+          "text": "2-1. KernelEffect 5종 (Presentation 단일 송출 계약 — ShlObj SHChangeNotify 대응) |",
+          "children": [
+            {
+              "id": "XPjAUlWkF7dk",
+              "text": "공통 헤더 |",
+              "children": [
+                {
+                  "id": "KzavYcdAuVB7",
+                  "text": "effectId",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347004079,
+                  "updatedAt": 1797347004079
+                },
+                {
+                  "id": "5dmEWFPl1kJf",
+                  "text": "runId",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347004221,
+                  "updatedAt": 1797347004221
+                },
+                {
+                  "id": "RHQd0nr3p1X5",
+                  "text": "agentId",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347004369,
+                  "updatedAt": 1797347004369
+                },
+                {
+                  "id": "lQVN8SzVnQtU",
+                  "text": "sessionId",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347004505,
+                  "updatedAt": 1797347004505
+                },
+                {
+                  "id": "Thg24XeFJXxP",
+                  "text": "timestamp",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347004680,
+                  "updatedAt": 1797347004680
+                },
+                {
+                  "id": "2fn6j5A3LIuh",
+                  "text": "type",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347004816,
+                  "updatedAt": 1797347004816
+                }
+              ],
+              "isFolded": true,
+              "createdAt": 1797346830542,
+              "updatedAt": 1797347004816
+            },
+            {
+              "id": "3vLTfcWrNVVC",
+              "text": "① artifact.mutated | 파일 생성·수정·이름변경·삭제 알림",
+              "children": [
+                {
+                  "id": "aAvUoaxp5fWQ",
+                  "text": "op",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347005097,
+                  "updatedAt": 1797347005097
+                },
+                {
+                  "id": "axtocLvKXjD5",
+                  "text": "path",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347005249,
+                  "updatedAt": 1797347005249
+                },
+                {
+                  "id": "i7oFAAisHB3D",
+                  "text": "newPath?",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347005392,
+                  "updatedAt": 1797347005392
+                },
+                {
+                  "id": "BXkwPiTWbrPk",
+                  "text": "batchId(Undo 키)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347005529,
+                  "updatedAt": 1797347005529
+                },
+                {
+                  "id": "shZQUAsLsHIx",
+                  "text": "summary",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347005670,
+                  "updatedAt": 1797347005670
+                }
+              ],
+              "isFolded": true,
+              "createdAt": 1797346830542,
+              "updatedAt": 1797347005670
+            },
+            {
+              "id": "GSeXwNbrXW0s",
+              "text": "② proposal.staged | 승인 대기 변경안 투영",
+              "children": [
+                {
+                  "id": "DgjzEzxOGyxL",
+                  "text": "proposalId",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347005958,
+                  "updatedAt": 1797347005958
+                },
+                {
+                  "id": "75f2wBqCMrR8",
+                  "text": "kind(outlinePatch | mdPatch | refInterpretation)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347006104,
+                  "updatedAt": 1797347006104
+                },
+                {
+                  "id": "hbcnHl83WOwa",
+                  "text": "anchor",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347006262,
+                  "updatedAt": 1797347006262
+                },
+                {
+                  "id": "TgQW0rEsJxQy",
+                  "text": "payload",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347006431,
+                  "updatedAt": 1797347006431
+                },
+                {
+                  "id": "zwxqudqwU6dB",
+                  "text": "baseHash",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347006578,
+                  "updatedAt": 1797347006578
+                }
+              ],
+              "isFolded": true,
+              "createdAt": 1797346830542,
+              "updatedAt": 1797347006578
+            },
+            {
+              "id": "ZqQALhz7GZnH",
+              "text": "③ entity.focus | 작업 대상 포커스·하이라이트",
+              "children": [
+                {
+                  "id": "SauJodKLqYhP",
+                  "text": "anchor(SpatialAnchor)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347006879,
+                  "updatedAt": 1797347006879
+                },
+                {
+                  "id": "wIdRCxmRKzfE",
+                  "text": "intent(reveal | highlight)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347007053,
+                  "updatedAt": 1797347007053
+                },
+                {
+                  "id": "MxRlxQoq801n",
+                  "text": "backgroundHint(RevealHint 보류 여부)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347007241,
+                  "updatedAt": 1797347007241
+                }
+              ],
+              "isFolded": true,
+              "createdAt": 1797346830542,
+              "updatedAt": 1797347007241
+            },
+            {
+              "id": "pRNTFOr4Cl6g",
+              "text": "④ validation.report | Post-Hook 자동 검증 결과",
+              "children": [
+                {
+                  "id": "1wEqtt3iZoxC",
+                  "text": "anchor",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347007522,
+                  "updatedAt": 1797347007522
+                },
+                {
+                  "id": "qma5GRtWvq3A",
+                  "text": "validator(compileCheck | citationCheck | lint)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347007679,
+                  "updatedAt": 1797347007679
+                },
+                {
+                  "id": "OMw0BaKD8JsI",
+                  "text": "ok",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347007830,
+                  "updatedAt": 1797347007830
+                },
+                {
+                  "id": "FKVTmnIsRuL2",
+                  "text": "warnings[]",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347007977,
+                  "updatedAt": 1797347007977
+                },
+                {
+                  "id": "2dxYkmLAFLbV",
+                  "text": "errors[]",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347008131,
+                  "updatedAt": 1797347008131
+                }
+              ],
+              "isFolded": true,
+              "createdAt": 1797346830542,
+              "updatedAt": 1797347008131
+            },
+            {
+              "id": "5gXek3nIQQ95",
+              "text": "⑤ run.progress | Lead 및 Subagent 실행 상태",
+              "children": [
+                {
+                  "id": "IALcKh43Tm8o",
+                  "text": "phase(routing | exploring | delegating | writing | verifying)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347008437,
+                  "updatedAt": 1797347008437
+                },
+                {
+                  "id": "kKmcofhQy0Di",
+                  "text": "agentId",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347008591,
+                  "updatedAt": 1797347008591
+                },
+                {
+                  "id": "8ghuhGCqPQW2",
+                  "text": "message",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347008748,
+                  "updatedAt": 1797347008748
+                },
+                {
+                  "id": "gKE0CQvzUEVg",
+                  "text": "percent?",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347008900,
+                  "updatedAt": 1797347008900
+                },
+                {
+                  "id": "jk6unjMqv2i1",
+                  "text": "activeSubagents[]",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347009043,
+                  "updatedAt": 1797347009043
+                }
+              ],
+              "isFolded": true,
+              "createdAt": 1797346830542,
+              "updatedAt": 1797347009043
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1797346830542,
+          "updatedAt": 1797346830542
+        },
+        {
+          "id": "C0iDWCCRLQx6",
+          "text": "2-2. Stream & Turn Lifecycle (대화 텍스트 · 사고 · 메타 이벤트) |",
+          "children": [
+            {
+              "id": "96OpP5bTSe4p",
+              "text": "종류 |",
+              "children": [
+                {
+                  "id": "4MeNHgg1d5nM",
+                  "text": "turn_start",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347009340,
+                  "updatedAt": 1797347009340
+                },
+                {
+                  "id": "z3qSj4cHQ8g6",
+                  "text": "thinking_delta",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347009502,
+                  "updatedAt": 1797347009502
+                },
+                {
+                  "id": "HIIVdgvwwTOf",
+                  "text": "text_delta",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347009646,
+                  "updatedAt": 1797347009646
+                },
+                {
+                  "id": "pAfFB9pMJxrw",
+                  "text": "tool_trace(관측·카드 표시 전용, UI 상태 파싱 금지)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347009791,
+                  "updatedAt": 1797347009791
+                },
+                {
+                  "id": "Hxebe6Oz1aM4",
+                  "text": "turn_done(stopReason · usage · durationMs)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347009935,
+                  "updatedAt": 1797347009935
+                }
+              ],
+              "isFolded": true,
+              "createdAt": 1797346830542,
+              "updatedAt": 1797347009935
+            }
+          ],
+          "isFolded": true,
+          "createdAt": 1797346830542,
+          "updatedAt": 1797346830542
+        },
+        {
+          "id": "X3Ar9dmKMGAO",
+          "text": "2-3. ErrorCode (표준 오류 계약) |",
+          "children": [
+            {
+              "id": "pq6gv1vJaJOf",
+              "text": "보안·경계 |",
+              "children": [
+                {
+                  "id": "Iv4YSH39zUgD",
+                  "text": "MOUNT_DENIED(마운트 밖 경로)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347010232,
+                  "updatedAt": 1797347010232
+                },
+                {
+                  "id": "px9D1RaiHb84",
+                  "text": "PERMISSION_DENIED(권한 모드 차단)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347010393,
+                  "updatedAt": 1797347010393
+                }
+              ],
+              "isFolded": true,
+              "createdAt": 1797346830542,
+              "updatedAt": 1797347010393
+            },
+            {
+              "id": "AEPyxahXr8Fw",
+              "text": "동시성·충돌 |",
+              "children": [
+                {
+                  "id": "OCg9m19PCexP",
+                  "text": "HASH_CONFLICT(baseHash 불일치)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347010698,
+                  "updatedAt": 1797347010698
+                },
+                {
+                  "id": "wjYVMpawm2eS",
+                  "text": "LOCK_BUSY(타 프로세스 독점 락 점유 중)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347010848,
+                  "updatedAt": 1797347010848
+                },
+                {
+                  "id": "McOTh78MnBGm",
+                  "text": "FILE_EXISTS(create 모드 충돌)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347010998,
+                  "updatedAt": 1797347010998
+                }
+              ],
+              "isFolded": true,
+              "createdAt": 1797346830542,
+              "updatedAt": 1797347010998
+            },
+            {
+              "id": "wjD93QdqxmwU",
+              "text": "실행·자원 |",
+              "children": [
+                {
+                  "id": "xyTHgTvLitee",
+                  "text": "TOOL_LIMIT_EXCEEDED",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347011308,
+                  "updatedAt": 1797347011308
+                },
+                {
+                  "id": "vvGNTaIDiKKD",
+                  "text": "CONTEXT_BUDGET_EXCEEDED",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347011462,
+                  "updatedAt": 1797347011462
+                },
+                {
+                  "id": "RaXLSJuUlGgI",
+                  "text": "SUBAGENT_TIMEOUT",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347011622,
+                  "updatedAt": 1797347011622
+                },
+                {
+                  "id": "QrvBBDNgpM5K",
+                  "text": "ENGINE_UNAVAILABLE",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347011774,
+                  "updatedAt": 1797347011774
+                },
+                {
+                  "id": "joRiw3Tznocc",
+                  "text": "CANCELLED",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347011922,
+                  "updatedAt": 1797347011922
+                }
+              ],
+              "isFolded": true,
+              "createdAt": 1797346830542,
+              "updatedAt": 1797347011922
+            }
+          ],
+          "isFolded": true,
+          "createdAt": 1797346830542,
+          "updatedAt": 1797346830542
+        },
+        {
+          "id": "eUnUpREyDLx5",
+          "text": "2-4. ApprovalRequest (사용자 승인 요청 — Outbound 관문) |",
+          "children": [
+            {
+              "id": "raWQ4gnGi0Ak",
+              "text": "역할 | PermissionMode(ask) 또는 고위험 쓰기(write) 직전, 커널이 실행을 일시 정지하고 클라이언트에 판단을 요청하는 규격",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797347289820,
+              "updatedAt": 1797347289820
+            },
+            {
+              "id": "O3RgEfibmBw6",
+              "text": "필드 |",
+              "children": [
+                {
+                  "id": "3xDuFGVJ7BGK",
+                  "text": "approvalId",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347290157,
+                  "updatedAt": 1797347290157
+                },
+                {
+                  "id": "27xQ0JtBEKEO",
+                  "text": "runId",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347290329,
+                  "updatedAt": 1797347290329
+                },
+                {
+                  "id": "FzTkFTEW2x0R",
+                  "text": "agentId",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347290513,
+                  "updatedAt": 1797347290513
+                },
+                {
+                  "id": "jHnDYyRNTBH8",
+                  "text": "command(Command 요약)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347290649,
+                  "updatedAt": 1797347290649
+                },
+                {
+                  "id": "SIuLL0zg0sUl",
+                  "text": "risk(stage | write)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347290809,
+                  "updatedAt": 1797347290809
+                },
+                {
+                  "id": "tbY9L8XCUhM7",
+                  "text": "reason(승인 필요 사유)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347290977,
+                  "updatedAt": 1797347290977
+                },
+                {
+                  "id": "UHgDATGkHOaV",
+                  "text": "previewDiff?(변경 미리보기)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347291132,
+                  "updatedAt": 1797347291132
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1797347289979,
+              "updatedAt": 1797347291132
+            }
+          ],
+          "isFolded": true,
+          "createdAt": 1797347289675,
+          "updatedAt": 1797347289979
+        }
+      ],
+      "isFolded": false,
+      "createdAt": 1797346830542,
+      "updatedAt": 1797347289675
+    },
+    {
+      "id": "cLxsG8qtwMne",
+      "text": "3. 하부 드라이버 포트 규격 (Driver Port Contracts — Windows HAL · VFS 대응)",
+      "children": [
+        {
+          "id": "SVv8qApjTGA7",
+          "text": "3-1. LlmDriver Port (LLM HAL) |",
+          "children": [
+            {
+              "id": "JDXQil6aMLUW",
+              "text": "메서드 |",
+              "children": [
+                {
+                  "id": "VfEJ2U57tO88",
+                  "text": "resolve(provider, model)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347012216,
+                  "updatedAt": 1797347012216
+                },
+                {
+                  "id": "5eK5NQ2w0yeg",
+                  "text": "open_conversation(choice, system_prompt, tools)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347012374,
+                  "updatedAt": 1797347012374
+                },
+                {
+                  "id": "2dESHHHa37lV",
+                  "text": "run_turn(text, images, cancel) -> Iterator[EngineEvent]",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347012523,
+                  "updatedAt": 1797347012523
+                },
+                {
+                  "id": "uG4wAtmXl5WJ",
+                  "text": "export_state()",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347012674,
+                  "updatedAt": 1797347012674
+                },
+                {
+                  "id": "xNkhhuES1efP",
+                  "text": "close()",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347012825,
+                  "updatedAt": 1797347012825
+                }
+              ],
+              "isFolded": true,
+              "createdAt": 1797346830542,
+              "updatedAt": 1797347012825
+            }
+          ],
+          "isFolded": true,
+          "createdAt": 1797346830542,
+          "updatedAt": 1797346830542
+        },
+        {
+          "id": "T5UuQuhl5ZSJ",
+          "text": "3-2. StorageDriver Port (로컬 FS ↔ 클라우드 S3 교체 경계) |",
+          "children": [
+            {
+              "id": "szk2vpm0GarZ",
+              "text": "메서드 |",
+              "children": [
+                {
+                  "id": "ryquDSXNHml3",
+                  "text": "stat(path)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347013140,
+                  "updatedAt": 1797347013140
+                },
+                {
+                  "id": "zcP2HdEFJsKQ",
+                  "text": "list(path, depth)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347013295,
+                  "updatedAt": 1797347013295
+                },
+                {
+                  "id": "xnLE1WvqTtVC",
+                  "text": "read(path)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347013451,
+                  "updatedAt": 1797347013451
+                },
+                {
+                  "id": "eUgWgKOcVj5L",
+                  "text": "write(path, bytes, mode, expectedHash)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347013610,
+                  "updatedAt": 1797347013610
+                },
+                {
+                  "id": "ojpPFVYuvrFv",
+                  "text": "rename(src, dst)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347013763,
+                  "updatedAt": 1797347013763
+                },
+                {
+                  "id": "IQP6lDkx6cWY",
+                  "text": "delete(path)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347013913,
+                  "updatedAt": 1797347013913
+                },
+                {
+                  "id": "xGe5Z95HUObI",
+                  "text": "acquire_lock(path, shareMode, ownerId)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347014065,
+                  "updatedAt": 1797347014065
+                },
+                {
+                  "id": "rWQ5j4dtlj3w",
+                  "text": "release_lock(lockToken)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347014207,
+                  "updatedAt": 1797347014207
+                }
+              ],
+              "isFolded": true,
+              "createdAt": 1797346830542,
+              "updatedAt": 1797347014207
+            },
+            {
+              "id": "jn3NMcDk1p0D",
+              "text": "확장성 | 로컬 PC는 LocalFsDriver, 클라우드·분산 서버는 CloudVaultDriver로 구현체만 교체",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797346830542,
+              "updatedAt": 1797346830542
+            }
+          ],
+          "isFolded": true,
+          "createdAt": 1797346830542,
+          "updatedAt": 1797346830542
+        },
+        {
+          "id": "AoRSmZxkDp7B",
+          "text": "3-3. FormatDriver Port (확장자별 코덱 — .outline · .md · .ref · .base) |",
+          "children": [
+            {
+              "id": "4HHXgbij4q9c",
+              "text": "메서드 |",
+              "children": [
+                {
+                  "id": "XpeUL6314QW3",
+                  "text": "extensions()",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347014523,
+                  "updatedAt": 1797347014523
+                },
+                {
+                  "id": "VRp5vnODB1A1",
+                  "text": "parse(raw)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347014678,
+                  "updatedAt": 1797347014678
+                },
+                {
+                  "id": "eFlH5Mcsa8D0",
+                  "text": "read_anchor(doc, anchor)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347014840,
+                  "updatedAt": 1797347014840
+                },
+                {
+                  "id": "W2kr173eOFZ2",
+                  "text": "apply_patch(doc, patch, baseHash)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347014999,
+                  "updatedAt": 1797347014999
+                },
+                {
+                  "id": "59gFFN4Iw0uc",
+                  "text": "validate(doc) -> ValidationReport",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347015142,
+                  "updatedAt": 1797347015142
+                },
+                {
+                  "id": "ugM3ucSBGlQu",
+                  "text": "render_summary(doc)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347015304,
+                  "updatedAt": 1797347015304
+                }
+              ],
+              "isFolded": true,
+              "createdAt": 1797346830542,
+              "updatedAt": 1797347015304
+            }
+          ],
+          "isFolded": true,
+          "createdAt": 1797346830542,
+          "updatedAt": 1797346830542
+        },
+        {
+          "id": "oZSgC34zXJRz",
+          "text": "3-4. TransportDriver Port (로컬 SSE ↔ 분산 브로커 교체 경계) |",
+          "children": [
+            {
+              "id": "8UmxbNyW2ZiW",
+              "text": "메서드 |",
+              "children": [
+                {
+                  "id": "mv5fUbkWYWPy",
+                  "text": "publish_effect(sessionId, effect)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347015629,
+                  "updatedAt": 1797347015629
+                },
+                {
+                  "id": "Fhd2XlQMlm7O",
+                  "text": "enqueue_job(handoffPacket)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347015782,
+                  "updatedAt": 1797347015782
+                },
+                {
+                  "id": "vfPf83CDtAqD",
+                  "text": "subscribe_cancel(runId)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1797347015932,
+                  "updatedAt": 1797347015932
+                }
+              ],
+              "isFolded": true,
+              "createdAt": 1797346830542,
+              "updatedAt": 1797347015932
+            },
+            {
+              "id": "PrOqFJrcutv6",
+              "text": "확장성 | 로컬은 InProcess SSE + 메모리 큐, 분산 서버는 Redis/Kafka + WebSocket/모바일 푸시로 교체",
+              "children": [],
+              "isFolded": false,
+              "createdAt": 1797346830542,
+              "updatedAt": 1797346830542
+            }
+          ],
+          "isFolded": true,
+          "createdAt": 1797346830542,
+          "updatedAt": 1797346830542
+        }
+      ],
+      "isFolded": false,
+      "createdAt": 1797346830542,
+      "updatedAt": 1797346830542
+    }
+  ],
+  "defaultView": "bullets",
+  "createdAt": 1797346830542,
+  "updatedAt": 1797347569948
+}
