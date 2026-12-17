@@ -829,11 +829,11 @@
                 }
               ],
               "isFolded": true,
-              "createdAt": 1797318206991,
-              "updatedAt": 1797469951808,
               "nodeType": "todo",
               "isCompleted": true,
-              "completedAt": 1797469951808
+              "completedAt": 1797469951808,
+              "createdAt": 1797318206991,
+              "updatedAt": 1797469951808
             },
             {
               "id": "01DsMeyB9PSC",
@@ -847,12 +847,12 @@
                   "updatedAt": 1797359484396
                 }
               ],
-              "createdAt": 1797359430116,
-              "updatedAt": 1797469952183,
               "isFolded": true,
               "nodeType": "todo",
               "isCompleted": true,
-              "completedAt": 1797469952183
+              "completedAt": 1797469952183,
+              "createdAt": 1797359430116,
+              "updatedAt": 1797469952183
             }
           ],
           "isFolded": false,
@@ -864,9 +864,84 @@
           "text": "12.19",
           "children": [
             {
+              "id": "7oXUIGpw3mGl",
+              "text": "[??.??] [선행 조사 · 도메인 포맷] 주요 도메인별 기존 Framework · 번들 · 표준 포맷 사전 조사",
+              "children": [
+                {
+                  "id": "qu9SAUkS5gEC",
+                  "text": "ID| PLN-02",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797316179568,
+                  "updatedAt": 1797316179568
+                },
+                {
+                  "id": "JiTJck1NxWOK",
+                  "text": "선결 과제",
+                  "children": [
+                    {
+                      "id": "DoJj2nXU1oD7",
+                      "text": "PLN-01",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1797316179568,
+                      "updatedAt": 1797316179568
+                    }
+                  ],
+                  "isFolded": true,
+                  "nodeType": "bullet",
+                  "createdAt": 1797316179568,
+                  "updatedAt": 1797316179568
+                },
+                {
+                  "id": "gCwKYZM632tB",
+                  "text": "유형 | 선행 조사 / 기획자 주도 (전자책 · 논문 · GDD · 정부지원사업 · 블로그 등 도메인별 기존 생태계 분석 → 공통 Framework 번들 규격 도출)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797316179568,
+                  "updatedAt": 1797316179568
+                },
+                {
+                  "id": "3IPcqiWOyJuj",
+                  "text": "선공급 조건 | 경량 Document Engineering 판 깔기 · 주 레퍼런스 분석 및 도메인 1차 기준선(병렬)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797316179568,
+                  "updatedAt": 1797316179568
+                },
+                {
+                  "id": "nDAqJ8H8kz4j",
+                  "text": "합류 산출물 | ① 도메인별(전자책·논문·GDD·정부지원사업·블로그 등) 기존 표준 포맷·문서 구조·작업 절차·인기 번들/템플릿 조사표 ② 도메인 간 공통 분모 vs 도메인 고유 확장 요소 매트릭스([코어 바닥] Framework 로더 스키마 입력) ③ 1차 공식 Framework 번들 대상 도메인의 벤치마크 포맷 기준선",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797316179568,
+                  "updatedAt": 1797316179568
+                },
+                {
+                  "id": "kO93uiwdEu0J",
+                  "text": "[todo] 확인하기 (사전 조사 대상 도메인 우선순위 및 도메인별 수집할 대표 표준 포맷·번들 표본 수 확정)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797316179568,
+                  "updatedAt": 1797316179568
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797316179568,
+              "updatedAt": 1797479046818
+            },
+            {
               "id": "6Moolnd5aFZu",
               "text": "선행 조사 완료 (엔진 소싱 · 쿼리 패턴 · 도메인 포맷)",
               "children": [
+                {
+                  "id": "7SIflbYAfBOL",
+                  "text": "[[(PLN-02~03) 선행 조사 완료_쿼리 패턴화 및 도메인 표준 포맷 사전 조사.md]]",
+                  "children": [],
+                  "createdAt": 1797476907008,
+                  "updatedAt": 1797476914184
+                },
                 {
                   "id": "sHRuqbPNKAF3",
                   "text": "원문 | [12.22] 선행 조사 수행",
@@ -949,84 +1024,23 @@
                   "nodeType": "bullet",
                   "createdAt": 1797316179568,
                   "updatedAt": 1797316179568
-                },
-                {
-                  "id": "7oXUIGpw3mGl",
-                  "text": "[??.??] [선행 조사 · 도메인 포맷] 주요 도메인별 기존 Framework · 번들 · 표준 포맷 사전 조사",
-                  "children": [
-                    {
-                      "id": "qu9SAUkS5gEC",
-                      "text": "ID| PLN-02",
-                      "children": [],
-                      "nodeType": "bullet",
-                      "createdAt": 1797316179568,
-                      "updatedAt": 1797316179568
-                    },
-                    {
-                      "id": "JiTJck1NxWOK",
-                      "text": "선결 과제",
-                      "children": [
-                        {
-                          "id": "DoJj2nXU1oD7",
-                          "text": "PLN-01",
-                          "children": [],
-                          "nodeType": "bullet",
-                          "createdAt": 1797316179568,
-                          "updatedAt": 1797316179568
-                        }
-                      ],
-                      "isFolded": true,
-                      "nodeType": "bullet",
-                      "createdAt": 1797316179568,
-                      "updatedAt": 1797316179568
-                    },
-                    {
-                      "id": "gCwKYZM632tB",
-                      "text": "유형 | 선행 조사 / 기획자 주도 (전자책 · 논문 · GDD · 정부지원사업 · 블로그 등 도메인별 기존 생태계 분석 → 공통 Framework 번들 규격 도출)",
-                      "children": [],
-                      "nodeType": "bullet",
-                      "createdAt": 1797316179568,
-                      "updatedAt": 1797316179568
-                    },
-                    {
-                      "id": "3IPcqiWOyJuj",
-                      "text": "선공급 조건 | 경량 Document Engineering 판 깔기 · 주 레퍼런스 분석 및 도메인 1차 기준선(병렬)",
-                      "children": [],
-                      "nodeType": "bullet",
-                      "createdAt": 1797316179568,
-                      "updatedAt": 1797316179568
-                    },
-                    {
-                      "id": "nDAqJ8H8kz4j",
-                      "text": "합류 산출물 | ① 도메인별(전자책·논문·GDD·정부지원사업·블로그 등) 기존 표준 포맷·문서 구조·작업 절차·인기 번들/템플릿 조사표 ② 도메인 간 공통 분모 vs 도메인 고유 확장 요소 매트릭스([코어 바닥] Framework 로더 스키마 입력) ③ 1차 공식 Framework 번들 대상 도메인의 벤치마크 포맷 기준선",
-                      "children": [],
-                      "nodeType": "bullet",
-                      "createdAt": 1797316179568,
-                      "updatedAt": 1797316179568
-                    },
-                    {
-                      "id": "kO93uiwdEu0J",
-                      "text": "[todo] 확인하기 (사전 조사 대상 도메인 우선순위 및 도메인별 수집할 대표 표준 포맷·번들 표본 수 확정)",
-                      "children": [],
-                      "nodeType": "bullet",
-                      "createdAt": 1797316179568,
-                      "updatedAt": 1797316179568
-                    }
-                  ],
-                  "isFolded": true,
-                  "nodeType": "bullet",
-                  "createdAt": 1797316179568,
-                  "updatedAt": 1797316179568
                 }
               ],
-              "isFolded": false,
+              "isFolded": true,
               "createdAt": 1797315482187,
-              "updatedAt": 1797469993690
+              "updatedAt": 1797479033380
             },
             {
               "id": "Q5IfBCHPqAX3",
               "text": "선행 난제 검증 완료 (ACP · OS 커널 · 크롤러 PoC)",
               "children": [
+                {
+                  "id": "hDGNvakU4sPI",
+                  "text": "[[(POC) 선행 난제 검증_핵심 모듈 1사이클 PoC (UX-Contract-Kernel-Runtime-Agent).md]]",
+                  "children": [],
+                  "createdAt": 1797476873278,
+                  "updatedAt": 1797476881977
+                },
                 {
                   "id": "9gBMJd463ss8",
                   "text": "원문 | [12.19] 선행 난제 검증",
@@ -1105,31 +1119,15 @@
                       "updatedAt": 1797316146574
                     }
                   ],
-                  "isFolded": true,
+                  "isFolded": false,
                   "nodeType": "bullet",
                   "createdAt": 1797316146574,
                   "updatedAt": 1797316146574
                 }
               ],
-              "isFolded": false,
+              "isFolded": true,
               "createdAt": 1797315482187,
               "updatedAt": 1797315482187
-            },
-            {
-              "id": "55IumiIJj4PI",
-              "text": "브랜딩 · 네이밍 · 상표권 조회 및 도메인 구매 완료",
-              "children": [
-                {
-                  "id": "B46iLZdkjoqE",
-                  "text": "원문 | [12.19] 브랜딩 · 네이밍 · 상표권 조회(키프리스) · 도메인 구매",
-                  "children": [],
-                  "createdAt": 1797315835833,
-                  "updatedAt": 1797315835833
-                }
-              ],
-              "isFolded": true,
-              "createdAt": 1797315835833,
-              "updatedAt": 1797315835833
             }
           ],
           "isFolded": false,
@@ -1155,6 +1153,22 @@
               "isFolded": true,
               "createdAt": 1797315835833,
               "updatedAt": 1797315835833
+            },
+            {
+              "id": "55IumiIJj4PI",
+              "text": "브랜딩 · 네이밍 · 상표권 조회 및 도메인 구매 완료",
+              "children": [
+                {
+                  "id": "B46iLZdkjoqE",
+                  "text": "원문 | [12.19] 브랜딩 · 네이밍 · 상표권 조회(키프리스) · 도메인 구매",
+                  "children": [],
+                  "createdAt": 1797315835833,
+                  "updatedAt": 1797315835833
+                }
+              ],
+              "isFolded": true,
+              "createdAt": 1797315835833,
+              "updatedAt": 1797479028151
             }
           ],
           "isFolded": false,
@@ -1166,12 +1180,12 @@
           "text": "12.24",
           "children": [
             {
-              "id": "u74TDwVSK1sA",
-              "text": "1차 Feature Freeze · 스펙/컷라인 동결 완료",
+              "id": "W5geLxPMCbAb",
+              "text": "코어 바닥 & 디자인 목업 Playground Handoff 완료",
               "children": [
                 {
-                  "id": "66B3efUUw7XQ",
-                  "text": "원문 | [12.24] 1차 Feature Freeze · 안정화 버퍼",
+                  "id": "Co0sh0f5Kxky",
+                  "text": "원문 | [12.29] 코어 바닥 & 디자인 목업 Playground 공유 : 개발 → 기획 Handoff",
                   "children": [],
                   "createdAt": 1797315835833,
                   "updatedAt": 1797315835833
@@ -1179,7 +1193,7 @@
               ],
               "isFolded": true,
               "createdAt": 1797315835833,
-              "updatedAt": 1797315835833
+              "updatedAt": 1797479104663
             },
             {
               "id": "4EtWDl0Z4dWS",
@@ -1196,6 +1210,22 @@
               "isFolded": true,
               "createdAt": 1797315835833,
               "updatedAt": 1797315835833
+            },
+            {
+              "id": "u74TDwVSK1sA",
+              "text": "1차 Feature Freeze · 스펙/컷라인 동결 완료",
+              "children": [
+                {
+                  "id": "66B3efUUw7XQ",
+                  "text": "원문 | [12.24] 1차 Feature Freeze · 안정화 버퍼",
+                  "children": [],
+                  "createdAt": 1797315835833,
+                  "updatedAt": 1797315835833
+                }
+              ],
+              "isFolded": true,
+              "createdAt": 1797315835833,
+              "updatedAt": 1797479111578
             }
           ],
           "isFolded": false,
@@ -1206,22 +1236,6 @@
           "id": "Jf3jPNzTB7Xs",
           "text": "12.29",
           "children": [
-            {
-              "id": "W5geLxPMCbAb",
-              "text": "코어 바닥 & 디자인 목업 Playground Handoff 완료",
-              "children": [
-                {
-                  "id": "Co0sh0f5Kxky",
-                  "text": "원문 | [12.29] 코어 바닥 & 디자인 목업 Playground 공유 : 개발 → 기획 Handoff",
-                  "children": [],
-                  "createdAt": 1797315835833,
-                  "updatedAt": 1797315835833
-                }
-              ],
-              "isFolded": true,
-              "createdAt": 1797315835833,
-              "updatedAt": 1797315835833
-            },
             {
               "id": "d5hHePnYfjzm",
               "text": "법인 계좌 개설 및 홈택스 세팅 완료",
@@ -2090,7 +2104,7 @@
           "updatedAt": 1796973099730
         }
       ],
-      "isFolded": true,
+      "isFolded": false,
       "createdAt": 1796968429320,
       "updatedAt": 1796973329345
     },
@@ -4042,7 +4056,7 @@
           "updatedAt": 1797298493214
         }
       ],
-      "isFolded": true,
+      "isFolded": false,
       "createdAt": 1796969864614,
       "updatedAt": 1796973333305
     },
@@ -5902,7 +5916,7 @@
           "updatedAt": 1797310839268
         }
       ],
-      "isFolded": true,
+      "isFolded": false,
       "createdAt": 1796973316983,
       "updatedAt": 1797313048019
     },
@@ -6077,5 +6091,5 @@
   ],
   "defaultView": "bullets",
   "createdAt": 1796968209703,
-  "updatedAt": 1797474123903
+  "updatedAt": 1797479111579
 }
