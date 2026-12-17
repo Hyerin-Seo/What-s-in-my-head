@@ -1,0 +1,1725 @@
+{
+  "version": "1.0.0",
+  "id": "nSc9VB6KMD7e",
+  "title": "계층별 프로토콜 정리",
+  "rootNodes": [
+    {
+      "id": "95b34pP0iDTA",
+      "text": "에이전트 계층별 프로토콜",
+      "children": [
+        {
+          "id": "Da7wDf0ZjeYt",
+          "text": "에이전트 → 앱 UI(렌더러) ",
+          "children": [
+            {
+              "id": "kjHkpuNpGYjw",
+              "text": "A2UI",
+              "children": [
+                {
+                  "id": "kirhzBA0GoEv",
+                  "text": "[[A2UI (Agent-to-User Interface) Docs 및 전체 구성.md]]",
+                  "children": [],
+                  "createdAt": 1797398207354,
+                  "updatedAt": 1797398220650
+                }
+              ],
+              "createdAt": 1797397125391,
+              "updatedAt": 1797397359564
+            },
+            {
+              "id": "VY6NgXd3CGpm",
+              "text": " - (참고) AG-UI (웹/범용 앱 실시간 이벤트 스트림)",
+              "children": [],
+              "createdAt": 1797397454817,
+              "updatedAt": 1797397950648
+            }
+          ],
+          "createdAt": 1797397095645,
+          "updatedAt": 1797397349941
+        },
+        {
+          "id": "z1YRsVkx8AXD",
+          "text": "에이전트 → 외부 도구·데이터(API/FS/DB)",
+          "children": [
+            {
+              "id": "mwoCaZhXqYsI",
+              "text": "MCP",
+              "children": [
+                {
+                  "id": "5LAut2zhbNnv",
+                  "text": "[[MCP (Model Context Protocol) Docs 및 전체 구성.md]]",
+                  "children": [],
+                  "createdAt": 1797398227416,
+                  "updatedAt": 1797398233285
+                },
+                {
+                  "id": "u1jshNExJxeD",
+                  "text": "Tools",
+                  "children": [],
+                  "createdAt": 1797397415024,
+                  "updatedAt": 1797397418533
+                },
+                {
+                  "id": "G4aw8FEQXV5x",
+                  "text": "Resources",
+                  "children": [],
+                  "createdAt": 1797397418806,
+                  "updatedAt": 1797397424944
+                },
+                {
+                  "id": "bG9A77RscjsK",
+                  "text": "Prompts",
+                  "children": [],
+                  "createdAt": 1797397425305,
+                  "updatedAt": 1797397428521
+                }
+              ],
+              "createdAt": 1797397123368,
+              "updatedAt": 1797397387982
+            }
+          ],
+          "createdAt": 1797397367237,
+          "updatedAt": 1797397383225
+        },
+        {
+          "id": "WiNtbcJTbInd",
+          "text": "클라이언트 <> 에이전트",
+          "children": [
+            {
+              "id": "7psHxPZVJTTx",
+              "text": "ACP | 세션 · 스트리밍 · 로컬 파일/터미널 · 권한 승인",
+              "children": [
+                {
+                  "id": "VVdEeyzhCkVq",
+                  "text": "[[ACP (Agent Client Protocol) Docs 및 전체 구성.md]]",
+                  "children": [],
+                  "createdAt": 1797398236522,
+                  "updatedAt": 1797398240071
+                }
+              ],
+              "createdAt": 1797397152347,
+              "updatedAt": 1797397467776
+            }
+          ],
+          "createdAt": 1797397147261,
+          "updatedAt": 1797397311013
+        },
+        {
+          "id": "fRJsSDbB7orL",
+          "text": "에이전트 <> 에이전트",
+          "children": [
+            {
+              "id": "L0G8506reFE2",
+              "text": "A2A | AgentCard 탐색 · 비동기 Task 위임 · Artifact",
+              "children": [
+                {
+                  "id": "ZTgqFPTEQi3u",
+                  "text": "[[A2A (Agent2Agent Protocol) Docs 및 전체 구성.md]]",
+                  "children": [],
+                  "createdAt": 1797398245114,
+                  "updatedAt": 1797398248209
+                }
+              ],
+              "isFolded": true,
+              "createdAt": 1797397135391,
+              "updatedAt": 1797397484455
+            },
+            {
+              "id": "QSDEllv3GST6",
+              "text": "오케스트레이션",
+              "children": [],
+              "createdAt": 1797398006873,
+              "updatedAt": 1797398010028
+            }
+          ],
+          "createdAt": 1797397101244,
+          "updatedAt": 1797397105032
+        },
+        {
+          "id": "pcKBkwW7pRLG",
+          "text": "에이전트 코어",
+          "children": [
+            {
+              "id": "PKm3btjF56QT",
+              "text": "skill",
+              "children": [],
+              "createdAt": 1797397236544,
+              "updatedAt": 1797397239074
+            },
+            {
+              "id": "xJN5E65sxh7T",
+              "text": "rule",
+              "children": [],
+              "createdAt": 1797397239264,
+              "updatedAt": 1797397240065
+            },
+            {
+              "id": "lUeR1bMJP6bU",
+              "text": "AGENT.md",
+              "children": [],
+              "createdAt": 1797397240194,
+              "updatedAt": 1797397507679
+            },
+            {
+              "id": "N2rtBTbaxf2h",
+              "text": "오케스트레이션-서브 에이전트",
+              "children": [
+                {
+                  "id": "nDX5i8ReVSiD",
+                  "text": "호출 경계 (3단 분기)",
+                  "children": [
+                    {
+                      "id": "GSDFeC17xgau",
+                      "text": "동일 프로세스 내부 | 인프로세스 도구 위임 (Agent-as-a-Tool · sub_agents, 메모리·락 직접 공유)",
+                      "children": [],
+                      "createdAt": 1797399625072,
+                      "updatedAt": 1797399625072
+                    },
+                    {
+                      "id": "t7DIpGBN1wrX",
+                      "text": "로컬 외부 CLI 에이전트 | ACP (턴별 스트리밍 · 권한 승인 · MCP 주입)",
+                      "children": [],
+                      "createdAt": 1797399625072,
+                      "updatedAt": 1797399625072
+                    },
+                    {
+                      "id": "i43aUcNd7Sqv",
+                      "text": "원격 서버 · 격리 워커 | A2A (Opaque 실행 · Task 위임 · Artifact 반환)",
+                      "children": [],
+                      "createdAt": 1797399625072,
+                      "updatedAt": 1797399625072
+                    }
+                  ],
+                  "isFolded": false,
+                  "createdAt": 1797399625072,
+                  "updatedAt": 1797399625072
+                },
+                {
+                  "id": "4ZxfUd4YF4qg",
+                  "text": "선언 체계 (전용 내부 통신 프로토콜 대신 파일로 조율)",
+                  "children": [
+                    {
+                      "id": "79R1B0BkNtr4",
+                      "text": "Agent Markdown (agents/*.md) | Markdown + YAML Frontmatter (코딩 에이전트 사실상 패턴)",
+                      "children": [
+                        {
+                          "id": "Wzk5p6Ngc5Z7",
+                          "text": "Claude Code가 .claude/agents/*.md로 대중화하고, GitHub Copilot(.github/agents/*.agent.md) · Cursor · OpenCode 등 거의 동일한 구조로 채택하면서 자리 잡은 서브에이전트 정의 관행",
+                          "children": [],
+                          "createdAt": 1797400509758,
+                          "updatedAt": 1797400586528
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797399625072,
+                      "updatedAt": 1797399625072
+                    },
+                    {
+                      "id": "IlHpy75kMiD4",
+                      "text": "Google ADK Agent Config | root_agent.yaml · sub_agent.yaml (AgentConfig.json 스키마)",
+                      "children": [],
+                      "createdAt": 1797399625072,
+                      "updatedAt": 1797399625072
+                    },
+                    {
+                      "id": "JagihXrHwkPu",
+                      "text": "Pydantic AI AgentSpec | YAML/JSON 선언형 에이전트 · Capability · Toolset 팩",
+                      "children": [],
+                      "createdAt": 1797399625072,
+                      "updatedAt": 1797399625072
+                    },
+                    {
+                      "id": "adipiNCz7OdQ",
+                      "text": "Open Agent Spec | 프레임워크 중립 워크플로우·분기 그래프 선언 (오픈 표준 시도)",
+                      "children": [],
+                      "isCompleted": true,
+                      "completedAt": 1797400487937,
+                      "createdAt": 1797399625072,
+                      "updatedAt": 1797400487937
+                    }
+                  ],
+                  "isFolded": false,
+                  "createdAt": 1797399625072,
+                  "updatedAt": 1797399625072
+                },
+                {
+                  "id": "yojfObk4THyd",
+                  "text": "(참고) UI 진행 보고 규격 | ACP subagent_update · session_message",
+                  "children": [],
+                  "createdAt": 1797399625072,
+                  "updatedAt": 1797399625072
+                }
+              ],
+              "isFolded": true,
+              "createdAt": 1797399490181,
+              "updatedAt": 1797399496315
+            },
+            {
+              "id": "gVY4C4DUDZ68",
+              "text": "정식은 아닌 것 같은...",
+              "children": [
+                {
+                  "id": "cK3Xr9fFdYZL",
+                  "text": "워크플로우 / 라우팅 (코어)",
+                  "children": [
+                    {
+                      "id": "HYLifyNLjlA6",
+                      "text": "Open Agent Spec (Agent Spec)",
+                      "children": [],
+                      "isCompleted": true,
+                      "completedAt": 1797400536321,
+                      "createdAt": 1797398378033,
+                      "updatedAt": 1797400536321
+                    },
+                    {
+                      "id": "ZcyMjXGygSow",
+                      "text": "workflow",
+                      "children": [],
+                      "createdAt": 1797398019585,
+                      "updatedAt": 1797398389144
+                    },
+                    {
+                      "id": "S7Bf85PYK5KS",
+                      "text": "rout",
+                      "children": [],
+                      "createdAt": 1797398027879,
+                      "updatedAt": 1797398389144
+                    }
+                  ],
+                  "isFolded": false,
+                  "createdAt": 1797398033300,
+                  "updatedAt": 1797398377447
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1797398014367,
+              "updatedAt": 1797398019386
+            },
+            {
+              "id": "VWOayP891j4d",
+              "text": "표준은 아니지만 필수 구성",
+              "children": [
+                {
+                  "id": "My3e0JN4LWi1",
+                  "text": "단일 런타임 계층",
+                  "children": [
+                    {
+                      "id": "HQPteP97sJnp",
+                      "text": "Hooks (실행 전후 강제 가로채기 · 가드레일)",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1797399022371,
+                      "updatedAt": 1797399293692
+                    },
+                    {
+                      "id": "uhsBDyeClguG",
+                      "text": "Context & Compaction (토큰 예산 · 압축 · 캐싱)",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1797399022371,
+                      "updatedAt": 1797399293692
+                    },
+                    {
+                      "id": "yCh5pHBajyjb",
+                      "text": "Memory & Artifact Store (장기 기억 · 상태 영속 · 대용량 분리)",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1797399022371,
+                      "updatedAt": 1797399293693
+                    },
+                    {
+                      "id": "ShjbCSwchEcp",
+                      "text": "Sandbox & Approval Gate (격리 · 파일 락 · Pause/Resume 승인)",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1797399022371,
+                      "updatedAt": 1797399293693
+                    },
+                    {
+                      "id": "3NpnpP7GoQOx",
+                      "text": "Subagent Isolation & Verifier Loop (컨텍스트 격리 위임 · 검증 루프",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1797399022371,
+                      "updatedAt": 1797399293693
+                    },
+                    {
+                      "id": "GxjBkEUV0cbz",
+                      "text": "후보군",
+                      "children": [
+                        {
+                          "id": "ZMymf9qwxlQz",
+                          "text": "완제품 모델-독립 오픈소스 하네스 (ACP로도 연동 가능)",
+                          "children": [
+                            {
+                              "id": "rnL4ZPE7P5xD",
+                              "text": "OpenCode (오픈소스 · TUI · 데스크톱 · IDE):",
+                              "children": [
+                                {
+                                  "id": "ZOGWs60Op6P6",
+                                  "text": "75+ 모델 공급자 & 로컬(Ollama/llama.cpp) 지원 · Plan/Build 분리 · 서브에이전트 · opencode acp로 ACP 지원.",
+                                  "children": [],
+                                  "createdAt": 1797400248193,
+                                  "updatedAt": 1797400248193
+                                },
+                                {
+                                  "id": "YlwRpILnxxwA",
+                                  "text": "https://opencode.ai/ko/docs",
+                                  "children": [],
+                                  "createdAt": 1797400831311,
+                                  "updatedAt": 1797400832063
+                                }
+                              ],
+                              "nodeType": "bullet",
+                              "createdAt": 1797400002596,
+                              "updatedAt": 1797400248193
+                            },
+                            {
+                              "id": "Wyzh3dwrLUDM",
+                              "text": "Goose (Rust 단일 바이너리 · Linux Foundation / AAIF 중립 거버넌스):",
+                              "children": [
+                                {
+                                  "id": "OH1eXA2qVini",
+                                  "text": "모델-독립 · 세션 관리 · 보안 샌드박스 · 프롬프트 인젝션 방어 · MCP 심층 통합 + 이식형 YAML 레시피.",
+                                  "children": [],
+                                  "createdAt": 1797400248193,
+                                  "updatedAt": 1797400248193
+                                }
+                              ],
+                              "nodeType": "bullet",
+                              "createdAt": 1797400002596,
+                              "updatedAt": 1797400248193
+                            },
+                            {
+                              "id": "RKd4sPKvFg6v",
+                              "text": "OpenHands (구 OpenDevin · LiteLLM 멀티 모델 오픈 플랫폼):",
+                              "children": [
+                                {
+                                  "id": "SWXlfMxX6I5F",
+                                  "text": "Docker 샌드박스 기반 자율 작업 워크스페이스 · 서버 분리 구조 · ACP 지원.",
+                                  "children": [],
+                                  "isCompleted": true,
+                                  "completedAt": 1797400473918,
+                                  "createdAt": 1797400248193,
+                                  "updatedAt": 1797400473918
+                                }
+                              ],
+                              "nodeType": "bullet",
+                              "isCompleted": true,
+                              "completedAt": 1797400473918,
+                              "createdAt": 1797400002596,
+                              "updatedAt": 1797400473918
+                            }
+                          ],
+                          "isFolded": true,
+                          "createdAt": 1797400035504,
+                          "updatedAt": 1797400042970
+                        },
+                        {
+                          "id": "h7lhvnr23rhm",
+                          "text": "초경량 임베디드 ‘Agent Kernel’ & 상태 독립 런타임",
+                          "children": [
+                            {
+                              "id": "2rbu403DD52d",
+                              "text": "Pi (미니멀 ‘Agent Kernel’):",
+                              "children": [
+                                {
+                                  "id": "x758lYU1tLRu",
+                                  "text": "한 번에 코드를 다 읽을 수 있는 초경량·투명 하네스 · 낮은 턴당 토큰 오버헤드 · SDK 인프로세스 임베딩 & ACP 지원.",
+                                  "children": [],
+                                  "createdAt": 1797400248193,
+                                  "updatedAt": 1797400248193
+                                }
+                              ],
+                              "nodeType": "bullet",
+                              "createdAt": 1797400056708,
+                              "updatedAt": 1797400248193
+                            },
+                            {
+                              "id": "yLAtUP69WGdn",
+                              "text": "Letta (구 MemGPT · 모델-독립 상태·메모리 런타임):",
+                              "children": [
+                                {
+                                  "id": "8lTWF20nXQg5",
+                                  "text": "OS 가상 메모리 페이징 개념을 에이전트에 적용해 장기 기억·상태 영속화를 모델과 무관한 독립 서버로 분리.",
+                                  "children": [],
+                                  "createdAt": 1797400248193,
+                                  "updatedAt": 1797400248193
+                                }
+                              ],
+                              "nodeType": "bullet",
+                              "createdAt": 1797400056708,
+                              "updatedAt": 1797400248193
+                            },
+                            {
+                              "id": "bhJwn53vBQMq",
+                              "text": "OpenClaw (로컬 상시 구동 호스트 런타임):",
+                              "children": [
+                                {
+                                  "id": "3ZgL4BjUh8I8",
+                                  "text": "라이브러리 수준을 넘어 로컬 주권 · 지속 세션 · 스케줄링 · 보안을 담당하는 독립 호스트 환경 (openclaw acp 지원).",
+                                  "children": [],
+                                  "isCompleted": true,
+                                  "completedAt": 1797400454223,
+                                  "createdAt": 1797400248193,
+                                  "updatedAt": 1797400454223
+                                }
+                              ],
+                              "nodeType": "bullet",
+                              "isCompleted": true,
+                              "completedAt": 1797400454223,
+                              "createdAt": 1797400056708,
+                              "updatedAt": 1797400454223
+                            }
+                          ],
+                          "createdAt": 1797400044069,
+                          "updatedAt": 1797400049788
+                        },
+                        {
+                          "id": "zAxrIZj2qGaz",
+                          "text": "아예 ‘LLM 무관 OS 커널’ 레이어로 분리하려는 인프라·학계 시도",
+                          "children": [
+                            {
+                              "id": "MgWCmO7dxMbW",
+                              "text": "AIOS (LLM-based AI Agent Operating System): ",
+                              "children": [
+                                {
+                                  "id": "3MgVafatvK6L",
+                                  "text": "스케줄링 · 컨텍스트 관리 · 메모리 · 스토리지 · 접근 제어를 LLM 프레임워크 아래의 독립 커널로 분리.",
+                                  "children": [],
+                                  "createdAt": 1797400158988,
+                                  "updatedAt": 1797400159309
+                                }
+                              ],
+                              "nodeType": "bullet",
+                              "createdAt": 1797400115858,
+                              "updatedAt": 1797400158988
+                            },
+                            {
+                              "id": "q7yo3zlnGa6P",
+                              "text": "Syscall Proxy 마이크로커널 패턴: ",
+                              "children": [
+                                {
+                                  "id": "6PvjTapotN60",
+                                  "text": "에이전트의 모든 도구 호출을 OS의 System Call처럼 취급해 프록시 레이어에서 예산 차감 · HITL 승인 일시정지 · 체크포인트 결정적 리플레이를 모델과 무관하게 강제.",
+                                  "children": [],
+                                  "createdAt": 1797400164076,
+                                  "updatedAt": 1797400164567
+                                }
+                              ],
+                              "nodeType": "bullet",
+                              "createdAt": 1797400115858,
+                              "updatedAt": 1797400164075
+                            },
+                            {
+                              "id": "ndbjiK0zTpFK",
+                              "text": "AgentCgroup: ",
+                              "children": [
+                                {
+                                  "id": "GDG5hqtMN6hA",
+                                  "text": "호스트 Linux 커널 레벨(eBPF · sched_ext · cgroups)에서 에이전트 프로세스의 메모리 스파이크와 자원 격리를 직접 통제.",
+                                  "children": [],
+                                  "isCompleted": true,
+                                  "completedAt": 1797400460698,
+                                  "createdAt": 1797400167935,
+                                  "updatedAt": 1797400460698
+                                }
+                              ],
+                              "nodeType": "bullet",
+                              "isCompleted": true,
+                              "completedAt": 1797400460698,
+                              "createdAt": 1797400115858,
+                              "updatedAt": 1797400460698
+                            }
+                          ],
+                          "createdAt": 1797400105232,
+                          "updatedAt": 1797400248193
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1797399988869,
+                      "updatedAt": 1797399990004
+                    }
+                  ],
+                  "createdAt": 1797399289426,
+                  "updatedAt": 1797399296193
+                },
+                {
+                  "id": "KsqJ3QUk0yUY",
+                  "text": "멀티 · 병렬 오케스트레이션 런타임 (Agent Kernel / Scheduler)",
+                  "children": [
+                    {
+                      "id": "EyQgSv2PTXHW",
+                      "text": "토폴로지(DAG/Parallel/Swarm) · ",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1797399305188,
+                      "updatedAt": 1797399315360
+                    },
+                    {
+                      "id": "iY8EPtM791og",
+                      "text": "동시성 슬롯(Semaphore) · ",
+                      "children": [],
+                      "createdAt": 1797399315360,
+                      "updatedAt": 1797399316743
+                    },
+                    {
+                      "id": "BBGMlGWE3HNL",
+                      "text": "공유 리소스 락(Lock Core) · ",
+                      "children": [],
+                      "createdAt": 1797399316743,
+                      "updatedAt": 1797399317845
+                    },
+                    {
+                      "id": "GpLQge79nwBX",
+                      "text": "Durable Execution(Temporal/DBOS) · ",
+                      "children": [],
+                      "createdAt": 1797399317845,
+                      "updatedAt": 1797399319312
+                    },
+                    {
+                      "id": "QJ2jJ1hraZ33",
+                      "text": "공용 Command/Effect 버스",
+                      "children": [],
+                      "createdAt": 1797399319312,
+                      "updatedAt": 1797399319312
+                    }
+                  ],
+                  "nodeType": "bullet",
+                  "createdAt": 1797399305188,
+                  "updatedAt": 1797399305188
+                }
+              ],
+              "createdAt": 1797398865311,
+              "updatedAt": 1797399289426
+            }
+          ],
+          "createdAt": 1797397233654,
+          "updatedAt": 1797397236466
+        },
+        {
+          "id": "uRQKWLInAzx3",
+          "text": "후보군",
+          "children": [
+            {
+              "id": "Se1HxZEc1zGW",
+              "text": "관측 · 트레이싱 (횡단 계층)",
+              "children": [
+                {
+                  "id": "medU261CU8Uw",
+                  "text": "OpenTelemetry GenAI (OTel GenAI)",
+                  "children": [],
+                  "createdAt": 1797398311667,
+                  "updatedAt": 1797398312163
+                }
+              ],
+              "isFolded": true,
+              "createdAt": 1797398292890,
+              "updatedAt": 1797398304536
+            },
+            {
+              "id": "ZLsbkSVmdZkZ",
+              "text": "브라우저 ↔ 에이전트",
+              "children": [
+                {
+                  "id": "K99UkxyokMnb",
+                  "text": "WebMCP",
+                  "children": [],
+                  "createdAt": 1797398322363,
+                  "updatedAt": 1797398331476
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1797398305247,
+              "updatedAt": 1797398321716
+            },
+            {
+              "id": "paQ2TeS0TwIZ",
+              "text": "웹 문서 → 에이전트",
+              "children": [
+                {
+                  "id": "McZltVNS3w65",
+                  "text": "llms.txt",
+                  "children": [],
+                  "createdAt": 1797398344938,
+                  "updatedAt": 1797398349988
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1797398332044,
+              "updatedAt": 1797398344444
+            },
+            {
+              "id": "Gtd7V9Ru7gxh",
+              "text": "대화 내 인라인 앱",
+              "children": [
+                {
+                  "id": "D8qyN4a2WPUo",
+                  "text": "MCP Apps",
+                  "children": [],
+                  "createdAt": 1797398409670,
+                  "updatedAt": 1797398414274
+                }
+              ],
+              "isFolded": true,
+              "createdAt": 1797398351677,
+              "updatedAt": 1797398408855
+            },
+            {
+              "id": "kP6DxoP24sis",
+              "text": "분산 에이전트 네트워크 계층 (A2A 인접 · 확장 진영)",
+              "children": [
+                {
+                  "id": "EWdMgENLxuZ7",
+                  "text": "AGNTCY",
+                  "children": [
+                    {
+                      "id": "CTHL01E2W8Tz",
+                      "text": "A2A가 1:1 에이전트 협업에 강하다면, AGNTCY는 초대규모 분산 에이전트 디렉토리 · 라우팅 · 신원 · 관측 인프라 스택 전반을 겨냥",
+                      "children": [],
+                      "createdAt": 1797398466102,
+                      "updatedAt": 1797398467050
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1797398417592,
+                  "updatedAt": 1797398488327
+                },
+                {
+                  "id": "Jl4irRk2tj3c",
+                  "text": "ANP (Agent Network Protocol)",
+                  "children": [
+                    {
+                      "id": "sKj07Nwzk2ri",
+                      "text": "DID(탈중앙 신원) 기반으로 오픈 인터넷에서 에이전트끼리 자율 탐색·협상하는 P2P 네트워크 프로토콜",
+                      "children": [],
+                      "createdAt": 1797398490045,
+                      "updatedAt": 1797398504871
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1797398468175,
+                  "updatedAt": 1797398488327
+                }
+              ],
+              "isFolded": true,
+              "createdAt": 1797398485186,
+              "updatedAt": 1797398486484
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1797398288956,
+          "updatedAt": 1797398292140
+        }
+      ],
+      "isFolded": false,
+      "createdAt": 1797396987257,
+      "updatedAt": 1797397012571
+    },
+    {
+      "id": "WEm1XEZ7P43u",
+      "text": "개념 원리",
+      "children": [
+        {
+          "id": "4KMQVeFne1G7",
+          "text": "1초 판별 기준 (Contract · Protocol · Kernel)",
+          "children": [
+            {
+              "id": "zxJwav0gUFAw",
+              "text": "Contract (계약 · 등록 규격)",
+              "children": [
+                {
+                  "id": "jINzayUB5gos",
+                  "text": "핵심 질문 | 새 모듈을 시스템에 플러그인처럼 등록할 때 어떤 인터페이스·스키마를 지켜야 하나?",
+                  "children": [],
+                  "createdAt": 1797402785695,
+                  "updatedAt": 1797402785695
+                },
+                {
+                  "id": "XluwLiwj7mzV",
+                  "text": "OS 비유 | 장치 드라이버 인터페이스 (IDriver) · VFS FileHandle 규격",
+                  "children": [],
+                  "createdAt": 1797402785695,
+                  "updatedAt": 1797402785695
+                },
+                {
+                  "id": "m0NS4BzG4k2t",
+                  "text": "성격 | 내부 등록 약속 (정적 스키마 · 인터페이스)",
+                  "children": [],
+                  "createdAt": 1797402785695,
+                  "updatedAt": 1797402785695
+                },
+                {
+                  "id": "QYIYezEeZeav",
+                  "text": "Contract = Interface (모양 · 타입) + Semantics & Invariants (행동 약속 · 불변식 · 에러 규약)",
+                  "children": [],
+                  "createdAt": 1797402939255,
+                  "updatedAt": 1797402940099
+                },
+                {
+                  "id": "ENrlBOCJlNml",
+                  "text": "Contract 설계 기준 (공통 원칙 · 필수 구성 요소)",
+                  "children": [
+                    {
+                      "id": "ahLSmhV3WRN8",
+                      "text": "필수 원칙과 원리 (7가지)",
+                      "children": [
+                        {
+                          "id": "ifiiNlLR0dWF",
+                          "text": "구현 은닉 · What만 노출 (Zero Leakage) | 내부 저장 형식·프레임워크·라이브러리 타입 누출 금지, 추상 핸들과 표준 연산만 노출",
+                          "children": [],
+                          "createdAt": 1797403538652,
+                          "updatedAt": 1797403538652
+                        },
+                        {
+                          "id": "rJ71x66ZoqoZ",
+                          "text": "행동까지 계약 (Design by Contract) | 타입(Interface)뿐 아니라 사전 조건(Pre) · 사후 조건(Post) · 불변식(Invariant)까지 고정",
+                          "children": [],
+                          "createdAt": 1797403538652,
+                          "updatedAt": 1797403538652
+                        },
+                        {
+                          "id": "Ni16hC9RnamJ",
+                          "text": "좁은 허리 원칙 (Narrow Waist) | 모든 구현체 공통 최소 코어만 필수로 두고 선택 기능은 확장으로 분리",
+                          "children": [],
+                          "createdAt": 1797403538652,
+                          "updatedAt": 1797403538652
+                        },
+                        {
+                          "id": "FK6bu6yZn31f",
+                          "text": "능력 선언 기반 협상 (Capability-Driven) | 등록 시 capabilities 정적 선언, 미지원 호출은 묵살 대신 표준 코드(UNSUPPORTED)로 거절",
+                          "children": [],
+                          "createdAt": 1797403538652,
+                          "updatedAt": 1797403538652
+                        },
+                        {
+                          "id": "5LMXeYyQ5OwH",
+                          "text": "단방향 의존 · 뒷문 금지 (Dependency Inversion) | 커널은 Contract에만 의존, 모듈 간 직접 참조 금지(표준 Handle·Effect 경로 경유)",
+                          "children": [],
+                          "createdAt": 1797403538652,
+                          "updatedAt": 1797403538652
+                        },
+                        {
+                          "id": "XLhqDoBlHnM8",
+                          "text": "결정론적 에러와 복구 가능성 (Typed Errors & Idempotency) | 기계 분기 가능한 에러 코드·retryable 명시 + baseHash/idempotencyKey로 경합·재실행 안전 보장",
+                          "children": [],
+                          "createdAt": 1797403538652,
+                          "updatedAt": 1797403538652
+                        },
+                        {
+                          "id": "dsn2IXDAU2Am",
+                          "text": "추가 전용 진화 & 기계적 검증 (Additive-Only + TCK) | 필드 삭제·의미 변경 금지(Optional 추가만 허용, 파괴적 변경은 v2 분리) + Mini-TCK 자동 검증",
+                          "children": [],
+                          "createdAt": 1797403538652,
+                          "updatedAt": 1797403538652
+                        }
+                      ],
+                      "createdAt": 1797403538652,
+                      "updatedAt": 1797403538652
+                    },
+                    {
+                      "id": "Epmv95bDAVgM",
+                      "text": "필수 구성 요소 (8+1 표준 블록)",
+                      "children": [
+                        {
+                          "id": "3v1fV1zfYFbW",
+                          "text": "1. 식별자 & 버전 (Identity & Versioning)",
+                          "children": [
+                            {
+                              "id": "VocJCx33gEIn",
+                              "text": "정의 내용 | 계약 고유 ID · SemVer 버전 · 호환 커널 버전",
+                              "children": [],
+                              "createdAt": 1797403538652,
+                              "updatedAt": 1797403538652
+                            },
+                            {
+                              "id": "2b3wzAHtQKCS",
+                              "text": "적용 예시 | contract: \"format.v1\", driverId: \"outline\", version: \"1.0.0\"",
+                              "children": [],
+                              "createdAt": 1797403538652,
+                              "updatedAt": 1797403538652
+                            }
+                          ],
+                          "createdAt": 1797403538652,
+                          "updatedAt": 1797403538652
+                        },
+                        {
+                          "id": "xZlS1zRiCpQS",
+                          "text": "2. 능력 선언 (Capabilities)",
+                          "children": [
+                            {
+                              "id": "HnQ2ckKJzHCW",
+                              "text": "정의 내용 | 구현체가 지원하는 선택 기능·모드 목록 (정적 선언)",
+                              "children": [],
+                              "createdAt": 1797403538652,
+                              "updatedAt": 1797403538652
+                            },
+                            {
+                              "id": "GBfXJU0qY4J0",
+                              "text": "적용 예시 | capabilities: { read: true, patch: true, diff: true, bboxMark: false }",
+                              "children": [],
+                              "createdAt": 1797403538652,
+                              "updatedAt": 1797403538652
+                            }
+                          ],
+                          "createdAt": 1797403538652,
+                          "updatedAt": 1797403538652
+                        },
+                        {
+                          "id": "XnZloo6thpGT",
+                          "text": "3. 핵심 엔티티 & 주소 (Types & Handles)",
+                          "children": [
+                            {
+                              "id": "d9N1gOAgzi56",
+                              "text": "정의 내용 | 경계를 넘나드는 입출력 데이터 스키마와 불투명 식별자(URI/Handle)",
+                              "children": [],
+                              "createdAt": 1797403538652,
+                              "updatedAt": 1797403538652
+                            },
+                            {
+                              "id": "LBvmLrO3CfX0",
+                              "text": "적용 예시 | ResourceHandle(path, anchor) · PatchOp · StagedDiff · ArtifactRef",
+                              "children": [],
+                              "createdAt": 1797403538652,
+                              "updatedAt": 1797403538652
+                            }
+                          ],
+                          "createdAt": 1797403538652,
+                          "updatedAt": 1797403538652
+                        },
+                        {
+                          "id": "QFIfOb86nCQD",
+                          "text": "4. 연산 · 이벤트 시그니처 (Operations / Signals)",
+                          "children": [
+                            {
+                              "id": "eA0ClgbFP001",
+                              "text": "정의 내용 | 커널 호출 메서드(Query/Command) 또는 방출·수신 이벤트와 입출력 스키마",
+                              "children": [],
+                              "createdAt": 1797403538652,
+                              "updatedAt": 1797403538652
+                            },
+                            {
+                              "id": "IR0WtJ3qw9PS",
+                              "text": "적용 예시 | read(handle) · proposePatch(baseHash, ops) · validate(draft)",
+                              "children": [],
+                              "createdAt": 1797403538652,
+                              "updatedAt": 1797403538652
+                            }
+                          ],
+                          "createdAt": 1797403538652,
+                          "updatedAt": 1797403538652
+                        },
+                        {
+                          "id": "Pd2yvSrVtczI",
+                          "text": "5. 의미론 · 상태 전이 · 불변식 (Semantics & Invariants)",
+                          "children": [
+                            {
+                              "id": "8DnBejgY7Obk",
+                              "text": "정의 내용 | 사전/사후 조건 · 생명주기 상태 머신 · 절대 불변 규칙",
+                              "children": [],
+                              "createdAt": 1797403538652,
+                              "updatedAt": 1797403538652
+                            },
+                            {
+                              "id": "MvCOmDMIMB8U",
+                              "text": "적용 예시 | propose는 디스크 무변경 · Staged → Approved/Rejected 단방향 전이 · 연산 원자성",
+                              "children": [],
+                              "createdAt": 1797403538652,
+                              "updatedAt": 1797403538652
+                            }
+                          ],
+                          "createdAt": 1797403538652,
+                          "updatedAt": 1797403538652
+                        },
+                        {
+                          "id": "LU26ka9IF3De",
+                          "text": "6. 에러 체계 & 경계 한도 (Error Taxonomy & Limits)",
+                          "children": [
+                            {
+                              "id": "WqBU0gSQUdg3",
+                              "text": "정의 내용 | 표준 에러 코드 · retryable 여부 · 페이로드·타임아웃·턴 상한",
+                              "children": [],
+                              "createdAt": 1797403538652,
+                              "updatedAt": 1797403538652
+                            },
+                            {
+                              "id": "fnIWN5UGxGet",
+                              "text": "적용 예시 | STALE_BASE_HASH(재조회 후 재시도) · LINT_FAILED(수정 필요) · maxTurns · timeoutMs",
+                              "children": [],
+                              "createdAt": 1797403538652,
+                              "updatedAt": 1797403538652
+                            }
+                          ],
+                          "createdAt": 1797403538652,
+                          "updatedAt": 1797403538652
+                        },
+                        {
+                          "id": "39S5bggWtTWo",
+                          "text": "7. 신뢰 · 권한 · 격리 정책 (Security & Scope)",
+                          "children": [
+                            {
+                              "id": "mv9HfTV6pkUu",
+                              "text": "정의 내용 | 읽기/제안/실행 권한 등급 · 접근 허용 범위 · 사용자 승인 게이트 조건",
+                              "children": [],
+                              "createdAt": 1797403538652,
+                              "updatedAt": 1797403538652
+                            },
+                            {
+                              "id": "2pAiNdLCRjGR",
+                              "text": "적용 예시 | trustLevel(readonly/staged/privileged) · allowedTools · workspaceScope",
+                              "children": [],
+                              "createdAt": 1797403538652,
+                              "updatedAt": 1797403538652
+                            }
+                          ],
+                          "createdAt": 1797403538652,
+                          "updatedAt": 1797403538652
+                        },
+                        {
+                          "id": "E1fIlunSEYNh",
+                          "text": "8. 적합성 검증 기준 (Conformance / Mini-TCK)",
+                          "children": [
+                            {
+                              "id": "424jJq4yFlNG",
+                              "text": "정의 내용 | 정식 등록 자격을 검증하는 자동 테스트 시나리오(정상 · 경계 · 오류)",
+                              "children": [],
+                              "createdAt": 1797403538652,
+                              "updatedAt": 1797403538652
+                            },
+                            {
+                              "id": "GWN3HIGIy22R",
+                              "text": "적용 예시 | 빈 입력 처리 · 구버전 baseHash 거절 확인 · 부분 실패 시 원자적 롤백 확인",
+                              "children": [],
+                              "createdAt": 1797403538652,
+                              "updatedAt": 1797403538652
+                            }
+                          ],
+                          "createdAt": 1797403538652,
+                          "updatedAt": 1797403538652
+                        },
+                        {
+                          "id": "bgjiHpT2LRP8",
+                          "text": "+1. 확장 슬롯 (Extension Escape Hatch)",
+                          "children": [
+                            {
+                              "id": "zVm9YHBRyekJ",
+                              "text": "정의 내용 | 코어 계약 오염 없이 구현체 고유 메타데이터를 싣는 네임스페이스 공간",
+                              "children": [],
+                              "createdAt": 1797403538652,
+                              "updatedAt": 1797403538652
+                            },
+                            {
+                              "id": "oqEe7a6hJlxh",
+                              "text": "적용 예시 | extensions: { \"x-outline\": { ... } } (모르는 키는 무시 규약 포함)",
+                              "children": [],
+                              "createdAt": 1797403538652,
+                              "updatedAt": 1797403538652
+                            }
+                          ],
+                          "createdAt": 1797403538652,
+                          "updatedAt": 1797403538652
+                        }
+                      ],
+                      "createdAt": 1797403538652,
+                      "updatedAt": 1797403538652
+                    },
+                    {
+                      "id": "adcwmqtoeHAN",
+                      "text": "리뷰용 3초 자가 점검",
+                      "children": [
+                        {
+                          "id": "gGq8wS6yevGV",
+                          "text": "교체 테스트 | 구현체 내부를 완전히 갈아엎어도 커널 코드를 한 줄도 수정하지 않아도 되는가?",
+                          "children": [],
+                          "createdAt": 1797403538652,
+                          "updatedAt": 1797403538652
+                        },
+                        {
+                          "id": "3jQHtflPjWig",
+                          "text": "실패 예측 테스트 | 잘못된 입력 · 낡은 버전 · 미지원 호출 시 돌아올 에러 코드를 계약서만으로 예측할 수 있는가?",
+                          "children": [],
+                          "createdAt": 1797403538652,
+                          "updatedAt": 1797403538652
+                        },
+                        {
+                          "id": "QqejF9WUE8m8",
+                          "text": "자율 등록 테스트 | 새 모듈 작성자가 커널 내부를 읽지 않고 계약서 + TCK 통과만으로 바로 붙일 수 있는가?",
+                          "children": [],
+                          "createdAt": 1797403538652,
+                          "updatedAt": 1797403538652
+                        }
+                      ],
+                      "createdAt": 1797403538652,
+                      "updatedAt": 1797403538652
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1797403482811,
+                  "updatedAt": 1797403538652
+                },
+                {
+                  "id": "Bkap33BBMtSZ",
+                  "text": "예시",
+                  "children": [
+                    {
+                      "id": "3IkD1Xy5jlj1",
+                      "text": "포맷이 .outline · .canvas · .vdoc · .pdf로 늘어나고 UI 패널이 20개가 돼도, 커널이 아는 계약은 딱 4개로 고정합니다.",
+                      "children": [
+                        {
+                          "id": "GbXAbYPom48a",
+                          "text": "FormatContract (읽기 · 비파괴 패치 · 검증 · Diff)",
+                          "children": [],
+                          "nodeType": "bullet",
+                          "createdAt": 1797403055392,
+                          "updatedAt": 1797403070679
+                        },
+                        {
+                          "id": "Pr5XOqQAF494",
+                          "text": "ResourceHandleContract (통합 주소 해석 · 구간 열독 · 하이라이트/마킹)",
+                          "children": [],
+                          "nodeType": "bullet",
+                          "createdAt": 1797403055392,
+                          "updatedAt": 1797403070680
+                        },
+                        {
+                          "id": "DjYv4iuqEQzq",
+                          "text": "ShellContract (각 UI 셸이 할 수 있는 조작 · 포커스 · A2UI Surface 마운트)",
+                          "children": [],
+                          "nodeType": "bullet",
+                          "createdAt": 1797403055392,
+                          "updatedAt": 1797403070680
+                        },
+                        {
+                          "id": "uB6foMx3FL5n",
+                          "text": "EffectContract (실행 결과를 UI로 보내는 표준 이벤트 5종)",
+                          "children": [],
+                          "nodeType": "bullet",
+                          "createdAt": 1797403055392,
+                          "updatedAt": 1797403070680
+                        }
+                      ],
+                      "createdAt": 1797403065100,
+                      "updatedAt": 1797403068760
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1797402941603,
+                  "updatedAt": 1797403053446
+                },
+                {
+                  "id": "VfKpys8VmIYR",
+                  "text": "실전 레퍼런스 & 관리 체계 (Contract-First)",
+                  "children": [
+                    {
+                      "id": "90ypWStjuCs1",
+                      "text": "서브에이전트 Contract (AgentManifestContract)",
+                      "children": [
+                        {
+                          "id": "vE70uLCZskjq",
+                          "text": "핵심 원리 | 서브에이전트도 커널에 등록되는 드라이버 — 프롬프트 텍스트가 아니라 계약으로 통제",
+                          "children": [],
+                          "createdAt": 1797403407775,
+                          "updatedAt": 1797403407775
+                        },
+                        {
+                          "id": "YeG75mG6Y1gH",
+                          "text": "필수 계약 필드",
+                          "children": [
+                            {
+                              "id": "XV4yJxm4Cw6y",
+                              "text": "id · role | 식별자 및 역할 정의",
+                              "children": [],
+                              "createdAt": 1797403407775,
+                              "updatedAt": 1797403407775
+                            },
+                            {
+                              "id": "6ms6vWeR1tIq",
+                              "text": "inputSchema · outputArtifactSchema | 입출력 데이터·산출물 스키마",
+                              "children": [],
+                              "createdAt": 1797403407775,
+                              "updatedAt": 1797403407775
+                            },
+                            {
+                              "id": "6VNVZE38QC1L",
+                              "text": "allowedTools | 호출 허용 도구 화이트리스트",
+                              "children": [],
+                              "createdAt": 1797403407775,
+                              "updatedAt": 1797403407775
+                            },
+                            {
+                              "id": "BuiqhBRqhxTs",
+                              "text": "budget · maxTurns | 토큰·비용·최대 턴 상한",
+                              "children": [],
+                              "createdAt": 1797403407775,
+                              "updatedAt": 1797403407775
+                            },
+                            {
+                              "id": "sOUf5pH5xEnf",
+                              "text": "isolationMode | 컨텍스트·워크스페이스 격리 모드",
+                              "children": [],
+                              "createdAt": 1797403407775,
+                              "updatedAt": 1797403407775
+                            }
+                          ],
+                          "createdAt": 1797403407775,
+                          "updatedAt": 1797403407775
+                        },
+                        {
+                          "id": "3Kr5xcHX2DkX",
+                          "text": "행동 불변식 (Invariants)",
+                          "children": [
+                            {
+                              "id": "7IMNPO6z5rMW",
+                              "text": "읽기 전용(read-only) 서브에이전트는 쓰기 도구 호출 불가",
+                              "children": [],
+                              "createdAt": 1797403407775,
+                              "updatedAt": 1797403407775
+                            },
+                            {
+                              "id": "7SU5pJDIM0Yp",
+                              "text": "모든 수정 제안은 디스크 직접 덮어쓰기 금지 (반드시 Staged Diff 경로 경유)",
+                              "children": [],
+                              "createdAt": 1797403407775,
+                              "updatedAt": 1797403407775
+                            }
+                          ],
+                          "createdAt": 1797403407775,
+                          "updatedAt": 1797403407775
+                        }
+                      ],
+                      "createdAt": 1797403407775,
+                      "updatedAt": 1797403407775
+                    },
+                    {
+                      "id": "uAy424F7ZVXA",
+                      "text": "Pro-tool 오픈소스 Contract 레퍼런스 (4선)",
+                      "children": [
+                        {
+                          "id": "1aDDHTtQtCKW",
+                          "text": "VS Code (Pro-tool Contract 끝판왕)",
+                          "children": [
+                            {
+                              "id": "nyuv7wjn0tYy",
+                              "text": "Contribution Points | https://code.visualstudio.com/api/references/contribution-points",
+                              "children": [],
+                              "createdAt": 1797403407775,
+                              "updatedAt": 1797403407775
+                            },
+                            {
+                              "id": "zJLihGIKye2I",
+                              "text": "단일 API 계약 (vscode.d.ts) | https://github.com/microsoft/vscode/blob/main/src/vscode-dts/vscode.d.ts",
+                              "children": [],
+                              "createdAt": 1797403407775,
+                              "updatedAt": 1797403407775
+                            },
+                            {
+                              "id": "FdEAg9zFgAyi",
+                              "text": "핵심 포인트 | 정적 선언(package.json contributes) + 단일 API 계약(vscode.d.ts) 2중 구조",
+                              "children": [],
+                              "createdAt": 1797403407775,
+                              "updatedAt": 1797403407775
+                            },
+                            {
+                              "id": "wHE5sfVbyMqM",
+                              "text": "우리 커널 대응 | CustomEditorProvider ↔ FormatContract · FileSystemProvider/Uri ↔ ResourceHandleContract",
+                              "children": [],
+                              "createdAt": 1797403407775,
+                              "updatedAt": 1797403407775
+                            }
+                          ],
+                          "createdAt": 1797403407775,
+                          "updatedAt": 1797403407775
+                        },
+                        {
+                          "id": "NAWgcmKyGGHa",
+                          "text": "JupyterLab (다중 포맷 + 패널 셸 최강 사례)",
+                          "children": [
+                            {
+                              "id": "XTLWY2l4PJLk",
+                              "text": "확장 가이드 | https://jupyterlab.readthedocs.io/en/stable/extension/extension_dev.html",
+                              "children": [],
+                              "createdAt": 1797403407775,
+                              "updatedAt": 1797403407775
+                            },
+                            {
+                              "id": "II2vDZxE6mZ7",
+                              "text": "저장소 | https://github.com/jupyterlab/jupyterlab",
+                              "children": [],
+                              "createdAt": 1797403407775,
+                              "updatedAt": 1797403407775
+                            },
+                            {
+                              "id": "A0QTp55QmrZ4",
+                              "text": "핵심 포인트 | 이종 문서(.ipynb · .md · .csv · .pdf)와 패널을 Token(DI Contract) + DocumentRegistry(ModelFactory · WidgetFactory)로 분리",
+                              "children": [],
+                              "createdAt": 1797403407775,
+                              "updatedAt": 1797403407775
+                            },
+                            {
+                              "id": "63lVrPyzTvzm",
+                              "text": "우리 커널 대응 | DocumentRegistry ↔ FormatContract · Shell/Plugin Token ↔ ShellContract (가장 유사한 구조)",
+                              "children": [],
+                              "createdAt": 1797403407775,
+                              "updatedAt": 1797403407775
+                            }
+                          ],
+                          "createdAt": 1797403407775,
+                          "updatedAt": 1797403407775
+                        },
+                        {
+                          "id": "Ec4AdFza69kQ",
+                          "text": "Obsidian API (경량 볼트 IDE 단일 파일 계약)",
+                          "children": [
+                            {
+                              "id": "uyToCr4HsvHF",
+                              "text": "단일 API 계약 (obsidian.d.ts) | https://github.com/obsidianmd/obsidian-api/blob/master/obsidian.d.ts",
+                              "children": [],
+                              "createdAt": 1797403407775,
+                              "updatedAt": 1797403407775
+                            },
+                            {
+                              "id": "3lVC41ycdoYZ",
+                              "text": "핵심 포인트 | Vault · TAbstractFile · WorkspaceLeaf(셸 탭) · FileView · MetadataCache를 단일 .d.ts 파일 하나로 압축한 초경량 실전 사례",
+                              "children": [],
+                              "createdAt": 1797403407775,
+                              "updatedAt": 1797403407775
+                            }
+                          ],
+                          "createdAt": 1797403407775,
+                          "updatedAt": 1797403407775
+                        },
+                        {
+                          "id": "tuPgaHgszc8C",
+                          "text": "A2UI & ACP (에이전트 Contract + 자동 적합성 테스트 TCK)",
+                          "children": [
+                            {
+                              "id": "baeqr5vzhwV5",
+                              "text": "A2UI 저장소 | https://github.com/a2ui-project/a2ui",
+                              "children": [],
+                              "createdAt": 1797403407775,
+                              "updatedAt": 1797403407775
+                            },
+                            {
+                              "id": "GKV5U9sA6Jw1",
+                              "text": "ACP TCK 저장소 | https://github.com/agentclientprotocol/acp-tck",
+                              "children": [],
+                              "createdAt": 1797403407775,
+                              "updatedAt": 1797403407775
+                            },
+                            {
+                              "id": "cmFAbYClRJwc",
+                              "text": "핵심 포인트 | 스키마 계약(catalog.json · schema)과 자동 적합성 테스트(conformance/ · acp-tck)를 세트로 묶어 계약 위반을 자동 차단",
+                              "children": [],
+                              "createdAt": 1797403407775,
+                              "updatedAt": 1797403407775
+                            }
+                          ],
+                          "createdAt": 1797403407775,
+                          "updatedAt": 1797403407775
+                        }
+                      ],
+                      "createdAt": 1797403407775,
+                      "updatedAt": 1797403407775
+                    },
+                    {
+                      "id": "ffaMtoFbE4Zy",
+                      "text": "아키텍처 문서 체계 & Contract-First 도구 (SDK급)",
+                      "children": [
+                        {
+                          "id": "JLcDC8UAooPS",
+                          "text": "아키텍처 문서화 프레임워크",
+                          "children": [
+                            {
+                              "id": "pKp36BXEZFbC",
+                              "text": "arc42 | https://arc42.org",
+                              "children": [
+                                {
+                                  "id": "hInLjBLiCqF7",
+                                  "text": "특징 | 12개 고정 목차 아키텍처 템플릿 (5장 Building Block View = 컴포넌트 경계 · 9장 = ADR)",
+                                  "children": [],
+                                  "createdAt": 1797403407775,
+                                  "updatedAt": 1797403407775
+                                }
+                              ],
+                              "createdAt": 1797403407775,
+                              "updatedAt": 1797403407775
+                            },
+                            {
+                              "id": "NGtmQkSmGf5M",
+                              "text": "C4 Model | https://c4model.com",
+                              "children": [
+                                {
+                                  "id": "ZDomzyHte15j",
+                                  "text": "특징 | Context → Container → Component → Code 4단계 줌인 다이어그램 규격",
+                                  "children": [],
+                                  "createdAt": 1797403407775,
+                                  "updatedAt": 1797403407775
+                                }
+                              ],
+                              "createdAt": 1797403407775,
+                              "updatedAt": 1797403407775
+                            }
+                          ],
+                          "createdAt": 1797403407775,
+                          "updatedAt": 1797403407775
+                        },
+                        {
+                          "id": "zVv6K5sYOLxP",
+                          "text": "Contract-First 정본(SSOT) · 코드 생성 도구",
+                          "children": [
+                            {
+                              "id": "tkZM6Q6I3CH0",
+                              "text": "Microsoft TypeSpec | https://typespec.io",
+                              "children": [
+                                {
+                                  "id": "IyXwaD8NcXoG",
+                                  "text": "특징 | .tsp로 Contract 1회 정의 → JSON Schema · OpenAPI 3 · TS/Python 타입 자동 생성",
+                                  "children": [],
+                                  "createdAt": 1797403407775,
+                                  "updatedAt": 1797403407775
+                                }
+                              ],
+                              "createdAt": 1797403407775,
+                              "updatedAt": 1797403407775
+                            },
+                            {
+                              "id": "YbjQqlly5Baq",
+                              "text": "Buf + Protobuf | https://buf.build",
+                              "children": [
+                                {
+                                  "id": "kH3jvmYZb19g",
+                                  "text": "특징 | A2A 채택 방식 · .proto 1벌로 다언어 SDK 생성 + buf breaking으로 하위 호환 깨짐 CI 자동 차단",
+                                  "children": [],
+                                  "createdAt": 1797403407775,
+                                  "updatedAt": 1797403407775
+                                }
+                              ],
+                              "createdAt": 1797403407775,
+                              "updatedAt": 1797403407775
+                            },
+                            {
+                              "id": "re14BuYQUgbq",
+                              "text": "JSON Schema + Pydantic(Python) / Zod(TS) + Mini-TCK (추천)",
+                              "children": [
+                                {
+                                  "id": "qELvjmblLDWp",
+                                  "text": "특징 | TS + Python 2언어 스택에서 가장 현실적 — contracts/*.schema.json 단일 정본 + 양쪽 언어 공통 계약 테스트 스위트(Mini-TCK) 운영",
+                                  "children": [],
+                                  "createdAt": 1797403407775,
+                                  "updatedAt": 1797403407775
+                                }
+                              ],
+                              "createdAt": 1797403407775,
+                              "updatedAt": 1797403407775
+                            }
+                          ],
+                          "createdAt": 1797403407775,
+                          "updatedAt": 1797403407775
+                        },
+                        {
+                          "id": "tzubfBRxWbG7",
+                          "text": "빠른 감 잡기 추천 순서",
+                          "children": [
+                            {
+                              "id": "Z9qFJIHMRxID",
+                              "text": "1단계 | Obsidian obsidian.d.ts 훑어보기 (약 30분 완독 — 경량 볼트 IDE 계약 감각 확보)",
+                              "children": [],
+                              "createdAt": 1797403407775,
+                              "updatedAt": 1797403407775
+                            },
+                            {
+                              "id": "GSSYaPdiUYLt",
+                              "text": "2단계 | JupyterLab DocumentRegistry + VS Code CustomEditorProvider 구조 비교",
+                              "children": [],
+                              "createdAt": 1797403407775,
+                              "updatedAt": 1797403407775
+                            }
+                          ],
+                          "createdAt": 1797403407775,
+                          "updatedAt": 1797403407775
+                        }
+                      ],
+                      "createdAt": 1797403407775,
+                      "updatedAt": 1797403407775
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1797403251581,
+                  "updatedAt": 1797403407775
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1797402785695,
+              "updatedAt": 1797402785695
+            },
+            {
+              "id": "4q1KfgYwhs04",
+              "text": "Protocol (통신 규약)",
+              "children": [
+                {
+                  "id": "8X1Ibwc86Ssn",
+                  "text": "핵심 질문 | 프로세스·네트워크 경계 너머의 두 주체가 어떤 메시지·순서로 대화하나?",
+                  "children": [],
+                  "createdAt": 1797402785695,
+                  "updatedAt": 1797402785695
+                },
+                {
+                  "id": "p1M06QAPR63U",
+                  "text": "OS 비유 | TCP/HTTP · JSON-RPC (ACP · MCP · A2A · A2UI)",
+                  "children": [],
+                  "createdAt": 1797402785695,
+                  "updatedAt": 1797402785695
+                },
+                {
+                  "id": "aY6ghkyv1PjW",
+                  "text": "성격 | 경계 너머 통신 규약 (Wire 포맷 + 상태 전이)",
+                  "children": [],
+                  "createdAt": 1797402785695,
+                  "updatedAt": 1797402785695
+                }
+              ],
+              "createdAt": 1797402785695,
+              "updatedAt": 1797402785695
+            },
+            {
+              "id": "NwwvpVvMTWkF",
+              "text": "Kernel (중앙 실행 엔진)",
+              "children": [
+                {
+                  "id": "fKvYTf01cR45",
+                  "text": "핵심 질문 | 등록된 Contract들과 외부 Protocol을 받아 라우팅·락·검증·롤백을 집행하는 중앙 엔진은 무엇인가?",
+                  "children": [],
+                  "createdAt": 1797402785695,
+                  "updatedAt": 1797402785695
+                },
+                {
+                  "id": "kZSUvqwWmHPO",
+                  "text": "OS 비유 | Linux / Windows NT 커널 본체",
+                  "children": [],
+                  "createdAt": 1797402785695,
+                  "updatedAt": 1797402785695
+                },
+                {
+                  "id": "VbvambwI6qRd",
+                  "text": "성격 | 살아있는 중앙 실행 엔진 (레지스트리 · 집행자)",
+                  "children": [],
+                  "createdAt": 1797402785695,
+                  "updatedAt": 1797402785695
+                }
+              ],
+              "createdAt": 1797402785695,
+              "updatedAt": 1797402785695
+            },
+            {
+              "id": "1Ak9hXxMmEp7",
+              "text": "Command",
+              "children": [],
+              "createdAt": 1797405556892,
+              "updatedAt": 1797405564864
+            },
+            {
+              "id": "1sSew2sLR1eC",
+              "text": "지연 로딩/격리 모델",
+              "children": [
+                {
+                  "id": "1MKMx4Ck2WaP",
+                  "text": "Extension Manifest Spec | 선언적 매니패스트 규격서",
+                  "children": [
+                    {
+                      "id": "YL7myO18Xhz5",
+                      "text": "activationEvents",
+                      "children": [],
+                      "createdAt": 1797405722334,
+                      "updatedAt": 1797405739999
+                    },
+                    {
+                      "id": "p1L2z6dmRw1d",
+                      "text": "contributes",
+                      "children": [],
+                      "createdAt": 1797405740285,
+                      "updatedAt": 1797405743717
+                    },
+                    {
+                      "id": "JKz5jqlY9ZtM",
+                      "text": "permissions",
+                      "children": [],
+                      "createdAt": 1797405743946,
+                      "updatedAt": 1797405749551
+                    }
+                  ],
+                  "createdAt": 1797405698625,
+                  "updatedAt": 1797405722194
+                },
+                {
+                  "id": "SQjoSlxOLpTf",
+                  "text": "Host Boundary&Lifecycle Spec | 격리 경계 및 생명주기 정의서",
+                  "children": [
+                    {
+                      "id": "t2xsgPlm0jwD",
+                      "text": "상태 머신",
+                      "children": [],
+                      "createdAt": 1797405782570,
+                      "updatedAt": 1797405804663
+                    },
+                    {
+                      "id": "1rdMGuNGy2zF",
+                      "text": "통신 제약",
+                      "children": [],
+                      "createdAt": 1797405804825,
+                      "updatedAt": 1797405807467
+                    },
+                    {
+                      "id": "vLndy9OMLyHi",
+                      "text": "장애 격리 기준",
+                      "children": [],
+                      "createdAt": 1797405807581,
+                      "updatedAt": 1797405811979
+                    }
+                  ],
+                  "createdAt": 1797405750375,
+                  "updatedAt": 1797405800683
+                },
+                {
+                  "id": "Q6lcoqVt6I3l",
+                  "text": "관리 방법",
+                  "children": [
+                    {
+                      "id": "OR393Vm6BCda",
+                      "text": "Manifest-First Registry",
+                      "children": [],
+                      "createdAt": 1797405829114,
+                      "updatedAt": 1797405846939
+                    },
+                    {
+                      "id": "NSuWU1D2MsgG",
+                      "text": "권한 기반 프록시",
+                      "children": [],
+                      "createdAt": 1797405847242,
+                      "updatedAt": 1797405852443
+                    },
+                    {
+                      "id": "EC1SLNodOZTo",
+                      "text": "리소스 자동 회수",
+                      "children": [],
+                      "createdAt": 1797405852516,
+                      "updatedAt": 1797405859476
+                    }
+                  ],
+                  "createdAt": 1797405812124,
+                  "updatedAt": 1797405828892
+                }
+              ],
+              "createdAt": 1797405565198,
+              "updatedAt": 1797405698508
+            }
+          ],
+          "isFolded": true,
+          "createdAt": 1797402785695,
+          "updatedAt": 1797402785695
+        },
+        {
+          "id": "C8gSydH5H9Ij",
+          "text": "문서 IDE 핵심 요소별 적용 매핑",
+          "children": [
+            {
+              "id": "3dry6hG4in3y",
+              "text": "문서 포맷 등록 (.outline · .canvas · .vdoc)",
+              "children": [
+                {
+                  "id": "Soe9scew0iQq",
+                  "text": "분류 | Contract (DocumentFormatContract) + 구현체는 Driver",
+                  "children": [],
+                  "createdAt": 1797402785695,
+                  "updatedAt": 1797402785695
+                },
+                {
+                  "id": "tLX4PsGt4qEF",
+                  "text": "역할 | read · proposePatch · validate · diff 규격을 맞춰 레지스트리에 등록",
+                  "children": [],
+                  "createdAt": 1797402785695,
+                  "updatedAt": 1797402785695
+                }
+              ],
+              "createdAt": 1797402785695,
+              "updatedAt": 1797402785695
+            },
+            {
+              "id": "QvsOu9NKNjdy",
+              "text": "Shell Group (셸/패널별 직접 조작) & A2UI Catalog",
+              "children": [
+                {
+                  "id": "UiwuLo1He3P0",
+                  "text": "분류 | 등록은 Contract (ShellContract · A2UI catalog.json) / 전송은 Protocol (A2UI · AG-UI · ACP)",
+                  "children": [],
+                  "createdAt": 1797402785695,
+                  "updatedAt": 1797402785695
+                },
+                {
+                  "id": "fldAAMwR3uKJ",
+                  "text": "역할 | 각 셸이 지원하는 패널·조작·위젯을 계약으로 등록하고, 경계 너머 UI·명령 데이터는 프로토콜로 전송",
+                  "children": [],
+                  "createdAt": 1797402785695,
+                  "updatedAt": 1797402785695
+                }
+              ],
+              "createdAt": 1797402785695,
+              "updatedAt": 1797402785695
+            },
+            {
+              "id": "GEtGrCkjXhAn",
+              "text": "Resource 통합 Handle (PDF #p5 #bbox · .vclip · .md)",
+              "children": [
+                {
+                  "id": "J23663Y403yX",
+                  "text": "분류 | Contract (ResourceHandleContract)",
+                  "children": [],
+                  "createdAt": 1797402785695,
+                  "updatedAt": 1797402785695
+                },
+                {
+                  "id": "MQN5H0O68cog",
+                  "text": "역할 | OS VFS 핸들처럼 리소스 종류와 무관하게 resolve · readSlice · highlight · mark를 동일 규격으로 접근",
+                  "children": [],
+                  "createdAt": 1797402785695,
+                  "updatedAt": 1797402785695
+                }
+              ],
+              "createdAt": 1797402785695,
+              "updatedAt": 1797402785695
+            },
+            {
+              "id": "XIzCr1N8FpP9",
+              "text": "중앙 중재 본체 (Agent / Workspace Kernel)",
+              "children": [
+                {
+                  "id": "1lmsdei7gm7F",
+                  "text": "분류 | Kernel (Agent / Workspace Kernel)",
+                  "children": [],
+                  "createdAt": 1797402785695,
+                  "updatedAt": 1797402785695
+                },
+                {
+                  "id": "W4wHfPdZAjZY",
+                  "text": "역할 | 3종 Contract 레지스트리를 쥐고 Lock Core · Staged Diff · FsJournal 롤백 · 권한 승인 · Effect Bus 집행",
+                  "children": [],
+                  "createdAt": 1797402785695,
+                  "updatedAt": 1797402785695
+                }
+              ],
+              "createdAt": 1797402785695,
+              "updatedAt": 1797402785695
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1797402785695,
+          "updatedAt": 1797402785695
+        }
+      ],
+      "createdAt": 1797402726113,
+      "updatedAt": 1797402730970
+    }
+  ],
+  "defaultView": "bullets",
+  "createdAt": 1797396987257,
+  "updatedAt": 1797468783644
+}

@@ -1,0 +1,536 @@
+{
+  "version": "1.0.0",
+  "id": "7vpukQEj4F6j",
+  "title": "SCHEMA",
+  "rootNodes": [
+    {
+      "id": "85ytrR6njlXJ",
+      "text": "SCHEMA 개요",
+      "children": [
+        {
+          "id": "gTPoOPI13IWf",
+          "text": "1. 연결 초기화 및 인증",
+          "children": [
+            {
+              "id": "A4ecTgOCCTRP",
+              "text": "연결 초기화",
+              "children": [
+                {
+                  "id": "4AcvTkSZ0doa",
+                  "text": "initialize",
+                  "children": [],
+                  "createdAt": 1797392710596,
+                  "updatedAt": 1797392710596
+                }
+              ],
+              "createdAt": 1797392710596,
+              "updatedAt": 1797392710596,
+              "isFolded": true
+            },
+            {
+              "id": "bmcokKw8qJmx",
+              "text": "인증",
+              "children": [
+                {
+                  "id": "UxFzgGtJ44VZ",
+                  "text": "auth/login",
+                  "children": [],
+                  "createdAt": 1797392710596,
+                  "updatedAt": 1797392710596
+                },
+                {
+                  "id": "iF2dGMUuBjO3",
+                  "text": "auth/logout",
+                  "children": [],
+                  "createdAt": 1797392710596,
+                  "updatedAt": 1797392710596
+                },
+                {
+                  "id": "lT9WFpcxrpXX",
+                  "text": "auth/status",
+                  "children": [],
+                  "createdAt": 1797392710596,
+                  "updatedAt": 1797392710596
+                },
+                {
+                  "id": "AeZHKHWlbSGe",
+                  "text": "auth/status_update",
+                  "children": [],
+                  "createdAt": 1797392710596,
+                  "updatedAt": 1797392710596
+                }
+              ],
+              "createdAt": 1797392710596,
+              "updatedAt": 1797392710596,
+              "isFolded": true
+            }
+          ],
+          "createdAt": 1797392710596,
+          "updatedAt": 1797392710596
+        },
+        {
+          "id": "2TJT7y13pY6A",
+          "text": "2. 세션 관리 및 환경 설정",
+          "children": [
+            {
+              "id": "l12l1bIdSeCe",
+              "text": "라이프사이클",
+              "children": [
+                {
+                  "id": "bv1QcRjz6vwQ",
+                  "text": "session/new",
+                  "children": [],
+                  "createdAt": 1797392710596,
+                  "updatedAt": 1797392710596
+                },
+                {
+                  "id": "kkl8sBbR9vLn",
+                  "text": "session/list",
+                  "children": [],
+                  "createdAt": 1797392710596,
+                  "updatedAt": 1797392710596
+                },
+                {
+                  "id": "WkyFL5EQjjmj",
+                  "text": "session/resume (이전 대화 리플레이 포함)",
+                  "children": [],
+                  "createdAt": 1797392710596,
+                  "updatedAt": 1797392710596
+                },
+                {
+                  "id": "ezqIafl7CuEH",
+                  "text": "session/close",
+                  "children": [],
+                  "createdAt": 1797392710596,
+                  "updatedAt": 1797392710596
+                },
+                {
+                  "id": "aUL3JfFjrBoi",
+                  "text": "session/delete",
+                  "children": [],
+                  "createdAt": 1797392710596,
+                  "updatedAt": 1797392710596
+                }
+              ],
+              "createdAt": 1797392710596,
+              "updatedAt": 1797392710596
+            },
+            {
+              "id": "hgYE0J4r8R1G",
+              "text": "작업 환경",
+              "children": [
+                {
+                  "id": "6eQbajZ68Pwj",
+                  "text": "cwd",
+                  "children": [],
+                  "createdAt": 1797392710596,
+                  "updatedAt": 1797392710596
+                },
+                {
+                  "id": "rd39aQWB2hQq",
+                  "text": "additionalDirectories",
+                  "children": [],
+                  "createdAt": 1797392710596,
+                  "updatedAt": 1797392710596
+                },
+                {
+                  "id": "r3d1Xw2ECFNm",
+                  "text": "systemPrompt",
+                  "children": [],
+                  "createdAt": 1797392710596,
+                  "updatedAt": 1797392710596
+                },
+                {
+                  "id": "Qi7gZ9lJUUWF",
+                  "text": "MCP 서버 (stdio, http)",
+                  "children": [],
+                  "createdAt": 1797392710596,
+                  "updatedAt": 1797392710596
+                }
+              ],
+              "createdAt": 1797392710596,
+              "updatedAt": 1797392710596
+            },
+            {
+              "id": "oJtC1I2rDYo1",
+              "text": "옵션 및 제목",
+              "children": [
+                {
+                  "id": "00whksrh0xxt",
+                  "text": "session/options",
+                  "children": [],
+                  "createdAt": 1797392710596,
+                  "updatedAt": 1797392710596
+                },
+                {
+                  "id": "HQsGluaBNCSu",
+                  "text": "session/set_config_option (모델, 모드, thought_level, 속도)",
+                  "children": [],
+                  "createdAt": 1797392710596,
+                  "updatedAt": 1797392710596
+                },
+                {
+                  "id": "iDTil7IViNkI",
+                  "text": "session/set_title",
+                  "children": [],
+                  "createdAt": 1797392710596,
+                  "updatedAt": 1797392710596
+                }
+              ],
+              "createdAt": 1797392710596,
+              "updatedAt": 1797392710596
+            }
+          ],
+          "createdAt": 1797392710596,
+          "updatedAt": 1797392710596,
+          "isFolded": true
+        },
+        {
+          "id": "A2Zhkq7wuQOw",
+          "text": "3. 프롬프트 및 실시간 업데이트",
+          "children": [
+            {
+              "id": "mLlAWW8bApmg",
+              "text": "프롬프트",
+              "children": [
+                {
+                  "id": "RclkuGDcfbYD",
+                  "text": "session/prompt (Markdown, 이미지, 오디오, MCP 리소스, idempotencyKey)",
+                  "children": [],
+                  "createdAt": 1797392710596,
+                  "updatedAt": 1797392710596
+                },
+                {
+                  "id": "Q2gYLgRZcoMl",
+                  "text": "session/cancel",
+                  "children": [],
+                  "createdAt": 1797392710596,
+                  "updatedAt": 1797392710596
+                }
+              ],
+              "createdAt": 1797392710596,
+              "updatedAt": 1797392710596
+            },
+            {
+              "id": "qsJOnd5w2HAX",
+              "text": "스트리밍 및 상태 (session/update)",
+              "children": [
+                {
+                  "id": "KzfKpR2yAORd",
+                  "text": "메시지",
+                  "children": [
+                    {
+                      "id": "HJDrdRaceKoi",
+                      "text": "사용자/에이전트 메시지",
+                      "children": [],
+                      "createdAt": 1797392710596,
+                      "updatedAt": 1797392710596
+                    },
+                    {
+                      "id": "dGbO5QhAb3Gp",
+                      "text": "agent_thought",
+                      "children": [],
+                      "createdAt": 1797392710596,
+                      "updatedAt": 1797392710596
+                    }
+                  ],
+                  "createdAt": 1797392710596,
+                  "updatedAt": 1797392710596
+                },
+                {
+                  "id": "wSEwsASHZTE6",
+                  "text": "세션 상태 (state_update)",
+                  "children": [
+                    {
+                      "id": "A17eQtgj5c58",
+                      "text": "running",
+                      "children": [],
+                      "createdAt": 1797392710596,
+                      "updatedAt": 1797392710596
+                    },
+                    {
+                      "id": "dr0Ym35RLJ9c",
+                      "text": "idle (stopReason)",
+                      "children": [],
+                      "createdAt": 1797392710596,
+                      "updatedAt": 1797392710596
+                    },
+                    {
+                      "id": "ZfZBU65wfCeX",
+                      "text": "requires_action",
+                      "children": [],
+                      "createdAt": 1797392710596,
+                      "updatedAt": 1797392710596
+                    },
+                    {
+                      "id": "nyjILZnV4TLh",
+                      "text": "background",
+                      "children": [],
+                      "createdAt": 1797392710596,
+                      "updatedAt": 1797392710596
+                    }
+                  ],
+                  "createdAt": 1797392710596,
+                  "updatedAt": 1797392710596
+                },
+                {
+                  "id": "saUbIXMAsZmm",
+                  "text": "부가 정보",
+                  "children": [
+                    {
+                      "id": "hSAeuefE2YG8",
+                      "text": "plan_update",
+                      "children": [],
+                      "createdAt": 1797392710596,
+                      "updatedAt": 1797392710596
+                    },
+                    {
+                      "id": "bha8FyI0qoUo",
+                      "text": "available_commands_update",
+                      "children": [],
+                      "createdAt": 1797392710596,
+                      "updatedAt": 1797392710596
+                    },
+                    {
+                      "id": "0Hm7YMOgr2t5",
+                      "text": "usage_update",
+                      "children": [],
+                      "createdAt": 1797392710596,
+                      "updatedAt": 1797392710596
+                    },
+                    {
+                      "id": "UZegBlyQyKBX",
+                      "text": "compaction_update",
+                      "children": [],
+                      "createdAt": 1797392710596,
+                      "updatedAt": 1797392710596
+                    },
+                    {
+                      "id": "dVMuuvLHKMuw",
+                      "text": "notice",
+                      "children": [],
+                      "createdAt": 1797392710596,
+                      "updatedAt": 1797392710596
+                    }
+                  ],
+                  "createdAt": 1797392710596,
+                  "updatedAt": 1797392710596
+                }
+              ],
+              "createdAt": 1797392710596,
+              "updatedAt": 1797392710596
+            }
+          ],
+          "createdAt": 1797392710596,
+          "updatedAt": 1797392710596
+        },
+        {
+          "id": "qNBHf7B0F04o",
+          "text": "4. 도구 호출, 터미널, 서브에이전트",
+          "children": [
+            {
+              "id": "I25I48BMdOeM",
+              "text": "도구 호출",
+              "children": [
+                {
+                  "id": "MKfXMlFfN6kE",
+                  "text": "tool_call_update (Diff, git_patch, locations)",
+                  "children": [],
+                  "createdAt": 1797392710596,
+                  "updatedAt": 1797392710596
+                },
+                {
+                  "id": "Dmcw9j5QoA0y",
+                  "text": "tool_call/cancel",
+                  "children": [],
+                  "createdAt": 1797392710596,
+                  "updatedAt": 1797392710596
+                }
+              ],
+              "createdAt": 1797392710596,
+              "updatedAt": 1797392710596
+            },
+            {
+              "id": "ksm0A70jFInS",
+              "text": "터미널",
+              "children": [
+                {
+                  "id": "2V5vRBMQ0D8q",
+                  "text": "terminal_update (cols/rows, exitStatus)",
+                  "children": [],
+                  "createdAt": 1797392710596,
+                  "updatedAt": 1797392710596
+                },
+                {
+                  "id": "iuiBfqDtBi87",
+                  "text": "terminal_output_chunk",
+                  "children": [],
+                  "createdAt": 1797392710596,
+                  "updatedAt": 1797392710596
+                },
+                {
+                  "id": "HgoEMvrpSGv7",
+                  "text": "terminal/cancel",
+                  "children": [],
+                  "createdAt": 1797392710596,
+                  "updatedAt": 1797392710596
+                }
+              ],
+              "createdAt": 1797392710596,
+              "updatedAt": 1797392710596
+            },
+            {
+              "id": "sI5lt079RulC",
+              "text": "서브에이전트",
+              "children": [
+                {
+                  "id": "ipkRVIRzMiB3",
+                  "text": "subagent_update",
+                  "children": [],
+                  "createdAt": 1797392710596,
+                  "updatedAt": 1797392710596
+                },
+                {
+                  "id": "nvtsQHbTTfZF",
+                  "text": "session_message",
+                  "children": [],
+                  "createdAt": 1797392710596,
+                  "updatedAt": 1797392710596
+                }
+              ],
+              "createdAt": 1797392710596,
+              "updatedAt": 1797392710596
+            }
+          ],
+          "createdAt": 1797392710596,
+          "updatedAt": 1797392710596
+        },
+        {
+          "id": "MR55hHHYWXh3",
+          "text": "5. 사용자 개입 요청 (Agent → Client)",
+          "children": [
+            {
+              "id": "1x9k7KOwcJ2R",
+              "text": "권한 요청",
+              "children": [
+                {
+                  "id": "DahLMxf6noU4",
+                  "text": "session/request_permission",
+                  "children": [
+                    {
+                      "id": "yWxxzMFc0fwL",
+                      "text": "allow_once",
+                      "children": [],
+                      "createdAt": 1797392710596,
+                      "updatedAt": 1797392710596
+                    },
+                    {
+                      "id": "iUmCiqLzHN6A",
+                      "text": "allow_always",
+                      "children": [],
+                      "createdAt": 1797392710596,
+                      "updatedAt": 1797392710596
+                    },
+                    {
+                      "id": "VTwNu16AtnZQ",
+                      "text": "reject_once",
+                      "children": [],
+                      "createdAt": 1797392710596,
+                      "updatedAt": 1797392710596
+                    },
+                    {
+                      "id": "BF1huJ5K8ItN",
+                      "text": "reject_always",
+                      "children": [],
+                      "createdAt": 1797392710596,
+                      "updatedAt": 1797392710596
+                    }
+                  ],
+                  "createdAt": 1797392710596,
+                  "updatedAt": 1797392710596
+                }
+              ],
+              "createdAt": 1797392710596,
+              "updatedAt": 1797392710596
+            },
+            {
+              "id": "37EHxmaGCDXY",
+              "text": "입력 요청",
+              "children": [
+                {
+                  "id": "QpxbR3KdF55l",
+                  "text": "elicitation/create (JSON Schema 동적 폼, 외부 URL)",
+                  "children": [],
+                  "createdAt": 1797392710596,
+                  "updatedAt": 1797392710596
+                },
+                {
+                  "id": "qmIb4vHvHQ2X",
+                  "text": "elicitation/complete",
+                  "children": [],
+                  "createdAt": 1797392710596,
+                  "updatedAt": 1797392710596
+                }
+              ],
+              "createdAt": 1797392710596,
+              "updatedAt": 1797392710596
+            }
+          ],
+          "createdAt": 1797392710596,
+          "updatedAt": 1797392710596
+        },
+        {
+          "id": "t5d281Re1BX4",
+          "text": "6. 프로토콜 제어 및 확장성",
+          "children": [
+            {
+              "id": "9P4gJE5C1oVN",
+              "text": "요청 취소",
+              "children": [
+                {
+                  "id": "W1WKtj1vXqIO",
+                  "text": "$/cancel_request",
+                  "children": [],
+                  "createdAt": 1797392710596,
+                  "updatedAt": 1797392710596
+                }
+              ],
+              "createdAt": 1797392710596,
+              "updatedAt": 1797392710596
+            },
+            {
+              "id": "rENf7MKS8P40",
+              "text": "확장 메커니즘",
+              "children": [
+                {
+                  "id": "6u2SJh9Or5Qc",
+                  "text": "_meta 필드",
+                  "children": [],
+                  "createdAt": 1797392710596,
+                  "updatedAt": 1797392710596
+                },
+                {
+                  "id": "ccCJncTh1dbN",
+                  "text": "_ 접두사 메서드/타입",
+                  "children": [],
+                  "createdAt": 1797392710596,
+                  "updatedAt": 1797392710596
+                }
+              ],
+              "createdAt": 1797392710596,
+              "updatedAt": 1797392710596
+            }
+          ],
+          "createdAt": 1797392710596,
+          "updatedAt": 1797392710596
+        }
+      ],
+      "isFolded": false,
+      "createdAt": 1797391983515,
+      "updatedAt": 1797391983515
+    }
+  ],
+  "defaultView": "bullets",
+  "createdAt": 1797391983515,
+  "updatedAt": 1797394498925
+}
