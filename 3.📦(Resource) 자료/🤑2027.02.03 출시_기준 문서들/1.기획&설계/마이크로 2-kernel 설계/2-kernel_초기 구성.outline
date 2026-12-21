@@ -645,9 +645,9 @@
                 }
               ],
               "isFolded": true,
-              "nodeType": "choice",
+              "nodeType": "bullet",
               "createdAt": 1797733428158,
-              "updatedAt": 1797848785336
+              "updatedAt": 1797848857388
             },
             {
               "id": "FMEF9suGYqoB",
@@ -657,32 +657,32 @@
                   "id": "nJqJXDQEuCeM",
                   "text": "실제 규칙",
                   "children": [],
-                  "nodeType": "choice",
+                  "nodeType": "bullet",
                   "createdAt": 1797733428158,
-                  "updatedAt": 1797848785336
+                  "updatedAt": 1797848857388
                 },
                 {
                   "id": "oBygA6xD74xf",
                   "text": "스킬",
                   "children": [],
-                  "nodeType": "choice",
+                  "nodeType": "bullet",
                   "createdAt": 1797733428158,
-                  "updatedAt": 1797848785336
+                  "updatedAt": 1797848857388
                 },
                 {
                   "id": "JHRNEXYuo31s",
                   "text": "프로필",
                   "children": [],
-                  "nodeType": "choice",
+                  "nodeType": "bullet",
                   "isCompleted": false,
                   "createdAt": 1797733428158,
-                  "updatedAt": 1797848785336
+                  "updatedAt": 1797848857388
                 }
               ],
-              "isFolded": false,
-              "nodeType": "choice",
+              "isFolded": true,
+              "nodeType": "bullet",
               "createdAt": 1797733428158,
-              "updatedAt": 1797848785336
+              "updatedAt": 1797848857388
             },
             {
               "id": "ZHNMtnsefwQI",
@@ -696,17 +696,17 @@
                       "id": "WcZFjvPDcRtL",
                       "text": "로그인",
                       "children": [],
+                      "nodeType": "bullet",
                       "createdAt": 1797737728062,
-                      "updatedAt": 1797848785336,
-                      "nodeType": "choice"
+                      "updatedAt": 1797848857388
                     },
                     {
                       "id": "LcBSTwJUikk1",
                       "text": "등급",
                       "children": [],
+                      "nodeType": "bullet",
                       "createdAt": 1797737728062,
-                      "updatedAt": 1797848785336,
-                      "nodeType": "choice"
+                      "updatedAt": 1797848857388
                     },
                     {
                       "id": "Hp0OdXZ95Qxm",
@@ -717,9 +717,9 @@
                     }
                   ],
                   "isFolded": false,
-                  "nodeType": "choice",
+                  "nodeType": "bullet",
                   "createdAt": 1797737728062,
-                  "updatedAt": 1797848785336
+                  "updatedAt": 1797848857388
                 },
                 {
                   "id": "0BPdtvqIB7nI",
@@ -759,10 +759,10 @@
                   "updatedAt": 1797737728062
                 }
               ],
-              "isFolded": false,
-              "nodeType": "choice",
+              "isFolded": true,
+              "nodeType": "bullet",
               "createdAt": 1797737728062,
-              "updatedAt": 1797848785336
+              "updatedAt": 1797848857388
             },
             {
               "id": "AZsisAgHh6qw",
@@ -1123,27 +1123,33 @@
                               "id": "eYkMSqQR9CoE",
                               "text": "Google ADK",
                               "children": [],
+                              "nodeType": "choice",
+                              "isCompleted": true,
+                              "completedAt": 1797848888563,
                               "createdAt": 1797823447719,
-                              "updatedAt": 1797823567714
+                              "updatedAt": 1797848888563
                             }
                           ],
-                          "isFolded": true,
-                          "nodeType": "bullet",
+                          "isFolded": false,
+                          "nodeType": "choice",
+                          "isCompleted": false,
                           "createdAt": 1797733773764,
-                          "updatedAt": 1797823447145
+                          "updatedAt": 1797849528650
                         }
                       ],
-                      "isFolded": true,
-                      "nodeType": "bullet",
+                      "isFolded": false,
+                      "nodeType": "choice",
+                      "isCompleted": false,
                       "createdAt": 1797733773764,
-                      "updatedAt": 1797735648188
+                      "updatedAt": 1797849528650
                     }
                   ],
                   "isFolded": true,
-                  "nodeType": "bullet",
-                  "isCompleted": false,
+                  "nodeType": "choice",
+                  "isCompleted": true,
+                  "completedAt": 1797849385801,
                   "createdAt": 1797733428158,
-                  "updatedAt": 1797847005806
+                  "updatedAt": 1797849385801
                 },
                 {
                   "id": "4X666fAfPVqg",
@@ -1560,34 +1566,44 @@
                                   "id": "WIO0YhZ29tEl",
                                   "text": "@assistant-ui/react",
                                   "children": [],
+                                  "nodeType": "choice",
+                                  "isCompleted": false,
                                   "createdAt": 1797830979291,
-                                  "updatedAt": 1797830979291
+                                  "updatedAt": 1797849131788
                                 },
                                 {
                                   "id": "nZmrxYFlbe85",
                                   "text": "ai-elements",
                                   "children": [],
+                                  "nodeType": "choice",
+                                  "isCompleted": false,
                                   "createdAt": 1797830979291,
-                                  "updatedAt": 1797830979291
+                                  "updatedAt": 1797849131788
                                 },
                                 {
                                   "id": "pQXGHaRb2MpM",
                                   "text": "@copilotkit/react-core",
                                   "children": [],
+                                  "nodeType": "choice",
+                                  "isCompleted": false,
                                   "createdAt": 1797830979291,
-                                  "updatedAt": 1797830979291
+                                  "updatedAt": 1797849131788
                                 },
                                 {
                                   "id": "M7STm33uY2nR",
                                   "text": "use-stick-to-bottom",
                                   "children": [],
+                                  "nodeType": "choice",
+                                  "isCompleted": false,
                                   "createdAt": 1797830979291,
-                                  "updatedAt": 1797830979291
+                                  "updatedAt": 1797849131788
                                 }
                               ],
-                              "isFolded": true,
+                              "isFolded": false,
+                              "nodeType": "choice",
+                              "isCompleted": false,
                               "createdAt": 1797830979291,
-                              "updatedAt": 1797830979291
+                              "updatedAt": 1797849528650
                             },
                             {
                               "id": "C76O8Kc9PMhI",
@@ -1728,23 +1744,25 @@
                               "updatedAt": 1797837702004
                             }
                           ],
-                          "isFolded": true,
-                          "nodeType": "bullet",
+                          "isFolded": false,
+                          "nodeType": "choice",
+                          "isCompleted": false,
                           "createdAt": 1797734147152,
-                          "updatedAt": 1797837702004
+                          "updatedAt": 1797849528650
                         }
                       ],
-                      "isFolded": true,
-                      "nodeType": "bullet",
+                      "isFolded": false,
+                      "nodeType": "choice",
+                      "isCompleted": false,
                       "createdAt": 1797734147152,
-                      "updatedAt": 1797735648188
+                      "updatedAt": 1797849528650
                     }
                   ],
-                  "isFolded": true,
-                  "nodeType": "bullet",
+                  "isFolded": false,
+                  "nodeType": "choice",
                   "isCompleted": false,
                   "createdAt": 1797733428158,
-                  "updatedAt": 1797847005806
+                  "updatedAt": 1797849359396
                 },
                 {
                   "id": "oehDjWqXN4tU",
@@ -2277,10 +2295,10 @@
                               "id": "xHMrdzHnO39x",
                               "text": "CodeMirror 6",
                               "children": [],
-                              "isCompleted": true,
-                              "completedAt": 1797824835487,
+                              "nodeType": "choice",
+                              "isCompleted": false,
                               "createdAt": 1797733428158,
-                              "updatedAt": 1797824835487
+                              "updatedAt": 1797849131788
                             },
                             {
                               "id": "oc37nQWJ0Siu",
@@ -2647,13 +2665,17 @@
                                       "id": "Utqay2CM5KIk",
                                       "text": "@handlewithcare/react-prosemirror",
                                       "children": [],
+                                      "nodeType": "choice",
+                                      "isCompleted": false,
                                       "createdAt": 1797825427496,
-                                      "updatedAt": 1797825427496
+                                      "updatedAt": 1797849131788
                                     }
                                   ],
                                   "isFolded": true,
+                                  "nodeType": "choice",
+                                  "isCompleted": false,
                                   "createdAt": 1797825427496,
-                                  "updatedAt": 1797825427496
+                                  "updatedAt": 1797849528650
                                 },
                                 {
                                   "id": "He3oCcCutgNk",
@@ -2913,8 +2935,10 @@
                                     }
                                   ],
                                   "isFolded": true,
+                                  "nodeType": "choice",
+                                  "isCompleted": false,
                                   "createdAt": 1797825427496,
-                                  "updatedAt": 1797825427496
+                                  "updatedAt": 1797849131788
                                 },
                                 {
                                   "id": "85rbazQoy3aT",
@@ -2968,8 +2992,10 @@
                                       "id": "8bcmpKuOqpLw",
                                       "text": "@blocknote/core",
                                       "children": [],
+                                      "nodeType": "choice",
+                                      "isCompleted": false,
                                       "createdAt": 1797825427496,
-                                      "updatedAt": 1797825427496
+                                      "updatedAt": 1797849131788
                                     },
                                     {
                                       "id": "MsULTbfRDxkY",
@@ -3024,8 +3050,10 @@
                                       "id": "Zp3wwfsxqeDF",
                                       "text": "@milkdown/kit",
                                       "children": [],
+                                      "nodeType": "choice",
+                                      "isCompleted": false,
                                       "createdAt": 1797825427496,
-                                      "updatedAt": 1797825427496
+                                      "updatedAt": 1797849131788
                                     },
                                     {
                                       "id": "hdwem7SidYwO",
@@ -3043,8 +3071,10 @@
                                     }
                                   ],
                                   "isFolded": true,
+                                  "nodeType": "choice",
+                                  "isCompleted": false,
                                   "createdAt": 1797825427496,
-                                  "updatedAt": 1797830979291
+                                  "updatedAt": 1797849528650
                                 },
                                 {
                                   "id": "sqMBbpaNvkGf",
@@ -3070,9 +3100,12 @@
                                   "updatedAt": 1797825427496
                                 }
                               ],
-                              "isFolded": true,
+                              "isFolded": false,
+                              "nodeType": "choice",
+                              "isCompleted": true,
+                              "completedAt": 1797849011327,
                               "createdAt": 1797824701026,
-                              "updatedAt": 1797825427496
+                              "updatedAt": 1797849131788
                             },
                             {
                               "id": "uNswMjQ2rSZP",
@@ -3091,23 +3124,25 @@
                               "updatedAt": 1797837702004
                             }
                           ],
-                          "isFolded": true,
-                          "nodeType": "bullet",
+                          "isFolded": false,
+                          "nodeType": "choice",
+                          "isCompleted": false,
                           "createdAt": 1797733964978,
-                          "updatedAt": 1797837702004
+                          "updatedAt": 1797849528650
                         }
                       ],
-                      "isFolded": true,
-                      "nodeType": "bullet",
+                      "isFolded": false,
+                      "nodeType": "choice",
+                      "isCompleted": false,
                       "createdAt": 1797733964978,
-                      "updatedAt": 1797735648188
+                      "updatedAt": 1797849528650
                     }
                   ],
-                  "isFolded": true,
-                  "nodeType": "bullet",
+                  "isFolded": false,
+                  "nodeType": "choice",
                   "isCompleted": false,
                   "createdAt": 1797733428158,
-                  "updatedAt": 1797847005806
+                  "updatedAt": 1797849359396
                 },
                 {
                   "id": "XTflquD974bT",
@@ -3851,48 +3886,62 @@
                                       "id": "Bws5Y5uBheKU",
                                       "text": "pdfjs-dist",
                                       "children": [],
+                                      "nodeType": "choice",
+                                      "isCompleted": false,
                                       "createdAt": 1797826628866,
-                                      "updatedAt": 1797826628866
+                                      "updatedAt": 1797849131788
                                     },
                                     {
                                       "id": "VR5pyoBMb065",
                                       "text": "react-pdf",
                                       "children": [],
+                                      "nodeType": "choice",
+                                      "isCompleted": false,
                                       "createdAt": 1797826628866,
-                                      "updatedAt": 1797826628866
+                                      "updatedAt": 1797849131788
                                     },
                                     {
                                       "id": "mycYhpQ4p80c",
                                       "text": "@embedpdf/core",
                                       "children": [],
+                                      "nodeType": "choice",
+                                      "isCompleted": false,
                                       "createdAt": 1797826628866,
-                                      "updatedAt": 1797826628866
+                                      "updatedAt": 1797849131788
                                     },
                                     {
                                       "id": "RCpbMehfQECK",
                                       "text": "@embedpdf/engines",
                                       "children": [],
+                                      "nodeType": "choice",
+                                      "isCompleted": false,
                                       "createdAt": 1797826628866,
-                                      "updatedAt": 1797826628866
+                                      "updatedAt": 1797849131788
                                     },
                                     {
                                       "id": "UDXnF4srLJ4U",
                                       "text": "@embedpdf/pdfium",
                                       "children": [],
+                                      "nodeType": "choice",
+                                      "isCompleted": false,
                                       "createdAt": 1797826628866,
-                                      "updatedAt": 1797826628866
+                                      "updatedAt": 1797849131788
                                     },
                                     {
                                       "id": "Ralw5nz1zyhM",
                                       "text": "mupdf",
                                       "children": [],
+                                      "nodeType": "choice",
+                                      "isCompleted": false,
                                       "createdAt": 1797826628866,
-                                      "updatedAt": 1797826628866
+                                      "updatedAt": 1797849131788
                                     }
                                   ],
-                                  "isFolded": true,
+                                  "isFolded": false,
+                                  "nodeType": "choice",
+                                  "isCompleted": false,
                                   "createdAt": 1797826628866,
-                                  "updatedAt": 1797826628866
+                                  "updatedAt": 1797849528650
                                 },
                                 {
                                   "id": "miDFdiF8JbFF",
@@ -3934,9 +3983,11 @@
                                   "updatedAt": 1797826628866
                                 }
                               ],
-                              "isFolded": true,
+                              "isFolded": false,
+                              "nodeType": "choice",
+                              "isCompleted": false,
                               "createdAt": 1797826628866,
-                              "updatedAt": 1797826628866
+                              "updatedAt": 1797849528650
                             },
                             {
                               "id": "LROKkkGDRTwr",
@@ -4079,7 +4130,7 @@
                                       "updatedAt": 1797837702004
                                     }
                                   ],
-                                  "isFolded": true,
+                                  "isFolded": false,
                                   "createdAt": 1797837702004,
                                   "updatedAt": 1797837702004
                                 },
@@ -4095,7 +4146,7 @@
                                       "updatedAt": 1797837702004
                                     }
                                   ],
-                                  "isFolded": true,
+                                  "isFolded": false,
                                   "createdAt": 1797837702004,
                                   "updatedAt": 1797837702004
                                 },
@@ -4111,7 +4162,7 @@
                                       "updatedAt": 1797837702004
                                     }
                                   ],
-                                  "isFolded": true,
+                                  "isFolded": false,
                                   "createdAt": 1797837702004,
                                   "updatedAt": 1797837702004
                                 }
@@ -4138,22 +4189,24 @@
                             }
                           ],
                           "isFolded": false,
-                          "nodeType": "bullet",
+                          "nodeType": "choice",
+                          "isCompleted": false,
                           "createdAt": 1797733970929,
-                          "updatedAt": 1797837702004
+                          "updatedAt": 1797849528650
                         }
                       ],
                       "isFolded": false,
-                      "nodeType": "bullet",
+                      "nodeType": "choice",
+                      "isCompleted": false,
                       "createdAt": 1797733970929,
-                      "updatedAt": 1797735648188
+                      "updatedAt": 1797849528650
                     }
                   ],
                   "isFolded": false,
-                  "nodeType": "bullet",
+                  "nodeType": "choice",
                   "isCompleted": false,
                   "createdAt": 1797733428158,
-                  "updatedAt": 1797847005806
+                  "updatedAt": 1797849359396
                 },
                 {
                   "id": "FnTkz6IgI2Od",
@@ -5863,27 +5916,35 @@
                                   "id": "KBvG2sYdcz5W",
                                   "text": "radix-ui",
                                   "children": [],
+                                  "nodeType": "choice",
+                                  "isCompleted": false,
                                   "createdAt": 1797830979291,
-                                  "updatedAt": 1797830979291
+                                  "updatedAt": 1797849131788
                                 },
                                 {
                                   "id": "aPDQDlOTphgS",
                                   "text": "@base-ui/react",
                                   "children": [],
+                                  "nodeType": "choice",
+                                  "isCompleted": false,
                                   "createdAt": 1797830979291,
-                                  "updatedAt": 1797830979291
+                                  "updatedAt": 1797849131788
                                 },
                                 {
                                   "id": "6rrU2wKp9IfW",
                                   "text": "react-aria-components",
                                   "children": [],
+                                  "nodeType": "choice",
+                                  "isCompleted": false,
                                   "createdAt": 1797830979291,
-                                  "updatedAt": 1797830979291
+                                  "updatedAt": 1797849131788
                                 }
                               ],
-                              "isFolded": true,
+                              "isFolded": false,
+                              "nodeType": "choice",
+                              "isCompleted": false,
                               "createdAt": 1797830979291,
-                              "updatedAt": 1797830979291
+                              "updatedAt": 1797849528650
                             },
                             {
                               "id": "r6MjUOjrdOri",
@@ -6284,23 +6345,25 @@
                               "updatedAt": 1797837702004
                             }
                           ],
-                          "isFolded": true,
-                          "nodeType": "bullet",
+                          "isFolded": false,
+                          "nodeType": "choice",
+                          "isCompleted": false,
                           "createdAt": 1797734009454,
-                          "updatedAt": 1797837702004
+                          "updatedAt": 1797849528650
                         }
                       ],
-                      "isFolded": true,
-                      "nodeType": "bullet",
+                      "isFolded": false,
+                      "nodeType": "choice",
+                      "isCompleted": false,
                       "createdAt": 1797734009454,
-                      "updatedAt": 1797735648188
+                      "updatedAt": 1797849528650
                     }
                   ],
                   "isFolded": false,
-                  "nodeType": "bullet",
+                  "nodeType": "choice",
                   "isCompleted": false,
                   "createdAt": 1797733428158,
-                  "updatedAt": 1797847005806
+                  "updatedAt": 1797849359396
                 },
                 {
                   "id": "0H7K4OmMel4z",
@@ -6373,41 +6436,53 @@
                                   "id": "onCaJHfbOawE",
                                   "text": "dockview",
                                   "children": [],
+                                  "nodeType": "choice",
+                                  "isCompleted": false,
                                   "createdAt": 1797830979291,
-                                  "updatedAt": 1797830979291
+                                  "updatedAt": 1797849131788
                                 },
                                 {
                                   "id": "cBKyi113k3aC",
                                   "text": "flexlayout-react",
                                   "children": [],
+                                  "nodeType": "choice",
+                                  "isCompleted": false,
                                   "createdAt": 1797830979291,
-                                  "updatedAt": 1797830979291
+                                  "updatedAt": 1797849131788
                                 },
                                 {
                                   "id": "LC495ISR0IU0",
                                   "text": "rc-dock",
                                   "children": [],
+                                  "nodeType": "choice",
+                                  "isCompleted": false,
                                   "createdAt": 1797830979291,
-                                  "updatedAt": 1797830979291
+                                  "updatedAt": 1797849131788
                                 },
                                 {
                                   "id": "XzdC90ZTSQkJ",
                                   "text": "golden-layout",
                                   "children": [],
+                                  "nodeType": "choice",
+                                  "isCompleted": false,
                                   "createdAt": 1797830979291,
-                                  "updatedAt": 1797830979291
+                                  "updatedAt": 1797849131788
                                 },
                                 {
                                   "id": "ymoPSaoaKnHo",
                                   "text": "react-mosaic-component",
                                   "children": [],
+                                  "nodeType": "choice",
+                                  "isCompleted": false,
                                   "createdAt": 1797830979291,
-                                  "updatedAt": 1797830979291
+                                  "updatedAt": 1797849131788
                                 }
                               ],
-                              "isFolded": true,
+                              "isFolded": false,
+                              "nodeType": "choice",
+                              "isCompleted": false,
                               "createdAt": 1797830979291,
-                              "updatedAt": 1797830979291
+                              "updatedAt": 1797849528650
                             },
                             {
                               "id": "SQJc4FnJf3my",
@@ -6715,23 +6790,25 @@
                               "updatedAt": 1797833084918
                             }
                           ],
-                          "isFolded": true,
-                          "nodeType": "bullet",
+                          "isFolded": false,
+                          "nodeType": "choice",
+                          "isCompleted": false,
                           "createdAt": 1797734016265,
-                          "updatedAt": 1797833084918
+                          "updatedAt": 1797849528650
                         }
                       ],
-                      "isFolded": true,
-                      "nodeType": "bullet",
+                      "isFolded": false,
+                      "nodeType": "choice",
+                      "isCompleted": false,
                       "createdAt": 1797734016265,
-                      "updatedAt": 1797735648188
+                      "updatedAt": 1797849528650
                     }
                   ],
-                  "isFolded": true,
-                  "nodeType": "bullet",
+                  "isFolded": false,
+                  "nodeType": "choice",
                   "isCompleted": false,
                   "createdAt": 1797733428158,
-                  "updatedAt": 1797847005806
+                  "updatedAt": 1797849359396
                 },
                 {
                   "id": "Rxrh2xlmX8qQ",
@@ -7438,34 +7515,44 @@
                                   "id": "aGuLxn0WuXZx",
                                   "text": "@vscode/sqlite3",
                                   "children": [],
+                                  "nodeType": "choice",
+                                  "isCompleted": false,
                                   "createdAt": 1797828923837,
-                                  "updatedAt": 1797828923837
+                                  "updatedAt": 1797849131788
                                 },
                                 {
                                   "id": "IXEnTWPOkMlF",
                                   "text": "better-sqlite3",
                                   "children": [],
+                                  "nodeType": "choice",
+                                  "isCompleted": false,
                                   "createdAt": 1797828923837,
-                                  "updatedAt": 1797828923837
+                                  "updatedAt": 1797849131788
                                 },
                                 {
                                   "id": "STwIgyei6kh0",
                                   "text": "node:sqlite",
                                   "children": [],
+                                  "nodeType": "choice",
+                                  "isCompleted": false,
                                   "createdAt": 1797828923837,
-                                  "updatedAt": 1797828923837
+                                  "updatedAt": 1797849131788
                                 },
                                 {
                                   "id": "QnevwuK8bQMc",
                                   "text": "@libsql/client",
                                   "children": [],
+                                  "nodeType": "choice",
+                                  "isCompleted": false,
                                   "createdAt": 1797828923837,
-                                  "updatedAt": 1797828923837
+                                  "updatedAt": 1797849131788
                                 }
                               ],
-                              "isFolded": true,
+                              "isFolded": false,
+                              "nodeType": "choice",
+                              "isCompleted": false,
                               "createdAt": 1797828923837,
-                              "updatedAt": 1797828923837
+                              "updatedAt": 1797849528650
                             },
                             {
                               "id": "sNMpzRd6V5ti",
@@ -7475,20 +7562,26 @@
                                   "id": "tVn7P5kOxsUB",
                                   "text": "kysely",
                                   "children": [],
+                                  "nodeType": "choice",
+                                  "isCompleted": false,
                                   "createdAt": 1797828923837,
-                                  "updatedAt": 1797828923837
+                                  "updatedAt": 1797849131788
                                 },
                                 {
                                   "id": "KUYoZ68hwbps",
                                   "text": "drizzle-orm",
                                   "children": [],
+                                  "nodeType": "choice",
+                                  "isCompleted": false,
                                   "createdAt": 1797828923837,
-                                  "updatedAt": 1797828923837
+                                  "updatedAt": 1797849131788
                                 }
                               ],
-                              "isFolded": true,
+                              "isFolded": false,
+                              "nodeType": "choice",
+                              "isCompleted": false,
                               "createdAt": 1797828923837,
-                              "updatedAt": 1797828923837
+                              "updatedAt": 1797849528650
                             },
                             {
                               "id": "p2DUTbcqq276",
@@ -7608,23 +7701,25 @@
                               "updatedAt": 1797837702004
                             }
                           ],
-                          "isFolded": true,
-                          "nodeType": "bullet",
+                          "isFolded": false,
+                          "nodeType": "choice",
+                          "isCompleted": false,
                           "createdAt": 1797734030691,
-                          "updatedAt": 1797837702004
+                          "updatedAt": 1797849528650
                         }
                       ],
-                      "isFolded": true,
-                      "nodeType": "bullet",
+                      "isFolded": false,
+                      "nodeType": "choice",
+                      "isCompleted": false,
                       "createdAt": 1797734030691,
-                      "updatedAt": 1797735648188
+                      "updatedAt": 1797849528650
                     }
                   ],
-                  "isFolded": true,
-                  "nodeType": "bullet",
+                  "isFolded": false,
+                  "nodeType": "choice",
                   "isCompleted": false,
                   "createdAt": 1797733428158,
-                  "updatedAt": 1797847005806
+                  "updatedAt": 1797849359396
                 },
                 {
                   "id": "inVL74w8uBOk",
@@ -7706,48 +7801,62 @@
                                   "id": "kzgQ2yNGpZVJ",
                                   "text": "dugite",
                                   "children": [],
+                                  "nodeType": "choice",
+                                  "isCompleted": false,
                                   "createdAt": 1797831599767,
-                                  "updatedAt": 1797831599767
+                                  "updatedAt": 1797849131788
                                 },
                                 {
                                   "id": "cYOSHMDKJvAP",
                                   "text": "isomorphic-git",
                                   "children": [],
+                                  "nodeType": "choice",
+                                  "isCompleted": false,
                                   "createdAt": 1797831599767,
-                                  "updatedAt": 1797831599767
+                                  "updatedAt": 1797849131788
                                 },
                                 {
                                   "id": "6vQNc6wt0A7X",
                                   "text": "simple-git",
                                   "children": [],
+                                  "nodeType": "choice",
+                                  "isCompleted": false,
                                   "createdAt": 1797831599767,
-                                  "updatedAt": 1797831599767
+                                  "updatedAt": 1797849131788
                                 },
                                 {
                                   "id": "dJOtqKTmO7Rp",
                                   "text": "es-git",
                                   "children": [],
+                                  "nodeType": "choice",
+                                  "isCompleted": false,
                                   "createdAt": 1797831599767,
-                                  "updatedAt": 1797831599767
+                                  "updatedAt": 1797849131788
                                 },
                                 {
                                   "id": "GdsoB78Drki8",
                                   "text": "@napi-rs/simple-git",
                                   "children": [],
+                                  "nodeType": "choice",
+                                  "isCompleted": false,
                                   "createdAt": 1797831599767,
-                                  "updatedAt": 1797831599767
+                                  "updatedAt": 1797849131788
                                 },
                                 {
                                   "id": "mLjDPGkdPHx5",
                                   "text": "nodegit",
                                   "children": [],
+                                  "nodeType": "choice",
+                                  "isCompleted": false,
                                   "createdAt": 1797831599767,
-                                  "updatedAt": 1797831599767
+                                  "updatedAt": 1797849131788
                                 }
                               ],
-                              "isFolded": true,
+                              "isFolded": false,
+                              "nodeType": "choice",
+                              "isCompleted": false,
                               "createdAt": 1797831599767,
-                              "updatedAt": 1797831599767
+                              "updatedAt": 1797849528650
                             },
                             {
                               "id": "xyjZJ2TbbAyS",
@@ -7958,23 +8067,25 @@
                               "updatedAt": 1797831968971
                             }
                           ],
-                          "isFolded": true,
-                          "nodeType": "bullet",
+                          "isFolded": false,
+                          "nodeType": "choice",
+                          "isCompleted": false,
                           "createdAt": 1797734034552,
-                          "updatedAt": 1797831968971
+                          "updatedAt": 1797849528650
                         }
                       ],
-                      "isFolded": true,
-                      "nodeType": "bullet",
+                      "isFolded": false,
+                      "nodeType": "choice",
+                      "isCompleted": false,
                       "createdAt": 1797734034552,
-                      "updatedAt": 1797735648188
+                      "updatedAt": 1797849528650
                     }
                   ],
-                  "isFolded": true,
-                  "nodeType": "bullet",
+                  "isFolded": false,
+                  "nodeType": "choice",
                   "isCompleted": false,
                   "createdAt": 1797733428158,
-                  "updatedAt": 1797847005806
+                  "updatedAt": 1797849359396
                 },
                 {
                   "id": "weiTGJyTaunc",
@@ -8137,34 +8248,44 @@
                                   "id": "phIpc02VscJR",
                                   "text": "vscode-jsonrpc",
                                   "children": [],
+                                  "nodeType": "choice",
+                                  "isCompleted": false,
                                   "createdAt": 1797835710609,
-                                  "updatedAt": 1797835710609
+                                  "updatedAt": 1797849131788
                                 },
                                 {
                                   "id": "phIpc03Birpc",
                                   "text": "birpc",
                                   "children": [],
+                                  "nodeType": "choice",
+                                  "isCompleted": false,
                                   "createdAt": 1797835710609,
-                                  "updatedAt": 1797835710609
+                                  "updatedAt": 1797849131788
                                 },
                                 {
                                   "id": "phIpc04Comlk",
                                   "text": "comlink",
                                   "children": [],
+                                  "nodeType": "choice",
+                                  "isCompleted": false,
                                   "createdAt": 1797835710609,
-                                  "updatedAt": 1797835710609
+                                  "updatedAt": 1797849131788
                                 },
                                 {
                                   "id": "phIpc05MsgCh",
                                   "text": "Electron MessageChannelMain",
                                   "children": [],
+                                  "nodeType": "choice",
+                                  "isCompleted": false,
                                   "createdAt": 1797835710609,
-                                  "updatedAt": 1797835710609
+                                  "updatedAt": 1797849131788
                                 }
                               ],
-                              "isFolded": true,
+                              "isFolded": false,
+                              "nodeType": "choice",
+                              "isCompleted": false,
                               "createdAt": 1797835710609,
-                              "updatedAt": 1797835710609
+                              "updatedAt": 1797849528650
                             },
                             {
                               "id": "phHlt01Usage",
@@ -8199,23 +8320,25 @@
                               "updatedAt": 1797835710609
                             }
                           ],
-                          "isFolded": true,
-                          "nodeType": "bullet",
+                          "isFolded": false,
+                          "nodeType": "choice",
+                          "isCompleted": false,
                           "createdAt": 1797734041552,
-                          "updatedAt": 1797835710609
+                          "updatedAt": 1797849528650
                         }
                       ],
-                      "isFolded": true,
-                      "nodeType": "bullet",
+                      "isFolded": false,
+                      "nodeType": "choice",
+                      "isCompleted": false,
                       "createdAt": 1797734041552,
-                      "updatedAt": 1797735648188
+                      "updatedAt": 1797849528650
                     }
                   ],
-                  "isFolded": true,
-                  "nodeType": "bullet",
+                  "isFolded": false,
+                  "nodeType": "choice",
                   "isCompleted": false,
                   "createdAt": 1797733428158,
-                  "updatedAt": 1797847005806
+                  "updatedAt": 1797849359396
                 },
                 {
                   "id": "aPGIVnOvLwOR",
@@ -10217,27 +10340,35 @@
                                       "id": "rn0Lq5ViGgqV",
                                       "text": "electron-vite",
                                       "children": [],
+                                      "nodeType": "choice",
+                                      "isCompleted": false,
                                       "createdAt": 1797836824896,
-                                      "updatedAt": 1797836824896
+                                      "updatedAt": 1797849131788
                                     },
                                     {
                                       "id": "zkDd85iAUg27",
                                       "text": "vite-plugin-electron",
                                       "children": [],
+                                      "nodeType": "choice",
+                                      "isCompleted": false,
                                       "createdAt": 1797836824896,
-                                      "updatedAt": 1797836824896
+                                      "updatedAt": 1797849131788
                                     },
                                     {
                                       "id": "pjzwDTDSR3TD",
                                       "text": "@electron-forge/plugin-vite",
                                       "children": [],
+                                      "nodeType": "choice",
+                                      "isCompleted": false,
                                       "createdAt": 1797836824896,
-                                      "updatedAt": 1797836824896
+                                      "updatedAt": 1797849131788
                                     }
                                   ],
-                                  "isFolded": true,
+                                  "isFolded": false,
+                                  "nodeType": "choice",
+                                  "isCompleted": false,
                                   "createdAt": 1797836824896,
-                                  "updatedAt": 1797836824896
+                                  "updatedAt": 1797849528650
                                 },
                                 {
                                   "id": "qGfalrnKaI5y",
@@ -10247,15 +10378,19 @@
                                       "id": "ZpFV5F87hGVr",
                                       "text": "electron-builder",
                                       "children": [],
+                                      "nodeType": "choice",
+                                      "isCompleted": false,
                                       "createdAt": 1797836824896,
-                                      "updatedAt": 1797836824896
+                                      "updatedAt": 1797849131788
                                     },
                                     {
                                       "id": "WkOAtPHvTm6j",
                                       "text": "@electron-forge/cli",
                                       "children": [],
+                                      "nodeType": "choice",
+                                      "isCompleted": false,
                                       "createdAt": 1797836824896,
-                                      "updatedAt": 1797836824896
+                                      "updatedAt": 1797849131788
                                     },
                                     {
                                       "id": "Q9a8ar9mKTcF",
@@ -10323,9 +10458,11 @@
                                       "updatedAt": 1797837702004
                                     }
                                   ],
-                                  "isFolded": true,
+                                  "isFolded": false,
+                                  "nodeType": "choice",
+                                  "isCompleted": false,
                                   "createdAt": 1797836824896,
-                                  "updatedAt": 1797837702004
+                                  "updatedAt": 1797849528650
                                 },
                                 {
                                   "id": "rFl12UfidzTg",
@@ -10460,9 +10597,11 @@
                                   "updatedAt": 1797836824896
                                 }
                               ],
-                              "isFolded": true,
+                              "isFolded": false,
+                              "nodeType": "choice",
+                              "isCompleted": false,
                               "createdAt": 1797836824896,
-                              "updatedAt": 1797836824896
+                              "updatedAt": 1797849528650
                             },
                             {
                               "id": "ry8qYiv1eav6",
@@ -10472,20 +10611,26 @@
                                   "id": "tHXtkvtPRMxJ",
                                   "text": "electron-updater",
                                   "children": [],
+                                  "nodeType": "choice",
+                                  "isCompleted": false,
                                   "createdAt": 1797836824896,
-                                  "updatedAt": 1797836824896
+                                  "updatedAt": 1797849131788
                                 },
                                 {
                                   "id": "ql7thQ1dn71X",
                                   "text": "update-electron-app",
                                   "children": [],
+                                  "nodeType": "choice",
+                                  "isCompleted": false,
                                   "createdAt": 1797836824896,
-                                  "updatedAt": 1797836824896
+                                  "updatedAt": 1797849131788
                                 }
                               ],
-                              "isFolded": true,
+                              "isFolded": false,
+                              "nodeType": "choice",
+                              "isCompleted": false,
                               "createdAt": 1797836824896,
-                              "updatedAt": 1797836824896
+                              "updatedAt": 1797849528650
                             },
                             {
                               "id": "A55OVX4CFiQP",
@@ -10622,23 +10767,25 @@
                               "updatedAt": 1797837193438
                             }
                           ],
-                          "isFolded": true,
-                          "nodeType": "bullet",
+                          "isFolded": false,
+                          "nodeType": "choice",
+                          "isCompleted": false,
                           "createdAt": 1797734061316,
-                          "updatedAt": 1797837193438
+                          "updatedAt": 1797849528650
                         }
                       ],
-                      "isFolded": true,
-                      "nodeType": "bullet",
+                      "isFolded": false,
+                      "nodeType": "choice",
+                      "isCompleted": false,
                       "createdAt": 1797734061316,
-                      "updatedAt": 1797735648188
+                      "updatedAt": 1797849528650
                     }
                   ],
-                  "isFolded": true,
-                  "nodeType": "bullet",
+                  "isFolded": false,
+                  "nodeType": "choice",
                   "isCompleted": false,
                   "createdAt": 1797733428158,
-                  "updatedAt": 1797822388074
+                  "updatedAt": 1797849359396
                 }
               ],
               "isFolded": false,
@@ -14680,5 +14827,5 @@
   ],
   "defaultView": "bullets",
   "createdAt": 1797728215382,
-  "updatedAt": 1797848785339
+  "updatedAt": 1797849612333
 }
