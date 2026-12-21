@@ -6,7 +6,6 @@
     {
       "id": "roadIntro001",
       "text": "🎯 2단계 목표 & 바이브코딩 3원칙",
-      "note": "just-demo 1단계(Obsidian + Gaeddong Outliner 96%) 위에 GitBook 디자인/Diff + VS Code 미니맵/변동마커 + Jenni AI 디렉팅 원리를 S0→S4 순서로 쌓는다.",
       "children": [
         {
           "id": "roadRule0001",
@@ -34,6 +33,7 @@
         }
       ],
       "isFolded": false,
+      "note": "just-demo 1단계(Obsidian + Gaeddong Outliner 96%) 위에 GitBook 디자인/Diff + VS Code 미니맵/변동마커 + Jenni AI 디렉팅 원리를 S0→S4 순서로 쌓는다.",
       "createdAt": 1797494400000,
       "updatedAt": 1797494400000
     },
@@ -81,7 +81,6 @@
     {
       "id": "roadS0000001",
       "text": "🔄 S0. GitBook 쉘 & 좌·우 패널 레이아웃 리스킨 (정답지 복제)",
-      "note": "목표: just-demo 기본 크롬을 GitBook 스타일 화이트 미니멀 레이아웃과 좌/우 패널 구조로 갈아끼우기",
       "children": [
         {
           "id": "roadS0000002",
@@ -90,9 +89,9 @@
             {
               "id": "roadS000002a",
               "text": "📋 복붙용 S0 지시문 (첨부: GitBook 캡처 7장)",
-              "note": "지금 just-demo 1단계(Obsidian + Gaeddong Outliner) 위에 2단계 S0(레이아웃 리스킨)만 먼저 진행할 거야.\n\n[절대 유지할 것]\n- packages/vault, packages/file-explorer, packages/tab-layout, packages/editor(CodeMirror 6 Live Preview · PDF 뷰어), packages/outliner의 핵심 로직과 기존 테스트는 절대 깨뜨리지 말 것.\n- 가운데 탭/분할(Split)·마크다운 라이브 프리뷰·아웃라이너는 그대로 열려야 함.\n\n[이번 S0에서 바꿀 것 — 첨부한 GitBook 캡처 7장 기준]\n1. 전체 톤: 깔끔한 화이트 미니멀 문서 툴 스타일(GitBook 느낌)로 apps/mockup 바깥 쉘과 토큰 리스킨.\n2. 상단 바: 좌측 [문서명 / 시안 배지] · 중앙/좌측 [Edit | Checks | Changes] 3모드 탭 · 우측 [코멘트 아이콘 | 버전 히스토리 아이콘 | Change requests 버튼 | Edit 버튼].\n3. 좌측 패널: [Pages(기존 FileExplorer) | Library(내 자료/이미지/PDF/태그 목록)] 2탭 구조 + 최좌측 글로벌 메뉴 버튼 누르면 플로팅 드로어로 열리게.\n4. 우측 패널(단일 슬롯 전환): 상단 아이콘 클릭에 따라 [Version history / Comments / Change requests] 패널로 전환 + 닫기(×).\n5. 우하단 [✨ Agent] 버튼: 누르면 플로팅 New chat 카드가 열리고, 카드 상단 아이콘으로 우측 사이드바 도킹 ↔ 플로팅 전환.\n\n[이번 S0에서 하지 말 것]\n- 실제 Diff 비교 로직, AI 생성 로직, 코멘트 저장 로직은 아직 넣지 마. 패널 열기/닫기, 탭 전환, 플로팅↔도킹 전환만 깔끔하게 클릭되면 끝.\n\n[진행 방식]\n코드를 바로 짜지 말고, 먼저 위 5개 영역의 '클릭 → 화면 반응'을 7줄 이내 표로 정리해서 나한테 확인받아. 내가 OK 하면 바로 구현해.",
               "children": [],
               "isFolded": false,
+              "note": "지금 just-demo 1단계(Obsidian + Gaeddong Outliner) 위에 2단계 S0(레이아웃 리스킨)만 먼저 진행할 거야.\n\n[절대 유지할 것]\n- packages/vault, packages/file-explorer, packages/tab-layout, packages/editor(CodeMirror 6 Live Preview · PDF 뷰어), packages/outliner의 핵심 로직과 기존 테스트는 절대 깨뜨리지 말 것.\n- 가운데 탭/분할(Split)·마크다운 라이브 프리뷰·아웃라이너는 그대로 열려야 함.\n\n[이번 S0에서 바꿀 것 — 첨부한 GitBook 캡처 7장 기준]\n1. 전체 톤: 깔끔한 화이트 미니멀 문서 툴 스타일(GitBook 느낌)로 apps/mockup 바깥 쉘과 토큰 리스킨.\n2. 상단 바: 좌측 [문서명 / 시안 배지] · 중앙/좌측 [Edit | Checks | Changes] 3모드 탭 · 우측 [코멘트 아이콘 | 버전 히스토리 아이콘 | Change requests 버튼 | Edit 버튼].\n3. 좌측 패널: [Pages(기존 FileExplorer) | Library(내 자료/이미지/PDF/태그 목록)] 2탭 구조 + 최좌측 글로벌 메뉴 버튼 누르면 플로팅 드로어로 열리게.\n4. 우측 패널(단일 슬롯 전환): 상단 아이콘 클릭에 따라 [Version history / Comments / Change requests] 패널로 전환 + 닫기(×).\n5. 우하단 [✨ Agent] 버튼: 누르면 플로팅 New chat 카드가 열리고, 카드 상단 아이콘으로 우측 사이드바 도킹 ↔ 플로팅 전환.\n\n[이번 S0에서 하지 말 것]\n- 실제 Diff 비교 로직, AI 생성 로직, 코멘트 저장 로직은 아직 넣지 마. 패널 열기/닫기, 탭 전환, 플로팅↔도킹 전환만 깔끔하게 클릭되면 끝.\n\n[진행 방식]\n코드를 바로 짜지 말고, 먼저 위 5개 영역의 '클릭 → 화면 반응'을 7줄 이내 표로 정리해서 나한테 확인받아. 내가 OK 하면 바로 구현해.",
               "createdAt": 1797494600000,
               "updatedAt": 1797494600000
             }
@@ -127,13 +126,13 @@
         }
       ],
       "isFolded": false,
+      "note": "목표: just-demo 기본 크롬을 GitBook 스타일 화이트 미니멀 레이아웃과 좌/우 패널 구조로 갈아끼우기",
       "createdAt": 1797494400000,
       "updatedAt": 1797494400000
     },
     {
       "id": "roadS1000001",
       "text": "S1. GitBook Diff 뷰어 + VS Code 미니맵·변동 마커 (정답지 복제)",
-      "note": "목표: Changes 모드에서 비개발자용 Diff 비교·점프·채택/반려 및 시안 생성→히스토리 반영 완성",
       "children": [
         {
           "id": "roadS1000002",
@@ -169,13 +168,13 @@
         }
       ],
       "isFolded": false,
+      "note": "목표: Changes 모드에서 비개발자용 Diff 비교·점프·채택/반려 및 시안 생성→히스토리 반영 완성",
       "createdAt": 1797494400000,
       "updatedAt": 1797494400000
     },
     {
       "id": "roadS2000001",
       "text": "S2. .outline → .md 생성 & Diff (1순위 킬포 · 발명 구간)",
-      "note": "목표: 아웃라인 뼈대에서 버튼 하나로 연결된 마크다운 섹션이 Diff로 촥 채워지는 핵심 와우 포인트 구현",
       "children": [
         {
           "id": "roadS2000002",
@@ -211,13 +210,13 @@
         }
       ],
       "isFolded": false,
+      "note": "목표: 아웃라인 뼈대에서 버튼 하나로 연결된 마크다운 섹션이 Diff로 촥 채워지는 핵심 와우 포인트 구현",
       "createdAt": 1797494400000,
       "updatedAt": 1797494400000
     },
     {
       "id": "roadS3000001",
       "text": "S3. 정밀 디렉팅 & 컨텍스트 스택 (Jenni 원리 재해석 · 발명 구간)",
-      "note": "목표: AI에게 '딱 이 자료·이 문단만 보고 써'를 눈으로 보며 지시하는 디테일 구현",
       "children": [
         {
           "id": "roadS3000002",
@@ -253,13 +252,13 @@
         }
       ],
       "isFolded": false,
+      "note": "목표: AI에게 '딱 이 자료·이 문단만 보고 써'를 눈으로 보며 지시하는 디테일 구현",
       "createdAt": 1797494400000,
       "updatedAt": 1797494400000
     },
     {
       "id": "roadS4000001",
       "text": "S4. Vault 출처 칩 & 빨간펜 코멘트 · 변경 이유 카드 (신뢰 & 마무리)",
-      "note": "목표: AI가 쓴 글을 3초 만에 검증하고 빨간펜 피드백으로 고치는 사수–신입 1사이클 완성",
       "children": [
         {
           "id": "roadS4000002",
@@ -295,6 +294,7 @@
         }
       ],
       "isFolded": false,
+      "note": "목표: AI가 쓴 글을 3초 만에 검증하고 빨간펜 피드백으로 고치는 사수–신입 1사이클 완성",
       "createdAt": 1797494400000,
       "updatedAt": 1797494400000
     }

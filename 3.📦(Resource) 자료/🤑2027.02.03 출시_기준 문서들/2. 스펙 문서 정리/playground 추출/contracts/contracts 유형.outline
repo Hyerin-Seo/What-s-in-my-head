@@ -391,53 +391,54 @@
           "text": "2. Platform Services (src/vs/platform — UI 무관 코어)",
           "children": [
             {
-              "id": "Nt54mAM5Atvb",
+              "id": "SoG6A1zzUCf2",
               "text": "IFileService / FileSystemProvider (FS · FileType · watch)",
               "children": [
                 {
-                  "id": "xenQ98nZCFCK",
+                  "id": "hAgDp3PQQUKG",
                   "text": "[OBS] Vault & FileManager (링크 보존 리네임 · processFrontMatter · 첨부/휴지통 정책)",
                   "children": [],
-                  "isFolded": false,
-                  "createdAt": 1797421125142,
-                  "updatedAt": 1797421125142
+                  "nodeType": "bullet",
+                  "createdAt": 1797751655737,
+                  "updatedAt": 1797751655737
                 },
                 {
-                  "id": "e6PseI6KrpQv",
+                  "id": "I2u0JxmsO2Ck",
                   "text": "[[02. filesystem-vault-contract]]",
                   "children": [],
-                  "isFolded": false,
-                  "createdAt": 1797426739817,
-                  "updatedAt": 1797426739817
+                  "nodeType": "bullet",
+                  "createdAt": 1797751655737,
+                  "updatedAt": 1797751655737
                 }
               ],
-              "isFolded": false,
-              "createdAt": 1797410330525,
-              "updatedAt": 1797426739817
+              "nodeType": "bullet",
+              "createdAt": 1797751655737,
+              "updatedAt": 1797751655737,
+              "isFolded": true
             },
             {
-              "id": "YiLnLCCtygp7",
+              "id": "5U76ZxHtjd55",
               "text": "IWorkspaceContextService (WorkspaceFolder · 단일/다중 루트)",
               "children": [],
-              "isFolded": false,
-              "createdAt": 1797410330525,
-              "updatedAt": 1797410330525
+              "nodeType": "bullet",
+              "createdAt": 1797751733044,
+              "updatedAt": 1797751733044
             },
             {
-              "id": "YOyJic2WeCFT",
+              "id": "ssm56s9yrEzF",
               "text": "IConfigurationService (JSON Schema 설정 · Default/User/Workspace)",
               "children": [],
-              "isFolded": false,
-              "createdAt": 1797410330525,
-              "updatedAt": 1797410330525
+              "nodeType": "bullet",
+              "createdAt": 1797751733044,
+              "updatedAt": 1797751733044
             },
             {
-              "id": "busupzmcrsZk",
+              "id": "jRpbIsY4jdy4",
               "text": "IStorageService / Memento (KV 복원 · StorageScope × StorageTarget)",
               "children": [],
-              "isFolded": false,
-              "createdAt": 1797410330525,
-              "updatedAt": 1797410330525
+              "nodeType": "bullet",
+              "createdAt": 1797751733044,
+              "updatedAt": 1797751733044
             },
             {
               "id": "bCWLPXfs6qHH",
@@ -448,28 +449,28 @@
               "updatedAt": 1797410330525
             },
             {
-              "id": "Fj7mEObP3rvh",
+              "id": "aXqNiezrVKmy",
               "text": "ICommandService (전역 명령 등록 · 실행)",
               "children": [],
-              "isFolded": false,
-              "createdAt": 1797410330525,
-              "updatedAt": 1797410330525
+              "nodeType": "bullet",
+              "createdAt": 1797751716331,
+              "updatedAt": 1797751716331
             },
             {
-              "id": "T6QaCtIuBprD",
+              "id": "R9Wkh2zn6D0I",
               "text": "IKeybindingService (단축키 → Command 매핑)",
               "children": [],
-              "isFolded": false,
-              "createdAt": 1797410330525,
-              "updatedAt": 1797410330525
+              "nodeType": "bullet",
+              "createdAt": 1797751716331,
+              "updatedAt": 1797751716331
             },
             {
-              "id": "HTo7wcEI7jOo",
+              "id": "g0ksBGqA17Pa",
               "text": "IContextKeyService (when 절 조건 컨텍스트)",
               "children": [],
-              "isFolded": false,
-              "createdAt": 1797410330525,
-              "updatedAt": 1797410330525
+              "nodeType": "bullet",
+              "createdAt": 1797751716331,
+              "updatedAt": 1797751716331
             },
             {
               "id": "ZNUmDFULoG1b",
@@ -481,37 +482,36 @@
               "updatedAt": 1797419933460
             },
             {
-              "id": "XzIVdFWX8kkc",
+              "id": "B5pW3kUdy4NQ",
               "text": "IEnvironmentService / IProductService (런타임 경로 · 제품 메타)",
               "children": [],
-              "isFolded": false,
-              "isCompleted": false,
-              "createdAt": 1797410330525,
-              "updatedAt": 1797419670500
+              "nodeType": "bullet",
+              "createdAt": 1797751748915,
+              "updatedAt": 1797751748915
             },
             {
-              "id": "Z11s0sD2Jk8n",
+              "id": "8KnApCxYTMif",
               "text": "ILogService / ITelemetryService (로그 · 계측)",
               "children": [],
-              "isFolded": false,
-              "createdAt": 1797410330525,
-              "updatedAt": 1797410330525
+              "nodeType": "bullet",
+              "createdAt": 1797751748915,
+              "updatedAt": 1797751748915
             },
             {
-              "id": "Hmq2qAJ20hVi",
+              "id": "WUCXKzGRU34L",
               "text": "IDialogService / INotificationService (다이얼로그 · 알림)",
               "children": [],
-              "isFolded": false,
-              "createdAt": 1797410330525,
-              "updatedAt": 1797410330525
+              "nodeType": "bullet",
+              "createdAt": 1797751748915,
+              "updatedAt": 1797751748915
             },
             {
-              "id": "VOojQ7bzCHBZ",
+              "id": "oaX4NmERVN07",
               "text": "[OBS] MetadataCache & LinkGraph (frontmatter · headings · tags · blocks · resolved/unresolvedLinks · Backlinks · Transclusion)",
               "children": [],
-              "isFolded": false,
-              "createdAt": 1797421125142,
-              "updatedAt": 1797421125142
+              "nodeType": "bullet",
+              "createdAt": 1797751748915,
+              "updatedAt": 1797751748915
             }
           ],
           "isFolded": false,
@@ -535,7 +535,7 @@
                   "updatedAt": 1797420884517
                 }
               ],
-              "isFolded": false,
+              "isFolded": true,
               "isCompleted": false,
               "createdAt": 1797410330525,
               "updatedAt": 1797420884517
@@ -561,7 +561,7 @@
                   "updatedAt": 1797421133661
                 }
               ],
-              "isFolded": false,
+              "isFolded": true,
               "createdAt": 1797410330525,
               "updatedAt": 1797421125142
             },
@@ -987,14 +987,43 @@
           "isFolded": false,
           "createdAt": 1797422374257,
           "updatedAt": 1797422374257
+        },
+        {
+          "id": "oPGvtTP4p8OA",
+          "text": "Workflows",
+          "children": [
+            {
+              "id": "7t4vT12I63Fe",
+              "text": "knowledge Deck 구성",
+              "children": [],
+              "createdAt": 1797742506860,
+              "updatedAt": 1797742515162
+            },
+            {
+              "id": "7RmzB4fnaO1Z",
+              "text": "Document -> Outline Converter",
+              "children": [],
+              "createdAt": 1797742515240,
+              "updatedAt": 1797742531311
+            },
+            {
+              "id": "zZy0II5eZ0yq",
+              "text": "",
+              "children": [],
+              "createdAt": 1797742532239,
+              "updatedAt": 1797742532239
+            }
+          ],
+          "createdAt": 1797742503016,
+          "updatedAt": 1797742506384
         }
       ],
-      "isFolded": true,
+      "isFolded": false,
       "createdAt": 1797422329633,
       "updatedAt": 1797422374257
     }
   ],
   "defaultView": "bullets",
   "createdAt": 1797407834628,
-  "updatedAt": 1797426739817
+  "updatedAt": 1797751823776
 }
