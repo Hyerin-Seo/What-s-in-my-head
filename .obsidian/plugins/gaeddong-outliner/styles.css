@@ -2833,3 +2833,25 @@
   }
 }
 /*$vite$:1*/
+/* 외부 링크([이름](주소)): 옵시디언 기본 아이콘이 글자에 겹치므로 아이콘을 글자 뒤 ↗ 로 다시 그린다 */
+.vibe-outliner a.external-link {
+  background-image: none !important;
+  padding: 0 !important;
+  color: var(--link-external-color, var(--text-accent, #7057ff)) !important;
+  text-decoration: underline !important;
+  text-underline-offset: 2px !important;
+  cursor: pointer !important;
+}
+.vibe-outliner a.external-link::after {
+  content: "↗" !important;
+  display: inline-block !important;
+  margin-left: 0.15em !important;
+  font-size: 0.8em !important;
+  text-decoration: none !important;
+  background: none !important;
+  -webkit-mask-image: none !important;
+  mask-image: none !important;
+  width: auto !important;
+  height: auto !important;
+  opacity: 0.8;
+}
