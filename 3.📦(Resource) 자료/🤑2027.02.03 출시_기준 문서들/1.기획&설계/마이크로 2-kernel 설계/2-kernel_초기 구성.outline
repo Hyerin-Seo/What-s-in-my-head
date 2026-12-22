@@ -561,7 +561,7 @@
                   "updatedAt": 1797733428158
                 }
               ],
-              "isFolded": false,
+              "isFolded": true,
               "createdAt": 1797733428158,
               "updatedAt": 1797733428158
             },
@@ -2837,11 +2837,11 @@
                         },
                         {
                           "id": "R70jXLdsHi9e",
-                          "text": "status : ",
+                          "text": "status : 구현 중",
                           "children": [],
                           "nodeType": "bullet",
                           "createdAt": 1797733964978,
-                          "updatedAt": 1797733964978
+                          "updatedAt": 1797879449475
                         },
                         {
                           "id": "YUcw5lrgEgUl",
@@ -4297,45 +4297,45 @@
                                     },
                                     {
                                       "id": "xRPCYVgSh6S3",
-                                      "text": "@tiptap/core",
+                                      "text": "@tiptap/core #2-kernel/installed/tiptap-core",
                                       "children": [],
                                       "createdAt": 1797825427496,
-                                      "updatedAt": 1797825427496
+                                      "updatedAt": 1797877299973
                                     },
                                     {
                                       "id": "LYabfYVoKANs",
-                                      "text": "@tiptap/pm",
+                                      "text": "@tiptap/pm #2-kernel/installed/tiptap-pm",
                                       "children": [],
                                       "createdAt": 1797825427496,
-                                      "updatedAt": 1797825427496
+                                      "updatedAt": 1797877299973
                                     },
                                     {
                                       "id": "TfQfi4I3t1oE",
-                                      "text": "@tiptap/react",
+                                      "text": "@tiptap/react #2-kernel/installed/tiptap-react",
                                       "children": [],
                                       "createdAt": 1797825427496,
-                                      "updatedAt": 1797825427496
+                                      "updatedAt": 1797877299973
                                     },
                                     {
                                       "id": "KWfDmdJZHsRR",
-                                      "text": "@tiptap/starter-kit",
+                                      "text": "@tiptap/starter-kit #2-kernel/installed/tiptap-starter-kit",
                                       "children": [],
                                       "createdAt": 1797825427496,
-                                      "updatedAt": 1797825427496
+                                      "updatedAt": 1797877299973
                                     },
                                     {
                                       "id": "H8OPuw6IbGrH",
-                                      "text": "@tiptap/extensions",
+                                      "text": "@tiptap/extensions (StarterKit에 포함)",
                                       "children": [],
                                       "createdAt": 1797825427496,
-                                      "updatedAt": 1797825427496
+                                      "updatedAt": 1797879449475
                                     },
                                     {
                                       "id": "8aKzPFWoir0I",
-                                      "text": "@tiptap/markdown",
+                                      "text": "@tiptap/markdown #2-kernel/installed/tiptap-markdown",
                                       "children": [],
                                       "createdAt": 1797825427496,
-                                      "updatedAt": 1797825427496
+                                      "updatedAt": 1797877299973
                                     },
                                     {
                                       "id": "HNDOrOIKFY9r",
@@ -4353,17 +4353,17 @@
                                     },
                                     {
                                       "id": "J7hzOUuvEr24",
-                                      "text": "@tiptap/extension-list",
+                                      "text": "@tiptap/extension-list (StarterKit에 포함)",
                                       "children": [],
                                       "createdAt": 1797825427496,
-                                      "updatedAt": 1797825427496
+                                      "updatedAt": 1797879449475
                                     },
                                     {
                                       "id": "n7WZqT1oe8EF",
-                                      "text": "@tiptap/extension-link",
+                                      "text": "@tiptap/extension-link (StarterKit에 포함)",
                                       "children": [],
                                       "createdAt": 1797825427496,
-                                      "updatedAt": 1797825427496
+                                      "updatedAt": 1797879449475
                                     },
                                     {
                                       "id": "ceR2N3PbGnRH",
@@ -4548,7 +4548,7 @@
                                       "updatedAt": 1797825427496
                                     }
                                   ],
-                                  "isFolded": true,
+                                  "isFolded": false,
                                   "nodeType": "choice",
                                   "isCompleted": true,
                                   "completedAt": 1797850367921,
@@ -4678,7 +4678,7 @@
                                   "updatedAt": 1797851009865
                                 }
                               ],
-                              "isFolded": true,
+                              "isFolded": false,
                               "nodeType": "choice",
                               "isCompleted": true,
                               "completedAt": 1797849011327,
@@ -4702,7 +4702,7 @@
                               "updatedAt": 1797837702004
                             }
                           ],
-                          "isFolded": true,
+                          "isFolded": false,
                           "nodeType": "choice",
                           "isCompleted": true,
                           "completedAt": 1797852087045,
@@ -4710,7 +4710,7 @@
                           "updatedAt": 1797852087045
                         }
                       ],
-                      "isFolded": true,
+                      "isFolded": false,
                       "nodeType": "choice",
                       "isCompleted": true,
                       "completedAt": 1797852086223,
@@ -4718,7 +4718,7 @@
                       "updatedAt": 1797852086223
                     }
                   ],
-                  "isFolded": true,
+                  "isFolded": false,
                   "nodeType": "choice",
                   "isCompleted": true,
                   "completedAt": 1797852083589,
@@ -17385,13 +17385,14 @@
                   "children": [
                     {
                       "id": "K36MtCTPbPTc",
-                      "text": "vitest",
+                      "text": "vitest #2-kernel/installed/vitest",
                       "children": [],
                       "isFolded": false,
                       "nodeType": "choice",
-                      "isCompleted": false,
+                      "isCompleted": true,
+                      "completedAt": 1797877299973,
                       "createdAt": 1797872498776,
-                      "updatedAt": 1797872498776
+                      "updatedAt": 1797877299973
                     },
                     {
                       "id": "VgikAbH85vj0",
@@ -17406,9 +17407,10 @@
                   ],
                   "isFolded": false,
                   "nodeType": "choice",
-                  "isCompleted": false,
+                  "isCompleted": true,
+                  "completedAt": 1797877299973,
                   "createdAt": 1797872498776,
-                  "updatedAt": 1797872498776
+                  "updatedAt": 1797877299973
                 },
                 {
                   "id": "fyA4GDQsvtEX",
@@ -17416,13 +17418,14 @@
                   "children": [
                     {
                       "id": "xpfawPfLkM4I",
-                      "text": "@vitest/browser-playwright",
+                      "text": "@vitest/browser-playwright #2-kernel/installed/vitest-browser-playwright",
                       "children": [],
                       "isFolded": false,
                       "nodeType": "choice",
-                      "isCompleted": false,
+                      "isCompleted": true,
+                      "completedAt": 1797877299973,
                       "createdAt": 1797872498776,
-                      "updatedAt": 1797872498776
+                      "updatedAt": 1797877299973
                     },
                     {
                       "id": "eAos3ygP2250",
@@ -17447,9 +17450,10 @@
                   ],
                   "isFolded": false,
                   "nodeType": "choice",
-                  "isCompleted": false,
+                  "isCompleted": true,
+                  "completedAt": 1797877299973,
                   "createdAt": 1797872498776,
-                  "updatedAt": 1797872498776
+                  "updatedAt": 1797877299973
                 },
                 {
                   "id": "67LFzt4bL5fG",
@@ -17471,9 +17475,10 @@
                       "children": [],
                       "isFolded": false,
                       "nodeType": "choice",
-                      "isCompleted": false,
+                      "isCompleted": true,
+                      "completedAt": 1797877299973,
                       "createdAt": 1797872498776,
-                      "updatedAt": 1797872498776
+                      "updatedAt": 1797877299973
                     },
                     {
                       "id": "1cpRtEp0SNj4",
@@ -17488,9 +17493,10 @@
                   ],
                   "isFolded": false,
                   "nodeType": "choice",
-                  "isCompleted": false,
+                  "isCompleted": true,
+                  "completedAt": 1797877299973,
                   "createdAt": 1797872498776,
-                  "updatedAt": 1797872498776
+                  "updatedAt": 1797877299973
                 },
                 {
                   "id": "S77traK3SM7u",
@@ -17527,25 +17533,25 @@
                   "children": [
                     {
                       "id": "TnGLia8Y2VxO",
-                      "text": "eslint-plugin-boundaries",
+                      "text": "eslint-plugin-boundaries #2-kernel/installed/eslint-plugin-boundaries",
                       "children": [],
                       "isFolded": false,
                       "nodeType": "choice",
                       "isCompleted": true,
                       "completedAt": 1797872323210,
                       "createdAt": 1797871989003,
-                      "updatedAt": 1797872323210
+                      "updatedAt": 1797879248190
                     },
                     {
                       "id": "MDVoDwkGcBeu",
-                      "text": "dependency-cruiser",
+                      "text": "dependency-cruiser #2-kernel/installed/dependency-cruiser",
                       "children": [],
                       "isFolded": false,
                       "nodeType": "choice",
                       "isCompleted": true,
                       "completedAt": 1797872323210,
                       "createdAt": 1797871989003,
-                      "updatedAt": 1797872323210
+                      "updatedAt": 1797879248190
                     },
                     {
                       "id": "jqpYNUNYccA4",
@@ -17631,6 +17637,27 @@
                   "updatedAt": 1797871989003
                 },
                 {
+                  "id": "qo1vx6kuQhDf",
+                  "text": "한 벌 설치",
+                  "children": [
+                    {
+                      "id": "qvVU0m8Sy2gr",
+                      "text": "ProseMirror (scripts/check-single-copy.mjs)",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1797879449475,
+                      "updatedAt": 1797879449475
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797879449475,
+                  "updatedAt": 1797879449475
+                },
+                {
                   "id": "6okm3cS3i6Sp",
                   "text": "번역 누락",
                   "children": [],
@@ -17653,7 +17680,7 @@
                 }
               ],
               "createdAt": 1797733428158,
-              "updatedAt": 1797733428158
+              "updatedAt": 1797879449475
             },
             {
               "id": "ePaWAqOovx3g",
@@ -17665,7 +17692,7 @@
                   "children": [
                     {
                       "id": "5xr8BbzDfrBd",
-                      "text": "react-devtools",
+                      "text": "react-devtools #2-kernel/installed/react-devtools",
                       "children": [
                         {
                           "id": "v2vdxQxoBNn2",
@@ -17750,7 +17777,7 @@
                   "children": [
                     {
                       "id": "XsaYHwDBfhuA",
-                      "text": "react-scan",
+                      "text": "react-scan #2-kernel/installed/react-scan",
                       "children": [
                         {
                           "id": "ID1f8J7stcM5",
@@ -18196,5 +18223,5 @@
   ],
   "defaultView": "bullets",
   "createdAt": 1797728215382,
-  "updatedAt": 1797875053566
+  "updatedAt": 1797877666126
 }
