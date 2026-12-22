@@ -10,35 +10,72 @@
         {
           "id": "43Gz0u0wkhxi",
           "text": "인터랙션명 : 참조 찾기",
-          "children": [],
-          "isFolded": false,
+          "children": [
+            {
+              "id": "UpFX1aqBj6pu",
+              "text": "desc",
+              "children": [
+                {
+                  "id": "NOA9UQTKjMhO",
+                  "text": "객체가 어디 사용되는지 참조 찾기 하면 리스트로 뜨고 -> 해당 모달? 거기만 그 화면으로 변경되는거",
+                  "children": [],
+                  "file": {
+                    "target": "Pasted image 20261217190214.png"
+                  },
+                  "createdAt": 1797501734338,
+                  "updatedAt": 1797501791362
+                }
+              ],
+              "isFolded": true,
+              "createdAt": 1797501783568,
+              "updatedAt": 1797660166143
+            },
+            {
+              "id": "V8i4jyQIltfQ",
+              "text": "인사이트 : resource가 많거나 혹은 mirror to? 백링크? 아무튼 다른 가져다 쓴 것이 많을때 원본 출처를 바로 전환해서 하이라이팅을 보여주기 좋은 듯",
+              "children": [],
+              "createdAt": 1797501731822,
+              "updatedAt": 1797660166143
+            }
+          ],
+          "isFolded": true,
           "createdAt": 1797501683215,
           "updatedAt": 1797501779328
         },
         {
-          "id": "UpFX1aqBj6pu",
-          "text": "desc",
+          "id": "zm4Xmrv7RCfF",
+          "text": "인터랙션명 : breadcrumb -> 디렉토리 트리 바로 보여주기 -> 클릭 시 -> 바로 switch",
           "children": [
             {
-              "id": "NOA9UQTKjMhO",
-              "text": "객체가 어디 사용되는지 참조 찾기 하면 리스트로 뜨고 -> 해당 모달? 거기만 그 화면으로 변경되는거",
-              "children": [],
-              "createdAt": 1797501734338,
-              "updatedAt": 1797501791362,
+              "id": "ExBtEBDoE0Yb",
+              "text": "desc",
+              "children": [
+                {
+                  "id": "EBxzfNqTIypZ",
+                  "text": "왼쪽 파일 탐색기가 너무 길어져서 어떤 구역이나 존만 포커싱해서 넘어다니기 힘듬",
+                  "children": [],
+                  "createdAt": 1797660305639,
+                  "updatedAt": 1797660394666
+                }
+              ],
+              "isFolded": true,
               "file": {
-                "target": "Pasted image 20261217190214.png"
-              }
+                "target": "Pasted image 20261219150328.png"
+              },
+              "createdAt": 1797660205709,
+              "updatedAt": 1797660268949
+            },
+            {
+              "id": "yiVlLGRyVBbp",
+              "text": "인사이트 : 우리 Zoom-in / out 시에 breadCrumb에서 띄워주면 좋을 듯",
+              "children": [],
+              "createdAt": 1797660408921,
+              "updatedAt": 1797660432275
             }
           ],
-          "createdAt": 1797501783568,
-          "updatedAt": 1797501787191
-        },
-        {
-          "id": "V8i4jyQIltfQ",
-          "text": "인사이트 : resource가 많거나 혹은 mirror to? 백링크? 아무튼 다른 가져다 쓴 것이 많을때 원본 출처를 바로 전환해서 하이라이팅을 보여주기 좋은 듯",
-          "children": [],
-          "createdAt": 1797501731822,
-          "updatedAt": 1797501848782
+          "createdAt": 1797660172282,
+          "updatedAt": 1797660264136,
+          "isFolded": true
         }
       ],
       "isFolded": false,
@@ -47,13 +84,102 @@
     },
     {
       "id": "thgqSCLT2xOx",
+      "text": "캐글",
+      "children": [
+        {
+          "id": "sDV2kKmMbS5J",
+          "text": "인터랙션명 : 컴패티션 hub, DataHub",
+          "children": [
+            {
+              "id": "W21dQf4usdxM",
+              "text": "desc",
+              "children": [
+                {
+                  "id": "Cp3DhlBqtgnZ",
+                  "text": "각종 산업별, 여러 분야별 dataset 공유 혹은 분석 의뢰",
+                  "children": [],
+                  "createdAt": 1797833605745,
+                  "updatedAt": 1797833716633,
+                  "file": {
+                    "target": "Pasted image 20261221151327.png"
+                  }
+                },
+                {
+                  "id": "bC9Afm9br4yx",
+                  "text": "7년 전 내 Notebook",
+                  "children": [],
+                  "createdAt": 1797833957607,
+                  "updatedAt": 1797833981665,
+                  "file": {
+                    "target": "Pasted image 20261221151918.png"
+                  }
+                }
+              ],
+              "createdAt": 1797833681612,
+              "updatedAt": 1797833686090,
+              "isFolded": false
+            },
+            {
+              "id": "stkGbIIHPtjt",
+              "text": "인사이트 : ",
+              "children": [
+                {
+                  "id": "gsHcy8TbTmiv",
+                  "text": "1. 사용설명 및 좋아요 많이 받고, 고인물들이 참여해서 각자가 '이거 잘하는 법'을 풀게 해주면 좋을 듯?",
+                  "children": [],
+                  "createdAt": 1797833769014,
+                  "updatedAt": 1797833769515
+                },
+                {
+                  "id": "TkW6ux5qtOlI",
+                  "text": "2. jupyterNotebook 베이스의 -> 위에서 따라가는 흐름으로 실행을 바로 해볼 수 있도록 -> 이걸 '우리 Framework'에 적용해봐도 좋을듯",
+                  "children": [],
+                  "createdAt": 1797833771698,
+                  "updatedAt": 1797833802806
+                },
+                {
+                  "id": "KhWg6wgSHbEl",
+                  "text": "3. 우리 버전 -> DD Work Hub, Data, Template Hub, Competition, ",
+                  "children": [],
+                  "createdAt": 1797833829932,
+                  "updatedAt": 1797833867367
+                }
+              ],
+              "createdAt": 1797833727640,
+              "updatedAt": 1797833769014
+            }
+          ],
+          "createdAt": 1797672818409,
+          "updatedAt": 1797833674064,
+          "isFolded": false
+        }
+      ],
+      "createdAt": 1797501851372,
+      "updatedAt": 1797833605498
+    },
+    {
+      "id": "uUHApKR4IisI",
       "text": "",
       "children": [],
-      "createdAt": 1797501851372,
-      "updatedAt": 1797501852525
+      "createdAt": 1797672818542,
+      "updatedAt": 1797672818542
+    },
+    {
+      "id": "4Z22Pln5guGb",
+      "text": "글은 다 적을 수 있고 ",
+      "children": [],
+      "createdAt": 1797672818646,
+      "updatedAt": 1797672823285
+    },
+    {
+      "id": "Z5CGxyrIFsiY",
+      "text": "",
+      "children": [],
+      "createdAt": 1797672824113,
+      "updatedAt": 1797672824113
     }
   ],
   "defaultView": "bullets",
   "createdAt": 1797501683215,
-  "updatedAt": 1797501852525
+  "updatedAt": 1797833981665
 }

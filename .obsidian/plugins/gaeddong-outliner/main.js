@@ -815,14 +815,14 @@ function flattenTree(rootNodes, zoomedId, options) {
 			displayNodes = target.children;
 			const pathNodes = getPath(rootNodes, zoomedId);
 			basePath = pathNodes.map((n) => n.id);
-			baseAncestorCompleted = pathNodes.some((n) => n.isCompleted === true);
+			baseAncestorCompleted = pathNodes.some((n) => n.isCompleted === true && n.nodeType !== "choice");
 		}
 	}
 	const result = [];
 	const hideCompleted = options?.hideCompleted ?? false;
 	function traverse(nodes, depth, parentId, currentPath, ancestorCompleted) {
 		for (const node of nodes) {
-			const isSelfCompleted = node.isCompleted === true;
+			const isSelfCompleted = node.isCompleted === true && node.nodeType !== "choice";
 			if (hideCompleted && (isSelfCompleted || ancestorCompleted)) continue;
 			const nodePath = [...currentPath, node.id];
 			const hasChildren = node.children.length > 0;
@@ -854,7 +854,7 @@ function toBoardViewModel(rootNodes, zoomedId, options) {
 	}
 	const hideCompletedCards = options?.hideCompletedCards ?? false;
 	const columns = columnSourceNodes.map((colNode) => {
-		const cards = hideCompletedCards ? colNode.children.filter((card) => !card.isCompleted) : colNode.children;
+		const cards = hideCompletedCards ? colNode.children.filter((card) => !card.isCompleted || card.nodeType === "choice") : colNode.children;
 		return {
 			id: colNode.id,
 			title: colNode.text || "제목 없는 컬럼",
@@ -877,6 +877,7 @@ function fileText(node) {
 /**
 * 노드들과 그 하위를 Markdown 중첩 목록으로 만든다.
 * - 할 일/완료 항목은 `- [ ]` / `- [x]`
+* - 선택 항목은 `- ( )` / `- (v)` (할 일과 구분한다)
 * - 노트는 항목 바로 아래 한 단계 들여쓴 줄로 붙인다.
 * - 딸린 파일은 글자 뒤에 임베드(`![[주소]]`)로, 웹 주소는 주소 그대로 붙인다.
 */
@@ -887,7 +888,9 @@ function toOutlineText(nodes) {
 			const pad = INDENT.repeat(depth);
 			if (node.nodeType === "divider") lines.push(`${pad}- ---`);
 			else {
-				const box = node.nodeType === "todo" || node.isCompleted ? node.isCompleted ? "[x] " : "[ ] " : "";
+				const isChoice = node.nodeType === "choice";
+				const isCheckable = node.nodeType === "todo" || node.isCompleted;
+				const box = isChoice ? node.isCompleted ? "(v) " : "( ) " : isCheckable ? node.isCompleted ? "[x] " : "[ ] " : "";
 				lines.push(`${pad}- ${box}${[node.text, fileText(node)].filter(Boolean).join(" ")}`);
 			}
 			if (node.note) for (const noteLine of node.note.split("\n")) lines.push(`${pad}${INDENT}${noteLine}`);
@@ -943,6 +946,7 @@ function parseLine(line) {
 	const content = line.slice(idx);
 	let isBullet = false;
 	let boxCompleted;
+	let choiceSelected;
 	let isDivider = false;
 	let text = content;
 	const bulletMatch = /^(?:[-*+]|\d+\.)\s+/.exec(text);
@@ -958,6 +962,12 @@ function parseLine(line) {
 	if (checkMatch) {
 		boxCompleted = checkMatch[1].toLowerCase() === "x";
 		text = text.slice(checkMatch[0].length);
+	} else if (isBullet) {
+		const choiceMatch = /^\(([ vV])\)\s+/.exec(text);
+		if (choiceMatch) {
+			choiceSelected = choiceMatch[1].toLowerCase() === "v";
+			text = text.slice(choiceMatch[0].length);
+		}
 	}
 	let fileTarget;
 	const embedMatch = /!\[\[([^\]]+)\]\]\s*$/.exec(text);
@@ -976,6 +986,7 @@ function parseLine(line) {
 		rawText: line,
 		isBullet,
 		boxCompleted,
+		choiceSelected,
 		isDivider,
 		fileTarget,
 		cleanedText: text
@@ -1002,11 +1013,12 @@ function parseOutlineToNodes(rawText) {
 		let nodeType = "bullet";
 		if (info.isDivider) nodeType = "divider";
 		else if (info.boxCompleted !== void 0) nodeType = "todo";
+		else if (info.choiceSelected !== void 0) nodeType = "choice";
 		const newNode = {
 			id: generateNodeId(),
 			text: info.cleanedText,
 			nodeType,
-			isCompleted: info.boxCompleted,
+			isCompleted: info.boxCompleted ?? info.choiceSelected,
 			file: info.fileTarget ? { target: info.fileTarget } : void 0,
 			children: [],
 			createdAt: now,
@@ -2715,8 +2727,9 @@ var X = createLucideIcon("x", [["path", {
 * - 화살표: 클릭은 한 단계 접기/펼치기, 더블클릭은 하위 전체 접기/펼치기
 * - 불릿 점: 호버 링, 좌클릭 줌인, 우클릭 노드 메뉴, 잡고 끌면 이동 (Alt 를 누른 채 놓으면 복제)
 *   미러가 있는 불릿은 점 대신 다이아몬드로 보인다.
+* - "선택" 불릿은 점 자체가 체크박스다: 빈 동그라미 → 강조색 체크. 클릭은 선택, Ctrl(⌘)+클릭은 줌인.
 */
-var OutlineBullet = ({ hasChildren, isFolded, isCompleted = false, isAncestorCompleted = false, isTodo = false, isDotSubtle = false, isMirrored = false, onToggleFold, onToggleFoldDeep, onZoom, onOpenMenu, onToggleCompleted, onDragStart, onDragEnd }) => {
+var OutlineBullet = ({ hasChildren, isFolded, isCompleted = false, isAncestorCompleted = false, isTodo = false, isChoice = false, isDotSubtle = false, isMirrored = false, onToggleFold, onToggleFoldDeep, onZoom, onOpenMenu, onToggleCompleted, onDragStart, onDragEnd }) => {
 	const menuAnchor = (el) => {
 		const rect = el.getBoundingClientRect();
 		return {
@@ -2763,7 +2776,8 @@ var OutlineBullet = ({ hasChildren, isFolded, isCompleted = false, isAncestorCom
 				onDragEnd,
 				onClick: (e) => {
 					e.stopPropagation();
-					onZoom();
+					if (isChoice && !(e.ctrlKey || e.metaKey)) onToggleCompleted();
+					else onZoom();
 				},
 				onContextMenu: (e) => {
 					e.preventDefault();
@@ -2771,8 +2785,14 @@ var OutlineBullet = ({ hasChildren, isFolded, isCompleted = false, isAncestorCom
 					onOpenMenu(e.clientX, e.clientY);
 				},
 				className: "w-5 h-5 flex items-center justify-center rounded-full ring-0 ring-(--interactive-accent)/0 hover:bg-(--background-modifier-hover) hover:ring-4 hover:ring-(--interactive-accent)/40 transition-all duration-150 cursor-grab active:cursor-grabbing group/dot",
-				title: `${isMirrored ? "미러가 있는 불릿 · " : ""}클릭: 줌인 · 끌기: 이동 (Alt: 복제) · 우클릭: 메뉴`,
-				children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { className: `transition-all duration-150 ${isMirrored ? "rotate-45 rounded-[2px] !bg-(--interactive-accent)" : "rounded-full"} ${isCompleted || isAncestorCompleted ? "opacity-50" : ""} ${isDotSubtle && !hasChildren ? "opacity-0 group-hover/row:opacity-100" : ""} ${hasChildren && isFolded ? "w-3 h-3 bg-(--interactive-accent) ring-2 ring-(--interactive-accent)/30" : hasChildren ? "w-2.5 h-2.5 bg-(--text-muted) ring-1 ring-(--background-modifier-border-hover) group-hover/dot:bg-(--interactive-accent)" : "w-1.5 h-1.5 bg-(--text-faint) group-hover/dot:bg-(--interactive-accent)"}` })
+				title: `${isMirrored ? "미러가 있는 불릿 · " : ""}${isChoice ? `클릭: ${isCompleted ? "선택 취소" : "선택"} · Ctrl+클릭: 줌인` : "클릭: 줌인"} · 끌기: 이동 (Alt: 복제) · 우클릭: 메뉴`,
+				children: isChoice ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+					className: `flex items-center justify-center transition-all duration-150 ${isMirrored ? "rounded-[3px]" : "rounded-full"} ${isAncestorCompleted ? "opacity-50" : ""} ${isCompleted ? "w-3.5 h-3.5 bg-(--interactive-accent) text-(--text-on-accent)" : `w-3 h-3 border-[1.5px] ${hasChildren ? "border-(--interactive-accent)" : "border-(--text-muted)"} text-transparent group-hover/dot:border-(--interactive-accent)`} ${hasChildren && isFolded ? "ring-2 ring-(--interactive-accent)/40" : ""}`,
+					children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Check, {
+						className: "w-2.5 h-2.5",
+						strokeWidth: 3
+					})
+				}) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { className: `transition-all duration-150 ${isMirrored ? "rotate-45 rounded-[2px] !bg-(--interactive-accent)" : "rounded-full"} ${isCompleted || isAncestorCompleted ? "opacity-50" : ""} ${isDotSubtle && !hasChildren ? "opacity-0 group-hover/row:opacity-100" : ""} ${hasChildren && isFolded ? "w-3 h-3 bg-(--interactive-accent) ring-2 ring-(--interactive-accent)/30" : hasChildren ? "w-2.5 h-2.5 bg-(--text-muted) ring-1 ring-(--background-modifier-border-hover) group-hover/dot:bg-(--interactive-accent)" : "w-1.5 h-1.5 bg-(--text-faint) group-hover/dot:bg-(--interactive-accent)"}` })
 			}),
 			isTodo && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
 				type: "button",
@@ -3088,6 +3108,7 @@ function useOutlineClipboard() {
 var NODE_TEXT_SIZE = {
 	bullet: "text-sm",
 	todo: "text-sm",
+	choice: "text-sm",
 	paragraph: "text-sm",
 	h1: "text-2xl",
 	h2: "text-xl",
@@ -3100,6 +3121,7 @@ var NODE_TEXT_SIZE = {
 var TYPE_STYLES = {
 	bullet: "font-normal",
 	todo: "font-normal",
+	choice: "font-normal",
 	paragraph: "font-normal",
 	h1: "font-bold tracking-tight",
 	h2: "font-semibold",
@@ -3298,7 +3320,7 @@ var OutlineInput = ({ nodeId, initialText, nodeType = "bullet", isCompleted = fa
 		cancelBlurCheck.current = () => win.clearTimeout(timer);
 	};
 	const isInheritedCompleted = !isCompleted && isAncestorCompleted;
-	const commonClassName = `flex-1 py-(--outline-line-gap) px-1.5 min-h-[calc(1lh+2*var(--outline-line-gap))] font-[var(--font-text-theme)] leading-[1.7] tracking-[-0.005em] rounded hover:bg-(--background-modifier-hover) focus:bg-(--background-modifier-hover)/60 focus:ring-1 focus:ring-(--interactive-accent)/50 transition-colors break-words whitespace-pre-wrap ${NODE_TEXT_SIZE[nodeType]} ${TYPE_STYLES[nodeType]} ${isCompleted ? "text-(--text-muted) opacity-60 line-through decoration-(--background-modifier-border-hover)" : isInheritedCompleted ? "text-(--text-muted) opacity-60" : nodeType === "quote" ? "text-(--text-muted) italic" : "text-(--text-normal)"}`;
+	const commonClassName = `flex-1 py-(--outline-line-gap) px-1.5 min-h-[calc(1lh+2*var(--outline-line-gap))] font-[var(--font-text-theme)] leading-[1.7] tracking-[-0.005em] rounded hover:bg-(--background-modifier-hover) focus:bg-(--background-modifier-hover)/60 focus:ring-1 focus:ring-(--interactive-accent)/50 transition-colors break-words whitespace-pre-wrap ${NODE_TEXT_SIZE[nodeType]} ${TYPE_STYLES[nodeType]} ${nodeType === "choice" ? isCompleted ? "text-(--text-accent) font-semibold" : isInheritedCompleted ? "text-(--text-muted) opacity-60" : "text-(--text-normal)" : isCompleted ? "text-(--text-muted) opacity-60 line-through decoration-(--background-modifier-border-hover)" : isInheritedCompleted ? "text-(--text-muted) opacity-60" : nodeType === "quote" ? "text-(--text-muted) italic" : "text-(--text-normal)"}`;
 	if (!isFocused && hasFormatting && renderMarkdown) return /* @__PURE__ */ (0, import_jsx_runtime.jsx)(MarkdownBulletView, {
 		text: initialText,
 		renderMarkdown,
@@ -3484,6 +3506,10 @@ var TURN_INTO_OPTIONS = [
 	{
 		value: "todo",
 		label: "할 일"
+	},
+	{
+		value: "choice",
+		label: "선택"
 	},
 	{
 		value: "quote",
@@ -4020,6 +4046,7 @@ var OutlineRow = ({ item, navigableNodes, isSelected, isDragging, dropPosition, 
 					isCompleted,
 					isAncestorCompleted: item.isAncestorCompleted,
 					isTodo: nodeType === "todo",
+					isChoice: nodeType === "choice",
 					isDotSubtle: nodeType === "paragraph",
 					isMirrored: mirrorCount > 1,
 					onToggleFold: () => toggleFold(item.id),
@@ -4321,7 +4348,7 @@ var OutlineContextMenu = ({ item, targetIds, x, y, menuRef, onClose, onRequestMo
 			}),
 			/* @__PURE__ */ (0, import_jsx_runtime.jsx)(MenuItem, {
 				icon: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(CircleCheck, { className: "w-3.5 h-3.5 text-emerald-400" }),
-				label: isSingle && item.node.isCompleted ? "완료 취소" : "완료 처리",
+				label: isSingle && item.node.nodeType === "choice" ? item.node.isCompleted ? "선택 취소" : "선택" : isSingle && item.node.isCompleted ? "완료 취소" : "완료 처리",
 				hint: "Ctrl+Enter",
 				onSelect: run(() => actions.setNodesCompleted(targetIds))
 			}),
@@ -9305,6 +9332,7 @@ var outlineNodeTypeSchema = enumType([
 	"h2",
 	"h3",
 	"todo",
+	"choice",
 	"code",
 	"quote",
 	"paragraph",
