@@ -1,0 +1,524 @@
+{
+  "version": "1.0.0",
+  "id": "MptdmfTuiCks",
+  "title": "9. 늘어나는 것의 등록표",
+  "rootNodes": [
+    {
+      "id": "wAEKsrACCnoO",
+      "text": "늘어나는 것은 코드의 여러 곳을 고치지 않고, 등록표에 한 줄을 더해서 늘린다",
+      "children": [],
+      "isFolded": false,
+      "nodeType": "bullet",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000
+    },
+    {
+      "id": "rqLQtg1KkJ6i",
+      "text": "이름은 「에이전트 구성 인자」의 표를 그대로 따랐다",
+      "children": [],
+      "isFolded": false,
+      "nodeType": "bullet",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000
+    },
+    {
+      "id": "ShUCacQCBxQr",
+      "text": "command",
+      "children": [
+        {
+          "id": "smAVJxOxtiff",
+          "text": "모양 : `CommandInfo`",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "4YjPx28reoBN",
+          "text": "두는 곳 : `app.registry`",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "dGOyNaqwrpAh",
+          "text": "적을 것 : 이름, 설명, 받는 값과 돌려주는 값의 모양, 권한, 실패, 보일 말, 되돌리는 법",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "d7uMQcUz5O4J",
+          "text": "그대로인 것 : `contract.host.executeCommand` 하나로 부른다",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "ZNVLjL3Nww15",
+          "text": "바뀌는 것 : 본체에 실행하는 코드 하나",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000
+    },
+    {
+      "id": "8yhb8D9GZkVP",
+      "text": "붙일 수 있는 것 (context)",
+      "children": [
+        {
+          "id": "HlIp6kc8JgbZ",
+          "text": "모양 : `ContextItem`의 `kind`와 `role`",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "vU3yZssj6nwc",
+          "text": "두는 곳 : `app.registry`",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "Y61OM59bYGX4",
+          "text": "적을 것 : 종류의 이름, 고른 것을 `ContextItem`으로 바꾸는 법, 허락하는 쓰임",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "AjMUI1Mn2hGj",
+          "text": "그대로인 것 : `TaskRequest`, `contract.agent.invoke`",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "ybBxayJKgwUO",
+          "text": "event는 없다. 보내기 전까지 <Composer>만 안다",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000
+    },
+    {
+      "id": "4PQoSaC5of3r",
+      "text": "화면의 표시와 마킹 (mark)",
+      "children": [
+        {
+          "id": "JladjztONnVH",
+          "text": "모양 : `MarkLabel`, `ScreenMark`",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "5FpkuybcXG43",
+          "text": "두는 곳 : `db.mark_sets`",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "AmdJzRC1xnIo",
+          "text": "적을 것 : 이름표의 이름, 모양, 색의 쓰임, 채울 칸. 요청마다 에이전트가 정한다",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "ODmFhvOfGMU7",
+          "text": "그대로인 것 : `contract.agent.view.mark`, `event.marks.changed`",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "VsyenFqM7Wou",
+          "text": "코드에 적는 것은 모양의 수뿐이다. 색을 바로 적지 않고 design-kit의 쓰임 이름으로 적는다",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000
+    },
+    {
+      "id": "aGYmhjaz72bJ",
+      "text": "한 일의 종류 (activity)",
+      "children": [
+        {
+          "id": "aoMIgM9Pd3c9",
+          "text": "모양 : `Activity`의 `command`와 `stage`",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "WZHT1AL8dvmW",
+          "text": "두는 곳 : `app.registry`",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "LhU5akoqgqf8",
+          "text": "적을 것 : command를 등록할 때 보일 말도 함께 적는다",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "Twtxecxr5CDo",
+          "text": "그대로인 것 : `event.agent.acted` 하나",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "NfFO5rhq5SH3",
+          "text": "바로잡음 : 따로 `kind`를 두지 않는다. command의 이름과 단계로 가려진다",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000
+    },
+    {
+      "id": "a7dtXnoSAVrL",
+      "text": "편집기",
+      "children": [
+        {
+          "id": "Pg84TTySSY4w",
+          "text": "모양 : `EditorInfo`",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "RTSllScnmNKl",
+          "text": "두는 곳 : `app.registry`",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "kcWvHosTaVki",
+          "text": "적을 것 : 여는 파일, 문서를 블록으로 바꾸는 법, 고치는 command, 붙일 수 있는 것, 안내서",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "sCzmEiMNe5Cb",
+          "text": "그대로인 것 : `document`로 시작하는 event 다섯 개",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000
+    },
+    {
+      "id": "N5jB63K968Ab",
+      "text": "자료 형식",
+      "children": [
+        {
+          "id": "65xZNK8cXpo7",
+          "text": "모양 : `FormatInfo`",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "cY697Wi5hzxT",
+          "text": "두는 곳 : `app.registry`",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "xokopn5xNanc",
+          "text": "적을 것 : 여는 프로그램, 내놓는 글 조각의 종류, 자리를 적는 법",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "oIZQX1wvKLxX",
+          "text": "그대로인 것 : `Piece`, `command.source.read`",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000
+    },
+    {
+      "id": "w6VrYYSKMd2Q",
+      "text": "연계",
+      "children": [
+        {
+          "id": "BWBw0C32yvVB",
+          "text": "모양 : `Piece`, `Link`",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "1gYdtLL9QZ3B",
+          "text": "두는 곳 : `db.links`",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "ntNYvrakdYzz",
+          "text": "적을 것 : 관계의 이름",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "OB9jhGaHFJWp",
+          "text": "그대로인 것 : `event.links.changed`",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000
+    },
+    {
+      "id": "4VvZWqm307XY",
+      "text": "견주는 방법",
+      "children": [
+        {
+          "id": "tzmPoVsBSJWT",
+          "text": "모양 : `CompareMethod`",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "9kM5icWtMFaN",
+          "text": "두는 곳 : `app.registry`",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "UrByaZrj3e0h",
+          "text": "적을 것 : 이름, 무엇을 세는지, 고를 것, 화면에 보이는 모양",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "UPGgcf9Eh6YW",
+          "text": "그대로인 것 : `command.compare.run` 하나",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000
+    },
+    {
+      "id": "fMEsl5S2JqSY",
+      "text": "보조",
+      "children": [
+        {
+          "id": "Ks7aFbizXoyw",
+          "text": "모양 : `Brief`, `AgentInfo`",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "q3UFniAphMEB",
+          "text": "두는 곳 : `db.runs`",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "aKgdDExxW7kc",
+          "text": "적을 것 : 목표, 볼 것, 끝내는 때, 돌려줄 것",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "tFZx6G0rkWOw",
+          "text": "그대로인 것 : `event.agent.acted`, `event.agent.ended`",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000
+    },
+    {
+      "id": "sda3nLa1phiV",
+      "text": "템플릿과 번들",
+      "children": [
+        {
+          "id": "r8uuLqMHSPuy",
+          "text": "모양 : `BundleInfo`",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "FPIlujBwaJiq",
+          "text": "두는 곳 : `app.registry`",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "lFt5xp79gePQ",
+          "text": "적을 것 : 묶어 넣는 것의 이름과 버전. command, 편집기, 붙일 것, 안내서, 견주는 방법",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "UHAKP31AyIuf",
+          "text": "넣고 빼면 `event.catalog.changed`",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000
+    }
+  ],
+  "defaultView": "bullets",
+  "createdAt": 1798070400000,
+  "updatedAt": 1798070400000
+}

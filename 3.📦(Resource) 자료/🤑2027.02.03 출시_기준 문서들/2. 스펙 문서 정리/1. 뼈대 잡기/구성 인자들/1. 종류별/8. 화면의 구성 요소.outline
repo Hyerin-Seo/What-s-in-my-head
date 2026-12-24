@@ -1,0 +1,1944 @@
+{
+  "version": "1.0.0",
+  "id": "IO9fJWuBlM6c",
+  "title": "8. 화면의 구성 요소",
+  "rootNodes": [
+    {
+      "id": "r4XmGdcUCmia",
+      "text": "모두 27개 : 있음 9, 고침 5, 새로 13",
+      "children": [],
+      "isFolded": false,
+      "nodeType": "bullet",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000
+    },
+    {
+      "id": "krE4WvgmAocT",
+      "text": "여기서는 무엇이 있고 무엇을 듣는지만 적는다. 자리와 모양은 화면을 그릴 때 정한다",
+      "children": [],
+      "isFolded": false,
+      "nodeType": "bullet",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000
+    },
+    {
+      "id": "a8FXcJjLtf1o",
+      "text": "틀",
+      "children": [
+        {
+          "id": "xlR63kgVEPP4",
+          "text": "<TopMenuBar> 맨 위 메뉴",
+          "children": [
+            {
+              "id": "Ss9IrZIAvh9k",
+              "text": "새로 만든다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "vZ4ZSRRMMrRg",
+              "text": "바탕 : 저장, 최근 문서",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "2LaI0YnALl8p",
+              "text": "듣는 event",
+              "children": [
+                {
+                  "id": "H3Pfl3dsRShn",
+                  "text": "`event.workspace.opened` : 최근 폴더 목록을 고친다",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "createdAt": 1798070400000,
+                  "updatedAt": 1798070400000
+                },
+                {
+                  "id": "vt7RdQxr7KM7",
+                  "text": "`event.document.opened` : 최근 문서의 맨 위에 올린다. 에이전트가 연 것은 올리지 않는다",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "createdAt": 1798070400000,
+                  "updatedAt": 1798070400000
+                },
+                {
+                  "id": "nwjMP6dv6zvg",
+                  "text": "`event.document.activated` : 「저장」을 누를 수 있는지 다시 정한다",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "createdAt": 1798070400000,
+                  "updatedAt": 1798070400000
+                },
+                {
+                  "id": "TMj9M0feeGnB",
+                  "text": "`event.document.changed` : 「저장」을 누를 수 있게 한다",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "createdAt": 1798070400000,
+                  "updatedAt": 1798070400000
+                },
+                {
+                  "id": "IXL8m1vcjYb7",
+                  "text": "`event.document.saved` : 「저장」을 흐리게 한다",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "createdAt": 1798070400000,
+                  "updatedAt": 1798070400000
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "eQQ9Zewh3o6n",
+              "text": "보이는 상태 : `state.document`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "lmZ3in4OlaT5",
+              "text": "나오는 시나리오 : 찾아 바꾸기 · 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "cfdbJuH0Tep3",
+          "text": "<LeftSidebar> 왼쪽 사이드바",
+          "children": [
+            {
+              "id": "Kg1qwCjM8lU5",
+              "text": "있음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "5KcQj4EXzjeV",
+              "text": "바탕 : workspace-layout",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "VzjuUKOTCCDW",
+              "text": "보이는 상태 : `state.panels`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "CjQ1InevjJOT",
+              "text": "나오는 시나리오 : 찾아 바꾸기 · 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "pwXnfldFrsLm",
+          "text": "<TreeView> 파일 목록",
+          "children": [
+            {
+              "id": "Ium4CnUzzsrc",
+              "text": "있음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "xioY8wJhg3mN",
+              "text": "바탕 : navigator. 파일 하나에 표시 여럿을 모으는 것은 새로",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "zZkHQqELJ8kX",
+              "text": "듣는 event",
+              "children": [
+                {
+                  "id": "jtS4ni8V7DOB",
+                  "text": "`event.workspace.opened` : 새 폴더의 내용으로 다시 그린다",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "createdAt": 1798070400000,
+                  "updatedAt": 1798070400000
+                },
+                {
+                  "id": "br40MdxpHFtL",
+                  "text": "`event.document.activated` : 그 파일을 고른 모습으로 보인다",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "createdAt": 1798070400000,
+                  "updatedAt": 1798070400000
+                },
+                {
+                  "id": "LZwMVt2lthmR",
+                  "text": "`event.document.closed` : 고른 모습을 지운다",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "createdAt": 1798070400000,
+                  "updatedAt": 1798070400000
+                },
+                {
+                  "id": "dEOxTxucs47J",
+                  "text": "`event.files.changed` : 보이는 폴더만 다시 읽는다",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "createdAt": 1798070400000,
+                  "updatedAt": 1798070400000
+                },
+                {
+                  "id": "nQQYH001DpfN",
+                  "text": "`event.files.marked` : 이름의 색과 줄 끝의 글자를 바꾼다. 접힌 폴더에는 점을 붙인다",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "createdAt": 1798070400000,
+                  "updatedAt": 1798070400000
+                },
+                {
+                  "id": "SYuFfY1Mo20v",
+                  "text": "`event.review.changed` : 파일의 표시를 바꾼다",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "createdAt": 1798070400000,
+                  "updatedAt": 1798070400000
+                },
+                {
+                  "id": "CuBN5FuI3gF1",
+                  "text": "`event.agent.acted` : 보는 폴더와 파일에 표시한다. 접힌 폴더를 펼치지는 않는다",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "createdAt": 1798070400000,
+                  "updatedAt": 1798070400000
+                },
+                {
+                  "id": "E7bQ3tGOeUzm",
+                  "text": "`event.agent.ended` : 하는 중 표시를 지운다",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "createdAt": 1798070400000,
+                  "updatedAt": 1798070400000
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "VcGa0HHIkeab",
+              "text": "보이는 상태 : `state.hunk` · `state.source`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "y0USpy3e7JwZ",
+              "text": "나오는 시나리오 : 찾아 바꾸기 · 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "l0BvcQJE3rIc",
+          "text": "<OutsideSources> 작업 폴더 밖 자료",
+          "children": [
+            {
+              "id": "dD5IjsmehDmY",
+              "text": "새로 만든다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "1pJyasgeBbZr",
+              "text": "바탕 : 파일 목록 아래에 접히는 칸",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "ee8zUmU7nbaw",
+              "text": "듣는 event",
+              "children": [
+                {
+                  "id": "RFDHXOhxeUzL",
+                  "text": "`event.files.marked` : 작업 폴더 밖 자료의 줄을 고친다",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "createdAt": 1798070400000,
+                  "updatedAt": 1798070400000
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "ZmFRkCuGaBOn",
+              "text": "나오는 시나리오 : 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "P5t8pmmlXdqK",
+          "text": "<Palette> 명령 팔레트",
+          "children": [
+            {
+              "id": "rNpnFyodnCr8",
+              "text": "있음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "9Fqo2oJqOxwA",
+              "text": "바탕 : navigator",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "HKRdV1n7PJpu",
+              "text": "듣는 event",
+              "children": [
+                {
+                  "id": "vrFGYXhEtCVw",
+                  "text": "`event.catalog.changed` : 명령 목록을 고친다",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "createdAt": 1798070400000,
+                  "updatedAt": 1798070400000
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "BFIcYG3nD3M3",
+              "text": "나오는 시나리오 : 두 시나리오에는 안 나옴",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "cgItXiN8SNVn",
+          "text": "<Toast> 알림",
+          "children": [
+            {
+              "id": "WvbixrC3t6cZ",
+              "text": "있음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "y0EzaGzSZiGS",
+              "text": "바탕 : design-kit",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "ftoDlPyzRZ9C",
+              "text": "듣는 event",
+              "children": [
+                {
+                  "id": "xhLhy10gXjVb",
+                  "text": "`event.agent.ended` : 사람이 다른 화면에 있으면 알린다",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "createdAt": 1798070400000,
+                  "updatedAt": 1798070400000
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "2kVzNpmUTSnU",
+              "text": "나오는 시나리오 : 찾아 바꾸기 · 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000
+    },
+    {
+      "id": "Al7fRgW0OQYM",
+      "text": "대화",
+      "children": [
+        {
+          "id": "yvmL7shAQ4iG",
+          "text": "<Composer> 쓰는 칸",
+          "children": [
+            {
+              "id": "WRTuBD3Bwy0R",
+              "text": "있음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "1JTT93DZwZVa",
+              "text": "바탕 : agent-ui. 붙인 조각의 쓰임과 찾기 조건은 새로",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "BiHbGbfyyU2T",
+              "text": "듣는 event",
+              "children": [
+                {
+                  "id": "lYYCFCGYiQIy",
+                  "text": "`event.agent.ended` : 「멈추기」를 「보내기」로 되돌린다",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "createdAt": 1798070400000,
+                  "updatedAt": 1798070400000
+                },
+                {
+                  "id": "i9Darmxypgct",
+                  "text": "`event.sources.changed` : 붙인 조각의 쪽 수를 고친다",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "createdAt": 1798070400000,
+                  "updatedAt": 1798070400000
+                },
+                {
+                  "id": "mN3vGgJrmT07",
+                  "text": "`event.catalog.changed` : 붙일 수 있는 종류를 고친다",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "createdAt": 1798070400000,
+                  "updatedAt": 1798070400000
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "FssCY4vjUON6",
+              "text": "보이는 상태 : `state.context` · `state.task` · `state.addition`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "TjDy1L1m0deu",
+              "text": "나오는 시나리오 : 찾아 바꾸기 · 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "TWiPTzfpewZP",
+          "text": "<AgentThread> 대화",
+          "children": [
+            {
+              "id": "VSRKBLg9FRpB",
+              "text": "있음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "OyIDO5qeiawB",
+              "text": "바탕 : agent-ui. 같은 번호의 줄을 고치는 것은 새로",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "LcvZ91VB2hLT",
+              "text": "듣는 event",
+              "children": [
+                {
+                  "id": "XpUHQZqdkWZs",
+                  "text": "`event.workspace.opened` : 끊긴 일이 있으면 「이어 하기」 줄을 보인다",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "createdAt": 1798070400000,
+                  "updatedAt": 1798070400000
+                },
+                {
+                  "id": "jAbXzDOfBwX3",
+                  "text": "`event.review.changed` : 「승인 대기 2곳」 줄을 고친다",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "createdAt": 1798070400000,
+                  "updatedAt": 1798070400000
+                },
+                {
+                  "id": "QGa5ZPHEYGKi",
+                  "text": "`event.agent.acted` : 같은 번호의 줄을 고친다. 없으면 새 줄을 만든다",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "createdAt": 1798070400000,
+                  "updatedAt": 1798070400000
+                },
+                {
+                  "id": "lsCoRUOMwWE4",
+                  "text": "`event.agent.progressed` : 글을 이어 붙인다",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "createdAt": 1798070400000,
+                  "updatedAt": 1798070400000
+                },
+                {
+                  "id": "5EiqTF9dc2RX",
+                  "text": "`event.agent.ended` : 마무리를 보인다",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "createdAt": 1798070400000,
+                  "updatedAt": 1798070400000
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "SQ8WzLWC9T6Q",
+              "text": "보이는 상태 : `state.task` · `state.addition` · `state.ask` · `state.conversation`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "cbziBftaf7XJ",
+              "text": "나오는 시나리오 : 찾아 바꾸기 · 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "3rjIPLaPdbes",
+          "text": "<TodoList> 할 일 목록",
+          "children": [
+            {
+              "id": "H7255YBtYoxj",
+              "text": "고침 : 있는데 고쳐야 한다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "BpKdWlQKpHuG",
+              "text": "바탕 : agent-ui의 TaskPanel을 넓힌다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "YhOJ2rIKeTd8",
+              "text": "듣는 event",
+              "children": [
+                {
+                  "id": "JGQllx2JEn7H",
+                  "text": "`event.agent.progressed` : 할 일을 고친다",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "createdAt": 1798070400000,
+                  "updatedAt": 1798070400000
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "JETlZWBZ7cCm",
+              "text": "나오는 시나리오 : 찾아 바꾸기 · 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "rwtIY5Po4Rf7",
+          "text": "<AskCard> 물음",
+          "children": [
+            {
+              "id": "IOdJfUDnSdmT",
+              "text": "고침 : 있는데 고쳐야 한다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "JUHIhvOXLFCQ",
+              "text": "바탕 : agent-ui의 ApprovalBar를 넓힌다. 고를 것 여럿과 직접 쓰기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "RUUHJhB6mlzP",
+              "text": "듣는 event",
+              "children": [
+                {
+                  "id": "DX8cGWpVHE93",
+                  "text": "`event.agent.acted` : 물음이 들어 있으면 띄운다",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "createdAt": 1798070400000,
+                  "updatedAt": 1798070400000
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "RTCQW1bV55iR",
+              "text": "보이는 상태 : `state.ask`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "BV9xiEIDtyEL",
+              "text": "나오는 시나리오 : 찾아 바꾸기 · 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "9EzsqQO6B3si",
+          "text": "<ActivityBoard> 현황판",
+          "children": [
+            {
+              "id": "tFS7vMmYLwXg",
+              "text": "새로 만든다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "xXrLgnDjZZbE",
+              "text": "바탕 : 한 줄, 단계, 쪽 지도, 기록",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "KNxePnyrYctX",
+              "text": "듣는 event",
+              "children": [
+                {
+                  "id": "cqmPi77D9fnG",
+                  "text": "`event.agent.acted` : 단계와 쪽 지도를 고친다",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "createdAt": 1798070400000,
+                  "updatedAt": 1798070400000
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "utVQNrIONu5K",
+              "text": "보이는 상태 : `state.job` · `state.agent`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "klNsXnXKTnbX",
+              "text": "나오는 시나리오 : 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "pYcfeaBsE3dh",
+          "text": "<EvaluationCard> 평가표",
+          "children": [
+            {
+              "id": "BFpq3C2lkPAW",
+              "text": "새로 만든다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "mBtrithBh4UM",
+              "text": "바탕 : 기준마다 됨과 덜 됨, 회차마다의 모습",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "1PmVDgX2HSpT",
+              "text": "듣는 event",
+              "children": [
+                {
+                  "id": "WwEiIYfwGF4D",
+                  "text": "`event.agent.progressed` : 기준과 덜 된 점을 고친다",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "createdAt": 1798070400000,
+                  "updatedAt": 1798070400000
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "sUzNIe9gtNiY",
+              "text": "보이는 상태 : `state.evaluation` · `state.view`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "lZr5ecq8I0B5",
+              "text": "나오는 시나리오 : 찾아 바꾸기 · 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000
+    },
+    {
+      "id": "MzaWtLh8DCEm",
+      "text": "문서",
+      "children": [
+        {
+          "id": "BjSsWc98xQtI",
+          "text": "<DocumentTab> 문서 탭",
+          "children": [
+            {
+              "id": "q7f57IIFUF86",
+              "text": "있음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "y3bpStRUyYIl",
+              "text": "바탕 : workspace-layout. 승인 대기 표시는 새로",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "s35IqUzHK8SI",
+              "text": "듣는 event",
+              "children": [
+                {
+                  "id": "g63Zy4hBeV3T",
+                  "text": "`event.document.opened` : 탭 레이아웃을 저장한다",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "createdAt": 1798070400000,
+                  "updatedAt": 1798070400000
+                },
+                {
+                  "id": "msMldSAOORu6",
+                  "text": "`event.document.changed` : 저장 안 됨 표시",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "createdAt": 1798070400000,
+                  "updatedAt": 1798070400000
+                },
+                {
+                  "id": "AbQHvEbyA3cO",
+                  "text": "`event.document.saved` : 저장 안 됨 표시를 지운다",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "createdAt": 1798070400000,
+                  "updatedAt": 1798070400000
+                },
+                {
+                  "id": "onhGMAdSdEpx",
+                  "text": "`event.document.closed` : 탭 레이아웃을 저장한다",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "createdAt": 1798070400000,
+                  "updatedAt": 1798070400000
+                },
+                {
+                  "id": "kbBkRkl5P4zD",
+                  "text": "`event.files.marked` : 탭에 표시를 붙인다",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "createdAt": 1798070400000,
+                  "updatedAt": 1798070400000
+                },
+                {
+                  "id": "ekBAbJT1Y6gg",
+                  "text": "`event.review.changed` : 「승인 대기」를 붙이거나 지운다",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "createdAt": 1798070400000,
+                  "updatedAt": 1798070400000
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "tf1bFqfsZnGk",
+              "text": "보이는 상태 : `state.document` · `state.hunk` · `state.tab`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "En3Oyqr7b9CQ",
+              "text": "나오는 시나리오 : 찾아 바꾸기 · 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "l9TexEYNcGeW",
+          "text": "<DocumentView> 문서",
+          "children": [
+            {
+              "id": "5iwMcgHQnWgN",
+              "text": "있음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "yB8i8p41ESNW",
+              "text": "바탕 : editor-blocknote, editor-outline. 블록 잠금은 새로",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "ab3wtIKWyTow",
+              "text": "듣는 event",
+              "children": [
+                {
+                  "id": "UiXuCJ3DgnGd",
+                  "text": "`event.files.changed` : 버전이 다르면 다시 읽거나, 쓰던 글이 있으면 그대로 둔다",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "createdAt": 1798070400000,
+                  "updatedAt": 1798070400000
+                },
+                {
+                  "id": "KyPBMmMLsOBs",
+                  "text": "`event.agent.acted` : 읽는 자리에 「훑는 중」을 옅게 보인다",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "createdAt": 1798070400000,
+                  "updatedAt": 1798070400000
+                },
+                {
+                  "id": "kObejVsGputj",
+                  "text": "`event.agent.ended` : 훑는 중, 주목, 예정을 지우고 잠금을 푼다. 승인 대기는 남긴다",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "createdAt": 1798070400000,
+                  "updatedAt": 1798070400000
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "90mdWkqfY3tO",
+              "text": "보이는 상태 : `state.lock` · `state.view`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "LkYtA0cq4LwU",
+              "text": "나오는 시나리오 : 찾아 바꾸기 · 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "jjxNFyRB5fbl",
+          "text": "<MarkerLayer> 문서 위의 표시",
+          "children": [
+            {
+              "id": "BU6wmxMbfkbK",
+              "text": "고침 : 있는데 고쳐야 한다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "5DyDGmsb8DCx",
+              "text": "바탕 : editor-blocknote의 Marker. 옅은 밑줄, 낱말, 빈칸, 선은 새로",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "YtNzdgw1ishV",
+              "text": "보이는 상태 : `state.hit` · `state.screenMark`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "3Udk86vCtlvx",
+              "text": "나오는 시나리오 : 찾아 바꾸기 · 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "yH81nafaYPLN",
+          "text": "<ScrollMap> 스크롤 지도",
+          "children": [
+            {
+              "id": "OR3RuphNoKD1",
+              "text": "새로 만든다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "MPTGtnZerEfS",
+              "text": "바탕 : 오른쪽 스크롤 옆의 점. 바뀜, 건너뜀, 경고",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "MzDX29n2CjXt",
+              "text": "듣는 event",
+              "children": [
+                {
+                  "id": "rgTE5vlUJbd7",
+                  "text": "`event.document.changed` : 점의 자리를 다시 맞춘다",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "createdAt": 1798070400000,
+                  "updatedAt": 1798070400000
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "0pHWZerEswM5",
+              "text": "보이는 상태 : `state.hit` · `state.screenMark`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "XASxwz4YD4Oc",
+              "text": "나오는 시나리오 : 찾아 바꾸기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "IJXNIG4MQFyd",
+          "text": "<ChangeBar> 고친 곳 막대",
+          "children": [
+            {
+              "id": "bJvJwP6BEW1f",
+              "text": "새로 만든다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "1NpoS5VwJEAK",
+              "text": "바탕 : 위쪽의 「1/17」, 모두 승인, 묶음별 승인",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "m9V9imsvmA81",
+              "text": "듣는 event",
+              "children": [
+                {
+                  "id": "fPE2tKRRZjqf",
+                  "text": "`event.review.changed` : 「1/17」을 다시 센다",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "createdAt": 1798070400000,
+                  "updatedAt": 1798070400000
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "yfgc4QN46uuQ",
+              "text": "보이는 상태 : `state.hunk`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "01X1uOZIvdkq",
+              "text": "나오는 시나리오 : 찾아 바꾸기 · 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "uWZ2sI6zNcJj",
+          "text": "<ChangeList> 전후 목록",
+          "children": [
+            {
+              "id": "7u6NP0dJA7RX",
+              "text": "새로 만든다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "fyDKvTDOsOE7",
+              "text": "바탕 : 갈래마다 접히는 목록. 한 건씩, 묶음으로 넣고 빼기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "vRNfwpnggeDG",
+              "text": "보이는 상태 : `state.hit`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "f7bstT9LYNRd",
+              "text": "나오는 시나리오 : 찾아 바꾸기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "g4PisHIh29SQ",
+          "text": "<HunkButtons> 승인 · 거절 단추",
+          "children": [
+            {
+              "id": "uDmbS7JhwYtz",
+              "text": "고침 : 있는데 고쳐야 한다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "xX1W0LiBDUND",
+              "text": "바탕 : 편집기의 제안(suggestions)과 version-control의 ReviewView",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "N5yTA0aNBUOH",
+              "text": "보이는 상태 : `state.hunk`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "8HmOVlZ20PAk",
+              "text": "나오는 시나리오 : 찾아 바꾸기 · 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000
+    },
+    {
+      "id": "L7aHGU6aQEcj",
+      "text": "근거",
+      "children": [
+        {
+          "id": "goOODffo2VQ4",
+          "text": "<ClaimRail> 주장마다의 줄",
+          "children": [
+            {
+              "id": "2VSrXqomU1rV",
+              "text": "새로 만든다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "W9jkVYV7yyeh",
+              "text": "바탕 : 글 옆. 판정과 근거의 수",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "toD6rmxbS8cS",
+              "text": "듣는 event",
+              "children": [
+                {
+                  "id": "3G0q7xKULNqL",
+                  "text": "`event.document.changed` : 확인한 문장이 바뀌었으면 「다시 확인 필요」를 붙인다",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "createdAt": 1798070400000,
+                  "updatedAt": 1798070400000
+                },
+                {
+                  "id": "RyKd3Ych9YGr",
+                  "text": "`event.agent.progressed` : 주장 목록을 고친다",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "createdAt": 1798070400000,
+                  "updatedAt": 1798070400000
+                },
+                {
+                  "id": "N1g77ITwGnEM",
+                  "text": "`event.links.changed` : 주장마다의 줄에 판정과 근거의 수를 채운다",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "createdAt": 1798070400000,
+                  "updatedAt": 1798070400000
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "HWQC9Sxu1WVW",
+              "text": "보이는 상태 : `state.claim`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "OuFSO2i0dDzK",
+              "text": "나오는 시나리오 : 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "ONIMzpqJ1YfG",
+          "text": "<EvidenceBadge> 근거 표시",
+          "children": [
+            {
+              "id": "w8xFvsTr6xsh",
+              "text": "고침 : 있는데 고쳐야 한다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "CACkxI9toRtr",
+              "text": "바탕 : 문장 옆. 편집기의 「근거」 Marker에 판정을 더한다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "QcWYbIpAuPNF",
+              "text": "듣는 event",
+              "children": [
+                {
+                  "id": "akSlvyR6o8cR",
+                  "text": "`event.links.changed` : 문장 옆의 「근거」 표시를 바꾼다",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "createdAt": 1798070400000,
+                  "updatedAt": 1798070400000
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "m5pMe40dyCAD",
+              "text": "보이는 상태 : `state.claim`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "a9k5OFdGndIt",
+              "text": "나오는 시나리오 : 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "HWrN66udJJIG",
+          "text": "<RendererView> 원문",
+          "children": [
+            {
+              "id": "vDMbHKqI0uwH",
+              "text": "있음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "bd0TkParcfbS",
+              "text": "바탕 : renderer. PDF와 그림만 연다. 이름표마다의 색과 선은 새로",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "7l4NyCP9K3iw",
+              "text": "듣는 event",
+              "children": [
+                {
+                  "id": "So8CKauXh7cg",
+                  "text": "`event.marks.changed` : 옅은 표시를 진하게 바꾼다",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "createdAt": 1798070400000,
+                  "updatedAt": 1798070400000
+                },
+                {
+                  "id": "4E1WCcPLnAQf",
+                  "text": "`event.links.changed` : 마킹의 이름표를 「주장 3 · 뒷받침함」으로 바꾸고 선을 잇는다",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "createdAt": 1798070400000,
+                  "updatedAt": 1798070400000
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "YYgSqMCpAO4S",
+              "text": "보이는 상태 : `state.screenMark` · `state.mark` · `state.view`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "SUzE1D2MepH3",
+              "text": "나오는 시나리오 : 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "emeod0kqeCzD",
+          "text": "<SourceBar> 원문 옆 막대",
+          "children": [
+            {
+              "id": "HWrf0q1q2pef",
+              "text": "새로 만든다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "MxEfH95mFys1",
+              "text": "바탕 : 어디를 봤고 어디에 짚었는지",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "C2sEVoY42K1S",
+              "text": "듣는 event",
+              "children": [
+                {
+                  "id": "pPGC4V9sPlJw",
+                  "text": "`event.marks.changed` : 원문 옆 막대에 점을 찍는다",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "createdAt": 1798070400000,
+                  "updatedAt": 1798070400000
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "9wUua4WRrBl6",
+              "text": "보이는 상태 : `state.mark`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "YzNWntmTHmv4",
+              "text": "나오는 시나리오 : 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "BF5jvNBxJWF9",
+          "text": "<MarkLegend> 색 설명과 벌 고르기",
+          "children": [
+            {
+              "id": "Ga77SPj0PNJV",
+              "text": "새로 만든다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "PtfZA45PiWTk",
+              "text": "바탕 : 이름표마다의 색, 요청의 이름",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "dU8NS011GdIC",
+              "text": "듣는 event",
+              "children": [
+                {
+                  "id": "GaswMNIT4M3k",
+                  "text": "`event.marks.changed` : 색 설명과 벌의 이름을 고친다",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "createdAt": 1798070400000,
+                  "updatedAt": 1798070400000
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "HojRC6PNLsE9",
+              "text": "보이는 상태 : `state.mark`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "sU3pU5OgMUJv",
+              "text": "나오는 시나리오 : 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "B6dyUqeqfNtw",
+          "text": "<SideBySide> 나란히 보기",
+          "children": [
+            {
+              "id": "RAmH450nRS7R",
+              "text": "새로 만든다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "eUagfFXYPISU",
+              "text": "바탕 : 왼쪽은 내 글, 오른쪽은 원문",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "Bd5T7ANV1J3s",
+              "text": "보이는 상태 : `state.view`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "SNkdErcRY6de",
+              "text": "나오는 시나리오 : 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "6seWH0n9cKZG",
+          "text": "<SourceCard> 자료 카드",
+          "children": [
+            {
+              "id": "MgUiMAV9vfZK",
+              "text": "새로 만든다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "yQd3otpfQItA",
+              "text": "바탕 : 정체, 뼈대, 든 것의 수",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "4owKqNKVvvkb",
+              "text": "듣는 event",
+              "children": [
+                {
+                  "id": "RGKWk0ba6v7i",
+                  "text": "`event.sources.changed` : 정체, 뼈대, 든 것의 수를 채운다",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "createdAt": 1798070400000,
+                  "updatedAt": 1798070400000
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "wxb3jZPxEfXH",
+              "text": "보이는 상태 : `state.source`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "ZnR3zKTR8Zld",
+              "text": "나오는 시나리오 : 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "gWNot7X59cA3",
+          "text": "<AnalysisBoard> 분석 판",
+          "children": [
+            {
+              "id": "KYobIKvTfSAQ",
+              "text": "새로 만든다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "HMc41sNBoZqt",
+              "text": "바탕 : 자료마다의 막대, 질문과 자료의 표",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "a3VqrrXQlcfo",
+              "text": "듣는 event",
+              "children": [
+                {
+                  "id": "V2UtjJVd42Uj",
+                  "text": "`event.agent.acted` : 자료마다의 막대를 채운다",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "createdAt": 1798070400000,
+                  "updatedAt": 1798070400000
+                },
+                {
+                  "id": "6FdG21OzWx3C",
+                  "text": "`event.sources.changed` : 자료의 줄을 고친다",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "createdAt": 1798070400000,
+                  "updatedAt": 1798070400000
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "v0dQiRcjyF00",
+              "text": "보이는 상태 : `state.source`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "BWyExsj52gNd",
+              "text": "나오는 시나리오 : 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000
+    }
+  ],
+  "defaultView": "bullets",
+  "createdAt": 1798070400000,
+  "updatedAt": 1798070400000
+}

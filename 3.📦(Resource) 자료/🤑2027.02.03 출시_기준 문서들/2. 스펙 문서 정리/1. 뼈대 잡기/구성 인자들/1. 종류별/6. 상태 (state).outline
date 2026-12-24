@@ -1,0 +1,2210 @@
+{
+  "version": "1.0.0",
+  "id": "vWLOQGyzkJbB",
+  "title": "6. 상태 (state)",
+  "rootNodes": [
+    {
+      "id": "I0nHzRyhWKaI",
+      "text": "모두 20개 : 있음 3, 고침 2, 새로 15",
+      "children": [],
+      "isFolded": false,
+      "nodeType": "bullet",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000
+    },
+    {
+      "id": "cKcVMnV7j9oD",
+      "text": "상태마다 주인은 하나다. 주인만 바꾸고, 다른 곳은 소식을 듣고 따라 그린다",
+      "children": [],
+      "isFolded": false,
+      "nodeType": "bullet",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000
+    },
+    {
+      "id": "cYrGcuqsOeKv",
+      "text": "`state.context` 붙인 것",
+      "children": [
+        {
+          "id": "EwZzw1D6xZit",
+          "text": "새로 만든다",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "BuDWOlxa9exv",
+          "text": "주인 : 화면",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "BI86hZBwyR5g",
+          "text": "값 : 붙임 · 보냄 · 돌아옴",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "PXC06MExQ2K0",
+          "text": "옮겨 가는 때",
+          "children": [
+            {
+              "id": "er6dEES2uFOW",
+              "text": "없음 → 붙임 : `command.composer.addContext`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "Szss4cukgRJ7",
+              "text": "붙임 → 보냄 : `command.agent.send`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "h8r89PNjLOR0",
+              "text": "보냄 → 돌아옴 : `contract.agent.invoke`가 실패함",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "ZQCcTDPbVoJ9",
+          "text": "저장 : 저장 안 함. 보내면 대화에 남는다",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "J77wa3SuW1QS",
+          "text": "보이는 곳 : <Composer>",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        }
+      ],
+      "isFolded": true,
+      "nodeType": "bullet",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000
+    },
+    {
+      "id": "U9nmZ5bQxf0b",
+      "text": "`state.task` 시킨 일",
+      "children": [
+        {
+          "id": "FgkHGyG5hnvQ",
+          "text": "새로 만든다",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "63eFPTEvqzsS",
+          "text": "주인 : workbench 본체",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "fvzNkTOOTxq1",
+          "text": "값 : 준비 · 하는 중 · 기다림 · 끊김 · 끝남 · 멈춤 · 실패",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "nvDPtk8sQmIE",
+          "text": "옮겨 가는 때",
+          "children": [
+            {
+              "id": "sXFAWW6Ic7BY",
+              "text": "없음 → 준비 : `command.agent.send`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "M2IYvqtOLTSw",
+              "text": "준비 → 하는 중 : `contract.agent.invoke`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "zi4s1xzOVgFX",
+              "text": "준비 → 실패 : `contract.agent.invoke`가 실패함",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "bUvPYZnzCiuE",
+              "text": "하는 중 → 기다림 : `command.agent.askUser`, 맡긴 일만 남음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "ZqzH7F61rqBv",
+              "text": "기다림 → 하는 중 : `contract.host.notifyAgent`, `contract.workbench.agent.answer`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "5t0svtMi62S6",
+              "text": "하는 중 → 끊김 : 응답이 없거나, `contract.workbench.agent.end` 없이 앱이 꺼짐",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "IfuDgkF65L0k",
+              "text": "끊김 → 하는 중 : `command.agent.resume`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "uZlxeTDYDyED",
+              "text": "하는 중 → 끝남 : `command.task.finish`를 지난 뒤 `contract.workbench.agent.end`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "z8d2SSBwQQj2",
+              "text": "하는 중 → 멈춤 : `command.agent.cancel`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "teoHQca8AqXE",
+              "text": "멈춤 → 하는 중 : `command.agent.resume`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "eje2jEJDTDlj",
+              "text": "하는 중 → 실패 : `contract.workbench.agent.end`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "TZ67SeK3sf15",
+          "text": "저장 : `db.runs`",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "yGzbH4hkFNg1",
+          "text": "보이는 곳 : <AgentThread> · <Composer>",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        }
+      ],
+      "isFolded": true,
+      "nodeType": "bullet",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000
+    },
+    {
+      "id": "cExq2TMrSQT1",
+      "text": "`state.addition` 더한 말",
+      "children": [
+        {
+          "id": "D2bpfYyKjIoJ",
+          "text": "새로 만든다",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "eOHXqrAJxW2S",
+          "text": "주인 : 화면",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "o22f13AH5ZdH",
+          "text": "값 : 기다림 · 전함",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "o0MWN1T4pXJV",
+          "text": "옮겨 가는 때",
+          "children": [
+            {
+              "id": "TAOeQUnIz0xD",
+              "text": "없음 → 기다림 : `command.agent.addMessage`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "FNy2K1bHOqLd",
+              "text": "기다림 → 전함 : `contract.agent.addMessage`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "YhCXrrxpxeuv",
+          "text": "저장 : 저장 안 함. 전한 뒤에는 대화에 남는다",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "KequoJkCXMax",
+          "text": "보이는 곳 : <Composer> · <AgentThread>",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        }
+      ],
+      "isFolded": true,
+      "nodeType": "bullet",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000
+    },
+    {
+      "id": "FSMTlBzmh0UT",
+      "text": "`state.document` 문서",
+      "children": [
+        {
+          "id": "OESbLykN1do4",
+          "text": "있음",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "SHWFZr4cMJcI",
+          "text": "주인 : 화면",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "STSjKVhXyEYY",
+          "text": "값 : 저장됨 · 고침 · 저장 중 · 충돌",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "P2R1i051JDwo",
+          "text": "옮겨 가는 때",
+          "children": [
+            {
+              "id": "jT7nvKbUCzXN",
+              "text": "저장됨 → 고침 : `event.document.changed`. 사람이 고쳤을 때만",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "JNuHZfrAvmDP",
+              "text": "고침 → 저장 중 : `command.document.save`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "UmDNoBOGAW9k",
+              "text": "저장됨 → 저장 중 : `command.edit.keep`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "SsmjsTfIdDn2",
+              "text": "저장 중 → 저장됨 : `event.document.saved`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "NJl2OkWS2BWJ",
+              "text": "저장 중 → 고침 : `contract.workbench.files.write`가 안 됨. `conflict`가 아닐 때",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "MzKLxHLIi0PH",
+              "text": "저장 중 → 충돌 : `contract.workbench.files.write`가 `conflict`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "eoGXXWKwjEs7",
+              "text": "충돌 → 저장 중 : `command.document.save`. 합친 뒤에 다시 쓴다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "X4GaYgzspeot",
+          "text": "저장 : 글은 `vault.documents`",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "bpRvjg8cvul3",
+          "text": "보이는 곳 : <DocumentTab> · <TopMenuBar>",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        }
+      ],
+      "isFolded": true,
+      "nodeType": "bullet",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000
+    },
+    {
+      "id": "h0teg71zLgE9",
+      "text": "`state.snapshot` 문서의 사본",
+      "children": [
+        {
+          "id": "IaWhyZDARElI",
+          "text": "새로 만든다",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "YrnSvda5RGtt",
+          "text": "주인 : workbench 본체",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "mHA62mMAd9vW",
+          "text": "값 : 맡김 · 고침 쌓임 · 버림",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "EhyQfLEqxwb9",
+          "text": "옮겨 가는 때",
+          "children": [
+            {
+              "id": "4xEnCeZ9FdJe",
+              "text": "없음 → 맡김 : `command.agent.send`, `command.document.read`, `command.document.find`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "qADUAhXv53LL",
+              "text": "맡김 → 고침 쌓임 : `command.document.applyBlocks`, `command.document.applyNodes`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "f060UVumq6ky",
+              "text": "고침 쌓임 → 버림 : `contract.workbench.snapshot.discard`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "SlaEZmGz03U8",
+              "text": "맡김 → 버림 : `contract.workbench.snapshot.discard`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "uWBHTVCzqPJb",
+          "text": "저장 : `folder.snapshots`",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "eH6CcYE9DSP9",
+          "text": "보이는 곳 : 보이지 않음",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        }
+      ],
+      "isFolded": true,
+      "nodeType": "bullet",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000
+    },
+    {
+      "id": "eSvcLFZGPdd7",
+      "text": "`state.lock` 블록 잠금",
+      "children": [
+        {
+          "id": "BKxZSGgnAgKz",
+          "text": "새로 만든다",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "Vnqh61zPWDFc",
+          "text": "주인 : 화면",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "81jFpfCichww",
+          "text": "값 : 풀림 · 잠김",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "MLyb7Xa36iUq",
+          "text": "옮겨 가는 때",
+          "children": [
+            {
+              "id": "xDV4h9CXf2rO",
+              "text": "풀림 → 잠김 : `command.agent.send`, `command.document.applyBlocks`, `command.document.applyNodes`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "54qwvo2ZfFR5",
+              "text": "잠김 → 풀림 : `event.agent.ended`, `command.agent.cancel`, 기다리기 시작할 때, 끊겼을 때",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "vLFIaMqfsYpv",
+          "text": "저장 : 저장 안 함. 앱이 꺼지면 풀린다",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "A0Q7rIcREaaL",
+          "text": "보이는 곳 : <DocumentView>",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        }
+      ],
+      "isFolded": true,
+      "nodeType": "bullet",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000
+    },
+    {
+      "id": "sIihO0PGqKvA",
+      "text": "`state.hit` 찾은 자리",
+      "children": [
+        {
+          "id": "RKkYVERAjKgJ",
+          "text": "새로 만든다",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "765PkyM2jyOS",
+          "text": "주인 : 화면",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "l6nSlGyQQcjK",
+          "text": "값 : 바꿀 곳 · 건너뜀 · 애매함 · 뺌 · 바꿈",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "7dvDtqCoi5tB",
+          "text": "옮겨 가는 때",
+          "children": [
+            {
+              "id": "H2N15E3DhVRy",
+              "text": "없음 → 바꿀 곳, 건너뜀, 애매함 : `command.document.find`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "Hc0LXQskfeWc",
+              "text": "바꿀 곳 → 뺌 : `command.view.answerMark`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "gNggDyw1Hmil",
+              "text": "건너뜀, 애매함 → 바꿀 곳 : `command.view.answerMark`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "n8VQgjQZeA13",
+              "text": "뺌 → 바꿀 곳 : `command.view.answerMark`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "hHUPAOC9TKsV",
+              "text": "바꿀 곳 → 바꿈 : `command.document.applyBlocks`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "SwEv9Csb7rWH",
+              "text": "건너뜀 → 바꿈 : `command.edit.includeSkipped`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "uCqvuTMvReVk",
+          "text": "저장 : 건너뛴 것만 `db.reviews`",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "ujHPs3PZtrY1",
+          "text": "보이는 곳 : <ScrollMap> · <ChangeList> · <MarkerLayer>",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        }
+      ],
+      "isFolded": true,
+      "nodeType": "bullet",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000
+    },
+    {
+      "id": "RyAgBAFVH7EB",
+      "text": "`state.hunk` 고친 곳",
+      "children": [
+        {
+          "id": "rWAf6WylgdDe",
+          "text": "새로 만든다",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "N7KRUAp9VAE8",
+          "text": "주인 : 화면",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "v7CUSk6xHtZ8",
+          "text": "값 : 승인 대기 · 제안 · 저장 중 · 승인 · 거절",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "RdzYwe81HVq6",
+          "text": "옮겨 가는 때",
+          "children": [
+            {
+              "id": "uf6SRLKEuhdL",
+              "text": "없음 → 승인 대기 : `command.document.applyBlocks`, `command.document.applyNodes`, `command.edit.includeSkipped`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "RN75V3dhMGKE",
+              "text": "없음 → 제안 : `command.document.applyBlocks`. 사람이 먼저 고친 곳",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "rBFQ9UdcoBq4",
+              "text": "승인 대기, 제안 → 저장 중 : `command.edit.keep`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "ahGY4lkAeHpB",
+              "text": "저장 중 → 승인 : `contract.workbench.files.write`가 됨",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "P7gtda5VRHBh",
+              "text": "저장 중 → 승인 대기 : `contract.workbench.files.write`가 안 됨",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "ZE5f0NKoi5FE",
+              "text": "승인 대기, 제안 → 거절 : `command.edit.revert`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "LATTiUpFRcc6",
+              "text": "승인, 거절 → 승인 대기 : `command.edit.restore`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "1EP1FwCQ8AmF",
+          "text": "저장 : `db.reviews`",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "y7VAAtQMNiiA",
+          "text": "보이는 곳 : <HunkButtons> · <ChangeBar> · <DocumentTab> · <TreeView>",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        }
+      ],
+      "isFolded": true,
+      "nodeType": "bullet",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000
+    },
+    {
+      "id": "LX8Vi3RsreSs",
+      "text": "`state.screenMark` 화면의 표시",
+      "children": [
+        {
+          "id": "2Se6tR1jYy8J",
+          "text": "고침 : 있는데 고쳐야 한다",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "ODn0LOxWg0Uy",
+          "text": "주인 : 화면",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "69mTfVBoakDp",
+          "text": "값 : 옅음 · 진함 · 뺌 · 지움",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "vBjcIJsz6BTl",
+          "text": "옮겨 가는 때",
+          "children": [
+            {
+              "id": "0l27gR560aLS",
+              "text": "없음 → 옅음 : `command.document.mark`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "ZWQYYqKSPiNL",
+              "text": "옅음 → 진함 : `command.marks.add`. 저장되면 `event.marks.changed`가 와서 진해진다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "YNNlsLinloOV",
+              "text": "옅음 → 뺌 : `command.view.answerMark`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "dtvgu4NkKXNp",
+              "text": "옅음, 진함 → 지움 : `command.document.mark`, `event.agent.ended`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "oJE7IPijXVQT",
+          "text": "저장 : 저장 안 함",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "RWCNnIpGWLHN",
+          "text": "보이는 곳 : <MarkerLayer> · <RendererView> · <ScrollMap>",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        }
+      ],
+      "isFolded": true,
+      "nodeType": "bullet",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000
+    },
+    {
+      "id": "MHHwIfhgIccD",
+      "text": "`state.ask` 물음",
+      "children": [
+        {
+          "id": "Rf8abJRaspLO",
+          "text": "새로 만든다",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "jeFr822WvkmS",
+          "text": "주인 : workbench 본체",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "FBNX2NW6mbyr",
+          "text": "값 : 기다림 · 답함 · 건너뜀",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "GjnrRqJlYbeo",
+          "text": "옮겨 가는 때",
+          "children": [
+            {
+              "id": "Luo4GfvIlAzC",
+              "text": "없음 → 기다림 : `command.agent.askUser`, `command.web.search`, `command.web.read`, `contract.agent.requestApproval`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "Hs3NOOSxgH8V",
+              "text": "기다림 → 답함 : `command.agent.answerApproval`, `command.agent.answerQuestion`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "ubI1L1gdIfvX",
+              "text": "기다림 → 건너뜀 : `command.agent.answerQuestion`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "2Tz6zEPL2XyO",
+          "text": "저장 : `db.approvals`",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "RKWTEDg41vqi",
+          "text": "보이는 곳 : <AskCard> · <AgentThread>",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        }
+      ],
+      "isFolded": true,
+      "nodeType": "bullet",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000
+    },
+    {
+      "id": "w82ucs1FlHJp",
+      "text": "`state.job` 맡긴 일",
+      "children": [
+        {
+          "id": "P6TlTXto2SaT",
+          "text": "고침 : 있는데 고쳐야 한다",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "thNpJL1gE9mh",
+          "text": "주인 : workbench 본체",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "QpZDlJzeTTfA",
+          "text": "값 : 줄 섬 · 하는 중 · 정할 것 기다림 · 됨 · 못 함 · 취소",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "YDvbuJYp3IbB",
+          "text": "옮겨 가는 때",
+          "children": [
+            {
+              "id": "mZJwhny1NQTt",
+              "text": "없음 → 줄 섬 : `command.source.inspect`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "prLZI8i1ECtt",
+              "text": "줄 섬 → 하는 중 : 일꾼이 비면",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "3P58TUENwwOk",
+              "text": "하는 중 → 정할 것 기다림 : 정체를 정하거나 검사에 떨어질 때",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "6cCzLNeWarr9",
+              "text": "정할 것 기다림 → 하는 중 : `command.source.inspect`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "z9y8nmPFsnPV",
+              "text": "하는 중 → 됨, 못 함 : 일꾼이 마침",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "0v2l7HH7FWV4",
+              "text": "줄 섬, 하는 중 → 취소 : `command.job.control`, `command.agent.cancel`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "019zuzjKCaIx",
+          "text": "저장 : `db.tasks`",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "WeOiQbgIKqyx",
+          "text": "보이는 곳 : <ActivityBoard>",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        }
+      ],
+      "isFolded": true,
+      "nodeType": "bullet",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000
+    },
+    {
+      "id": "Z6j2Iea91fua",
+      "text": "`state.agent` 보조",
+      "children": [
+        {
+          "id": "WZNsT6iBY8QF",
+          "text": "새로 만든다",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "R3wmAsdkmpF1",
+          "text": "주인 : workbench 본체",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "I653RABt7uM6",
+          "text": "값 : 하는 중 · 기다림 · 다 함 · 멈춤 · 실패",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "trppEc4YzuH0",
+          "text": "옮겨 가는 때",
+          "children": [
+            {
+              "id": "Am8IvNY2QoMc",
+              "text": "없음 → 하는 중 : `command.agent.spawn`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "WfkIHqLpLJ8K",
+              "text": "하는 중 → 기다림 : 맡긴 쪽에 물을 때",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "WJM9CgfWuFo7",
+              "text": "기다림 → 하는 중 : 맡긴 쪽이 답함",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "vV7Ynja6ye3I",
+              "text": "하는 중 → 다 함 : 결론과 번호를 돌려줌",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "9QUZND40xoeS",
+              "text": "하는 중 → 멈춤 : `command.agent.cancel`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "Io4S4rnWuXAE",
+              "text": "하는 중 → 실패 : 응답이 없음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "L2cegFAuxMNg",
+          "text": "저장 : `db.runs`",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "rDLgzDG1sYlB",
+          "text": "보이는 곳 : <ActivityBoard>",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        }
+      ],
+      "isFolded": true,
+      "nodeType": "bullet",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000
+    },
+    {
+      "id": "DYGxP0IGa7d1",
+      "text": "`state.source` 자료",
+      "children": [
+        {
+          "id": "3HWiyMNQRWTS",
+          "text": "새로 만든다",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "3COmddJaNsKC",
+          "text": "주인 : workbench 본체",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "24jw8SfmFdMR",
+          "text": "값 : 아직 모름 · 뜯는 중 · 일부만 됨 · 됨 · 못 엶",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "vxkD6IDQgL0v",
+          "text": "옮겨 가는 때",
+          "children": [
+            {
+              "id": "vyBUg0P9DnLC",
+              "text": "없음 → 아직 모름 : `command.source.list`, `command.web.read`, `command.source.split`, `command.reference.look`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "wQ5DKq5mjqDJ",
+              "text": "아직 모름 → 뜯는 중 : `command.source.inspect`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "K2jIkDcJaqrz",
+              "text": "뜯는 중 → 됨, 일부만 됨, 못 엶 : 일꾼이 마침",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "xX51GGq2Tl85",
+              "text": "일부만 됨, 됨 → 뜯는 중 : `command.source.inspect`, `command.source.correct`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "pbzsJiFlWyYX",
+          "text": "저장 : `db.sources`",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "7ILk5VD8ACeF",
+          "text": "보이는 곳 : <SourceCard> · <AnalysisBoard> · <TreeView>",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        }
+      ],
+      "isFolded": true,
+      "nodeType": "bullet",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000
+    },
+    {
+      "id": "9y7KN2KCcqif",
+      "text": "`state.mark` 마킹",
+      "children": [
+        {
+          "id": "uHZyywb0qlg9",
+          "text": "새로 만든다",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "FwlsCExbDYCe",
+          "text": "주인 : workbench 본체",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "Fm9pSOh3eqBE",
+          "text": "값 : 자리 맞음 · 글이 바뀜 · 자리 잃음",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "imaSIT4cZB0p",
+          "text": "옮겨 가는 때",
+          "children": [
+            {
+              "id": "rSGNK3zyqzUy",
+              "text": "없음 → 자리 맞음 : `command.marks.add`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "MiRPI0AefMbb",
+              "text": "자리 맞음 → 글이 바뀜 : `command.source.correct`, 다시 인식함",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "eVSUuLCwsduF",
+              "text": "자리 맞음 → 자리 잃음 : 자료가 바뀌어 글로도 못 찾음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "hrzeG5CIGoLg",
+              "text": "글이 바뀜 → 자리 맞음 : `command.marks.add`. 다시 보고 짚음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "eaayarv17W3E",
+          "text": "저장 : `db.marks`",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "n7mv25I4MPYN",
+          "text": "보이는 곳 : <RendererView> · <SourceBar> · <MarkLegend>",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        }
+      ],
+      "isFolded": true,
+      "nodeType": "bullet",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000
+    },
+    {
+      "id": "0wRpZIUyprDj",
+      "text": "`state.claim` 주장",
+      "children": [
+        {
+          "id": "E2JYExNzZeHB",
+          "text": "새로 만든다",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "GQXUiDy7dYrU",
+          "text": "주인 : workbench 본체",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "1G2k101wHmns",
+          "text": "값 : 아직 · 검사 중 · 판정함 · 판정 못 함 · 다시 확인 필요",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "uE1jicHki6i8",
+          "text": "옮겨 가는 때",
+          "children": [
+            {
+              "id": "gSdhVO0KqYyo",
+              "text": "없음 → 아직 : `command.claims.save`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "9YMfuoagaWSq",
+              "text": "아직 → 검사 중 : `command.verdict.save`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "jyZRU1AEvyvt",
+              "text": "검사 중 → 판정함 : 검사를 지남",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "YdGbfoeS4eao",
+              "text": "검사 중 → 아직 : 검사에 떨어짐",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "6bg5MDjBeaHS",
+              "text": "아직 → 판정 못 함 : 두 번 떨어짐",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "2MLIEhsl6S0K",
+              "text": "판정함 → 다시 확인 필요 : `event.document.changed`, `command.source.correct`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "naqweMDOfWJG",
+              "text": "다시 확인 필요 → 검사 중 : `command.verdict.save`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "dke7wQHxik2C",
+          "text": "저장 : `db.claims`",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "KcyeOVDnXMP5",
+          "text": "보이는 곳 : <ClaimRail> · <EvidenceBadge>",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "J27QJ0Tkf5UW",
+          "text": "「다시 확인 필요」는 저장하지 않는다. 주장을 나눌 때의 글과 지금 글을 견주어 다시 만든다",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        }
+      ],
+      "isFolded": true,
+      "nodeType": "bullet",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000
+    },
+    {
+      "id": "dKyHAkHGr3Rv",
+      "text": "`state.evaluation` 평가",
+      "children": [
+        {
+          "id": "ikEeRiekUFRu",
+          "text": "새로 만든다",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "rQ4uxeDz8PYx",
+          "text": "주인 : workbench 본체",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "eBhUlUQqyzXB",
+          "text": "값 : 짬 · 견주는 중 · 덜 됨 · 다 됨 · 그침",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "3m4UAFKBRpnF",
+          "text": "옮겨 가는 때",
+          "children": [
+            {
+              "id": "6LZpKkMBfab9",
+              "text": "없음 → 짬 : `command.evaluation.save`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "cgFy4iDvYBwu",
+              "text": "짬 → 견주는 중 : `command.compare.run`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "n5G4dmTrDmsy",
+              "text": "견주는 중 → 덜 됨 : `command.evaluation.save`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "TAgG8nEYLHiL",
+              "text": "덜 됨 → 견주는 중 : `command.compare.run`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "DYNupPCQIDhv",
+              "text": "견주는 중 → 다 됨 : `command.evaluation.save`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "rDGiRtKROcwM",
+              "text": "덜 됨 → 그침 : `command.evaluation.save`. 남은 점과 까닭을 밝힘",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "ZNqqKftea3pH",
+          "text": "저장 : `db.evaluations`",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "WSOAPWNvMAHp",
+          "text": "보이는 곳 : <EvaluationCard>",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        }
+      ],
+      "isFolded": true,
+      "nodeType": "bullet",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000
+    },
+    {
+      "id": "g4dm56lTmp69",
+      "text": "`state.panels` 패널",
+      "children": [
+        {
+          "id": "jt438aEVF2O2",
+          "text": "있음",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "seNzw0zA8QVP",
+          "text": "주인 : 화면",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "RYbGim0dZkmJ",
+          "text": "값 : 열림 · 접힘",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "b0b2b5iApbn5",
+          "text": "옮겨 가는 때",
+          "children": [
+            {
+              "id": "TZUdu7lhSfm6",
+              "text": "열림 → 접힘 : `command.sidebar.toggleLeft`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "BtAcSFIafdcy",
+              "text": "접힘 → 열림 : `command.sidebar.toggleLeft`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "nol9APqK2bc5",
+          "text": "저장 : `db.workspace_snapshots`",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "BEvS4Xi2TywJ",
+          "text": "보이는 곳 : <LeftSidebar>",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        }
+      ],
+      "isFolded": true,
+      "nodeType": "bullet",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000
+    },
+    {
+      "id": "7IouxGCwkpOH",
+      "text": "`state.tab` 탭",
+      "children": [
+        {
+          "id": "I22z4tckTOy9",
+          "text": "있음",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "MmohTM98MwlZ",
+          "text": "주인 : 화면",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "z6DGMbdwqOAP",
+          "text": "값 : 뒤에서 열림 · 보는 중 · 닫힘",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "GSeYuFgKtwOQ",
+          "text": "옮겨 가는 때",
+          "children": [
+            {
+              "id": "BtRw4JovwiFx",
+              "text": "없음 → 보는 중 : `command.document.open`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "mivOANnnd7BD",
+              "text": "없음 → 뒤에서 열림 : `command.document.open`. 에이전트가 열 때",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "XVg06KYLk2cq",
+              "text": "뒤에서 열림 → 보는 중 : `command.document.open`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "wNJdCWOUz4yE",
+              "text": "보는 중, 뒤에서 열림 → 닫힘 : `command.document.close`, `command.workspace.open`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "gb3hI4NNdQWv",
+          "text": "저장 : `db.workspace_snapshots`",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "868GGQAXe7MT",
+          "text": "보이는 곳 : <DocumentTab>",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        }
+      ],
+      "isFolded": true,
+      "nodeType": "bullet",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000
+    },
+    {
+      "id": "PbTYFKxtyxNo",
+      "text": "`state.view` 보는 모습",
+      "children": [
+        {
+          "id": "P1FnKljFosYm",
+          "text": "새로 만든다",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "KnZ2WOHvxqqv",
+          "text": "주인 : 화면",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "xG365YY9Qfgq",
+          "text": "값 : 문서만 · 나란히 · 평가 기록",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "o6cyZUmYVcCu",
+          "text": "옮겨 가는 때",
+          "children": [
+            {
+              "id": "L52YfkqrC5nN",
+              "text": "없음 → 문서만 : `command.document.open`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "BSbtyjjjt56i",
+              "text": "문서만 → 문서만 : `command.view.goToMark`, `command.marks.switchSet`, `command.view.toggleFollow`. 자리나 벌만 바뀐다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "rIqEHfcER2GZ",
+              "text": "문서만 → 나란히 : `command.document.open`, `command.source.view`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "7WIrr50s1R6k",
+              "text": "문서만 → 평가 기록 : `command.evaluation.show`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "XVlAVDM0QWBd",
+              "text": "나란히, 평가 기록 → 문서만 : 닫기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "JZZk0TLHojjW",
+          "text": "저장 : 마지막에 본 벌만 `db.workspace_snapshots`",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "VE96wOQc7wVK",
+          "text": "보이는 곳 : <SideBySide> · <DocumentView> · <RendererView> · <EvaluationCard>",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "fq3REspahmcI",
+          "text": "스크롤 자리와 「따라가기」를 켰는지도 여기에 든다. 에이전트가 사람의 화면을 옮기지 않게 하려면 필요하다",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        }
+      ],
+      "isFolded": true,
+      "nodeType": "bullet",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000
+    },
+    {
+      "id": "AxZ1OsGBD4Ok",
+      "text": "`state.conversation` 대화",
+      "children": [
+        {
+          "id": "ymwTvvqz5VPz",
+          "text": "새로 만든다",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "B1rcZeCZBdsx",
+          "text": "주인 : 화면",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "tiqVQtm5pYqo",
+          "text": "값 : 새 대화 · 이어 가는 중",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "ghuICsdSqXMM",
+          "text": "옮겨 가는 때",
+          "children": [
+            {
+              "id": "UWM3doBqkWsP",
+              "text": "없음 → 새 대화 : `command.agent.send`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "zyCIGJMhaWVK",
+              "text": "새 대화 → 이어 가는 중 : `command.agent.send`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "uUopgPmW0F3a",
+              "text": "없음 → 이어 가는 중 : `command.conversation.open`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "xIktKOeaekwx",
+          "text": "저장 : `db.sessions`",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "k63RPR6d5V39",
+          "text": "보이는 곳 : <AgentThread>",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        }
+      ],
+      "isFolded": true,
+      "nodeType": "bullet",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000
+    }
+  ],
+  "defaultView": "bullets",
+  "createdAt": 1798070400000,
+  "updatedAt": 1798113405411
+}

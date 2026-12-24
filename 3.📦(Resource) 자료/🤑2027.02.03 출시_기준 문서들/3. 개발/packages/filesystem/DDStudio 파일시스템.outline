@@ -1,0 +1,722 @@
+{
+  "version": "1.0.0",
+  "id": "6RXvSG2PwriM",
+  "title": "DDStudio 파일시스템",
+  "rootNodes": [
+    {
+      "id": "4sbyjWea5Dp6",
+      "text": "DDStudio 파일시스템 (filesystem — type: engine)",
+      "children": [
+        {
+          "id": "bI1BKBXQ9vu9",
+          "text": "1. 설계 원칙과 경계 (2-kernel engine 규약)",
+          "children": [
+            {
+              "id": "1U7LFuESY4XQ",
+              "text": "역할 경계 : 워크스페이스 파일·디렉터리 R/W(텍스트+바이너리), 변경 감시(Observer), 저장 충돌·잠금 확인, glob/ignore 필터링, 휴지통 이동만 담당",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797954467695,
+              "updatedAt": 1797954467695
+            },
+            {
+              "id": "YLeZHeJVIg0g",
+              "text": "층 구조 : index / node(Facade 입구) → core(순수 도메인 로직, 외부 라이브러리 직접 호출 금지) → adapter / providers(외부 라이브러리 유일한 경계)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797954467695,
+              "updatedAt": 1797954467695
+            },
+            {
+              "id": "BZ5I7w7bXcXA",
+              "text": "출구 분리 (브라우저 번들 격리) : filesystem(src/index.ts — 순수 계약 · MemoryProvider) ↔ filesystem/node(src/node.ts — node:fs 기반 LocalLightProvider) 분리로 브라우저 테스트/Sandbox에서 node:fs 충돌 방지",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797954467695,
+              "updatedAt": 1797954467695
+            },
+            {
+              "id": "5PY4HcnoZkvy",
+              "text": "스펙업 전략 : 외부 계약(Port)은 처음부터 고정하고, 내부 드라이버만 Memory → Light(1단계) → Heavy(2단계) → Remote/Sync(3단계)로 무중단 교체",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797954467695,
+              "updatedAt": 1797954467695
+            },
+            {
+              "id": "6LFGfE1v8ilb",
+              "text": "환경 분리 : DOM·React·Electron 직접 import 금지 (OS 휴지통 등은 FileSystemHost 포트로 주입)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797954467695,
+              "updatedAt": 1797954467695
+            },
+            {
+              "id": "ICKSZy2crWJD",
+              "text": "자동 검사 : adapter 밖에서 외부 라이브러리 import 실패, index/node를 우회한 내부 접근 실패 (eslint-plugin-boundaries + depcruise)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797954467695,
+              "updatedAt": 1797954467695
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1797954467695,
+          "updatedAt": 1797954467695
+        },
+        {
+          "id": "lrn60IcN1OOo",
+          "text": "2. 단계별 설치할 패키지 목록 (스펙업 로드맵)",
+          "children": [
+            {
+              "id": "i1U18vBj3Ach",
+              "text": "1단계 : Light Driver (초기 출시 · 단일 로컬 워크스페이스 기본판)",
+              "children": [
+                {
+                  "id": "9dx5xxtFUmro",
+                  "text": "chokidar (6.0.1, MIT) — 순수 JS 크로스플랫폼 파일 감시 (네이티브 컴파일 부담 없이 안정적)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954467695,
+                  "updatedAt": 1797954467695
+                },
+                {
+                  "id": "YVTctUYPTb23",
+                  "text": "write-file-atomic (7.0.1, ISC, Node >=20.17 / >=22.9) — 임시 파일 작성 후 rename 교체로 비정상 종료 시 파일 파손 방지 (8.0.0은 Node ^22.22.2 요구로 현 환경 22.18.0 호환 위해 7.0.1 사용)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954467695,
+                  "updatedAt": 1797954467695
+                },
+                {
+                  "id": "f4alLJ6KaA1T",
+                  "text": "tinyglobby (0.2.17, MIT) — 경량 고속 glob 파일 탐색",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954467695,
+                  "updatedAt": 1797954467695
+                },
+                {
+                  "id": "bNzVIpaPfFTm",
+                  "text": "ignore (7.0.18, MIT) — .gitignore / .ddignore 제외 규칙 파싱 및 적용",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954467695,
+                  "updatedAt": 1797954467695
+                },
+                {
+                  "id": "AMixGw3kU49i",
+                  "text": "trash (10.1.1, MIT) — Node/CLI/폴백 휴지통 이동 (Electron 환경에서는 FileSystemHost.moveToTrash(shell.trashItem) 우선 사용)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954467695,
+                  "updatedAt": 1797954467695
+                },
+                {
+                  "id": "yRJaOBO66G50",
+                  "text": "Node 내장 (node:fs/promises, node:crypto, node:path) — 비동기 R/W, 디렉터리 조작, SHA-256 버전 해시",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954467695,
+                  "updatedAt": 1797954467695
+                },
+                {
+                  "id": "MreZXSzXq86X",
+                  "text": "미포함 초기 후보 (2-kernel_초기 구성 대비) : fs-extra(node:fs/promises + write-file-atomic으로 대체), fast-glob(tinyglobby로 대체)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954467695,
+                  "updatedAt": 1797954467695
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797954467695,
+              "updatedAt": 1797954467695
+            },
+            {
+              "id": "RKerR6uL0TA2",
+              "text": "2단계 : Heavy Driver (대규모 폴더 · 멀티 에이전트 동시성 스펙업)",
+              "children": [
+                {
+                  "id": "a0RefsOxdMEk",
+                  "text": "@parcel/watcher (2.6.0, MIT) — C++ 네이티브 바인딩 초고속 감시 (수만~수십만 파일 레포 대응, Electron prebuild 검증 필요)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954467695,
+                  "updatedAt": 1797954467695
+                },
+                {
+                  "id": "1NxRD5XEj9y1",
+                  "text": "proper-lockfile (4.1.2, MIT) — 파일 락 기반 동시 쓰기 충돌 방지 (UI · 에이전트 · 백그라운드 작업 보호)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954467695,
+                  "updatedAt": 1797954467695
+                },
+                {
+                  "id": "iEcaU97wY90z",
+                  "text": "picomatch (4.0.7, MIT) — 디스크 순회 없이 경로 문자열 고속 매칭 필터링",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954467695,
+                  "updatedAt": 1797954467695
+                },
+                {
+                  "id": "L1UHwMp8Yj1i",
+                  "text": "graceful-fs (4.2.12, BlueOak-1.0.0) — Windows EMFILE · 일시 잠금 재시도 완충 (필요 시)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954467695,
+                  "updatedAt": 1797954467695
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797954467695,
+              "updatedAt": 1797954467695
+            },
+            {
+              "id": "NMNWA392MI4i",
+              "text": "3단계 : 상위/유료 티어 스펙업 (entitlement · 원격/동기화 VFS)",
+              "children": [
+                {
+                  "id": "ZLHAqLaW7HWY",
+                  "text": "adapter → providers 레지스트리 승격 : MemoryProvider, LightLocalProvider, HeavyLocalProvider, RemoteSyncProvider",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954467695,
+                  "updatedAt": 1797954467695
+                },
+                {
+                  "id": "CI6iiKxFw4Xo",
+                  "text": "entitlement 연동 : 플랜별 다중 워크스페이스 감시, 대용량 인덱싱 파이프라인, 원격 동기화 드라이버 게이트",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954467695,
+                  "updatedAt": 1797954467695
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797954467695,
+              "updatedAt": 1797954467695
+            },
+            {
+              "id": "VQbiz5UXZCUt",
+              "text": "개발 · 검증 도구 (devDependencies)",
+              "children": [
+                {
+                  "id": "DQUTYQL5ONma",
+                  "text": "필수 : typescript, vitest, eslint, eslint-plugin-boundaries, @types/node, @types/write-file-atomic",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954467695,
+                  "updatedAt": 1797954467695
+                },
+                {
+                  "id": "gr7A3UKct2S0",
+                  "text": "dev:page Sandbox 콘솔용 (dev/ 전용) : vite, @vitejs/plugin-react, design-kit (workspace:*), lucide-react",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954467695,
+                  "updatedAt": 1797954467695
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797954467695,
+              "updatedAt": 1797954467695
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1797954467695,
+          "updatedAt": 1797954467695
+        },
+        {
+          "id": "Z8qaF0Ty9nYq",
+          "text": "3. 스펙업에도 변하지 않는 핵심 계약 (src/index.ts & src/node.ts)",
+          "children": [
+            {
+              "id": "rFOnA9HdKB0g",
+              "text": "경로 정규화 규약 : 패키지 바깥은 워크스페이스 루트 기준 POSIX 상대 경로(예: docs/spec.md)만 사용, 절대경로·역슬래시(\\) 변환은 내부 격리",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797954467695,
+              "updatedAt": 1797954467695
+            },
+            {
+              "id": "SXlRCfE5hwAh",
+              "text": "텍스트 + 바이너리 + 디렉터리 완전 CRUD 계약",
+              "children": [
+                {
+                  "id": "8170n61QMzkD",
+                  "text": "텍스트 R/W : readFile(path) → { path, content, version, mtimeMs, size }, writeFile(path, content, { expectedVersion?, createOnly? })",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954467695,
+                  "updatedAt": 1797954467695
+                },
+                {
+                  "id": "cVLJLIS5j5W2",
+                  "text": "바이너리 R/W : readBytes(path) → { path, data: Uint8Array, version, mtimeMs, size }, writeBytes(path, data, { expectedVersion?, createOnly? }) (이미지·PDF·에셋용)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954467695,
+                  "updatedAt": 1797954467695
+                },
+                {
+                  "id": "fGODsJK39wRj",
+                  "text": "디렉터리 · 이동 · 상태 : listDir(path, { recursive?, includeHidden? }), stat(path), exists(path), mkdir(path), rename(oldPath, newPath), copy(fromPath, toPath), moveToTrash(path)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954467695,
+                  "updatedAt": 1797954467695
+                },
+                {
+                  "id": "ci21Na1cmH9d",
+                  "text": "생명주기 · 감시 : watch(pattern?, listener) → Unsubscribe, dispose() (열린 워처·큐 정리로 Windows EBUSY 잠금 방지)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954467695,
+                  "updatedAt": 1797954467695
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797954467695,
+              "updatedAt": 1797954467695
+            },
+            {
+              "id": "HdiYFvzntH2e",
+              "text": "버전 토큰 & 동시성 규약 : SHA-256 바이트 해시를 표준 version으로 통일 (Memory/Light/Heavy 동일), maxTextFileSizeBytes(기본 10MB) 초과 시 FILE_TOO_LARGE 가드",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797954467695,
+              "updatedAt": 1797954467695
+            },
+            {
+              "id": "XIcuDBprkL0L",
+              "text": "표준 도메인 에러 코드 (FileSystemError) : NOT_FOUND, ALREADY_EXISTS, CONFLICT, LOCKED, OUT_OF_WORKSPACE, INVALID_NAME, FILE_TOO_LARGE, PERMISSION_DENIED, IO_ERROR",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797954467695,
+              "updatedAt": 1797954467695
+            },
+            {
+              "id": "sO3VvPyL8pdC",
+              "text": "Observer 이벤트 규약 : { kind: create | change | delete | rename, path, oldPath?, timestamp, source: self | external } 스트림 구독",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797954467695,
+              "updatedAt": 1797954467695
+            },
+            {
+              "id": "lzlH9n73iUSd",
+              "text": "FileSystemHost 포트 : moveToTrash?(absPath) 등 Electron shell.trashItem 의존 기능을 콜백으로 주입",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797954467695,
+              "updatedAt": 1797954467695
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1797954467695,
+          "updatedAt": 1797954467695
+        },
+        {
+          "id": "IP811w7T8eXX",
+          "text": "4. 직접 구현할 모듈 목록 (src/core & src/adapter)",
+          "children": [
+            {
+              "id": "34UFshBmWXgB",
+              "text": "src/core/ (순수 도메인 로직 — 외부 패키지 import 금지)",
+              "children": [
+                {
+                  "id": "p7bT4a9jUW46",
+                  "text": "pathGuard.ts : ",
+                  "children": [
+                    {
+                      "id": "zXCrKoSm5bSE",
+                      "text": "POSIX 상대 경로 정규화(/), ",
+                      "children": [],
+                      "createdAt": 1797994362075,
+                      "updatedAt": 1797994367107
+                    },
+                    {
+                      "id": "iMI3i7LBlouP",
+                      "text": "루트 탈출(../) 차단, ",
+                      "children": [],
+                      "createdAt": 1797994367107,
+                      "updatedAt": 1797994369815
+                    },
+                    {
+                      "id": "0mIXvQ4jH1Zq",
+                      "text": "Windows 예약어(CON/PRN/AUX/NUL)·",
+                      "children": [],
+                      "createdAt": 1797994369815,
+                      "updatedAt": 1797994374988
+                    },
+                    {
+                      "id": "u1e2J4uds61E",
+                      "text": "금지문자(<>:\"|?*) 검증(INVALID_NAME), ",
+                      "children": [],
+                      "createdAt": 1797994374989,
+                      "updatedAt": 1797994380830
+                    },
+                    {
+                      "id": "bLe19V7lxWVB",
+                      "text": "미존재 파일 작성 시 최인접 상위 부모 realpath 검증 규칙 정의",
+                      "children": [],
+                      "createdAt": 1797994380830,
+                      "updatedAt": 1797994380830
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954467695,
+                  "updatedAt": 1797994362075
+                },
+                {
+                  "id": "Tbr1wwQeWOMN",
+                  "text": "conflictGuard.ts : SHA-256 version 대조, createOnly(ALREADY_EXISTS) 및 expectedVersion 불일치 시 CONFLICT 에러 반환",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954467695,
+                  "updatedAt": 1797954467695
+                },
+                {
+                  "id": "SdpFQ9MwHbiu",
+                  "text": "writeQueue.ts : 동일 경로 동시 쓰기 직렬화 큐 (Windows 대소문자 비구분 키 정규화 지원)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954467695,
+                  "updatedAt": 1797954467695
+                },
+                {
+                  "id": "xGFKTKzMBmXG",
+                  "text": "watchBatcher.ts : 연속 I/O 이벤트 디바운스, 임시파일(*.tmp*) 필터링, recentSelfWrites 억제 창으로 자기 저장(self) vs 외부 변경(external) 판별",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954467695,
+                  "updatedAt": 1797954467695
+                },
+                {
+                  "id": "MdMpmFHIGe0F",
+                  "text": "providerRegistry.ts : FileSystemProvider 인터페이스 · 드라이버 등록/전환(memory | light | heavy)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954467695,
+                  "updatedAt": 1797954467695
+                },
+                {
+                  "id": "XFC7Kh1QG5Gf",
+                  "text": "errors.ts : FileSystemError 클래스 및 표준 에러 코드/컨텍스트 정의",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954467695,
+                  "updatedAt": 1797954467695
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797954467695,
+              "updatedAt": 1797954467695
+            },
+            {
+              "id": "lpzS5Lidyfdh",
+              "text": "src/adapter/ · src/providers/ (외부 라이브러리 격리 어댑터)",
+              "children": [
+                {
+                  "id": "Hiqg2X61lw45",
+                  "text": "memoryProvider.ts : 브라우저 콘솔 및 단위 테스트용 순수 인메모리 가상 파일시스템 (SHA-256 SubtleCrypto/순수 JS 또는 주입 해셔 지원)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954467695,
+                  "updatedAt": 1797954467695
+                },
+                {
+                  "id": "Pc9hT3RxWMWy",
+                  "text": "localLightProvider.ts : node:fs/promises + write-file-atomic + chokidar + tinyglobby + ignore + trash, Windows EPERM/EBUSY 짧은 백오프 재시도 + 부모 realpath 심볼릭 링크 이탈 검증",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954467695,
+                  "updatedAt": 1797954467695
+                },
+                {
+                  "id": "KK4sCxroouGg",
+                  "text": "localHeavyProvider.ts (2단계) : @parcel/watcher + proper-lockfile + picomatch",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954467695,
+                  "updatedAt": 1797954467695
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797954467695,
+              "updatedAt": 1797954467695
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1797954467695,
+          "updatedAt": 1797954467695
+        },
+        {
+          "id": "8AIz4zm1Gpg8",
+          "text": "5. 테스트 & Sandbox Storybook (dev:page) 구성 계획",
+          "children": [
+            {
+              "id": "7V6d84LKb3A3",
+              "text": "Vitest Node 통합 테스트 (핵심 품질 보증)",
+              "children": [
+                {
+                  "id": "iDVE3TJBKx4c",
+                  "text": "folders.test.ts / boundaries : core/에서 외부 FS 라이브러리 직접 import 차단, src/index.ts와 src/node.ts 분리 확인",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954467695,
+                  "updatedAt": 1797954467695
+                },
+                {
+                  "id": "NigeWyre8oGC",
+                  "text": "pathGuard.test.ts : 경로 탈출(../), Windows 역슬래시/예약어/대소문자 키 정규화 검증",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954467695,
+                  "updatedAt": 1797954467695
+                },
+                {
+                  "id": "G6t96F2Wb80u",
+                  "text": "atomicAndConflict.test.ts : os.tmpdir() 실디스크 대상 expectedVersion 불일치(CONFLICT), createOnly(ALREADY_EXISTS), writeBytes, 동시 쓰기 큐 검증",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954467695,
+                  "updatedAt": 1797954467695
+                },
+                {
+                  "id": "kit4gptbpRyi",
+                  "text": "observer.test.ts : 파일 생성·수정·삭제 감지, .gitignore & *.tmp* 제외, self-write 에코 억제 및 디바운스 배치 검증",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954467695,
+                  "updatedAt": 1797954467695
+                },
+                {
+                  "id": "yP20OiZ74D2d",
+                  "text": "providerParity.test.ts : MemoryProvider ↔ LocalLightProvider 동일 시나리오 계약 일치 검증",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954467695,
+                  "updatedAt": 1797954467695
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797954467695,
+              "updatedAt": 1797954467695
+            },
+            {
+              "id": "EckbvNLnCuyi",
+              "text": "Engine Storybook / Sandbox 콘솔 (pnpm --filter filesystem dev:page)",
+              "children": [
+                {
+                  "id": "xqqCe3jN65Xu",
+                  "text": "동작 구조 : dev/vite.config.ts에 apply: \"serve\" 전용 .sandbox/ 미들웨어(/api/fs/* + SSE 스트림)를 붙여 브라우저에서 실제 LocalLightProvider 호출 (.sandbox/ 밖 경로 접근 차단)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954467695,
+                  "updatedAt": 1797954467695
+                },
+                {
+                  "id": "uy6TqFzeA7cH",
+                  "text": "홈 (Sandbox 플레이그라운드) : 좌 Tree(.sandbox/) + 파일 CRUD/바이너리/외부 수정·충돌(CONFLICT) 시뮬레이션 + 실시간 Observer 타임라인",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954467695,
+                  "updatedAt": 1797954467695
+                },
+                {
+                  "id": "2zDM8Wj2TUrv",
+                  "text": "개별 기능 · 드라이버 페이지 : ① Contract & Errors ② Driver Parity (Memory vs Light) ③ PathGuard & Glob/Ignore 테스트기 ④ Atomic · Conflict · Self-Echo 시나리오",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954467695,
+                  "updatedAt": 1797954467695
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797954467695,
+              "updatedAt": 1797954467695
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1797954467695,
+          "updatedAt": 1797954467695
+        },
+        {
+          "id": "9lZfALrReTIH",
+          "text": "6. 구현 결과",
+          "children": [
+            {
+              "id": "MIOUAppA38MR",
+              "text": "2026-12-23 추가 : 스토리북에 탐색기 · 본문 검색 · 파일 찾기 연결 (메모리와 실제 디스크)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798000252313,
+              "updatedAt": 1798000252313
+            },
+            {
+              "id": "nr5gDLdiRm6h",
+              "text": "고친 결함 : 이름 바꾸기가 같은 이름의 파일을 덮어씀 → ALREADY_EXISTS",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798000252313,
+              "updatedAt": 1798000252313
+            },
+            {
+              "id": "qb1PpSgeCQWH",
+              "text": "고친 결함 : 저장 중 생기는 임시 파일이 목록과 알림에 보임",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798000252313,
+              "updatedAt": 1798000252313
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1798000252313,
+          "updatedAt": 1798000252313
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "bullet",
+      "isCompleted": false,
+      "createdAt": 1797954467695,
+      "updatedAt": 1797954467695
+    }
+  ],
+  "defaultView": "bullets",
+  "createdAt": 1797954248698,
+  "updatedAt": 1798000252313
+}

@@ -1,0 +1,3684 @@
+{
+  "version": "1.0.0",
+  "id": "4PoBRN9ssQsj",
+  "title": "이어진 표",
+  "rootNodes": [
+    {
+      "id": "Z9ZKcRCBTrST",
+      "text": "command 하나가 디스크까지 갔다가 화면으로 돌아오는 길을 한 줄기로 이었다. 다른 문서에서 뽑아 만들었다",
+      "isFolded": false,
+      "nodeType": "bullet",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000,
+      "children": []
+    },
+    {
+      "id": "zAdi3Jdavcet",
+      "text": "사람 · 보내고 멈추기",
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000,
+      "children": [
+        {
+          "id": "Nm0vSUsazBLV",
+          "text": "`command.composer.addContext` 고른 자리 붙이기",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "xWrX1rwhO7dB",
+              "text": "→ contract : `contract.workbench.source.summarize` · `contract.workbench.source.add`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "3ZL3IGqYMf1x",
+              "text": "→ 디스크 : `vault.documents` · `db.sources` · `folder.sources`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "yQ3vXhOoGbE5",
+              "text": "→ event : 없음",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "a06toIFtQXDE",
+              "text": "→ 상태 : `state.context`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "1UXrkdjuePRp",
+              "text": "→ 화면 : <Composer>",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "j6cBQYLmLhWH",
+          "text": "`command.agent.send` 시키기",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "Em8m8miTB4e6",
+              "text": "→ contract : `contract.workbench.snapshot.save` · `contract.workbench.agent.begin` · `contract.agent.invoke` · `contract.workbench.conversation.append` · `contract.workbench.agent.end` · `contract.workbench.snapshot.discard`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "8FhFHy941hyf",
+              "text": "→ 디스크 : `folder.snapshots` · `db.snapshots` · `db.runs` · `db.approvals` · `db.sessions` · `db.messages` · `db.tasks`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "y0JEGAEOLMln",
+              "text": "→ event : 없음",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "JrhYl9E3IDVs",
+              "text": "→ 상태 : `state.task` · `state.context` · `state.lock` · `state.snapshot` · `state.conversation`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "l0AY3wP3VtA6",
+              "text": "→ 화면 : <AgentThread> · <Composer> · <DocumentView>",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "ZzKbpMa69Zz0",
+          "text": "`command.agent.addMessage` 일하는 중에 말 더하기",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "ctkmmkS25gq1",
+              "text": "→ contract : `contract.agent.addMessage` · `contract.workbench.conversation.append`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "dLizbg8xcKJZ",
+              "text": "→ 디스크 : `db.sessions` · `db.messages`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "k8Cj1QJmeS7F",
+              "text": "→ event : 없음",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "VwiGAx5qs5PB",
+              "text": "→ 상태 : `state.addition`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "obgpr2CKmrDB",
+              "text": "→ 화면 : <Composer> · <AgentThread>",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "XFHdjmaHZvl0",
+          "text": "`command.agent.cancel` 멈추기",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "hHRF8mYAVPPa",
+              "text": "→ contract : `contract.agent.cancel` · `contract.workbench.agent.end`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "I92mZW83XS0i",
+              "text": "→ 디스크 : `db.runs` · `db.tasks`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "lkDtMXSRetMA",
+              "text": "→ event : 없음",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "8s1L37EDwvGx",
+              "text": "→ 상태 : `state.task` · `state.job` · `state.agent` · `state.lock`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "4x5hLuDbhLh5",
+              "text": "→ 화면 : <AgentThread> · <Composer> · <ActivityBoard> · <DocumentView>",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "ew3eLvhwFcox",
+          "text": "`command.agent.resume` 이어 하기",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "bF88I8FRvhGB",
+              "text": "→ contract : `contract.workbench.agent.begin` · `contract.agent.invoke`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "QWaN1o0TWFqG",
+              "text": "→ 디스크 : `db.runs` · `db.approvals`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "K76qn3ODxJpy",
+              "text": "→ event : 없음",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "NrpXRgfFYeYq",
+              "text": "→ 상태 : `state.task`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "jmXtXbVqVPyh",
+              "text": "→ 화면 : <AgentThread> · <Composer>",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "fwVVWNGymGza",
+          "text": "`command.agent.answerApproval` 허락하거나 거절하기",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "qIKmi8AkjfvD",
+              "text": "→ contract : `contract.workbench.agent.answer` · `contract.agent.requestApproval`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "wb4pYCENYXjV",
+              "text": "→ 디스크 : `db.approvals`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "ogGamz6iU5Zr",
+              "text": "→ event : 없음",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "y5tnSKDH0fX1",
+              "text": "→ 상태 : `state.ask`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "cltHgrRe1wej",
+              "text": "→ 화면 : <AskCard> · <AgentThread>",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "uiSblL3Pa5xb",
+          "text": "`command.agent.answerQuestion` 물음에 답하기",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "FXmUmHDijSmv",
+              "text": "→ contract : `contract.workbench.agent.answer`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "HuECkBQr2hcW",
+              "text": "→ 디스크 : `db.approvals`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "hvzMCe2GGrH6",
+              "text": "→ event : 없음",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "I13OLFnE327p",
+              "text": "→ 상태 : `state.ask`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "ttwFUxc4g2jt",
+              "text": "→ 화면 : <AskCard> · <AgentThread>",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "iYEtEFZ9ebHM",
+          "text": "`command.view.answerMark` 표시에 답하기",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "lCW3y1qQfJzG",
+              "text": "→ contract : `contract.agent.view.answerMark` · `contract.workbench.agent.setExcluded`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "LrJr0K3lRZXs",
+              "text": "→ 디스크 : `db.runs`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "VERI1gai128B",
+              "text": "→ event : 없음",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "6M45wvTazLXn",
+              "text": "→ 상태 : `state.screenMark` · `state.hit`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "sD1A1fIuJb3S",
+              "text": "→ 화면 : <MarkerLayer> · <RendererView> · <ScrollMap> · <ChangeList>",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "iv9chtLclWpq",
+          "text": "`command.job.control` 맡긴 일 다루기",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "y4HhG6Wuktt0",
+              "text": "→ contract : `contract.workbench.job.control`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "HhqXAx4pwZKe",
+              "text": "→ 디스크 : `db.tasks` · `db.activities`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "ANBGxxU2VHWx",
+              "text": "→ event : `event.agent.acted`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "q1rI5ZDi5TeN",
+              "text": "→ 상태 : `state.job`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "a5GiyBJU6wdZ",
+              "text": "→ 화면 : <AgentThread> · <ActivityBoard> · <DocumentView> · <TreeView> · <AskCard> · <AnalysisBoard>",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6ISbY0EkMqUf",
+      "text": "사람 · 정하기",
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000,
+      "children": [
+        {
+          "id": "P6AcfJfaF47w",
+          "text": "`command.edit.keep` 승인하기",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "tXnT9wt5NeSK",
+              "text": "→ contract : `contract.workbench.files.write` · `contract.workbench.review.save` · `contract.workbench.links.save`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "nVz7vKIDFeSB",
+              "text": "→ 디스크 : `vault.documents` · `db.reviews` · `db.links`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "n345VoKpjG4m",
+              "text": "→ event : `event.review.changed` · `event.files.marked` · `event.document.saved` · `event.links.changed`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "9pvXZy1ugBPM",
+              "text": "→ 상태 : `state.hunk` · `state.document`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "SBEDmGutQ1yo",
+              "text": "→ 화면 : <DocumentTab> · <TreeView> · <ChangeBar> · <AgentThread> · <OutsideSources> · <TopMenuBar> · <ClaimRail> · <EvidenceBadge> · <RendererView> · <HunkButtons>",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "jl5RAqrFtIfn",
+          "text": "`command.edit.revert` 거절하기",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "dTZyRFkZkUkr",
+              "text": "→ contract : `contract.workbench.review.save`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "1fyPxJ3knXHL",
+              "text": "→ 디스크 : `db.reviews`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "Bs0lIpe4Evth",
+              "text": "→ event : `event.review.changed` · `event.files.marked` · `event.document.changed`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "ScQHTlbwgRBN",
+              "text": "→ 상태 : `state.hunk`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "0lyVHAxuAe7B",
+              "text": "→ 화면 : <DocumentTab> · <TreeView> · <ChangeBar> · <AgentThread> · <OutsideSources> · <TopMenuBar> · <ClaimRail> · <ScrollMap> · <HunkButtons>",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "JmyKwWOujT1x",
+          "text": "`command.edit.restore` 방금 정한 것 되살리기",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "RPnx2V3zIrfJ",
+              "text": "→ contract : `contract.workbench.review.save` · `contract.workbench.files.write`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "DoDl6QrYm9W3",
+              "text": "→ 디스크 : `db.reviews` · `vault.documents`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "Lb96pT4wSgwY",
+              "text": "→ event : `event.review.changed` · `event.document.changed`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "B75s8QVyxw9Z",
+              "text": "→ 상태 : `state.hunk`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "MJIVKXDgXF9t",
+              "text": "→ 화면 : <DocumentTab> · <TreeView> · <ChangeBar> · <AgentThread> · <TopMenuBar> · <ClaimRail> · <ScrollMap> · <HunkButtons>",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "RsORsmdohimW",
+          "text": "`command.edit.includeSkipped` 건너뛴 곳도 바꾸기",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "O1fwe90vRu5u",
+              "text": "→ contract : `contract.workbench.review.save`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "106ZlltorCWo",
+              "text": "→ 디스크 : `db.reviews`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "Szp5AeVEC8KZ",
+              "text": "→ event : `event.review.changed` · `event.document.changed`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "ntkTIyK2PJlC",
+              "text": "→ 상태 : `state.hit` · `state.hunk`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "KWPd7K7rg98W",
+              "text": "→ 화면 : <DocumentTab> · <TreeView> · <ChangeBar> · <AgentThread> · <TopMenuBar> · <ClaimRail> · <ScrollMap> · <ChangeList> · <MarkerLayer> · <HunkButtons>",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "YwHu1hTKkbRz",
+      "text": "사람 · 보기",
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000,
+      "children": [
+        {
+          "id": "F4Vlm0Tw375z",
+          "text": "`command.document.open` 문서 열기",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "cXR7x3LNl8mt",
+              "text": "→ contract : `contract.workbench.files.read` · `contract.workbench.files.readBytes` · `contract.workbench.review.load` · `contract.workbench.source.load`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "EsPUClKgCkf0",
+              "text": "→ 디스크 : `vault.documents` · `db.reviews` · `db.marks` · `db.activities`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "hBuFwkWQclLn",
+              "text": "→ event : `event.agent.acted` · `event.document.opened` · `event.document.activated`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "Q8hLU0QNaLcn",
+              "text": "→ 상태 : `state.tab` · `state.view`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "ET0O3DKC2mWC",
+              "text": "→ 화면 : <AgentThread> · <ActivityBoard> · <DocumentView> · <TreeView> · <AskCard> · <AnalysisBoard> · <DocumentTab> · <TopMenuBar> · <SideBySide> · <RendererView> · <EvaluationCard>",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "4wdjueYUlfOv",
+          "text": "`command.document.close` 문서 닫기",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "NqIETAvPLyS6",
+              "text": "→ contract : `contract.workbench.files.write`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "s00OpxiuwbNO",
+              "text": "→ 디스크 : `vault.documents`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "dkd42JzO2vVb",
+              "text": "→ event : `event.document.closed`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "gQGuhGpwD9we",
+              "text": "→ 상태 : `state.tab`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "eNjfbtC7vZkL",
+              "text": "→ 화면 : <DocumentTab> · <TreeView>",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "pOEljUYLLOCQ",
+          "text": "`command.conversation.open` 지난 대화 열기",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "M1J3cNSe7hhI",
+              "text": "→ contract : `contract.workbench.conversation.load` · `contract.workbench.agent.getActivity`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "3ck4qqxGO1D5",
+              "text": "→ 디스크 : `db.messages` · `db.activities`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "qAHjWzDFGCIb",
+              "text": "→ event : 없음",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "X4NBlRyhPX8D",
+              "text": "→ 상태 : `state.conversation`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "ofVgmSlcZ9e9",
+              "text": "→ 화면 : <AgentThread>",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "J2vYQTliUEos",
+          "text": "`command.view.toggleFollow` 따라가기 켜고 끄기",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "2Hc0IcNVxYWr",
+              "text": "→ contract : `contract.workbench.layout.save`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "tfMKQYMmU5WE",
+              "text": "→ 디스크 : `db.workspace_snapshots`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "kcUkaxUUxRgj",
+              "text": "→ event : 없음",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "ULCLh2jwpLvg",
+              "text": "→ 상태 : `state.view`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "3OHRL750lbKu",
+              "text": "→ 화면 : <SideBySide> · <DocumentView> · <RendererView> · <EvaluationCard>",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "72EagQba6aTR",
+          "text": "`command.document.save` 저장하기",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "UTbUU9vKhai3",
+              "text": "→ contract : `contract.workbench.files.write`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "XobGa3iRbCTS",
+              "text": "→ 디스크 : `vault.documents`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "ZLtYgvCsXDVG",
+              "text": "→ event : `event.document.saved`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "WOVhWa7YhZO6",
+              "text": "→ 상태 : `state.document`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "HHSz0IRfnYrt",
+              "text": "→ 화면 : <DocumentTab> · <TopMenuBar>",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "z2k9EfZgcSSR",
+          "text": "`command.view.goToMark` 다음 · 이전 자리로 가기",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "W77Hk8uCRuzR",
+              "text": "→ contract : 없음",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "XcUJ1HRk1ten",
+              "text": "→ 디스크 : 없음",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "1gbchUlcznMZ",
+              "text": "→ event : 없음",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "7l8XcQoyKW0w",
+              "text": "→ 상태 : `state.view`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "UCPkbtnsBJbN",
+              "text": "→ 화면 : <SideBySide> · <DocumentView> · <RendererView> · <EvaluationCard>",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "9XHPjcJXDrCw",
+          "text": "`command.marks.switchSet` 다른 마킹 벌로 보기",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "zrcj3M3mLJlS",
+              "text": "→ contract : `contract.workbench.source.load` · `contract.workbench.layout.save`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "x7M14MmXHzTG",
+              "text": "→ 디스크 : `db.sources` · `db.mark_sets` · `db.marks` · `db.links` · `db.cards` · `db.claims` · `db.verdicts` · `db.workspace_snapshots`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "GeYbE9WLJ7vs",
+              "text": "→ event : 없음",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "i0ggIFOiiiFl",
+              "text": "→ 상태 : `state.view`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "Prqp9KrGN3RW",
+              "text": "→ 화면 : <SideBySide> · <DocumentView> · <RendererView> · <EvaluationCard>",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "GincFFc2Qm76",
+          "text": "`command.source.view` 원문과 알아본 것 나란히 보기",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "H1H1rAqBdd5O",
+              "text": "→ contract : `contract.workbench.source.read` · `contract.workbench.source.image`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "I213DfsPRNuz",
+              "text": "→ 디스크 : `db.pieces` · `folder.sources` · `folder.images`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "GgEFnFnVf71V",
+              "text": "→ event : 없음",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "zU0HsHDgja4j",
+              "text": "→ 상태 : `state.view`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "BzeISZqNQxbJ",
+              "text": "→ 화면 : <SideBySide> · <DocumentView> · <RendererView> · <EvaluationCard>",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "BJEw3AQxjZoP",
+          "text": "`command.source.correct` 잘못 읽은 것 바로잡기",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "kLB5WAu3ZtE8",
+              "text": "→ contract : `contract.workbench.source.correct`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "8gc8NVZNFOF6",
+              "text": "→ 디스크 : `db.pieces` · `db.sources` · `db.marks`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "Gcf8G9uPMI3i",
+              "text": "→ event : `event.sources.changed`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "CT02eD9Y3kqU",
+              "text": "→ 상태 : `state.source` · `state.mark` · `state.claim`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "iswwTZ8weKfm",
+              "text": "→ 화면 : <SourceCard> · <AnalysisBoard> · <Composer> · <TreeView> · <RendererView> · <SourceBar> · <MarkLegend> · <ClaimRail> · <EvidenceBadge>",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "F0U6Bt2Vnb77",
+          "text": "`command.view.openLink` 웹 페이지 열기",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "qL7EXfaIkET3",
+              "text": "→ contract : `contract.workbench.shell.openLink`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "3IOZm5QNWgBs",
+              "text": "→ 디스크 : 없음",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "SeLWlKQvyzHE",
+              "text": "→ event : 없음",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "r36tX8QmUVO7",
+              "text": "→ 상태 : 없음",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "3ModYZyrJZU9",
+              "text": "→ 화면 : 없음",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "WU8Y2q1wXT4C",
+          "text": "`command.evaluation.show` 평가 기록 보기",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "lrrtPAZ2PDO3",
+              "text": "→ contract : `contract.workbench.agent.getEvaluation` · `contract.workbench.source.image`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "Cg0F1Wk1dBJU",
+              "text": "→ 디스크 : `db.evaluations` · `folder.images`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "VckERrBtBe8B",
+              "text": "→ event : 없음",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "8O5tIkqix3zz",
+              "text": "→ 상태 : `state.view`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "kDLXon6AZlW5",
+              "text": "→ 화면 : <SideBySide> · <DocumentView> · <RendererView> · <EvaluationCard>",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "z94PCoWMVdVh",
+          "text": "`command.workspace.open` 작업 폴더 열기",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "VnVqtZhnXzY9",
+              "text": "→ contract : `contract.workbench.workspace.pick` · `contract.workbench.workspace.reopen` · `contract.workbench.layout.load` · `contract.workbench.files.list` · `contract.workbench.agent.getUnfinished` · `contract.workbench.conversation.list`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "Q6gcY2IruiXC",
+              "text": "→ 디스크 : `db.workspace_snapshots` · `vault.documents` · `db.runs` · `db.sessions`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "QVILt8ws2BXY",
+              "text": "→ event : `event.workspace.opened` · `event.document.closed`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "jirTex8hYRmN",
+              "text": "→ 상태 : `state.tab`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "HQ3qgRM9nSRr",
+              "text": "→ 화면 : <TreeView> · <TopMenuBar> · <AgentThread> · <DocumentTab>",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "Co0ZFMZ6WF3A",
+          "text": "`command.sidebar.toggleLeft` 왼쪽 사이드바 접기 · 펼치기",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "7LpS8wCKhcOJ",
+              "text": "→ contract : `contract.workbench.layout.save`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "9DftIKsW7soK",
+              "text": "→ 디스크 : `db.workspace_snapshots`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "VgqyeIRnkX7R",
+              "text": "→ event : 없음",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "hLYCy0NO79Vo",
+              "text": "→ 상태 : `state.panels`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "KKOG2sRsWG4B",
+              "text": "→ 화면 : <LeftSidebar>",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SyiSAS0JlZW2",
+      "text": "에이전트 · 문서",
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000,
+      "children": [
+        {
+          "id": "2rzVWZAl9ApB",
+          "text": "`command.document.describe` 문서 안내서",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "LKm3hzM9lOhb",
+              "text": "→ contract : `contract.host.executeCommand` · `contract.workbench.agent.activity`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "uYhaJv7qc0ad",
+              "text": "→ 디스크 : `editor.rules` · `db.activities`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "BvdrkcJ3nwHT",
+              "text": "→ event : `event.agent.acted`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "kB14NfTGG6z6",
+              "text": "→ 상태 : 없음",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "Px4JI1bkV5CV",
+              "text": "→ 화면 : <AgentThread> · <ActivityBoard> · <DocumentView> · <TreeView> · <AskCard> · <AnalysisBoard>",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "nq8GOy7bjs5g",
+          "text": "`command.document.read` 문서 읽기",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "dytFxDMEmO8H",
+              "text": "→ contract : `contract.host.executeCommand` · `contract.workbench.agent.activity` · `contract.agent.edit.read` · `contract.agent.edit.answer`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "6x57f3YBx0Nk",
+              "text": "→ 디스크 : `folder.snapshots` · `vault.documents` · `db.snapshots` · `db.activities`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "iXxd0UUSx928",
+              "text": "→ event : `event.agent.acted`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "0j2I0phTnC1X",
+              "text": "→ 상태 : `state.snapshot`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "JPkggs211h6U",
+              "text": "→ 화면 : <AgentThread> · <ActivityBoard> · <DocumentView> · <TreeView> · <AskCard> · <AnalysisBoard>",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "QF74A4Jkykr6",
+          "text": "`command.document.find` 문서에서 모두 찾기",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "2HeT3kX4JkrM",
+              "text": "→ contract : `contract.host.executeCommand` · `contract.workbench.agent.activity`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "Z99YLPSHB0n6",
+              "text": "→ 디스크 : `folder.snapshots` · `db.snapshots` · `db.activities`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "2bA1qNHludWa",
+              "text": "→ event : `event.agent.acted`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "PaD0tgXvDn86",
+              "text": "→ 상태 : `state.snapshot` · `state.hit`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "jpJdiGrM1fL2",
+              "text": "→ 화면 : <AgentThread> · <ActivityBoard> · <DocumentView> · <TreeView> · <AskCard> · <AnalysisBoard> · <ScrollMap> · <ChangeList> · <MarkerLayer>",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "slXZJ28WoGoS",
+          "text": "`command.document.applyBlocks` 블록으로 고치기",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "73S9L3tO5Cth",
+              "text": "→ contract : `contract.host.executeCommand` · `contract.workbench.agent.activity` · `contract.agent.edit.apply` · `contract.agent.edit.answer` · `contract.workbench.review.save`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "R4OwwwoVgtIi",
+              "text": "→ 디스크 : `db.reviews` · `folder.snapshots` · `db.runs` · `db.activities`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "BxiHscDGSzL1",
+              "text": "→ event : `event.agent.acted` · `event.document.changed` · `event.review.changed` · `event.files.marked`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "a87hF3y02A88",
+              "text": "→ 상태 : `state.hunk` · `state.hit` · `state.lock` · `state.snapshot`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "wwxc99UYE8yA",
+              "text": "→ 화면 : <AgentThread> · <ActivityBoard> · <DocumentView> · <TreeView> · <AskCard> · <AnalysisBoard> · <DocumentTab> · <TopMenuBar> · <ClaimRail> · <ScrollMap> · <ChangeBar> · <OutsideSources> · <HunkButtons> · <ChangeList> · <MarkerLayer>",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "QVsASxqPD9Vp",
+          "text": "`command.document.applyNodes` 줄로 고치기",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "ArNvTGecnsEI",
+              "text": "→ contract : `contract.host.executeCommand` · `contract.workbench.agent.activity` · `contract.agent.edit.apply` · `contract.agent.edit.answer` · `contract.workbench.review.save`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "fT3tP2umHlio",
+              "text": "→ 디스크 : `db.reviews` · `folder.snapshots` · `db.runs` · `db.activities`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "BqciLfV4RdQv",
+              "text": "→ event : `event.agent.acted` · `event.document.changed` · `event.review.changed` · `event.files.marked`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "mCGJGFYCavLH",
+              "text": "→ 상태 : `state.hunk` · `state.lock` · `state.snapshot`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "k85X6u6lrTNf",
+              "text": "→ 화면 : <AgentThread> · <ActivityBoard> · <DocumentView> · <TreeView> · <AskCard> · <AnalysisBoard> · <DocumentTab> · <TopMenuBar> · <ClaimRail> · <ScrollMap> · <ChangeBar> · <OutsideSources> · <HunkButtons>",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "u0M1tetuJVEw",
+          "text": "`command.document.mark` 문서와 원문 위에 짚기",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "6etDZl5FVMeW",
+              "text": "→ contract : `contract.host.executeCommand` · `contract.agent.view.mark` · `contract.agent.view.answerMark`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "3mErPzzHfh1u",
+              "text": "→ 디스크 : `db.runs` · `db.approvals`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "zFuoNWDTeHxK",
+              "text": "→ event : 없음",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "Eyc5jZCB2pZc",
+              "text": "→ 상태 : `state.screenMark`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "SZqN9RwdNGKm",
+              "text": "→ 화면 : <MarkerLayer> · <RendererView> · <ScrollMap>",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "fJamPvYA8DPu",
+          "text": "`command.document.capture` 고친 모습 찍기",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "mS0aKHm42bAq",
+              "text": "→ contract : `contract.host.executeCommand` · `contract.workbench.agent.activity`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "KeyEXOGWUuCH",
+              "text": "→ 디스크 : `folder.images` · `folder.snapshots` · `worker.capture` · `db.activities`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "sUCTcmMYqsdt",
+              "text": "→ event : `event.agent.acted`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "9DB4mG5L9jKz",
+              "text": "→ 상태 : 없음",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "A2cr3LKe8m1M",
+              "text": "→ 화면 : <AgentThread> · <ActivityBoard> · <DocumentView> · <TreeView> · <AskCard> · <AnalysisBoard>",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "gO2R5CjqSJvx",
+          "text": "`command.files.find` 폴더 보기와 문서 찾기",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "1j5CHIScNWrq",
+              "text": "→ contract : `contract.host.executeCommand` · `contract.workbench.agent.activity`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "QeejTRjF6tVQ",
+              "text": "→ 디스크 : `vault.documents` · `folder.snapshots` · `db.sources` · `db.activities`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "yRneebPp5xDD",
+              "text": "→ event : `event.agent.acted`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "RVqf4URpUcv9",
+              "text": "→ 상태 : 없음",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "iM65PB8ZKCZ8",
+              "text": "→ 화면 : <AgentThread> · <ActivityBoard> · <DocumentView> · <TreeView> · <AskCard> · <AnalysisBoard>",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "dUxwYxK9mF72",
+          "text": "`command.workspace.readRules` 작업 폴더의 약속 읽기",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "pmGCwWkzNfI3",
+              "text": "→ contract : `contract.host.executeCommand` · `contract.workbench.agent.activity`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "ObtogI71Fi58",
+              "text": "→ 디스크 : `vault.rules` · `db.activities`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "p4vbTk6ARNe4",
+              "text": "→ event : `event.agent.acted`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "BzMuDLH97RuG",
+              "text": "→ 상태 : 없음",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "rxXPGs0l6zyf",
+              "text": "→ 화면 : <AgentThread> · <ActivityBoard> · <DocumentView> · <TreeView> · <AskCard> · <AnalysisBoard>",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "QcOqEufPksXA",
+      "text": "에이전트 · 웹과 자료",
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000,
+      "children": [
+        {
+          "id": "4kcIa3oW7ukk",
+          "text": "`command.web.search` 웹에서 찾기",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "qvP6gpxKyhes",
+              "text": "→ contract : `contract.host.executeCommand` · `contract.workbench.agent.activity` · `contract.workbench.agent.answer`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "nn0WU0dH8nbe",
+              "text": "→ 디스크 : `worker.web` · `db.approvals` · `db.activities`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "JsLTVspXsysK",
+              "text": "→ event : `event.agent.acted`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "zIseLNQvDT8q",
+              "text": "→ 상태 : `state.ask`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "QdMgKjFxprAK",
+              "text": "→ 화면 : <AgentThread> · <ActivityBoard> · <DocumentView> · <TreeView> · <AskCard> · <AnalysisBoard>",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "bDMEcFEiCRag",
+          "text": "`command.web.read` 웹 페이지 읽기",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "16xWUTSph5zX",
+              "text": "→ contract : `contract.host.executeCommand` · `contract.workbench.agent.activity` · `contract.workbench.agent.answer` · `contract.workbench.source.changed`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "hc9QZcTUUevE",
+              "text": "→ 디스크 : `worker.web` · `folder.sources` · `db.sources` · `db.pieces` · `db.approvals` · `db.activities`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "IgJUuH6SkQVW",
+              "text": "→ event : `event.agent.acted` · `event.sources.changed`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "ML6CyjhxtZ8j",
+              "text": "→ 상태 : `state.ask` · `state.source`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "TPje9dg4OCqQ",
+              "text": "→ 화면 : <AgentThread> · <ActivityBoard> · <DocumentView> · <TreeView> · <AskCard> · <AnalysisBoard> · <SourceCard> · <Composer>",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "Ywq83VRxgvVB",
+          "text": "`command.source.list` 볼 수 있는 자료 받기",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "TSdjIGfPsq3P",
+              "text": "→ contract : `contract.host.executeCommand` · `contract.workbench.agent.activity` · `contract.workbench.source.changed`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "DtJTjXe6BDqG",
+              "text": "→ 디스크 : `db.sources` · `vault.documents` · `db.activities`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "Foi0mzdlzauu",
+              "text": "→ event : `event.agent.acted` · `event.sources.changed`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "lOA8JpV3leG3",
+              "text": "→ 상태 : `state.source`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "Bp3HZXEj3H09",
+              "text": "→ 화면 : <AgentThread> · <ActivityBoard> · <DocumentView> · <TreeView> · <AskCard> · <AnalysisBoard> · <SourceCard> · <Composer>",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "b5aG4vUL2dbI",
+          "text": "`command.source.inspect` 자료 뜯어보기",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "Db8iGQxmWaeQ",
+              "text": "→ contract : `contract.host.executeCommand` · `contract.workbench.agent.activity` · `contract.host.notifyAgent` · `contract.workbench.source.changed`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "ZenMeM85nwkd",
+              "text": "→ 디스크 : `db.tasks` · `db.sources` · `db.pieces` · `folder.images` · `worker.document` · `worker.ocr` · `folder.sources` · `vault.documents` · `db.activities`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "5GSITQ2c2WY3",
+              "text": "→ event : `event.agent.acted` · `event.sources.changed`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "Ujv82CdmIsRK",
+              "text": "→ 상태 : `state.job` · `state.source`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "9cvDPBUGkuky",
+              "text": "→ 화면 : <AgentThread> · <ActivityBoard> · <DocumentView> · <TreeView> · <AskCard> · <AnalysisBoard> · <SourceCard> · <Composer>",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "FaLGrWncnHKh",
+          "text": "`command.source.split` 한 파일을 여러 자료로 나누기",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "uypJgZFm1PWn",
+              "text": "→ contract : `contract.host.executeCommand` · `contract.workbench.agent.activity` · `contract.workbench.source.changed`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "AjGUdCIixXjX",
+              "text": "→ 디스크 : `db.sources` · `db.activities`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "reGQIJonwj1t",
+              "text": "→ event : `event.agent.acted` · `event.sources.changed`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "0s3oJ4W74e52",
+              "text": "→ 상태 : `state.source`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "J2fpI91kVTb5",
+              "text": "→ 화면 : <AgentThread> · <ActivityBoard> · <DocumentView> · <TreeView> · <AskCard> · <AnalysisBoard> · <SourceCard> · <Composer>",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "3BsDy2kXvOOO",
+          "text": "`command.source.saveCard` 자료 카드 맡기기",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "ezh2A5BZq7Ef",
+              "text": "→ contract : `contract.host.executeCommand` · `contract.workbench.agent.activity` · `contract.workbench.source.changed`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "kFFVQH6ek3ta",
+              "text": "→ 디스크 : `db.sources` · `db.activities`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "5HlTfwa1p564",
+              "text": "→ event : `event.agent.acted` · `event.sources.changed`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "BxA0B3AN9ocx",
+              "text": "→ 상태 : 없음",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "p7qzOnS5wSwg",
+              "text": "→ 화면 : <AgentThread> · <ActivityBoard> · <DocumentView> · <TreeView> · <AskCard> · <AnalysisBoard> · <SourceCard> · <Composer>",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "YXjR55zVgbR0",
+          "text": "`command.source.search` 자료에서 찾기",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "UWLDQ01Ynf3b",
+              "text": "→ contract : `contract.host.executeCommand` · `contract.workbench.agent.activity`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "QapLu3fumjfK",
+              "text": "→ 디스크 : `db.pieces` · `db.searches` · `db.activities`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "pdQwj84rpIoA",
+              "text": "→ event : `event.agent.acted`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "ZvMgeR7pd7gB",
+              "text": "→ 상태 : 없음",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "WEQhkGS0hWfJ",
+              "text": "→ 화면 : <AgentThread> · <ActivityBoard> · <DocumentView> · <TreeView> · <AskCard> · <AnalysisBoard>",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "OnuoE3ndq9p3",
+          "text": "`command.source.read` 원문 열어 읽기",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "YZjZbXIHAqCW",
+              "text": "→ contract : `contract.host.executeCommand` · `contract.workbench.agent.activity`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "LhOUyADyDfsZ",
+              "text": "→ 디스크 : `db.viewings` · `db.pieces` · `folder.sources` · `folder.images` · `db.activities`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "UGuMfxVbeLOI",
+              "text": "→ event : `event.agent.acted`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "G0UqpGnKlWIq",
+              "text": "→ 상태 : 없음",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "vcFnIyovlVID",
+              "text": "→ 화면 : <AgentThread> · <ActivityBoard> · <DocumentView> · <TreeView> · <AskCard> · <AnalysisBoard>",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "2QGdhBPskObR",
+          "text": "`command.source.capture` 원문의 한 부분을 그림으로 받기",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "J3SXtia5mKOo",
+              "text": "→ contract : `contract.host.executeCommand` · `contract.workbench.agent.activity`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "dDzyxfPJ9v50",
+              "text": "→ 디스크 : `folder.images` · `worker.document` · `folder.sources` · `vault.documents` · `db.activities`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "UpYytpPMTRLp",
+              "text": "→ event : `event.agent.acted`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "krak1IqWdBvt",
+              "text": "→ 상태 : 없음",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "f9GJwxT8v4a2",
+              "text": "→ 화면 : <AgentThread> · <ActivityBoard> · <DocumentView> · <TreeView> · <AskCard> · <AnalysisBoard>",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "zP7I7n3MBjcD",
+          "text": "`command.source.saveText` 직접 읽은 글 맡기기",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "pNGAV5IQSnub",
+              "text": "→ contract : `contract.host.executeCommand` · `contract.workbench.agent.activity` · `contract.workbench.source.changed`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "kEv0TOXKkfja",
+              "text": "→ 디스크 : `db.pieces` · `db.activities`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "0WeebA8c0Ov6",
+              "text": "→ event : `event.agent.acted` · `event.sources.changed`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "D6wAHyw3M0BR",
+              "text": "→ 상태 : 없음",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "id0MmkF6JRJN",
+              "text": "→ 화면 : <AgentThread> · <ActivityBoard> · <DocumentView> · <TreeView> · <AskCard> · <AnalysisBoard> · <SourceCard> · <Composer>",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "MazDTuNcdI68",
+          "text": "`command.job.read` 맡긴 일에서 나온 것 받기",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "pScVw25LtDPZ",
+              "text": "→ contract : `contract.host.executeCommand` · `contract.workbench.agent.activity`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "Eo9fpNrcRvE4",
+              "text": "→ 디스크 : `db.tasks` · `folder.images` · `db.activities`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "d5mwZ4IcuYIO",
+              "text": "→ event : `event.agent.acted`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "9KL3Tc2e5MG0",
+              "text": "→ 상태 : 없음",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "5nYHjhhJFyji",
+              "text": "→ 화면 : <AgentThread> · <ActivityBoard> · <DocumentView> · <TreeView> · <AskCard> · <AnalysisBoard>",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bBDUls03qYW8",
+      "text": "에이전트 · 마킹과 판정",
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000,
+      "children": [
+        {
+          "id": "HQFoLQA2Oi28",
+          "text": "`command.marks.listSets` 남아 있는 마킹 벌 보기",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "Dr1ZXm1fP2ag",
+              "text": "→ contract : `contract.host.executeCommand` · `contract.workbench.agent.activity`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "va8LBEtCEVLS",
+              "text": "→ 디스크 : `db.mark_sets` · `db.activities`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "8NEG6hTFI0Xb",
+              "text": "→ event : `event.agent.acted`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "NuiCPGH30ecq",
+              "text": "→ 상태 : 없음",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "RQ8jeTuInIku",
+              "text": "→ 화면 : <AgentThread> · <ActivityBoard> · <DocumentView> · <TreeView> · <AskCard> · <AnalysisBoard>",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "9dGB2trSG3Qt",
+          "text": "`command.marks.createSet` 마킹 벌 만들기",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "mAJNVDBRxMeM",
+              "text": "→ contract : `contract.host.executeCommand` · `contract.workbench.agent.activity` · `contract.workbench.source.changed`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "ilgCoKzY0Gbi",
+              "text": "→ 디스크 : `db.mark_sets` · `db.activities`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "mnFxUaPRBPy0",
+              "text": "→ event : `event.agent.acted` · `event.marks.changed`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "EvyY1PAF6QTQ",
+              "text": "→ 상태 : 없음",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "HMYBYvKwNgtF",
+              "text": "→ 화면 : <AgentThread> · <ActivityBoard> · <DocumentView> · <TreeView> · <AskCard> · <AnalysisBoard> · <RendererView> · <SourceBar> · <MarkLegend>",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "n0JHxMp2q43y",
+          "text": "`command.marks.updateSet` 이름표 고치기",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "QXRd53xz91yn",
+              "text": "→ contract : `contract.host.executeCommand` · `contract.workbench.agent.activity` · `contract.workbench.source.changed`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "DuADYMKjF39O",
+              "text": "→ 디스크 : `db.mark_sets` · `db.activities`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "Tg5yL3zu0uAg",
+              "text": "→ event : `event.agent.acted` · `event.marks.changed`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "ycG6RFJiJw3t",
+              "text": "→ 상태 : 없음",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "qbpcZcGt59op",
+              "text": "→ 화면 : <AgentThread> · <ActivityBoard> · <DocumentView> · <TreeView> · <AskCard> · <AnalysisBoard> · <RendererView> · <SourceBar> · <MarkLegend>",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "IDA8JGkC4s7Z",
+          "text": "`command.marks.add` 마킹 맡기기",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "mYOKULAbdCbj",
+              "text": "→ contract : `contract.host.executeCommand` · `contract.workbench.agent.activity` · `contract.workbench.source.changed`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "rZ7Kb9WPEjwI",
+              "text": "→ 디스크 : `db.marks` · `folder.images` · `db.viewings` · `db.mark_sets` · `db.pieces` · `db.activities`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "A6Eg3jM4KKlT",
+              "text": "→ event : `event.agent.acted` · `event.marks.changed` · `event.files.marked`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "juOypp5tgYiL",
+              "text": "→ 상태 : `state.mark` · `state.screenMark`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "iX5W3NOrV96B",
+              "text": "→ 화면 : <AgentThread> · <ActivityBoard> · <DocumentView> · <TreeView> · <AskCard> · <AnalysisBoard> · <RendererView> · <SourceBar> · <MarkLegend> · <DocumentTab> · <OutsideSources> · <MarkerLayer> · <ScrollMap>",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "zwXlDUmg1qlJ",
+          "text": "`command.marks.link` 잇고 무게 정하기",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "2NMZWLDShAiV",
+              "text": "→ contract : `contract.host.executeCommand` · `contract.workbench.agent.activity` · `contract.workbench.source.changed`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "qQXb85IVmlyj",
+              "text": "→ 디스크 : `db.links` · `db.marks` · `db.activities`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "hUIul2CTnVPe",
+              "text": "→ event : `event.agent.acted` · `event.links.changed`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "eUGCNykyhrkm",
+              "text": "→ 상태 : 없음",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "CuUGreyDWOwV",
+              "text": "→ 화면 : <AgentThread> · <ActivityBoard> · <DocumentView> · <TreeView> · <AskCard> · <AnalysisBoard> · <ClaimRail> · <EvidenceBadge> · <RendererView>",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "rdBXSeGTn2vb",
+          "text": "`command.cards.save` 발췌 카드 맡기기",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "26xdZnn8xtw2",
+              "text": "→ contract : `contract.host.executeCommand` · `contract.workbench.agent.activity` · `contract.workbench.source.changed`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "xp8fUpDA1wvl",
+              "text": "→ 디스크 : `db.cards` · `db.links` · `db.marks` · `db.activities`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "VH48xkzX8tId",
+              "text": "→ event : `event.agent.acted` · `event.links.changed`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "QLqhbqbhmufS",
+              "text": "→ 상태 : 없음",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "lkD8buGxIcAo",
+              "text": "→ 화면 : <AgentThread> · <ActivityBoard> · <DocumentView> · <TreeView> · <AskCard> · <AnalysisBoard> · <ClaimRail> · <EvidenceBadge> · <RendererView>",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "fcyARuUXwVPD",
+          "text": "`command.claims.save` 주장 맡기기",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "DpfVGCKbTUkG",
+              "text": "→ contract : `contract.host.executeCommand` · `contract.workbench.agent.activity` · `contract.workbench.source.changed`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "w3aHNTwJ5hqR",
+              "text": "→ 디스크 : `db.claims` · `db.activities`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "oaH3MrqDMF73",
+              "text": "→ event : `event.agent.acted` · `event.links.changed`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "cxGxwTL8AMXV",
+              "text": "→ 상태 : `state.claim`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "MjhMJqhekhoi",
+              "text": "→ 화면 : <AgentThread> · <ActivityBoard> · <DocumentView> · <TreeView> · <AskCard> · <AnalysisBoard> · <ClaimRail> · <EvidenceBadge> · <RendererView>",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "tB8hADrnH88r",
+          "text": "`command.verdict.save` 판정 맡기기",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "74LFuJDfjf2w",
+              "text": "→ contract : `contract.host.executeCommand` · `contract.workbench.agent.activity` · `contract.workbench.source.changed`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "Q1dvK4KOl7KD",
+              "text": "→ 디스크 : `db.verdicts` · `db.viewings` · `db.marks` · `db.claims` · `db.links` · `db.activities`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "EHtEtwUS08PB",
+              "text": "→ event : `event.agent.acted` · `event.links.changed`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "OivIeRf6n9Ns",
+              "text": "→ 상태 : `state.claim`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "kvdf9xvmjTXN",
+              "text": "→ 화면 : <AgentThread> · <ActivityBoard> · <DocumentView> · <TreeView> · <AskCard> · <AnalysisBoard> · <ClaimRail> · <EvidenceBadge> · <RendererView>",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OB8sgojpsUNd",
+      "text": "에이전트 · 평가와 일",
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000,
+      "children": [
+        {
+          "id": "OaeaV2tOhpIr",
+          "text": "`command.compare.list` 견줄 수 있는 방법 묻기",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "2WOmv9M6cb8F",
+              "text": "→ contract : `contract.host.executeCommand` · `contract.workbench.agent.activity`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "lQha9Pirg6sp",
+              "text": "→ 디스크 : `app.registry` · `db.activities`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "obFu5Pj8kpd4",
+              "text": "→ event : `event.agent.acted`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "L0aqEabp8Db4",
+              "text": "→ 상태 : 없음",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "qyV3a3OulkFP",
+              "text": "→ 화면 : <AgentThread> · <ActivityBoard> · <DocumentView> · <TreeView> · <AskCard> · <AnalysisBoard>",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "22vLUvQ3qWh9",
+          "text": "`command.compare.run` 견주기",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "ifbKQPTOHiFz",
+              "text": "→ contract : `contract.host.executeCommand` · `contract.workbench.agent.activity`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "KA4RKRbxMxKC",
+              "text": "→ 디스크 : `folder.snapshots` · `db.reviews` · `db.claims` · `db.verdicts` · `db.links` · `db.searches` · `db.activities`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "L4Fuy2zIDYY3",
+              "text": "→ event : `event.agent.acted`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "86roMJoFDMtP",
+              "text": "→ 상태 : `state.evaluation`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "NhJ1FtdS8mu0",
+              "text": "→ 화면 : <AgentThread> · <ActivityBoard> · <DocumentView> · <TreeView> · <AskCard> · <AnalysisBoard> · <EvaluationCard>",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "zsFmOMJXKGbz",
+          "text": "`command.evaluation.save` 평가와 결과 맡기기",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "KmSdWzui1YMx",
+              "text": "→ contract : `contract.host.executeCommand` · `contract.workbench.agent.activity`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "A53vNGYOd67a",
+              "text": "→ 디스크 : `db.evaluations` · `db.activities`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "M3qLOgET16KF",
+              "text": "→ event : `event.agent.acted`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "p3bxJlJT89B6",
+              "text": "→ 상태 : `state.evaluation`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "5jiAOSjZRjfk",
+              "text": "→ 화면 : <AgentThread> · <ActivityBoard> · <DocumentView> · <TreeView> · <AskCard> · <AnalysisBoard> · <EvaluationCard>",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "Qv3JjRwywnFa",
+          "text": "`command.task.save` 진행 적어 두기",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "BTG2mf1qerBZ",
+              "text": "→ contract : `contract.host.executeCommand` · `contract.workbench.agent.activity`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "RNH0QadiMuwX",
+              "text": "→ 디스크 : `db.runs` · `db.activities`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "lB54kkUafT9t",
+              "text": "→ event : `event.agent.acted`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "o5mv2kzwFsKT",
+              "text": "→ 상태 : 없음",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "0hTidyem7teP",
+              "text": "→ 화면 : <AgentThread> · <ActivityBoard> · <DocumentView> · <TreeView> · <AskCard> · <AnalysisBoard>",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "iTRG3XhU0KTM",
+          "text": "`command.task.read` 남겨 둔 진행 받기",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "Nf558HbdxvI9",
+              "text": "→ contract : `contract.host.executeCommand` · `contract.workbench.agent.activity`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "4677J0ctvCHU",
+              "text": "→ 디스크 : `db.runs` · `db.tasks` · `folder.snapshots` · `db.snapshots` · `db.activities`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "x3aNLctuUqRN",
+              "text": "→ event : `event.agent.acted`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "6nGuFpsZXPiU",
+              "text": "→ 상태 : 없음",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "autHstqPOyHb",
+              "text": "→ 화면 : <AgentThread> · <ActivityBoard> · <DocumentView> · <TreeView> · <AskCard> · <AnalysisBoard>",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "cCi5eiCppof5",
+          "text": "`command.task.finish` 끝내도 되는지 묻기",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "9KnzAbVsYlvB",
+              "text": "→ contract : `contract.host.executeCommand` · `contract.workbench.agent.activity`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "PBDoOvWqtgRz",
+              "text": "→ 디스크 : `db.runs` · `db.tasks` · `db.claims` · `db.verdicts` · `db.evaluations` · `db.reviews` · `db.activities`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "AYEO81Ay40Vq",
+              "text": "→ event : `event.agent.acted`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "yll9wtwAnU2G",
+              "text": "→ 상태 : `state.task`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "WaQXfUM5cbHW",
+              "text": "→ 화면 : <AgentThread> · <ActivityBoard> · <DocumentView> · <TreeView> · <AskCard> · <AnalysisBoard> · <Composer>",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "bSsli4wWH2xz",
+          "text": "`command.agent.askUser` 사람에게 묻기",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "BoP1dcRIhnqc",
+              "text": "→ contract : `contract.host.executeCommand` · `contract.workbench.agent.activity` · `contract.workbench.agent.answer`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "uijkUnyGW5Gm",
+              "text": "→ 디스크 : `db.approvals` · `db.activities`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "d9tJA9VgXK6R",
+              "text": "→ event : `event.agent.acted`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "n0E3Z1PSb5Dy",
+              "text": "→ 상태 : `state.ask` · `state.task`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "Q1s5pTrNQu8f",
+              "text": "→ 화면 : <AgentThread> · <ActivityBoard> · <DocumentView> · <TreeView> · <AskCard> · <AnalysisBoard> · <Composer>",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "fasWUgZKX1Cb",
+          "text": "`command.agent.spawn` 보조에게 맡기기",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "ttvjx6LD6BsY",
+              "text": "→ contract : `contract.host.executeCommand` · `contract.workbench.agent.activity`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "gpOmHJ6bTYt9",
+              "text": "→ 디스크 : `db.runs` · `db.activities`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "zhz6Euogzun1",
+              "text": "→ event : `event.agent.acted`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "xWD2J0HCTqap",
+              "text": "→ 상태 : `state.agent`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "RumLV8lBtL2j",
+              "text": "→ 화면 : <AgentThread> · <ActivityBoard> · <DocumentView> · <TreeView> · <AskCard> · <AnalysisBoard>",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oqwJCrLRZ7Fr",
+      "text": "에이전트 · 본보기",
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000,
+      "children": [
+        {
+          "id": "cL8NGqX3yPzx",
+          "text": "`command.reference.look` 본보기 보기",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "wUkJ0xZsJFht",
+              "text": "→ contract : `contract.host.executeCommand` · `contract.workbench.agent.activity` · `contract.workbench.source.changed`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "RMDEFnPme3zJ",
+              "text": "→ 디스크 : `folder.sources` · `folder.images` · `worker.document` · `worker.web` · `worker.capture` · `db.activities`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "omtq8HyyCQw7",
+              "text": "→ event : `event.agent.acted` · `event.sources.changed`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "WDPT945xlXry",
+              "text": "→ 상태 : `state.source`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "aHEJm4mZMqhN",
+              "text": "→ 화면 : <AgentThread> · <ActivityBoard> · <DocumentView> · <TreeView> · <AskCard> · <AnalysisBoard> · <SourceCard> · <Composer>",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "EVJSgKwNurrU",
+          "text": "`command.reference.saveSummary` 본보기 정리 맡기기",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "50MZURp1uJZs",
+              "text": "→ contract : `contract.host.executeCommand` · `contract.workbench.agent.activity` · `contract.workbench.source.changed`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "hw4AoUFl9NUj",
+              "text": "→ 디스크 : `db.sources` · `db.activities`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "YllFL1sRc092",
+              "text": "→ event : `event.agent.acted` · `event.sources.changed`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "aRnK9rXpP07H",
+              "text": "→ 상태 : 없음",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "snOOva6ijyVI",
+              "text": "→ 화면 : <AgentThread> · <ActivityBoard> · <DocumentView> · <TreeView> · <AskCard> · <AnalysisBoard> · <SourceCard> · <Composer>",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5pmNS1Am1dfp",
+      "text": "사람 · 자료 남기기",
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000,
+      "children": [
+        {
+          "id": "0evT4EW8nsNM",
+          "text": "`command.source.keep` 스크랩으로 남기기",
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "sHbC4wK3JXhf",
+              "text": "→ contract : `contract.workbench.source.keep`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "rlCjKaJMBLQm",
+              "text": "→ 디스크 : `vault.scraps` · `vault.attachments` · `folder.sources`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "RbBFHquSKWQZ",
+              "text": "→ event : `event.files.changed` · `event.files.marked`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "YbOaP70kFrd0",
+              "text": "→ 상태 : 없음",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "GdMKgDQ8oBpn",
+              "text": "→ 화면 : <TreeView> · <DocumentView> · <DocumentTab> · <OutsideSources>",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "defaultView": "bullets",
+  "createdAt": 1798070400000,
+  "updatedAt": 1798070400000
+}

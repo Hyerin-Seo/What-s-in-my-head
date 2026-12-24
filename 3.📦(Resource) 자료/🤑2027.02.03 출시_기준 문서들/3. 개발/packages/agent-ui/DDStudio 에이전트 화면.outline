@@ -1,0 +1,466 @@
+{
+  "version": "1.0.0",
+  "id": "rRPzJhvc6KRL",
+  "title": "DDStudio 에이전트 화면",
+  "rootNodes": [
+    {
+      "id": "7PVEjYQlUnA3",
+      "text": "DDStudio 에이전트 화면 (agent-ui — type: headless + ui)",
+      "children": [
+        {
+          "id": "eRDtegcEeBhd",
+          "text": "1. 설계 원칙과 경계",
+          "children": [
+            {
+              "id": "AQPzraEm6oHu",
+              "text": "역할 경계 : 대화 · 승인 바 · 작업 현황 화면. 에이전트 실행은 앱이 넘긴 포트로만",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "brUcLtj1NsOr",
+              "text": "층 구조 : headless(상태 · 명령, 화면을 모름) ↔ ui(React, 보여 주고 명령 전달만)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "NRXBnuEWkBqj",
+              "text": "agent-runtime을 직접 import하지 않음 — 같은 모양의 포트를 앱이 연결",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "lBvUQyyqEojJ",
+              "text": "문구는 locales(ko · en)에서만",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1797957159246,
+          "updatedAt": 1797957159246
+        },
+        {
+          "id": "8jrkyAT2nj5c",
+          "text": "2. 설치할 패키지 목록",
+          "children": [
+            {
+              "id": "MghQHlyKCMVA",
+              "text": "1단계 (선택 확정)",
+              "children": [
+                {
+                  "id": "tkQ6eMjBDOVH",
+                  "text": "@assistant-ui/react (0.15.45, MIT) — 대화 화면 primitive · 외부 상태 연결. 0.x 버전이므로 ui 안에 격리",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797957159246,
+                  "updatedAt": 1797957159246
+                },
+                {
+                  "id": "oWQKLx2EZfaA",
+                  "text": "lucide-react (1.95.0, ISC) — 아이콘",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798024948526,
+                  "updatedAt": 1798024948526
+                },
+                {
+                  "id": "vwJu0Y85qbUL",
+                  "text": "@assistant-ui/react-streamdown (0.3.26, MIT) — 답변의 Markdown 표시. ui 안에 격리",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798025379935,
+                  "updatedAt": 1798025379935
+                },
+                {
+                  "id": "pDoJzvsbgR1J",
+                  "text": "@streamdown/cjk (1.0.8, Apache-2.0) — 한글 조사가 붙은 굵은 글씨 · 물결표 처리",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798025379935,
+                  "updatedAt": 1798025379935
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "kZIO1PD0txZg",
+              "text": "화면 : design-kit (workspace:*)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "0pHd0kgg3LZE",
+              "text": "제외 : ai-elements, @copilotkit/react-core, use-stick-to-bottom",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "tAv0qk3T6RqF",
+              "text": "주의 : Assistant Cloud는 선택 유료 서비스라 연결하지 않음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "bf4L4hrADG5K",
+              "text": "개발 · 검증 도구 (devDependencies)",
+              "children": [
+                {
+                  "id": "agFKsZJfIKJR",
+                  "text": "필수 : typescript, vitest, eslint, eslint-plugin-boundaries, typescript-eslint, @types/node",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797957159246,
+                  "updatedAt": 1797957159246
+                },
+                {
+                  "id": "9rqBFKRVDjLu",
+                  "text": "dev:page · 화면 테스트 : vite, @vitejs/plugin-react, react, react-dom, playwright, @vitest/browser-playwright, dev-book · design-kit (workspace:*)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797957159246,
+                  "updatedAt": 1797957159246
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "OmQar5bGYYLB",
+              "text": "없는 패키지 : @assistant-ui/acp는 npm에 없음 (2026-12-23 확인). ACP는 agent-runtime에서 연결",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798024948526,
+              "updatedAt": 1798024948526
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1797957159246,
+          "updatedAt": 1797957159246
+        },
+        {
+          "id": "QNrWnNuDAvLk",
+          "text": "3. 컴포넌트와 코어 기능 (src)",
+          "children": [
+            {
+              "id": "USfkYEqcOdfM",
+              "text": "headless/conversation : 메시지 갈래 · 실행 상태(idle · running · awaiting-approval) · 승인 대기 · 도구 기록 · 대기 줄",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1798024948526
+            },
+            {
+              "id": "KGBdUimPNQEB",
+              "text": "명령 : send · submit · cancel · approve · reject · regenerate · edit · showBranch · sendQueuedNow · removeQueued",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1798024948526
+            },
+            {
+              "id": "MMYF9cdm0R1S",
+              "text": "ui/AgentThread : 메시지 목록 · 스트리밍 · 도구 카드 · 생각 접기 · 인용 · 추천 질문 · 복사/고치기/다시 만들기/평가/읽기/내보내기 · 답변 오가기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1798024948526
+            },
+            {
+              "id": "DVuGqsrL6e39",
+              "text": "ui/Composer : 입력 · 보내기 · 멈추기 · 파일 첨부 · / 명령 · @ 언급 · 받아쓰기 · 대기 줄",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1798024948526
+            },
+            {
+              "id": "jX7SdzbeMyBD",
+              "text": "ui/ApprovalBar : 변경 요약 · 한 번 허용 · 거절",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "w4WqwusOBMvi",
+              "text": "ui/TaskPanel : 실행한 도구와 결과",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "NMIjVFCT4wOa",
+              "text": "headless/conversationList : 여러 대화 — 새로 만들기 · 열기 · 이름 · 보관 · 지우기. 안 보는 대화도 계속 실행",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798024948526,
+              "updatedAt": 1798024948526
+            },
+            {
+              "id": "8FL3eiZF5QrW",
+              "text": "ui/ConversationListPanel : 대화 목록과 실행 중 · 승인 대기 표시",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798024948526,
+              "updatedAt": 1798024948526
+            },
+            {
+              "id": "HhIsz6RE5JvB",
+              "text": "ui/AgentModal : 구석에 뜨는 대화창",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798024948526,
+              "updatedAt": 1798024948526
+            },
+            {
+              "id": "nFHETO2ItoZu",
+              "text": "ui/Markdown : 답변의 표 · 코드(복사) · 목록 · 링크. 웹 그림은 불러오지 않고 링크로. 코드 색 · 수식 · mermaid는 없음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798025379935,
+              "updatedAt": 1798025379935
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1797957159246,
+          "updatedAt": 1797957159246
+        },
+        {
+          "id": "RaLdn9do83Wn",
+          "text": "4. 테스트 자동화",
+          "children": [
+            {
+              "id": "wWqFKqELkGxG",
+              "text": "Node : 화면 없이 모든 명령 시험 (스트리밍 합치기 · 취소 · 승인 · 늦은 이벤트 무시)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "uDE8IyQCcfdh",
+              "text": "Chromium : 입력 → 스트리밍 → 승인 → 완료 흐름, 키보드 조작, ko/en 전환",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "tVlI9hAZkh0m",
+              "text": "경계 : headless에서 React · @assistant-ui import 차단",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "i3q2etcByJbC",
+              "text": "스토리북 시험 : 화면의 시험 37개를 Chromium 테스트가 그대로 실행",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798024948526,
+              "updatedAt": 1798025379935
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1797957159246,
+          "updatedAt": 1797957159246
+        },
+        {
+          "id": "GaZ0xS8VOKHJ",
+          "text": "5. Storybook (dev:page)",
+          "children": [
+            {
+              "id": "W3MGsEl3BTYt",
+              "text": "소개 : 역할과 구성",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798024948526,
+              "updatedAt": 1798024948526
+            },
+            {
+              "id": "c82t3eVcigL4",
+              "text": "대화 : Chat Playground · States",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798024948526,
+              "updatedAt": 1798024948526
+            },
+            {
+              "id": "O5lnDsSwOJk7",
+              "text": "기능 묶음 14쪽 : Thread · Message · Markdown · Composer · ActionBar · BranchPicker · ThreadList · ChainOfThought · SelectionToolbar · Attachment · Suggestion · Queue · AssistantModal · Runtime",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798024948526,
+              "updatedAt": 1798025379935
+            },
+            {
+              "id": "Ee0shCpgUTmU",
+              "text": "쪽마다 : 하는 일 · 못 하는 일 · 부르는 이름 · 원래 이름 · 직접 써 보기 · 시험",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798024948526,
+              "updatedAt": 1798024948526
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1797957159246,
+          "updatedAt": 1797957159246
+        },
+        {
+          "id": "ZSQgK0wbSF4q",
+          "text": "6. 구현 결과",
+          "children": [
+            {
+              "id": "a1UT8NmIXIeX",
+              "text": "코드 : packages/agent-ui/ · 사용법은 README.md",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797959257432,
+              "updatedAt": 1797959257432
+            },
+            {
+              "id": "UJpo5PEjTDHD",
+              "text": "통과한 검사 (2026-12-23) : 테스트 34개 · typecheck · lint · 저장소 규칙 · 스토리북 화면과 콘솔 오류 확인",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797959257432,
+              "updatedAt": 1798025379935
+            },
+            {
+              "id": "Y8VCWWWFuslP",
+              "text": "스토리북 : 17쪽",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797959257432,
+              "updatedAt": 1798025379935
+            },
+            {
+              "id": "pCIM84bQR17a",
+              "text": "남은 일 : agent-runtime이 첨부 · 인용 · 생각 · 되돌리기(rewound)를 받도록 넓히기, 앱에서 저장 연결, 승인에 \"항상 허용\", inline AI, agent-voice",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798024948526,
+              "updatedAt": 1798024948526
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1797959257432,
+          "updatedAt": 1797959257432
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "bullet",
+      "isCompleted": false,
+      "createdAt": 1797957159246,
+      "updatedAt": 1797957159246
+    }
+  ]
+}

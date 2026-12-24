@@ -1,0 +1,1107 @@
+{
+  "version": "1.0.0",
+  "id": "hm9VBKEUGYTC",
+  "title": "DDStudio 버전 관리",
+  "rootNodes": [
+    {
+      "id": "1wXJ2OgKUIZC",
+      "text": "DDStudio 버전 관리 (version-control — type: engine, 비-Git 경량 체크포인트 중심)",
+      "children": [
+        {
+          "id": "NDOGHDbsbbO3",
+          "text": "1. 설계 원칙과 경계 (2-kernel engine 규약)",
+          "children": [
+            {
+              "id": "QVCLNZb1g0Cr",
+              "text": "핵심 방향 : 코드/Git 저장소 강제가 아닌 범용 문서·아웃라인·폴더·에이전트 작업용 경량 체크포인트 · 다층 Diff · 3-Way 병합 · 복원 엔진",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797956132434,
+              "updatedAt": 1797956132434
+            },
+            {
+              "id": "aVwfabbYdAfn",
+              "text": "무거운 Git 배제 : 1단계는 외부 Git 바이너리(dugite 등) 및 install.json 없이 순수 Node/JS + Content-Addressable 스냅샷으로 가볍게 구현",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797956132434,
+              "updatedAt": 1797956132434
+            },
+            {
+              "id": "JBhaS91brpFu",
+              "text": "층 구조 : index(엔진 입구) · react(화면) · node(디스크 저장) → review(형식 고르기 · 결정) · apply(병합 · 반영) · checkpoints(저장 · 복원) → formats(형식마다 하나, 서로 모름) · contract(공통 모양) → adapter(diff · node-diff3 · yaml · @noble/hashes · 디스크 저장소)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797956132434,
+              "updatedAt": 1798029736908
+            },
+            {
+              "id": "LhhLk2IeW6Kt",
+              "text": "패키지 간 분리 : filesystem · local-store · editor-markdown을 직접 import하지 않고, 앱이 WorkspaceHost(파일) · CheckpointStorage(저장) · renderMarkdown(문서 그리기)으로 연결",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797956132434,
+              "updatedAt": 1798009937900
+            },
+            {
+              "id": "CgQ4I7vd5gJ1",
+              "text": "참고 설계 사상 : Cline(작업 단위 체크포인트), Jujutsu(변경 중심 모델), GitButler(사이드카 · 부분 선택 적용)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797956132434,
+              "updatedAt": 1797956132434
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1797956132434,
+          "updatedAt": 1797956132434
+        },
+        {
+          "id": "93FmJ99N9RmK",
+          "text": "2. 설치할 패키지 목록 (1단계 경량 스펙 + 2단계 스펙업)",
+          "children": [
+            {
+              "id": "oPVix7z6CQTr",
+              "text": "1단계 : 비-Git 경량 체크포인트 · 다층 Diff (초기 확정)",
+              "children": [
+                {
+                  "id": "xWxr3L5JB1wf",
+                  "text": "diff (9.0.0, BSD-3-Clause) — 줄(Line) · 단어(Word) · 글자(Char) 단위 텍스트/Markdown Diff 및 패치 생성 (아웃라인 검증 완료)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797956132434,
+                  "updatedAt": 1797956132434
+                },
+                {
+                  "id": "9ozTcnq8lKIL",
+                  "text": "node-diff3 (4.0.0, MIT) — Base / Local / External(Agent) 3-Way 병합 및 충돌 블록 검출 (아웃라인 검증 완료)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797956132434,
+                  "updatedAt": 1797956132434
+                },
+                {
+                  "id": "j6LgVEge3H36",
+                  "text": "(뺌, 2026-12-23) microdiff (1.6.0, MIT) — 배열 앞에 하나만 넣어도 뒤가 모두 바뀐 것으로 나와, 항목을 이어 견주는 formats/json으로 대신함",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797956132434,
+                  "updatedAt": 1798029736908
+                },
+                {
+                  "id": "r9p5Yc1VGFta",
+                  "text": "@noble/hashes (2.5.1, MIT) — SHA-256. 브라우저에서도 같은 해시를 쓰려고 node:crypto 대신 씀 · 압축은 Node 내장 node:zlib",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797956132434,
+                  "updatedAt": 1798009937900
+                },
+                {
+                  "id": "OCAmxqfNStT0",
+                  "text": "yaml (2.9.1, ISC) — 문서 속성 읽기 (@types/diff는 diff에 타입이 들어 있어 뺌)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797956132434,
+                  "updatedAt": 1798009937900
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797956132434,
+              "updatedAt": 1797956132434
+            },
+            {
+              "id": "2S8QU5yFbmcT",
+              "text": "화면 연동 · 기존 보유 패키지 (UI 또는 editor-markdown 경계에서 조합)",
+              "children": [
+                {
+                  "id": "yqDtGZZWROEg",
+                  "text": "@pierre/diffs (1.7.3, Apache-2.0) — 원문 비교 화면(SourceBody.tsx)에서 씀 (NOTICE 고지 필수)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797956132434,
+                  "updatedAt": 1798009937900
+                },
+                {
+                  "id": "dGmri99k9cej",
+                  "text": "prosemirror-changeset (2.4.7, MIT) · @handlewithcare/prosemirror-suggest-changes (0.1.8, MIT) — editor-markdown에 기설치됨, 리치 문서 뷰 Diff 연동",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797956132434,
+                  "updatedAt": 1797956132434
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797956132434,
+              "updatedAt": 1797956132434
+            },
+            {
+              "id": "U603FsOw6NNR",
+              "text": "2단계 : 스펙업 확장 후보 (대용량 트리 · 외부 Git 어댑터)",
+              "children": [
+                {
+                  "id": "21CdpnZuPhul",
+                  "text": "jsondiffpatch (0.7.7, MIT) — 배열 이동(move) 및 텍스트 내부 패치까지 포함한 정밀 JSON/아웃라인 노드 Diff 필요 시",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797956132434,
+                  "updatedAt": 1797956132434
+                },
+                {
+                  "id": "1OuvYobfr2Xl",
+                  "text": "Git 어댑터 (추후 실제 Git 저장소 지원 필요 시만 추가) : isomorphic-git (순수 JS) 또는 dugite (내장 Git 바이너리 + install.json)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797956132434,
+                  "updatedAt": 1797956132434
+                },
+                {
+                  "id": "2WlPs063WXx1",
+                  "text": "문서 CRDT 이력 연동 : yjs (기설치) 또는 loro-crdt 스냅샷 연동",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797956132434,
+                  "updatedAt": 1797956132434
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797956132434,
+              "updatedAt": 1797956132434
+            },
+            {
+              "id": "HDd9e5RHi35V",
+              "text": "개발 · 검증 도구 (devDependencies)",
+              "children": [
+                {
+                  "id": "XwREbzg3ZwRr",
+                  "text": "필수 : typescript, vitest, eslint, eslint-plugin-boundaries",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797956132434,
+                  "updatedAt": 1797956132434
+                },
+                {
+                  "id": "HN5ohM0z2rDa",
+                  "text": "dev:page Diff 콘솔용 (dev/ 전용) : vite, @vitejs/plugin-react, design-kit (workspace:*)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797956132434,
+                  "updatedAt": 1797956132434
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797956132434,
+              "updatedAt": 1797956132434
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1797956132434,
+          "updatedAt": 1797956132434
+        },
+        {
+          "id": "yjYMthhkn63f",
+          "text": "3. 표시 · 계산해야 할 Diff 전체 리스트 (7대 범주)",
+          "children": [
+            {
+              "id": "cSyYekjfh8XO",
+              "text": "① 폴더 · 워크스페이스 Diff (파일 시스템 단위)",
+              "children": [
+                {
+                  "id": "vSc3i0sD1qfY",
+                  "text": "파일/폴더 상태 변화 : Added(생성), Modified(수정), Deleted(삭제), Renamed(이름 변경), Moved(경로 이동 — 삭제+생성 대신 이동으로 통합)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797956132434,
+                  "updatedAt": 1797956132434
+                },
+                {
+                  "id": "NM7zIv1OslMW",
+                  "text": "폴더 영향도 집계(Rollup) : 탐색기 Tree 폴더별 변경 건수 요약 (예: +2 ~3 -1 배지)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797956132434,
+                  "updatedAt": 1797956132434
+                },
+                {
+                  "id": "GZhf1bpW5p4W",
+                  "text": "바이너리 · 미디어 자산 Diff : 이미지·PDF·오디오 등은 텍스트 Diff 대신 해시·파일 크기·메타 변화 및 Before/After 비교용 메타 제공",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797956132434,
+                  "updatedAt": 1797956132434
+                },
+                {
+                  "id": "kEy51Tz3jXl8",
+                  "text": "체크포인트 작업 단위(Run Manifest) : 에이전트 1회 실행(Turn/Run) 또는 체크포인트 A↔B 동안 변경된 파일 목록만 묶어 표시",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797956132434,
+                  "updatedAt": 1797956132434
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797956132434,
+              "updatedAt": 1797956132434
+            },
+            {
+              "id": "x08l65xzyyZY",
+              "text": "② 자연어 · 텍스트 · Markdown Diff (문장/표현 단위)",
+              "children": [
+                {
+                  "id": "S0DVIvOMKf3i",
+                  "text": "인라인 단어 · 구절 · 글자(Word / Char) Diff : 긴 문단 전체가 아니라 문장 내 실제 바뀐 단어·어구만 하이라이트",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797956132434,
+                  "updatedAt": 1797956132434
+                },
+                {
+                  "id": "AT5Q9upNYk0J",
+                  "text": "문단 분리 · 병합(Split / Merge) 인식 : 엔터로 문단이 나뉘거나 합쳐진 변경을 전체 재작성과 구분",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797956132434,
+                  "updatedAt": 1797956132434
+                },
+                {
+                  "id": "4QpNiF4nOmjk",
+                  "text": "원문(Markdown Raw) vs 리치 렌더링(Prose) 이원화 : 마크다운 소스 변경과 실제 렌더링 화면 위 추가/삭제 표시 분리 지원",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797956132434,
+                  "updatedAt": 1797956132434
+                },
+                {
+                  "id": "scy0Wf9ZmNfN",
+                  "text": "공백 · 개행 노이즈 무시 옵션 : trailing space · 빈 줄 변화 숨김 토글",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797956132434,
+                  "updatedAt": 1797956132434
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797956132434,
+              "updatedAt": 1797956132434
+            },
+            {
+              "id": "5TaQFhfGgJ5t",
+              "text": "③ 구조화 블록 · 아웃라인 · 메타데이터 Diff (AST / 트리 단위)",
+              "children": [
+                {
+                  "id": "zVbsYn8MHok3",
+                  "text": "블록 순서 이동(Reorder) · 계층 이동(Indent/Outdent) : 내용 변경 없이 위치·깊이만 바뀐 블록을 Moved / Reparented 로 표시",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797956132434,
+                  "updatedAt": 1797956132434
+                },
+                {
+                  "id": "kpumZKo5U2xW",
+                  "text": "블록 타입 · 속성 변경 : Paragraph → Callout, Callout(note → warning), CodeBlock 언어(js → ts) 변경 감지",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797956132434,
+                  "updatedAt": 1797956132434
+                },
+                {
+                  "id": "tTS3n9c0vpCZ",
+                  "text": "아웃라인(.outline) 노드 Diff : 12자 Base62 노드 ID 기준 추적 → 내용 수정 / 부모 이동 / 순서 이동 / 완료 체크(isCompleted) 토글 / 태그(#) 증감",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797956132434,
+                  "updatedAt": 1797956132434
+                },
+                {
+                  "id": "OZ97d0m4V1KC",
+                  "text": "Frontmatter · 속성(Properties) Diff : YAML 줄 비교 대신 키-값 속성 테이블 Diff (추가·삭제·값/타입 변경)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797956132434,
+                  "updatedAt": 1797956132434
+                },
+                {
+                  "id": "p70pqTqN126W",
+                  "text": "표(Table) 구조 Diff : HTML 줄 비교 대신 행·열 추가/삭제, 셀 병합, 셀 값 변경, 셀 배경색 변경 구조 비교",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797956132434,
+                  "updatedAt": 1797956132434
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797956132434,
+              "updatedAt": 1797956132434
+            },
+            {
+              "id": "PNC7nhgBFFYx",
+              "text": "④ 참조 · 주석(Marker) · 기여(Annotation) Diff (의미/맥락 단위)",
+              "children": [
+                {
+                  "id": "u5WE92JZ6LNL",
+                  "text": "참조 무결성 Diff : [[Wikilink]], DocumentEmbed, @멘션, #태그, 각주([^1]) 대상 변경 및 신규 끊어진 링크(Broken Link) 경고",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797956132434,
+                  "updatedAt": 1797956132434
+                },
+                {
+                  "id": "z6gNZ5mGIXqG",
+                  "text": "Marker · 제안(Suggestion) 상태 Diff : Marker 범위 이동·종류 변경·해결(Resolved) 여부 및 제안 승인/거절 이력",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797956132434,
+                  "updatedAt": 1797956132434
+                },
+                {
+                  "id": "Mf9JbC1uJoOt",
+                  "text": "Annotation 사이드카 · Agent Trace : 편집 주체(사람 vs 에이전트 ID/Run ID), 도구 호출 ID, 변경 사유(Rationale) 매핑 → 에이전트 변경분만 선택 롤백 가능",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797956132434,
+                  "updatedAt": 1797956132434
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797956132434,
+              "updatedAt": 1797956132434
+            },
+            {
+              "id": "aTuveIinDDM9",
+              "text": "⑤ 동시 편집 · 외부 수정 충돌 Diff (3-Way Merge)",
+              "children": [
+                {
+                  "id": "dNBjhShD0xj4",
+                  "text": "Base(공통 조상) vs Local(내 편집) vs External/Agent(외부·에이전트 편집) 3방향 비교",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797956132434,
+                  "updatedAt": 1797956132434
+                },
+                {
+                  "id": "1Pz5S3pz022H",
+                  "text": "자동 병합 구간과 충돌(Conflict) 구간 분리 및 해소 액션(Accept Mine / Accept Theirs / Accept Both / Custom) 모델링",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797956132434,
+                  "updatedAt": 1797956132434
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797956132434,
+              "updatedAt": 1797956132434
+            },
+            {
+              "id": "ZhSusTcjf0lK",
+              "text": "⑥ 설정 · JSON · 캔버스 · 템플릿 산출물 Diff (구조적 데이터)",
+              "children": [
+                {
+                  "id": "CHwIEAHV5kzx",
+                  "text": "JSON 트리 Diff : workspace-layout 스냅샷, 설정, 매니페스트 등을 줄 번호가 아닌 JSON Path(예: sidebar.leftWidth: 250 → 300) 단위로 표시",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797956132434,
+                  "updatedAt": 1797956132434
+                },
+                {
+                  "id": "EyLOaeiwkC9o",
+                  "text": "시각 캔버스 · 다이어그램 Diff : 노드 추가/삭제/위치·크기 변화/연결선(Edge) 변경 요약",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797956132434,
+                  "updatedAt": 1797956132434
+                },
+                {
+                  "id": "55IgNPkMLEVR",
+                  "text": "템플릿 스캐폴딩 Dry-run Diff : 템플릿 생성/업데이트 적용 전, 새로 생성될 파일과 기존 사용자 수정 파일 간 충돌 사전 미리보기",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797956132434,
+                  "updatedAt": 1797956132434
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797956132434,
+              "updatedAt": 1797956132434
+            },
+            {
+              "id": "fNySudusTfdJ",
+              "text": "⑦ 비교 스코프 (What vs What)",
+              "children": [
+                {
+                  "id": "a93pCkSa31wm",
+                  "text": "작업 중(Dirty) ↔ 마지막 저장본",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797956132434,
+                  "updatedAt": 1797956132434
+                },
+                {
+                  "id": "xNM2mBt324BY",
+                  "text": "체크포인트 A ↔ 체크포인트 B (또는 특정 체크포인트 ↔ 현재)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797956132434,
+                  "updatedAt": 1797956132434
+                },
+                {
+                  "id": "lMn4ceqx2peL",
+                  "text": "에이전트 단일 실행(Run) 전 ↔ 후 (작업 승인 바 · 일괄 되돌리기 연결)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797956132434,
+                  "updatedAt": 1797956132434
+                },
+                {
+                  "id": "71McQPHRIPfY",
+                  "text": "임의의 두 문서 · 두 폴더 · 백업 스냅샷 비교",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797956132434,
+                  "updatedAt": 1797956132434
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797956132434,
+              "updatedAt": 1797956132434
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1797956132434,
+          "updatedAt": 1797956132434
+        },
+        {
+          "id": "H0tnJY4dhiDf",
+          "text": "4. 표준 계약 & 직접 구현할 모듈 목록 (src/index.ts · core · adapter)",
+          "children": [
+            {
+              "id": "sZthxa8zrwOE",
+              "text": "src/index.ts (Facade 단일 입구)",
+              "children": [
+                {
+                  "id": "JyhJMHcf1Tb1",
+                  "text": "createVersionControl(host) : 체크포인트 생성·조회·복원, 다층 Diff 계산, 3-Way 병합, Annotation 사이드카 조회 API 공개",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797956132434,
+                  "updatedAt": 1797956132434
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797956132434,
+              "updatedAt": 1797956132434
+            },
+            {
+              "id": "5IXL5QOhELi8",
+              "text": "표준 Diff 결과 모델 (DiffResult 공용 타입)",
+              "children": [
+                {
+                  "id": "xGUnGCOfjCrM",
+                  "text": "kind 분류 : workspace | text | outline | properties | table | json | binary | conflict",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797956132434,
+                  "updatedAt": 1797956132434
+                },
+                {
+                  "id": "9PAAKLrM6zkp",
+                  "text": "요약 지표(DiffStats) : filesAdded/Modified/Deleted/Moved, linesAdded/Removed, blocksMoved, brokenLinks",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797956132434,
+                  "updatedAt": 1797956132434
+                },
+                {
+                  "id": "5Dzz7Mab2ZuS",
+                  "text": "AnnotationSidecar : { hunks/nodeIds → authorType(human|agent), agentRunId?, reason?, timestamp }",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797956132434,
+                  "updatedAt": 1797956132434
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797956132434,
+              "updatedAt": 1797956132434
+            },
+            {
+              "id": "OcPeZC8mzp5o",
+              "text": "src/core/ (순수 도메인 로직 — 외부 라이브러리 직접 호출 금지)",
+              "children": [
+                {
+                  "id": "l6icaRc60JRQ",
+                  "text": "checkpointPlanner.ts : 변경된 상대 경로만 해시 비교해 증분 체크포인트 매니페스트 구성 (중복 콘텐츠 저장 방지)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797956132434,
+                  "updatedAt": 1797956132434
+                },
+                {
+                  "id": "nqJioLqnA8k8",
+                  "text": "renameDetector.ts : 삭제+생성 파일 간 콘텐츠 해시/유사도를 비교해 Rename / Move 자동 판별",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797956132434,
+                  "updatedAt": 1797956132434
+                },
+                {
+                  "id": "jCHt0TYAlWu7",
+                  "text": "workspaceDiff.ts : 두 매니페스트(A↔B) 간 폴더/파일 트리 Diff 및 폴더별 건수 Rollup 계산",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797956132434,
+                  "updatedAt": 1797956132434
+                },
+                {
+                  "id": "IOirURY0mmBE",
+                  "text": "outlineDiff.ts : .outline JSON(12자 ID 기반) 전용 노드 이동·부모변경·체크토글·텍스트 수정 Diff",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797956132434,
+                  "updatedAt": 1797956132434
+                },
+                {
+                  "id": "RZwpvxX6Y7oo",
+                  "text": "frontmatterDiff.ts & markdownBlockDiff.ts : YAML 속성 테이블 Diff 및 블록 순서/속성 변화 분류",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797956132434,
+                  "updatedAt": 1797956132434
+                },
+                {
+                  "id": "J5nH5I6LiK74",
+                  "text": "annotationSidecar.ts : 체크포인트 ID ↔ 에이전트 Trace/사유 사이드카 결합 및 부분 선택(Selective Revert) 계산",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797956132434,
+                  "updatedAt": 1797956132434
+                },
+                {
+                  "id": "6DrR32rSW1ba",
+                  "text": "restorePlanner.ts : 목표 체크포인트 복원 시 현재 미저장 변경과의 충돌 사전 검사 및 안전한 롤백 플랜 산출",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797956132434,
+                  "updatedAt": 1797956132434
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797956132434,
+              "updatedAt": 1797956132434
+            },
+            {
+              "id": "6nFE4Hu3dV0n",
+              "text": "src/adapter/ (외부 라이브러리 격리 어댑터)",
+              "children": [
+                {
+                  "id": "kFeEFoaVZhPp",
+                  "text": "textDiffAdapter.ts : diff(jsdiff) 기반 Line / Word / Char Diff 및 Unified/Split hunk 생성",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797956132434,
+                  "updatedAt": 1797956132434
+                },
+                {
+                  "id": "G900uPalJ4wn",
+                  "text": "merge3Adapter.ts : node-diff3 기반 3-Way 병합 및 충돌 마커/청크 파싱",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797956132434,
+                  "updatedAt": 1797956132434
+                },
+                {
+                  "id": "HgQAZ9pR4k1y",
+                  "text": "jsonDiffAdapter.ts : microdiff (2단계 jsondiffpatch) 기반 JSON Path Diff",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797956132434,
+                  "updatedAt": 1797956132434
+                },
+                {
+                  "id": "Vtxd3VlXab1T",
+                  "text": "snapshotStoreAdapter.ts : 메모리 목(테스트용) ↔ 호스트 주입(local-store + filesystem 연결용) 어댑터",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797956132434,
+                  "updatedAt": 1797956132434
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797956132434,
+              "updatedAt": 1797956132434
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1797956132434,
+          "updatedAt": 1797956132434
+        },
+        {
+          "id": "A3S5EUeLpcPb",
+          "text": "5. 테스트 & Diff/Checkpoint Storybook (dev:page) 구성 계획",
+          "children": [
+            {
+              "id": "8UUEd1glFNUJ",
+              "text": "Vitest Node 통합 테스트 (핵심 품질 보증)",
+              "children": [
+                {
+                  "id": "ED9Ov1LqlF4Q",
+                  "text": "boundaries & isolation : core/에서 diff · node-diff3 · microdiff 직접 import 차단 검증",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797956132434,
+                  "updatedAt": 1797956132434
+                },
+                {
+                  "id": "p1FgSGThtqzb",
+                  "text": "workspaceAndRename.test.ts : 폴더 내 파일 추가/삭제/이동/이름변경(Rename·Move 통합 감지) 및 폴더 Rollup 검증",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797956132434,
+                  "updatedAt": 1797956132434
+                },
+                {
+                  "id": "8QOH5eAr2YPv",
+                  "text": "textAndOutlineDiff.test.ts : 자연어 단어 인라인 Diff, 문단 분리, .outline 노드 부모 이동/완료 토글/수정 Diff 검증",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797956132434,
+                  "updatedAt": 1797956132434
+                },
+                {
+                  "id": "qBmcZf7E7peY",
+                  "text": "propertiesAndJsonDiff.test.ts : Frontmatter 속성 테이블 Diff 및 JSON Path Diff 검증",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797956132434,
+                  "updatedAt": 1797956132434
+                },
+                {
+                  "id": "tRq6e76MaEc1",
+                  "text": "merge3AndConflict.test.ts : Base/Local/Agent 3-Way 자동 병합 및 충돌 구간 검출 검증",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797956132434,
+                  "updatedAt": 1797956132434
+                },
+                {
+                  "id": "ypnZE4F77MaD",
+                  "text": "checkpointRestore.test.ts : 다중 체크포인트 생성 → Annotation 사이드카 기록 → 부분/전체 복원 왕복 검증",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797956132434,
+                  "updatedAt": 1797956132434
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797956132434,
+              "updatedAt": 1797956132434
+            },
+            {
+              "id": "GHZOtDkb5mEW",
+              "text": "Diff & Checkpoint Workbench (pnpm --filter version-control dev:page)",
+              "children": [
+                {
+                  "id": "MKzeoIm1hZVO",
+                  "text": "홈 (체크포인트 · 변경 내역 인스펙터) : 좌 폴더 변경 트리(+/-/~ 배지) + 상단 체크포인트 타임라인 + 에이전트 실행 시뮬레이션 버튼(\"에이전트 수정 1회 실행\" → Annotation 사이드카 포함 Diff 즉시 확인)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797956132434,
+                  "updatedAt": 1797956132434
+                },
+                {
+                  "id": "5dP5s600DqMj",
+                  "text": "개별 Diff 뷰 비교 페이지 : ① Text / Word / Prose Diff ② Outline(.outline) 노드 이동·토글 Diff ③ Frontmatter & JSON Path Diff ④ 3-Way 충돌 병합 해결기 ⑤ Restore Dry-run 미리보기",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797956132434,
+                  "updatedAt": 1797956132434
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797956132434,
+              "updatedAt": 1797956132434
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1797956132434,
+          "updatedAt": 1797956132434
+        },
+        {
+          "id": "YEJgRvUIYB0q",
+          "text": "6. 구현 결과",
+          "children": [
+            {
+              "id": "0XJZyRHOrA9m",
+              "text": "2026-12-23 추가 : @pierre/diffs 1.7.3 (Apache-2.0) — 원문 비교 화면. 출구는 version-control/react",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797959257432,
+              "updatedAt": 1798009937900
+            },
+            {
+              "id": "scfcT9tAr2Eh",
+              "text": "2026-12-23 전면 보강 : 4절 · 5절의 파일 이름은 처음 계획이며, 실제 구성은 아래와 같음 (폴더 구성은 그 뒤의 '형식 Registry로 바꿈'을 따름)",
+              "children": [
+                {
+                  "id": "iw0ba6BOUooh",
+                  "text": "검토 화면(ReviewView) : 바뀐 파일 목록 + 문서 · 원문 · 아웃라인 트리 · JSON · 속성 · 표 · 그림 비교, 변경마다 이유 · 수락 · 거절, 키보드로 이동, 거절한 것만 파일에서 되돌리기",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798009937900,
+                  "updatedAt": 1798009937900
+                },
+                {
+                  "id": "QIutEt1HFoz7",
+                  "text": "문서 위 표시 : 문서는 읽기 전용 편집기로 그리고 바뀐 낱말을 제안 표시로 얹음. 서식 기호가 바뀐 문단은 전과 후를 따로 보여 줌",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798009937900,
+                  "updatedAt": 1798009937900
+                },
+                {
+                  "id": "A6jexui3HKrA",
+                  "text": "비교 : 문단 이동 · 나눔 · 합침, 아웃라인은 실제로 옮긴 노드만 이동으로 표시, 옮기면서 고친 파일도 이동으로 인식, 줄바꿈 방식만 바뀌면 서식 변경 하나",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798009937900,
+                  "updatedAt": 1798009937900
+                },
+                {
+                  "id": "47ZHH7No6xnr",
+                  "text": "반영 : 그사이 파일이 바뀌었으면 합치고, 같은 곳이면 충돌 해결 화면으로 물음. 도중에 실패하면 앞서 고친 파일을 돌려놓음",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798009937900,
+                  "updatedAt": 1798009937900
+                },
+                {
+                  "id": "S94sWnzrMG07",
+                  "text": "체크포인트 : 디스크에 압축 저장(version-control/node), 앱을 다시 켜도 이어짐, 전체 · 파일별 복원, 복원 전 모습 자동 저장, 오래된 것 정리",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798009937900,
+                  "updatedAt": 1798009937900
+                },
+                {
+                  "id": "3juLKRRRidxq",
+                  "text": "스토리북 6쪽 : 에이전트 작업 검토 · 충돌 해결 · 형식 Registry(시험 11개) · 직접 고쳐 보기 · 큰 변경 · 체크포인트와 복원(실제 디스크)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798009937900,
+                  "updatedAt": 1798029736908
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798009937900,
+              "updatedAt": 1798029736908
+            },
+            {
+              "id": "5bX6qYtA0md7",
+              "text": "2026-12-23 형식 Registry로 바꿈 : 형식은 Registry로 고르고, 바뀐 것은 공통 변경 목록으로 말하고, 파일에는 할 일(Command)로 반영함",
+              "children": [
+                {
+                  "id": "gDsShT5ujOMn",
+                  "text": "형식(FormatHandler) : 맡을지(accepts) · 견주기(compare) · 한쪽만 보이기(oneSided) · 합친 글 확인(isValid) · 링크(links). 화면(FormatView)은 같은 id로 따로 등록",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798029736908,
+                  "updatedAt": 1798029736908
+                },
+                {
+                  "id": "I7WiHu1AT0m0",
+                  "text": "들어 있는 형식 6개와 순서 : 그림(통째) → 아웃라인 → JSON → CSV · TSV → 문서 → 글. 맡지 못하면 다음으로 넘어감",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798029736908,
+                  "updatedAt": 1798029736908
+                },
+                {
+                  "id": "tw9qMoSUsBvp",
+                  "text": "앱이 더하는 법 : createVersionControl(저장소, { formats })와 ReviewView의 views. 앱의 형식이 먼저 맡음",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798029736908,
+                  "updatedAt": 1798029736908
+                },
+                {
+                  "id": "YuXVplCtwUek",
+                  "text": "CSV 추가로 확인 : 행 · 열마다 결정. 수락 · 거절, 병합, 체크포인트 코드는 고치지 않음",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798029736908,
+                  "updatedAt": 1798029736908
+                },
+                {
+                  "id": "PHftxs5UAhE0",
+                  "text": "판단 기준 : 새 형식이면 formats에, 파일에 할 새 일이면 FileOperation에 추가. 형식을 더하는데 review나 checkpoints를 고쳐야 하면 설계가 새는 것",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798029736908,
+                  "updatedAt": 1798029736908
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798029736908,
+              "updatedAt": 1798029736908
+            },
+            {
+              "id": "tqQSxMvAZ5wQ",
+              "text": "남은 일",
+              "children": [
+                {
+                  "id": "tn95EhS0TTwS",
+                  "text": "앱에 잇기 : 에이전트 실행 전후로 체크포인트를 남기고 검토 화면을 여는 일은 앱이 맡음",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798009937900,
+                  "updatedAt": 1798009937900
+                },
+                {
+                  "id": "W6lsjRU1ICYq",
+                  "text": "폴더별 변경 건수, 표의 칸 단위 결정과 셀 병합 · 배경색, 마커 · 제안 상태, 캔버스 · 다이어그램 비교, 템플릿 미리보기는 아직 없음",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798009937900,
+                  "updatedAt": 1798009937900
+                },
+                {
+                  "id": "ENod8ZeHLb9x",
+                  "text": "엑셀 · 워드 같은 형식, 문서 안 요소(표 · 콜아웃)별 등록, 폴더 만들기 · 옮기기를 한 번의 할 일로 다루는 것은 아직 없음",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798029736908,
+                  "updatedAt": 1798029736908
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798009937900,
+              "updatedAt": 1798009937900
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1797959257432,
+          "updatedAt": 1798009937900
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "bullet",
+      "isCompleted": false,
+      "createdAt": 1797956132434,
+      "updatedAt": 1797956132434
+    }
+  ],
+  "defaultView": "bullets",
+  "createdAt": 1797956132434,
+  "updatedAt": 1798009937900
+}

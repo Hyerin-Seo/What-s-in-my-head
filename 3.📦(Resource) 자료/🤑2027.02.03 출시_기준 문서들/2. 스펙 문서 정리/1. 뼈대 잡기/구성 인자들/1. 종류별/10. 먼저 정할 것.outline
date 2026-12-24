@@ -1,0 +1,657 @@
+{
+  "version": "1.0.0",
+  "id": "9hnUKNjLjn1q",
+  "title": "먼저 정할 것",
+  "rootNodes": [
+    {
+      "id": "3hV56QV3Xh8a",
+      "text": "모두 21개. 다른 문서들은 여기의 추천대로 적었다",
+      "isFolded": false,
+      "nodeType": "bullet",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000,
+      "children": []
+    },
+    {
+      "id": "Q0EIPHULuzpD",
+      "text": "인자가 달라지는 것",
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000,
+      "children": [
+        {
+          "id": "NPpI03SVfL15",
+          "text": "`command.document.focus`와 `command.document.plan`을 하나로 할지",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "tYdGl7nbh2Z5",
+              "text": "둘 다 화면에 표시를 붙이는 일이다. 무엇을 붙이는지만 다르다",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "Xafp4QFrcoNK",
+              "text": "추천 : `command.document.mark` 하나로 합친다. 이 문서들은 이대로 적었다",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "pEEEVz4Ajh8b",
+          "text": "모르는 종류가 왔을 때",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "fFEE8S9a1RG0",
+              "text": "새 표시나 새 붙일 것이 옛 화면에 오면 버릴지, 보일지",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "KAeTa4kNoiRF",
+              "text": "추천 : 버리지 않는다. 함께 온 모양과 이름으로 보인다. 그래서 종류마다 `shape`와 `label`이 꼭 있다",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "vCruXKeg7W7k",
+          "text": "자리를 적는 법",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "vTXYkatAungG",
+              "text": "지금 코드의 `Anchor`에는 블록 안의 글 범위가 없고, 쪽의 네모가 하나뿐이다",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "ihCI9T5BGHPI",
+              "text": "추천 : 범위와 네모 여럿을 더한다. 두 시나리오 모두 이것이 없으면 못 한다",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "aI2tCqqLDu7m",
+          "text": "실패의 이름",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "34yD4cIYBAz3",
+              "text": "코드에는 6개, 스펙에는 9개가 다르게 적혀 있다",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "iVbHdCNqiUoY",
+              "text": "추천 : `ErrorCode`의 12개로 맞춘다",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "YRshdgvhAc6B",
+          "text": "작업이라는 이름",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "HhezosGMbPhj",
+              "text": "사람이 시킨 일과 local-store의 뒤에서 도는 일이 둘 다 `task`다",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "FV1IZMHyiUiz",
+              "text": "추천 : 시킨 일은 `TaskId`, 뒤에서 도는 일은 `JobId`. local-store 안의 표 이름은 그대로 둔다",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "Sja3GZx19gLt",
+          "text": "mark라는 이름",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "vFXNR0YBbnav",
+              "text": "renderer에는 이미 PDF 주석을 뜻하는 `Mark`가 있다",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "G44hLavlGEFs",
+              "text": "추천 : 새 `Mark`를 그대로 쓰고, renderer의 것은 `PdfMark`로 바꾼다",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Agu9wsFU9ftf",
+      "text": "어디에 둘지",
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000,
+      "children": [
+        {
+          "id": "G3DiqlXW9W8K",
+          "text": "마킹의 원본",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "OeIaTkmqHbGJ",
+              "text": "DB에 둘지, 작업 폴더의 파일에 둘지. 파일이면 옵시디언과 다른 컴퓨터에서도 따라온다",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "xhISikalM2e8",
+              "text": "추천 : 저장하는 쪽을 갈아 끼울 수 있게 둔다. 받는 값과 돌려주는 값은 어느 쪽이든 같다. 먼저 DB로 시작한다",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "A4hgva5gMZnM",
+          "text": "작업 폴더의 약속",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "GFiwEd1dRqN9",
+              "text": "말투와 규칙을 적는 파일의 이름과 자리",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "zZB1Ou7inCuW",
+              "text": "추천 : 작업 폴더 맨 위의 문서 하나. 없으면 없는 대로 한다",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "BJLFuDwM0KTO",
+          "text": "스크랩 폴더",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "Xp5hiel1CXBX",
+              "text": "사람이 남긴 웹 페이지가 갈 곳",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "YuM3UqvCpOSN",
+              "text": "추천 : 처음 남길 때 한 번 묻고 기억한다",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "8lS56c6Yni6k",
+          "text": "대화의 자리",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "Ea2mVlHbGsw4",
+              "text": "대화를 local-store에만 둘지",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "Z3wR61vg0845",
+              "text": "추천 : 지금 있는 표를 쓴다. 화면에서 가는 `contract` 셋을 더했다",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0dLXzAYQP2rp",
+      "text": "얼마나 둘지",
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000,
+      "children": [
+        {
+          "id": "HbjYCuxWBcK5",
+          "text": "끊긴 일과 사본",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "jrBM8PGXxNbA",
+              "text": "이어 하지 않은 일을 언제까지 둘지",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "i4SisCNqZv8j",
+              "text": "추천 : 30일을 권한다. 지우기 전에 알린다",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "Mrwvi0Ioom7J",
+          "text": "다시 만들 수 있는 것",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "6VXkTFmjTALD",
+              "text": "글 조각, 쪽 그림, 웹 사본이 쌓이는 크기",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "3F3Rx2SF64ZM",
+              "text": "추천 : 크기로 한도를 두고 오래된 것부터 지운다. 근거로 쓴 것은 남긴다",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "foo6AoDP2XeD",
+          "text": "한 일의 기록",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "d4DRItsYFk4U",
+              "text": "`db.activities`를 얼마나 둘지",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "BVjq9BmRN5UV",
+              "text": "추천 : 대화를 지울 때까지. 줄마다 마지막 모습만 남긴다",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7bZDiZ0Jdv0t",
+      "text": "무엇으로 할지",
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000,
+      "children": [
+        {
+          "id": "ZqQkta6vZoTK",
+          "text": "글자를 인식하는 엔진",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "Fw3CXQNTcitn",
+              "text": "한글과 표가 되는지, 앱에 넣을 수 있는 크기인지",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "nQ9g2p0cINRQ",
+              "text": "추천 : 실제 스캔 문서 10쪽으로 견줘 보고 고른다",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "GbL41JDJHjN2",
+          "text": "웹 검색",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "E8MrQnVfPlJE",
+              "text": "에이전트가 가진 것을 쓸지, 앱이 따로 붙일지",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "3sqrfBqixw0w",
+              "text": "추천 : 둘 다 받는다. 어느 쪽이든 읽은 페이지는 우리가 보관한다",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "CqcttOKXegUl",
+          "text": "뜻으로 찾기",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "R418lp0s88El",
+              "text": "글을 숫자로 바꾸는 모형이 필요하다. 크기와 속도가 문제다",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "eXbdV7pZ6ksh",
+              "text": "추천 : 낱말로 찾기와 비슷한 말 여럿으로 시작하고, 모자라면 더한다",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "imRcfJl9ZOn4",
+          "text": "그려서 찍기",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "Rg8KZgKk02U7",
+              "text": "보이지 않는 창에 편집기를 띄우는 값",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "4nIxjwOYXZyV",
+              "text": "추천 : 고친 자리만 찍는다",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lWUOWnKPjFUH",
+      "text": "언제 할지",
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000,
+      "children": [
+        {
+          "id": "NYHwhl95K1UN",
+          "text": "도중에 사람이 정하는 단계",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "pmMZSu36UxOP",
+              "text": "근거를 찾는 도중에 사람이 고르게 할지",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "oZ0M9UOnpphk",
+              "text": "추천 : 지금은 넣지 않는다. 표시에 답하는 길은 있으므로 뒤에 더해도 인자가 바뀌지 않는다",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "JTYD3scOCPQS",
+          "text": "한도의 처음 값",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "BjD2sRyuWh9R",
+              "text": "시간, 도는 횟수, 비용",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "caCxQyC7NHdE",
+              "text": "추천 : 60분, 5번, 비용은 정하지 않음. 써 보고 고친다",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "DN8p9tMePUQG",
+          "text": "보조의 수",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "xF2C2MRrDbBZ",
+              "text": "한 번에 몇이나 돌릴지",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "ypceUs7ZXN1J",
+              "text": "추천 : 5. 자료가 5개보다 적으면 나누지 않는다",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "Mj9gJkWv9DUC",
+          "text": "각주를 지웠을 때",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "dO7qI0KjHow1",
+              "text": "사람이 각주를 지우면 카드와 마킹도 지울지",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "nE59UmRw0A2x",
+              "text": "추천 : 남긴다. 연결만 지운다",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "defaultView": "bullets",
+  "createdAt": 1798070400000,
+  "updatedAt": 1798070400000
+}

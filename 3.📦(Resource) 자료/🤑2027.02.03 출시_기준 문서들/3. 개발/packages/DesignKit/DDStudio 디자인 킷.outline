@@ -1,0 +1,1874 @@
+{
+  "version": "1.0.0",
+  "id": "iAJkZfqKsV6e",
+  "title": "DDStudio 디자인 킷",
+  "rootNodes": [
+    {
+      "id": "YQpZIy5Vb0fL",
+      "text": "DDStudio 디자인 킷 (design-kit)",
+      "children": [
+        {
+          "id": "lAuSOrOtjba5",
+          "text": "설계 원칙과 기술 스택",
+          "children": [
+            {
+              "id": "TM4eWZQ2Mog9",
+              "text": "역할 경계 : 앱 전반 공용 UI 프리미티브와 베이스 토큰만 담당 (문서 prose · 에디터 전용 블록 CSS/컴포넌트는 각 editor 패키지가 소유)",
+              "children": [],
+              "nodeType": "bullet",
+              "createdAt": 1797944952225,
+              "updatedAt": 1797944952225
+            },
+            {
+              "id": "cqdNDwqe102p",
+              "text": "바탕 부품 : @base-ui/react (MIT, 단일 패키지, Floating UI 기반 포지셔닝 내장)",
+              "children": [],
+              "nodeType": "bullet",
+              "createdAt": 1797944952225,
+              "updatedAt": 1797944952225
+            },
+            {
+              "id": "TDUUqjxxh4Lw",
+              "text": "배포 · 스타일 레이어 : shadcn 패턴 (검증된 컴포넌트 소스를 design-kit 안에 소유 + Tailwind / --dd-* 토큰)",
+              "children": [],
+              "nodeType": "bullet",
+              "createdAt": 1797944952225,
+              "updatedAt": 1797944952225
+            },
+            {
+              "id": "i54VACYmry1g",
+              "text": "아이콘 : lucide-react",
+              "children": [],
+              "nodeType": "bullet",
+              "createdAt": 1797944952225,
+              "updatedAt": 1797944952225
+            },
+            {
+              "id": "Mvjmr6HlDrNg",
+              "text": "패키지 규칙 : Facade(\".\") 없이 조각별 출구 제공, 상태 비보유(Stateless UI), Light / Dark 지원",
+              "children": [],
+              "nodeType": "bullet",
+              "createdAt": 1797944952225,
+              "updatedAt": 1797944952225
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1797944952225,
+          "updatedAt": 1797944952225
+        },
+        {
+          "id": "VLra6770rGgu",
+          "text": "공통 토큰 (Base Tokens)",
+          "children": [
+            {
+              "id": "ME1bP6R7Kl3t",
+              "text": "표면 · 글자 : bg, panel, elevated(popup), border, hover, text, muted, accent, accent-soft, on-accent",
+              "children": [],
+              "nodeType": "bullet",
+              "createdAt": 1797944952225,
+              "updatedAt": 1797944952225
+            },
+            {
+              "id": "MEgyrsY62m9e",
+              "text": "범용 상태 : info, success, warning, danger (+ soft)",
+              "children": [],
+              "nodeType": "bullet",
+              "createdAt": 1797944952225,
+              "updatedAt": 1797944952225
+            },
+            {
+              "id": "7nLpBpwxJl5S",
+              "text": "형태 · 층위 : radius(sm/md/lg), shadow, z-index(floating/popover/modal/tooltip)",
+              "children": [],
+              "nodeType": "bullet",
+              "createdAt": 1797944952225,
+              "updatedAt": 1797944952225
+            },
+            {
+              "id": "0kBPVmEjhSmj",
+              "text": "밀도 · 타이포 : control-height(sm/md), space, ui-font, mono-font, ui-size",
+              "children": [],
+              "nodeType": "bullet",
+              "createdAt": 1797944952225,
+              "updatedAt": 1797944952225
+            },
+            {
+              "id": "RRSKV0ADThBq",
+              "text": "테마 모드 : Light(기본) / Dark([data-theme=\"dark\"])",
+              "children": [],
+              "nodeType": "bullet",
+              "createdAt": 1797944952225,
+              "updatedAt": 1797944952225
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1797944952225,
+          "updatedAt": 1797944952225
+        },
+        {
+          "id": "hz4QFP2jSCEU",
+          "text": "1. 입력 · 폼 (Inputs & Form)",
+          "children": [
+            {
+              "id": "3npibo5r4w9d",
+              "text": "Button",
+              "children": [
+                {
+                  "id": "HmSpj1julCkE",
+                  "text": "Tier : 1 (필수)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "n3wB7YBWdquX",
+                  "text": "바탕 부품 : @base-ui/react/button",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "gUdQDn4Ys1s0",
+                  "text": "공식 문서 : https://base-ui.com/react/components/button",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "MkEiVwkSd88I",
+                  "text": "쓰임 : 전 화면 공용 버튼 (primary, subtle, ghost, danger, icon)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1797944952225,
+              "updatedAt": 1797944952225
+            },
+            {
+              "id": "0wXUzFpHNWwk",
+              "text": "Toggle / ToggleGroup",
+              "children": [
+                {
+                  "id": "RK6PHOIQhuiw",
+                  "text": "Tier : 1 (필수)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "7H4k6DoKPn3y",
+                  "text": "바탕 부품 : @base-ui/react/toggle, @base-ui/react/toggle-group",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "l8LLf5K1vcXy",
+                  "text": "공식 문서 : https://base-ui.com/react/components/toggle",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "djQjWWeugg8d",
+                  "text": "쓰임 : 툴바 서식·정렬·뷰 모드 전환 버튼 묶음",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1797944952225,
+              "updatedAt": 1797944952225
+            },
+            {
+              "id": "VWGyvQB5RK3N",
+              "text": "Input",
+              "children": [
+                {
+                  "id": "qyOaFboqUwmi",
+                  "text": "Tier : 1 (필수)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "gwgeZaplGyBX",
+                  "text": "바탕 부품 : @base-ui/react/input",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "3GXQodhcgVNY",
+                  "text": "공식 문서 : https://base-ui.com/react/components/input",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "aUt6nm0S0682",
+                  "text": "쓰임 : 검색창, URL·제목 입력, 인라인 이름 변경, 설정 폼",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797944952225,
+              "updatedAt": 1797944952225
+            },
+            {
+              "id": "7NafG9L2N17J",
+              "text": "Select",
+              "children": [
+                {
+                  "id": "R4043klPZVH8",
+                  "text": "Tier : 1 (필수)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "UigU9A3QaCoQ",
+                  "text": "바탕 부품 : @base-ui/react/select (+ FilterProvider)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "6iXbU7JUExmx",
+                  "text": "공식 문서 : https://base-ui.com/react/components/select",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "SwdkyxmHquVD",
+                  "text": "쓰임 : 단일 옵션 선택, 코드 언어·설정 값 검색형 드롭다운 (네이티브 <select> 대체)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797944952225,
+              "updatedAt": 1797944952225
+            },
+            {
+              "id": "2N7FksBXNazr",
+              "text": "Combobox / Autocomplete",
+              "children": [
+                {
+                  "id": "T8C6bYRFcwef",
+                  "text": "Tier : 1 (필수)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "COozCi8nt9jH",
+                  "text": "바탕 부품 : @base-ui/react/combobox, @base-ui/react/autocomplete",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "U16A1D7KDmAv",
+                  "text": "공식 문서 : https://base-ui.com/react/components/combobox",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "tklUV6To11ll",
+                  "text": "쓰임 : 태그/모델/파일 다중 선택, 입력형 검색 자동완성",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797944952225,
+              "updatedAt": 1797944952225
+            },
+            {
+              "id": "Y4QCFoWjcH3u",
+              "text": "Checkbox / CheckboxGroup",
+              "children": [
+                {
+                  "id": "WUTiIDrAc1Zt",
+                  "text": "Tier : 1 (필수)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "ASvvfca1NpN0",
+                  "text": "바탕 부품 : @base-ui/react/checkbox, @base-ui/react/checkbox-group",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "46bspm67Q5j2",
+                  "text": "공식 문서 : https://base-ui.com/react/components/checkbox",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "F8iv4PDMRGLN",
+                  "text": "쓰임 : 옵션 체크, 동의 화면, 다중 선택",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797944952225,
+              "updatedAt": 1797944952225
+            },
+            {
+              "id": "187WWfikqLXv",
+              "text": "Switch",
+              "children": [
+                {
+                  "id": "yx5rYkOLTKDE",
+                  "text": "Tier : 1 (필수)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "DKBGVHqd1wXJ",
+                  "text": "바탕 부품 : @base-ui/react/switch",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "3IzPlFAlZimo",
+                  "text": "공식 문서 : https://base-ui.com/react/components/switch",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "h3UXyzmNmQBL",
+                  "text": "쓰임 : 설정 화면 On/Off, 제안 모드·기능 토글",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797944952225,
+              "updatedAt": 1797944952225
+            },
+            {
+              "id": "3w9cUZ5g23h5",
+              "text": "RadioGroup",
+              "children": [
+                {
+                  "id": "Tb3AR9Og7fGt",
+                  "text": "Tier : 2 (일반)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "24Fredh00ahP",
+                  "text": "바탕 부품 : @base-ui/react/radio-group",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "nMUItYJHRo7d",
+                  "text": "공식 문서 : https://base-ui.com/react/components/radio-group",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "FJ46X9YwBB4C",
+                  "text": "쓰임 : 설정 내 단일 방식 선택 (예: 내보내기 형식, 테마 모드)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797944952225,
+              "updatedAt": 1797944952225
+            },
+            {
+              "id": "LudTRtw9nGNC",
+              "text": "NumberField / Slider",
+              "children": [
+                {
+                  "id": "6WVSLb6SVMxS",
+                  "text": "Tier : 2 (일반)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "q9TowCY7dHvF",
+                  "text": "바탕 부품 : @base-ui/react/number-field, @base-ui/react/slider",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "aeqhnMOXT0nq",
+                  "text": "공식 문서 : https://base-ui.com/react/components/number-field",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "x9PIxoO60M6A",
+                  "text": "쓰임 : 글자 크기·배율·LLM 파라미터(temperature 등) 수치 조절",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797944952225,
+              "updatedAt": 1797944952225
+            },
+            {
+              "id": "9WHYXGtJYu5P",
+              "text": "Field / Fieldset / Form",
+              "children": [
+                {
+                  "id": "3eeKxMlIYSKL",
+                  "text": "Tier : 2 (일반)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "kJmp73meazik",
+                  "text": "바탕 부품 : @base-ui/react/field, @base-ui/react/fieldset, @base-ui/react/form",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "mF8YMDZIN85F",
+                  "text": "공식 문서 : https://base-ui.com/react/components/field",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "dKRv6QhlIi4F",
+                  "text": "쓰임 : 라벨·설명·유효성 오류 메시지 결합 폼 (설정, 로그인, 커넥터)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797944952225,
+              "updatedAt": 1797944952225
+            },
+            {
+              "id": "elsY90Sb80yB",
+              "text": "PasswordField / OtpField",
+              "children": [
+                {
+                  "id": "z3jeLOQuMpZc",
+                  "text": "Tier : 3 (필요 시)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "wMhJ6HfANOD4",
+                  "text": "바탕 부품 : @base-ui/react/password-field, @base-ui/react/otp-field",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "5odoe6tJmGDo",
+                  "text": "공식 문서 : https://base-ui.com/react/components/password-field",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "r4ylv6OTXLlL",
+                  "text": "쓰임 : 인증(auth), API 키 입력, 2단계 인증",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797944952225,
+              "updatedAt": 1797944952225
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1797944952225,
+          "updatedAt": 1797944952225
+        },
+        {
+          "id": "Pq38J91pHdJp",
+          "text": "2. 오버레이 · 메뉴 · 알림 (Overlays & Menus)",
+          "children": [
+            {
+              "id": "quyM7SydndT4",
+              "text": "Menu (섹션 · 서브메뉴 · 단축키)",
+              "children": [
+                {
+                  "id": "m13FRBYQYWgI",
+                  "text": "Tier : 1 (필수)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "sWei2VtAkjkx",
+                  "text": "바탕 부품 : @base-ui/react/menu (SubmenuRoot, Group, GroupLabel)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "by1tLP6LLJOc",
+                  "text": "공식 문서 : https://base-ui.com/react/components/menu",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "rM0YYs2aoYiJ",
+                  "text": "쓰임 : 블록 액션 메뉴, 더보기(...) 메뉴, 파일/탭 액션 메뉴",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797944952225,
+              "updatedAt": 1797944952225
+            },
+            {
+              "id": "2VMLVE3xxVuQ",
+              "text": "ContextMenu",
+              "children": [
+                {
+                  "id": "zuJ2pkbdH0Nf",
+                  "text": "Tier : 1 (필수)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "8XSviqbZ5nj6",
+                  "text": "바탕 부품 : @base-ui/react/context-menu",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "0t8Mr3R3q0qy",
+                  "text": "공식 문서 : https://base-ui.com/react/components/context-menu",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "9THHvK2csfXC",
+                  "text": "쓰임 : 파일 탐색기 · 탭 · 블록 · 캔버스 우클릭 메뉴",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797944952225,
+              "updatedAt": 1797944952225
+            },
+            {
+              "id": "xw7WW3ZzdtiI",
+              "text": "Popover",
+              "children": [
+                {
+                  "id": "uAHyK9UOkXnQ",
+                  "text": "Tier : 1 (필수)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "RLhJWL072CvI",
+                  "text": "바탕 부품 : @base-ui/react/popover",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "sfTQAljjNdpa",
+                  "text": "공식 문서 : https://base-ui.com/react/components/popover",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "p1GIxmhXLzWz",
+                  "text": "쓰임 : 링크 입력 폼, 색상/옵션 팔레트, 빠른 설정 팝업",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797944952225,
+              "updatedAt": 1797944952225
+            },
+            {
+              "id": "6KF7ovcVShds",
+              "text": "Tooltip",
+              "children": [
+                {
+                  "id": "4JUby235C9Jw",
+                  "text": "Tier : 1 (필수)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "aSafxcCdXRlM",
+                  "text": "바탕 부품 : @base-ui/react/tooltip",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "ueNvMF9gSYDa",
+                  "text": "공식 문서 : https://base-ui.com/react/components/tooltip",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "XfLqJl7O1YfI",
+                  "text": "쓰임 : 아이콘 버튼 설명 + 단축키 힌트",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797944952225,
+              "updatedAt": 1797944952225
+            },
+            {
+              "id": "ln19jXqqHHEW",
+              "text": "PreviewCard",
+              "children": [
+                {
+                  "id": "lSYPHXn33mmg",
+                  "text": "Tier : 2 (일반)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "ty3a4DEJLUFe",
+                  "text": "바탕 부품 : @base-ui/react/preview-card",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "1n2bPTEsVPL2",
+                  "text": "공식 문서 : https://base-ui.com/react/components/preview-card",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "Gm1fZZuQAM9F",
+                  "text": "쓰임 : 메뉴 항목 설명 미리보기, 링크/문서 호버 프리뷰",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797944952225,
+              "updatedAt": 1797944952225
+            },
+            {
+              "id": "5OmCCcX6KxWg",
+              "text": "Dialog / AlertDialog",
+              "children": [
+                {
+                  "id": "nt5sW8FWa7e5",
+                  "text": "Tier : 1 (필수)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "5xZ55ZTt9Phg",
+                  "text": "바탕 부품 : @base-ui/react/dialog, @base-ui/react/alert-dialog",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "aJqyNzDraaVu",
+                  "text": "공식 문서 : https://base-ui.com/react/components/dialog",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "PPwl7QoVuioc",
+                  "text": "쓰임 : 삭제/덮어쓰기 확인 창, 설정 모달, 생성 대화상자",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797944952225,
+              "updatedAt": 1797944952225
+            },
+            {
+              "id": "hS3JG1Nh9Hf5",
+              "text": "Drawer",
+              "children": [
+                {
+                  "id": "jQBCsrcMc5Q8",
+                  "text": "Tier : 2 (일반)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "NGk6vYACe1wc",
+                  "text": "바탕 부품 : @base-ui/react/drawer",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "eYdg4ejiSvZG",
+                  "text": "공식 문서 : https://base-ui.com/react/components/drawer",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "5GTfjkg5w0rQ",
+                  "text": "쓰임 : 보조 상세 패널, 승인 이력/검토 서랍",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797944952225,
+              "updatedAt": 1797944952225
+            },
+            {
+              "id": "R844drHVI3MK",
+              "text": "Toast",
+              "children": [
+                {
+                  "id": "7PIOeLEii0fP",
+                  "text": "Tier : 1 (필수)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "co46353Fs08b",
+                  "text": "바탕 부품 : @base-ui/react/toast (또는 sonner)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "yuyFTmBMoDT4",
+                  "text": "공식 문서 : https://base-ui.com/react/components/toast",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "uKQq1zoIKesn",
+                  "text": "쓰임 : 저장 완료, 복사됨, 백그라운드 작업·오류 알림",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1797944952225,
+              "updatedAt": 1797944952225
+            },
+            {
+              "id": "wcT57egEPP26",
+              "text": "Menubar / NavigationMenu",
+              "children": [
+                {
+                  "id": "i09IsXCYYv7C",
+                  "text": "Tier : 3 (필요 시)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "bWMGPNxDSbw8",
+                  "text": "바탕 부품 : @base-ui/react/menubar, @base-ui/react/navigation-menu",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "VHm64JtNQ2b4",
+                  "text": "공식 문서 : https://base-ui.com/react/components/menubar",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "S1u6AaBkUi3N",
+                  "text": "쓰임 : 상단 앱 메뉴 바 (Electron 커스텀 타이틀바 사용 시)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797944952225,
+              "updatedAt": 1797944952225
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1797944952225,
+          "updatedAt": 1797944952225
+        },
+        {
+          "id": "dcdk1RMS01ke",
+          "text": "3. 레이아웃 · 내비게이션 (Layout & Navigation)",
+          "children": [
+            {
+              "id": "NOcARU6GlpRu",
+              "text": "Toolbar",
+              "children": [
+                {
+                  "id": "ujTuUbnyjDZ4",
+                  "text": "Tier : 1 (필수)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "go778RC6c7gN",
+                  "text": "바탕 부품 : @base-ui/react/toolbar",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "M7tJ5IC3nBG9",
+                  "text": "공식 문서 : https://base-ui.com/react/components/toolbar",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "B1GHt2bf4Fzv",
+                  "text": "쓰임 : 선택 플로팅 툴바, 헤더 액션 바, 이미지 오버레이 바 (방향키 탐색)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797944952225,
+              "updatedAt": 1797944952225
+            },
+            {
+              "id": "rNk0sa0add7q",
+              "text": "Tabs",
+              "children": [
+                {
+                  "id": "xFOunqLJe0C5",
+                  "text": "Tier : 1 (필수)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "wsqklrN8Dhww",
+                  "text": "바탕 부품 : @base-ui/react/tabs",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "K7uwQcX0GSMi",
+                  "text": "공식 문서 : https://base-ui.com/react/components/tabs",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "0pOszjvr8pk6",
+                  "text": "쓰임 : 설정 탭, 인스펙터 탭, 사이드 패널 전환",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797944952225,
+              "updatedAt": 1797944952225
+            },
+            {
+              "id": "hnMqz8ztlFu4",
+              "text": "Accordion / Collapsible",
+              "children": [
+                {
+                  "id": "PnuoeaZlJTjx",
+                  "text": "Tier : 2 (일반)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "mjRieeRVv1Qp",
+                  "text": "바탕 부품 : @base-ui/react/accordion, @base-ui/react/collapsible",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "N4akGfSiJ6tg",
+                  "text": "공식 문서 : https://base-ui.com/react/components/accordion",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "c0OcBxY7ZG4C",
+                  "text": "쓰임 : 사이드바 섹션 접기, 에이전트 실행 단계(reasoning/tool) 접기",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797944952225,
+              "updatedAt": 1797944952225
+            },
+            {
+              "id": "OD0qUK6GVnGP",
+              "text": "ScrollArea",
+              "children": [
+                {
+                  "id": "OlJPIkWOgFsS",
+                  "text": "Tier : 2 (일반)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "gRo2prawkGvR",
+                  "text": "바탕 부품 : @base-ui/react/scroll-area",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "tql3UB3W1XF4",
+                  "text": "공식 문서 : https://base-ui.com/react/components/scroll-area",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "kDtkaI2RlFOw",
+                  "text": "쓰임 : 사이드바 · 메뉴 · 대화창 커스텀 스크롤 영역",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797944952225,
+              "updatedAt": 1797944952225
+            },
+            {
+              "id": "75H6ZUa8zbrf",
+              "text": "Separator",
+              "children": [
+                {
+                  "id": "dkHPBcq2uIcR",
+                  "text": "Tier : 1 (필수)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "qUr1m9nZante",
+                  "text": "바탕 부품 : @base-ui/react/separator",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "qjZdLAqc70qM",
+                  "text": "공식 문서 : https://base-ui.com/react/components/separator",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "jVmH68aq7YYp",
+                  "text": "쓰임 : 메뉴·툴바·레이아웃 구분선",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797944952225,
+              "updatedAt": 1797944952225
+            },
+            {
+              "id": "js4hAN2LfZcQ",
+              "text": "Card",
+              "children": [
+                {
+                  "id": "BRHhjPQJVxYv",
+                  "text": "Tier : 1 (필수)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "FQsnwziktsGW",
+                  "text": "바탕 부품 : shadcn 스타일 패턴 (순수 구조 + Base 토큰)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "kyDdFw2iq4S2",
+                  "text": "쓰임 : 패널, 템플릿 카드, 에이전트 작업 카드, 플로팅 카드 (outlined/panel/floating)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797944952225,
+              "updatedAt": 1797944952225
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1797944952225,
+          "updatedAt": 1797944952225
+        },
+        {
+          "id": "nUkWDR8ajOgD",
+          "text": "4. 표시 · 피드백 (Display & Feedback)",
+          "children": [
+            {
+              "id": "zX6GKweToitG",
+              "text": "Badge",
+              "children": [
+                {
+                  "id": "hElGWsArQKf0",
+                  "text": "Tier : 1 (필수)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "MTLSQcnZZnBG",
+                  "text": "바탕 부품 : shadcn 스타일 패턴 (순수 구조 + Base 토큰)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "ZthF9lZVrAEp",
+                  "text": "쓰임 : 상태(New, Beta, Error), 카운트, 권한/등급 표시",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797944952225,
+              "updatedAt": 1797944952225
+            },
+            {
+              "id": "oqBBXZ1TUfD4",
+              "text": "Kbd",
+              "children": [
+                {
+                  "id": "N6iSDrENIbHe",
+                  "text": "Tier : 1 (필수)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "8lTPGH4b43Tv",
+                  "text": "바탕 부품 : 순수 UI 프리미티브",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "va93qDlviQy7",
+                  "text": "쓰임 : 메뉴 · 툴팁 · 명령 팔레트 단축키 표시 (Ctrl+D, Esc)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797944952225,
+              "updatedAt": 1797944952225
+            },
+            {
+              "id": "x4SM51wp44Jq",
+              "text": "Avatar",
+              "children": [
+                {
+                  "id": "G5LAqIS8oflc",
+                  "text": "Tier : 2 (일반)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "BjUA8BemKYX2",
+                  "text": "바탕 부품 : @base-ui/react/avatar",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "Fukg2hPDQTPE",
+                  "text": "공식 문서 : https://base-ui.com/react/components/avatar",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "ePOwA3nWxx8A",
+                  "text": "쓰임 : 사용자 · 에이전트 · 협업 참여자 아이콘",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797944952225,
+              "updatedAt": 1797944952225
+            },
+            {
+              "id": "M9sBjpOSNIdk",
+              "text": "Progress / Meter",
+              "children": [
+                {
+                  "id": "2QmDRNbK35Hu",
+                  "text": "Tier : 2 (일반)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "crOQUw3W1UhR",
+                  "text": "바탕 부품 : @base-ui/react/progress, @base-ui/react/meter",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "X0OykDQAguAD",
+                  "text": "공식 문서 : https://base-ui.com/react/components/progress",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "97zLZ50RwH6n",
+                  "text": "쓰임 : 파일 파싱·업데이트 진행률(Progress), 토큰/사용량 한도(Meter)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797944952225,
+              "updatedAt": 1797944952225
+            },
+            {
+              "id": "kiMzlYWvqFbJ",
+              "text": "Skeleton / Spinner",
+              "children": [
+                {
+                  "id": "3pmhoei96PUI",
+                  "text": "Tier : 2 (일반)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "3GUyvyTfgIPz",
+                  "text": "바탕 부품 : 순수 UI 프리미티브",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "E6tok2ASTsFj",
+                  "text": "쓰임 : 비동기 로딩 · AI 응답 대기 표시",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797944952225,
+              "updatedAt": 1797944952225
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1797944952225,
+          "updatedAt": 1797944952225
+        },
+        {
+          "id": "LmgCIPQfE4Cs",
+          "text": "5. 복합 · 확장 후보 (Composite — 후속 패키지 착수 시)",
+          "children": [
+            {
+              "id": "VizrTd6cVtPI",
+              "text": "CommandPalette → packages/navigator로 옮김 (2026-12-23)",
+              "children": [
+                {
+                  "id": "a5C3H8FynUbE",
+                  "text": "Tier : 2 (워크벤치 착수 시)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "ns5Cuz2uEcRz",
+                  "text": "바탕 부품 : Base UI Dialog + Combobox 또는 cmdk",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "JEdLFNGwQiTM",
+                  "text": "쓰임 : 워크벤치 전역 명령 실행, 문서 빠른 열기",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1797944952225,
+              "updatedAt": 1798000252313
+            },
+            {
+              "id": "ZTfGnynvMblM",
+              "text": "Tree → packages/navigator로 옮김 (2026-12-23)",
+              "children": [
+                {
+                  "id": "YLtU0xuKDr1I",
+                  "text": "Tier : 2 (workspace-layout 착수 시)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "VGoO3gurcENZ",
+                  "text": "바탕 부품 : @headless-tree/react 또는 react-arborist + design-kit 스타일",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "xrJRqMf6dil6",
+                  "text": "쓰임 : File Explorer, 아웃라인/목차 사이드 트리",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1797944952225,
+              "updatedAt": 1798000252313
+            },
+            {
+              "id": "RkGxrs1QxrMm",
+              "text": "DatePicker / ColorPicker",
+              "children": [
+                {
+                  "id": "UCC1POdp6Hxk",
+                  "text": "Tier : 3 (필요 시)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "GorrDphYCyDO",
+                  "text": "바탕 부품 : Base UI Popover + react-day-picker / react-colorful",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "oCPaOhW63JUZ",
+                  "text": "쓰임 : 날짜 선택, 테마·하이라이트 색상 선택",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797944952225,
+              "updatedAt": 1797944952225
+            },
+            {
+              "id": "4UCd0NLmSoJM",
+              "text": "Listbox",
+              "children": [
+                {
+                  "id": "4OZK2gRUxHxB",
+                  "text": "Tier : 2 (필요 시)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "7tcuHjFKQvw3",
+                  "text": "바탕 부품 : @base-ui/react/listbox",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "2AAjuQJvUVWM",
+                  "text": "공식 문서 : https://base-ui.com/react/components/listbox",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                },
+                {
+                  "id": "VvruykL9Y40j",
+                  "text": "쓰임 : 팝업 없는 상시 노출 목록 (설정 목록, 결과 리스트)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797944952225,
+                  "updatedAt": 1797944952225
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797944952225,
+              "updatedAt": 1797944952225
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1797944952225,
+          "updatedAt": 1797944952225
+        },
+        {
+          "id": "SjQcM7YnBpQC",
+          "text": "6. Base UI 유틸리티 & 미포함 참고",
+          "children": [
+            {
+              "id": "vy02sGAGF1BI",
+              "text": "유틸리티 : CSPProvider (Electron CSP 대응), DirectionProvider (RTL), mergeProps, useRender",
+              "children": [],
+              "nodeType": "bullet",
+              "createdAt": 1797944952225,
+              "updatedAt": 1797944952225
+            },
+            {
+              "id": "F7tWokH76fmi",
+              "text": "design-kit 제외 대상 : 문서 본문 prose(h1~h4, blockquote, table 등), 에디터 블록(Callout, CodeBlock, MarkerNotes, SelectionBox) → 각 editor 패키지가 직접 관리",
+              "children": [],
+              "nodeType": "bullet",
+              "createdAt": 1797944952225,
+              "updatedAt": 1797944952225
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1797944952225,
+          "updatedAt": 1797944952225
+        },
+        {
+          "id": "pbrid5AgcEMa",
+          "text": "7. 튜닝 포인트 (Customization & Tuning)",
+          "children": [
+            {
+              "id": "j9zUNwHNxw2D",
+              "text": "외형 · 상태 스타일링 (Styling)",
+              "children": [
+                {
+                  "id": "1gXD9CU1rlsK",
+                  "text": "상태 속성(data-*) : [data-open], [data-closed], [data-checked], [data-highlighted], [data-selected], [data-disabled], [data-side], [data-align]",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797945274720,
+                  "updatedAt": 1797945274720
+                },
+                {
+                  "id": "4dE1asvjCCTA",
+                  "text": "동적 CSS 변수 : --anchor-width, --available-width, --available-height, --transform-origin (팝업 폭·높이·기점 맞춤)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797945274720,
+                  "updatedAt": 1797945274720
+                },
+                {
+                  "id": "7BUUOAdsGW7f",
+                  "text": "함수형 prop : className={(state) => ...}, style={(state) => ...} 로 내부 상태 기반 스타일 분기",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797945274720,
+                  "updatedAt": 1797945274720
+                },
+                {
+                  "id": "xqL3Yg73oKNU",
+                  "text": "공식 문서 : https://base-ui.com/react/handbook/styling",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797945274720,
+                  "updatedAt": 1797945274720
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797945274720,
+              "updatedAt": 1797945274720
+            },
+            {
+              "id": "YD7eHUz41kkM",
+              "text": "전환 · 애니메이션 (Animation)",
+              "children": [
+                {
+                  "id": "OavzL7D83wOx",
+                  "text": "CSS Transition 상태 : [data-starting-style] (진입 시작), [data-ending-style] (퇴장 끝) 으로 mount/unmount 애니메이션 제어",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797945274720,
+                  "updatedAt": 1797945274720
+                },
+                {
+                  "id": "Q3x60x1BJLwi",
+                  "text": "생명주기 제어 : keepMounted (DOM 유지), onOpenChangeComplete (애니메이션 종료 후 정리 콜백)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797945274720,
+                  "updatedAt": 1797945274720
+                },
+                {
+                  "id": "4b71P9XeZipa",
+                  "text": "공식 문서 : https://base-ui.com/react/handbook/animation",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797945274720,
+                  "updatedAt": 1797945274720
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797945274720,
+              "updatedAt": 1797945274720
+            },
+            {
+              "id": "eqCI5XlHdC2U",
+              "text": "합성 · 태그 교체 (Composition)=",
+              "children": [
+                {
+                  "id": "Xde2O1Gfvcwo",
+                  "text": "render prop : <Menu.Trigger render={<Button />} /> 또는 render={(props, state) => ...} 로 우리 디자인 조각/태그 결합",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797945274720,
+                  "updatedAt": 1797945274720
+                },
+                {
+                  "id": "O062Y2qwejMY",
+                  "text": "자동 병합 : ref 전달, className · style · 이벤트 핸들러 충돌 없이 합성",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797945274720,
+                  "updatedAt": 1797945274720
+                },
+                {
+                  "id": "99U1YXUVTp8O",
+                  "text": "공식 문서 : https://base-ui.com/react/handbook/composition",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797945274720,
+                  "updatedAt": 1797945274720
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797945274720,
+              "updatedAt": 1797952983407
+            },
+            {
+              "id": "cw39tps0Pop2",
+              "text": "동작 · 이벤트 가로채기 (Customization)",
+              "children": [
+                {
+                  "id": "SX0tbmhv9nq6",
+                  "text": "eventDetails.reason : outside-press, escape-key, item-press, trigger-hover 등 변경 원인별 분기",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797945274720,
+                  "updatedAt": 1797945274720
+                },
+                {
+                  "id": "DexVuIEWXzNB",
+                  "text": "상태 전환 제어 : eventDetails.cancel() 로 열림/닫힘·값 변경 차단, allowPropagation() 으로 버블링 허용",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797945274720,
+                  "updatedAt": 1797945274720
+                },
+                {
+                  "id": "S4B0nhiLBeB0",
+                  "text": "포커스 · 탐색 : loopFocus, initialFocus, finalFocus 로 키보드 포커스 복귀 지점 지정",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797945274720,
+                  "updatedAt": 1797945274720
+                },
+                {
+                  "id": "dSzSGmUYNuaU",
+                  "text": "공식 문서 : https://base-ui.com/react/handbook/customization",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797945274720,
+                  "updatedAt": 1797945274720
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797945274720,
+              "updatedAt": 1797945274720
+            },
+            {
+              "id": "3TsC7a6cd4k0",
+              "text": "팝업 위치 · 포털 제어 (Positioner & Portal)",
+              "children": [
+                {
+                  "id": "DU4TW0xFG1M3",
+                  "text": "배치 옵션 : side(top/bottom/left/right), align(start/center/end), sideOffset, alignOffset",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797945274720,
+                  "updatedAt": 1797945274720
+                },
+                {
+                  "id": "EThpEtuPB1zu",
+                  "text": "경계 충돌 방지 : collisionPadding, collisionAvoidance 로 창/사이드바 경계 밖 짤림 방지",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797945274720,
+                  "updatedAt": 1797945274720
+                },
+                {
+                  "id": "yHJXgpNhZDcu",
+                  "text": "모달 · 정렬 : modal(true/false), Select.Positioner 의 alignItemWithTrigger(false 권장: 트리거 아래 드롭다운)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797945274720,
+                  "updatedAt": 1797945274720
+                },
+                {
+                  "id": "WHCGy6XLYKZK",
+                  "text": "멀티 윈도우 · CSP : Portal container 지정(Electron 분리 창 대응) + CSPProvider 적용",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797945274720,
+                  "updatedAt": 1797945274720
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797945274720,
+              "updatedAt": 1797945274720
+            },
+            {
+              "id": "l15FDDX84b0V",
+              "text": "테마 · 토큰 프리셋 (shadcn Theming)",
+              "children": [
+                {
+                  "id": "7zXPdV1GNz5X",
+                  "text": "surface / foreground 짝 규약 : background ↔ foreground, primary ↔ primary-foreground, accent ↔ accent-foreground 등 대비 보장",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797945274720,
+                  "updatedAt": 1797945274720
+                },
+                {
+                  "id": "qJC39e3fLaip",
+                  "text": "테마 전환 : :root (Light) ↔ [data-theme=\"dark\"] / .dark (Dark) 변수 묶음 오버라이드",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797945274720,
+                  "updatedAt": 1797945274720
+                },
+                {
+                  "id": "X7oOQTZRf8dO",
+                  "text": "시각적 프리셋 생성 : oklch 팔레트 · 반경 · 밀도 · 아이콘 조합 (https://ui.shadcn.com/docs/theming · https://ui.shadcn.com/create)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797945274720,
+                  "updatedAt": 1797945274720
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797945274720,
+              "updatedAt": 1797945274720
+            },
+            {
+              "id": "tuW2CfuTuudL",
+              "text": "폼 · 타입 래핑 (Forms & TypeScript)",
+              "children": [
+                {
+                  "id": "LR9Vkww9oPxa",
+                  "text": "폼 검증 : Field + Form 네이티브 constraint validation, 서버/검증 errors 객체 바인딩 (https://base-ui.com/react/handbook/forms)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797945274720,
+                  "updatedAt": 1797945274720
+                },
+                {
+                  "id": "EB0io9l4vMp6",
+                  "text": "래퍼 타입 : Tooltip.Root.Props, Popover.Positioner.State 등 네임스페이스 타입 재사용 (https://base-ui.com/react/handbook/typescript)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797945274720,
+                  "updatedAt": 1797945274720
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797945274720,
+              "updatedAt": 1797945274720
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1797945274720,
+          "updatedAt": 1797945274720
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "bullet",
+      "createdAt": 1797944952225,
+      "updatedAt": 1797945274720
+    }
+  ],
+  "defaultView": "bullets",
+  "createdAt": 1797944952225,
+  "updatedAt": 1798000252313
+}

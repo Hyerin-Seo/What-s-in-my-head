@@ -1,0 +1,976 @@
+{
+  "version": "1.0.0",
+  "id": "O7yEW47nipX4",
+  "title": "DDStudio 로컬 스토어",
+  "rootNodes": [
+    {
+      "id": "5GnAA0RfG7B3",
+      "text": "DDStudio 로컬 스토어 (local-store — type: engine)",
+      "children": [
+        {
+          "id": "7ecriAzTZ6bB",
+          "text": "1. 설계 원칙과 경계 (2-kernel engine 규약)",
+          "children": [
+            {
+              "id": "gvSHZ33mVwYR",
+              "text": "역할 경계 : SQLite 영속 저장(대화·승인 기록·작업 목록·대기열·레이아웃), 설정(KV), 스키마 마이그레이션(데이터 이전), 백업만 담당",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797954751547,
+              "updatedAt": 1797954751547
+            },
+            {
+              "id": "VPXw86xYS5sC",
+              "text": "기반 확정 : SQLite 단일 로컬 스토어 (background-tasks 영속 대기열도 앱 연결을 통해 local-store 사용)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797954751547,
+              "updatedAt": 1797954751547
+            },
+            {
+              "id": "XOftrSpNOqAT",
+              "text": "층 구조 : index · node(입구) → core(스키마·도메인 리포지토리·마이그레이션 규칙, 외부 라이브러리는 kysely만 허용) → adapter(DB/KV/비밀값/백업 드라이버 격리)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797954751547,
+              "updatedAt": 1797955100786
+            },
+            {
+              "id": "GvPDeNqOG7sp",
+              "text": "환경 분리 : DOM·React·Electron 직접 import 금지 (암호화 비밀값 Electron safeStorage 및 저장 경로는 호스트 포트로 주입)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797954751547,
+              "updatedAt": 1797954751547
+            },
+            {
+              "id": "4pCrypVDAx9j",
+              "text": "첫 출시 필수 원칙 : 스키마 버전 관리 및 데이터 이전(Migration)을 v1부터 포함해 앱 업데이트 시 기존 사용자 데이터 무손실 변환 보장",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797954751547,
+              "updatedAt": 1797954751547
+            },
+            {
+              "id": "HrCKoIxfwj8r",
+              "text": "자동 검사 : core에서 better-sqlite3 · conf · electron import 실패(kysely만 예외), 입구를 우회한 내부 접근 실패 (eslint-plugin-boundaries + depcruise)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797954751547,
+              "updatedAt": 1797955100786
+            },
+            {
+              "id": "UXCWd7guZiql",
+              "text": "출구 분리 : local-store(src/index.ts — 타입·계약·에러, Node 비의존) ↔ local-store/node(src/node.ts — openLocalStore와 실제 드라이버), filesystem 패키지와 같은 방식",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797955100786,
+              "updatedAt": 1797955100786
+            },
+            {
+              "id": "a3BEkMb9ccLR",
+              "text": "실행 위치 : DB를 여는 프로세스는 하나(기본 Electron main), renderer는 IPC로만 접근. 앱 중복 실행은 apps/desktop이 requestSingleInstanceLock으로 차단",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797955100786,
+              "updatedAt": 1797955100786
+            },
+            {
+              "id": "JjE7y3sNuMKy",
+              "text": "동기 드라이버 주의 : better-sqlite3 쿼리는 실행 중 프로세스를 멈추므로 목록은 페이지 단위로 조회하고, 긴 작업이 생기면 utilityProcess/worker로 분리",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797955100786,
+              "updatedAt": 1797955100786
+            },
+            {
+              "id": "ZolSGdeYI5kp",
+              "text": "출시 전 확정 필요",
+              "children": [
+                {
+                  "id": "ujoSMgCri0Bx",
+                  "text": "저장 경로 : product.json의 applicationName · dataFolderName이 비어 있음 → 출시 후 바꾸면 기존 데이터를 못 찾을 수 있으므로 첫 배포 전에 확정",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797955100786,
+                  "updatedAt": 1797955100786
+                },
+                {
+                  "id": "JlRrafqdFPZA",
+                  "text": "데이터 보존 기간 : 대화 · 승인 기록 · task_runs의 보존 기간과 정리 시점",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797955100786,
+                  "updatedAt": 1797955100786
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797955100786,
+              "updatedAt": 1797955100786
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1797954751547,
+          "updatedAt": 1797955100786
+        },
+        {
+          "id": "UrcRcT5XeiJg",
+          "text": "2. 설치할 패키지 목록 (1차 확정 + 스펙업 로드맵)",
+          "children": [
+            {
+              "id": "42chUUZp2RXw",
+              "text": "1단계 : 핵심 확정 스택 (초기 출시 필수)",
+              "children": [
+                {
+                  "id": "bnlDwHiv6y4s",
+                  "text": "better-sqlite3 (13.2.0, MIT) — SQLite 동기 드라이버 · WAL 모드 · db.backup() 내장 (아웃라인 라이선스 검증 완료)",
+                  "children": [
+                    {
+                      "id": "Jzr6Wl81khTR",
+                      "text": "타입 패키지 (devDependencies) : @types/better-sqlite3 (9.6.0, MIT)",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1797954751547,
+                      "updatedAt": 1797954751547
+                    },
+                    {
+                      "id": "eLQNG1vab5bp",
+                      "text": "주의 : 내장 SQLite 퍼블릭 도메인 고지 확인 완료 (https://www.sqlite.org/copyright.html)",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1797954751547,
+                      "updatedAt": 1797954751547
+                    },
+                    {
+                      "id": "2LqWrrsHRijs",
+                      "text": "네이티브 빌드 : 13부터 N-API 기반이며 win32/darwin/linux(x64·arm64) 바이너리가 패키지에 포함 → Electron용 재빌드는 대체로 불필요, Electron 45 실행 확인은 필수",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1797955100786,
+                      "updatedAt": 1797955100786
+                    },
+                    {
+                      "id": "HKkMuXSQtw3P",
+                      "text": "패키징 : .node 파일은 asar 밖에 두기 (asarUnpack)",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1797955100786,
+                      "updatedAt": 1797955100786
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954751547,
+                  "updatedAt": 1797955100786
+                },
+                {
+                  "id": "TveuZFijWCyP",
+                  "text": "kysely (0.29.10, MIT) — 타입 안전 SQL 쿼리 빌더 + SqliteDialect + 내장 Migrator(kysely/migration)로 마이그레이션 도구 통일, umzug 제외 (아웃라인 라이선스 검증 완료)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954751547,
+                  "updatedAt": 1797955100786
+                },
+                {
+                  "id": "G0cfASXbmNGK",
+                  "text": "conf (16.0.0, MIT) — 스키마 검증 기반 KV 설정 저장소 (electron-store 대신 순수 Node/테스트 환경 독립 실행 가능, 저장 경로만 호스트 주입)",
+                  "children": [
+                    {
+                      "id": "nATGZTUAUimp",
+                      "text": "설정 키 이전 기능을 쓰려면 projectVersion(앱 버전)도 호스트가 주입",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1797955100786,
+                      "updatedAt": 1797955100786
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954751547,
+                  "updatedAt": 1797955100786
+                },
+                {
+                  "id": "73hh4ZyXKc2o",
+                  "text": "비밀값 저장 : Electron safeStorage (별도 패키지 불필요 — SecretHost 포트로 암호화/복호화 주입, keytar 배제)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954751547,
+                  "updatedAt": 1797954751547
+                },
+                {
+                  "id": "1WRtKMGn6qpL",
+                  "text": "단건 백업 : better-sqlite3 내장 db.backup() 활용 (추가 패키지 없음)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954751547,
+                  "updatedAt": 1797954751547
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797954751547,
+              "updatedAt": 1797955100786
+            },
+            {
+              "id": "uYD6ckj2htmn",
+              "text": "2단계 : 스펙업 확장 후보 (검색 · 아카이브 · 원격 동기화)",
+              "children": [
+                {
+                  "id": "2ScC5yjI1A2X",
+                  "text": "sqlite-vec (0.1.9, MIT OR Apache) — search-index 의미 검색 연동 시 SQLite 벡터 확장 적재",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954751547,
+                  "updatedAt": 1797954751547
+                },
+                {
+                  "id": "eHMNInjs1jDb",
+                  "text": "archiver (8.0.0, MIT) — SQLite 스냅샷 + conf 설정 + telemetry 로그를 단일 zip 번들로 내보내기/백업",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954751547,
+                  "updatedAt": 1797954751547
+                },
+                {
+                  "id": "pnYOZREy6l2j",
+                  "text": "@libsql/client (0.18.0, MIT) — 추후 유료/클라우드 동기화 티어(entitlement 연동) 시 원격/임베디드 복제 어댑터로 확장",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954751547,
+                  "updatedAt": 1797954751547
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797954751547,
+              "updatedAt": 1797954751547
+            },
+            {
+              "id": "wb41J07k9QLH",
+              "text": "로그 참고 : electron-log (5.4.4, MIT) — 앱 전반 로그는 telemetry 패키지와 역할 중복 피하도록 경계 정리 후 결정",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797954751547,
+              "updatedAt": 1797954751547
+            },
+            {
+              "id": "5Sn9SKOuTLf4",
+              "text": "개발 · 검증 도구 (devDependencies)",
+              "children": [
+                {
+                  "id": "mVFK1EKdB4il",
+                  "text": "필수 : typescript, typescript-eslint, vitest, eslint, eslint-plugin-boundaries, @types/node, @types/better-sqlite3",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954751547,
+                  "updatedAt": 1797955100786
+                },
+                {
+                  "id": "IR1r8N6HUbqc",
+                  "text": "dev:page Sandbox 콘솔 · 화면 테스트용 : vite, @vitejs/plugin-react, react, react-dom(+ @types), design-kit (workspace:*), playwright, @vitest/browser-playwright",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954751547,
+                  "updatedAt": 1797956293552
+                },
+                {
+                  "id": "3AR2ngjF0Vnr",
+                  "text": "Electron 실행 확인용 : electron (apps/desktop과 같은 버전으로 고정)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797956293552,
+                  "updatedAt": 1797956293552
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797954751547,
+              "updatedAt": 1797956293552
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1797954751547,
+          "updatedAt": 1797954751547
+        },
+        {
+          "id": "RYzM0xylNMRc",
+          "text": "3. 저장 데이터 모델 & 핵심 계약 (src/index.ts 계약 · src/node.ts Facade)",
+          "children": [
+            {
+              "id": "4q3AFVRhMVlP",
+              "text": "SQLite 핵심 테이블 (Kysely Database 타입)",
+              "children": [
+                {
+                  "id": "05NuUxa74Bg1",
+                  "text": "sessions / messages : 에이전트·워크스페이스 대화 세션 및 메시지 이력 (JSON payload + 타임스탬프)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954751547,
+                  "updatedAt": 1797954751547
+                },
+                {
+                  "id": "wN0XkXH72pvx",
+                  "text": "approvals : 에이전트 작업 승인/거절 기록 (요청 주체, 대상, 결정, 사유, 시각)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954751547,
+                  "updatedAt": 1797954751547
+                },
+                {
+                  "id": "oihlEgJX9BOT",
+                  "text": "tasks / task_runs : 작업 목록 및 background-tasks 영속 대기열(상태, 재시도 횟수, payload, error)",
+                  "children": [
+                    {
+                      "id": "fsNsXxprJb12",
+                      "text": "작업 선점 : 한 트랜잭션에서 queued → running 변경 + 선점 만료 시각(lease_expires_at) 기록",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1797955100786,
+                      "updatedAt": 1797955100786
+                    },
+                    {
+                      "id": "QptYZ9ymvdhH",
+                      "text": "중복 실행 방지 : idempotency_key UNIQUE",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1797955100786,
+                      "updatedAt": 1797955100786
+                    },
+                    {
+                      "id": "QXROfxZKBUAG",
+                      "text": "강제 종료 복구 : 앱 시작 시 남아 있는 running 작업을 재시도 대기 또는 실패로 전환 (최대 재시도 횟수 적용)",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1797955100786,
+                      "updatedAt": 1797955100786
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954751547,
+                  "updatedAt": 1797955100786
+                },
+                {
+                  "id": "n306nMHKUTxW",
+                  "text": "workspace_snapshots : workspace-layout JSON 스냅샷 및 최근 연 문서 목록",
+                  "children": [
+                    {
+                      "id": "uBnkTzhTcmDg",
+                      "text": "레이아웃 JSON은 해석하지 않고 문자열 그대로 보관 — 자체 schemaVersion 검증 · 복구는 workspace-layout이 담당",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1797955100786,
+                      "updatedAt": 1797955100786
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954751547,
+                  "updatedAt": 1797955100786
+                },
+                {
+                  "id": "6dBKAc5UnQKr",
+                  "text": "meta_migrations : 적용 완료된 스키마 마이그레이션 버전 추적 (Kysely Migrator의 migrationTableName으로 지정, 잠금 테이블은 meta_migrations_lock)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954751547,
+                  "updatedAt": 1797955100786
+                },
+                {
+                  "id": "fPnfNGSa1WDm",
+                  "text": "공통 규칙 : 조회 조건별 인덱스(messages의 세션+시각, tasks의 상태+실행 예정 시각), 외래 키 삭제 규칙(세션 삭제 시 messages 함께 삭제) 명시",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797955100786,
+                  "updatedAt": 1797955100786
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797954751547,
+              "updatedAt": 1797955100786
+            },
+            {
+              "id": "zW82U9w6TjW4",
+              "text": "설정 KV (conf 기반 typed store)",
+              "children": [
+                {
+                  "id": "7yUPdTZq6Tb8",
+                  "text": "테마(light/dark), 밀도(default/compact), 언어(locale), 최근 워크스페이스 경로, 창 동작 옵션 등 비정형 경량 설정",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954751547,
+                  "updatedAt": 1797954751547
+                },
+                {
+                  "id": "yXuPOaQ0cQ2y",
+                  "text": "설정 파일 손상 시 : 원본을 .corrupt 이름으로 보관한 뒤 기본값으로 시작하고 사용자에게 알림",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797955100786,
+                  "updatedAt": 1797955100786
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797954751547,
+              "updatedAt": 1797955100786
+            },
+            {
+              "id": "jIms76lYo773",
+              "text": "SecretHost 포트 (암호화 비밀값 격리)",
+              "children": [
+                {
+                  "id": "BoSd4GQRTIp5",
+                  "text": "encrypt(plainText) / decrypt(cipherBuffer) 비동기 콜백을 호스트(apps/desktop → Electron safeStorage)가 주입",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954751547,
+                  "updatedAt": 1797954751547
+                },
+                {
+                  "id": "V46l0gVDNHE4",
+                  "text": "API 키 · OAuth 토큰 등은 평문 SQLite에 직접 저장하지 않고 암호화 Blob 또는 OS 키체인 경유",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954751547,
+                  "updatedAt": 1797954751547
+                },
+                {
+                  "id": "kvbDolRp4EvB",
+                  "text": "백업 정책(권장안) : safeStorage 값은 다른 PC에서 풀리지 않을 수 있으므로 백업에서 제외하고, 복원 후 다시 로그인하도록 안내",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797955100786,
+                  "updatedAt": 1797955100786
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797954751547,
+              "updatedAt": 1797955100786
+            },
+            {
+              "id": "laEdRH4plcsq",
+              "text": "표준 도메인 에러 & 옵션",
+              "children": [
+                {
+                  "id": "oBDRvYgdWBjb",
+                  "text": "에러 코드 : MIGRATION_FAILED, SCHEMA_MISMATCH, CONSTRAINT_VIOLATION, SECRET_UNAVAILABLE, BACKUP_FAILED, RESTORE_FAILED, IO_ERROR",
+                  "children": [
+                    {
+                      "id": "lP6z1ojMqMgx",
+                      "text": "SCHEMA_MISMATCH : 구버전 앱으로 새 DB를 연 경우. DB를 수정하지 않고 닫은 뒤 앱 업데이트 안내",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1797955100786,
+                      "updatedAt": 1797955100786
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954751547,
+                  "updatedAt": 1797955100786
+                },
+                {
+                  "id": "qbBWEjqrHkB0",
+                  "text": "openLocalStore({ dbPath, settingsDir, backupDir, appVersion, secretHost, pragmaWal?: true }) → in-memory(\":memory:\") 지원",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954751547,
+                  "updatedAt": 1797955100786
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797954751547,
+              "updatedAt": 1797954751547
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1797954751547,
+          "updatedAt": 1797955100786
+        },
+        {
+          "id": "G8XkdTt4yeIO",
+          "text": "4. 직접 구현할 모듈 목록 (입구 · src/core · src/adapter)",
+          "children": [
+            {
+              "id": "mi9j0cQtLGV6",
+              "text": "src/core/ (순수 도메인 · 계약 계층 — 외부 패키지는 kysely만 허용)",
+              "children": [
+                {
+                  "id": "JkTrzxhWwEou",
+                  "text": "schemaTypes.ts : Kysely 테이블 인터페이스, 마이그레이션 버전 상수, 도메인 DTO 정의",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954751547,
+                  "updatedAt": 1797954751547
+                },
+                {
+                  "id": "NW7fzbzTf7Na",
+                  "text": "migrations/ : v001_initial, v002_... 버전별 up/down 명세. 앱이 번들되므로 폴더를 읽지 않고 index.ts의 정적 목록으로 등록",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954751547,
+                  "updatedAt": 1797955100786
+                },
+                {
+                  "id": "lRE1AuukrkzM",
+                  "text": "repositories/ : conversationRepo, approvalRepo, taskRepo, layoutRepo (계약/쿼리 헬퍼)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954751547,
+                  "updatedAt": 1797954751547
+                },
+                {
+                  "id": "bjopNBHY8Veu",
+                  "text": "settingsSchema.ts : 설정 기본값, 버전별 설정 키 이전 규칙",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954751547,
+                  "updatedAt": 1797954751547
+                },
+                {
+                  "id": "c7OKJc2vsUew",
+                  "text": "backupPolicy.ts : 백업 파일명 규약, 보존 개수(rotation), 무결성 체크(PRAGMA integrity_check)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954751547,
+                  "updatedAt": 1797954751547
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797954751547,
+              "updatedAt": 1797955100786
+            },
+            {
+              "id": "KMnHVrOowJ80",
+              "text": "src/adapter/ (외부 라이브러리 격리 어댑터)",
+              "children": [
+                {
+                  "id": "p4B3Tb3PbuEo",
+                  "text": "sqliteAdapter.ts : better-sqlite3 초기화(WAL, foreign_keys=ON, busy_timeout) + Kysely SqliteDialect 바인딩",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954751547,
+                  "updatedAt": 1797954751547
+                },
+                {
+                  "id": "z7edYgEKi17G",
+                  "text": "migrationAdapter.ts : Kysely Migrator 실행기 + 실패 시 전체 롤백",
+                  "children": [
+                    {
+                      "id": "WdH7yo0y8tIE",
+                      "text": "주의 : Kysely SqliteAdapter는 supportsTransactionalDdl = false라 기본 상태에서는 트랜잭션 없이 실행되고, 외부 트랜잭션을 넘기면 오류 발생",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1797955100786,
+                      "updatedAt": 1797955100786
+                    },
+                    {
+                      "id": "eBwntYSTxGet",
+                      "text": "해결 : SqliteAdapter를 상속해 supportsTransactionalDdl = true로 바꾼 전용 Dialect 사용 → 대기 중인 마이그레이션 전체를 한 트랜잭션으로 실행",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1797955100786,
+                      "updatedAt": 1797955100786
+                    },
+                    {
+                      "id": "stvTIfCl7uIB",
+                      "text": "실행 순서 : 기존 DB 자동 백업 → foreign_keys=OFF(트랜잭션 밖) → 한 트랜잭션에서 단계별 마이그레이션 + foreign_key_check → 실패하거나 검사에 걸리면 전체 롤백 → foreign_keys=ON (백업은 롤백으로도 해결되지 않을 때의 안전장치)",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1797955100786,
+                      "updatedAt": 1797956293552
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954751547,
+                  "updatedAt": 1797956293552
+                },
+                {
+                  "id": "vw50P72KjeQA",
+                  "text": "confSettingsAdapter.ts : conf 래퍼 (테스트용 memorySettingsAdapter 병행)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954751547,
+                  "updatedAt": 1797954751547
+                },
+                {
+                  "id": "18J3ICH22ZtT",
+                  "text": "backupAdapter.ts : better-sqlite3 db.backup() 실행, 체크섬/무결성 검사, 복원",
+                  "children": [
+                    {
+                      "id": "QSD58ttglIFG",
+                      "text": "복원 순서 : 백업 파일 integrity_check → DB 연결 종료 → 현재 DB와 -wal/-shm을 별도 보관 → 백업 파일로 교체 → 재연결 → 실패 시 보관본으로 되돌리기",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1797955100786,
+                      "updatedAt": 1797955100786
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954751547,
+                  "updatedAt": 1797955100786
+                },
+                {
+                  "id": "UkYnGvwMhlyM",
+                  "text": "sqliteVecAdapter.ts (2단계) : sqlite-vec 동적 로드 및 벡터 테이블 헬퍼",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954751547,
+                  "updatedAt": 1797954751547
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797954751547,
+              "updatedAt": 1797954751547
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1797954751547,
+          "updatedAt": 1797955100786
+        },
+        {
+          "id": "KC3Kj9LryRXh",
+          "text": "5. 테스트 & Sandbox Storybook (dev:page) 구성 계획",
+          "children": [
+            {
+              "id": "V0yJ9Lqx1ryi",
+              "text": "Vitest Node 통합 테스트 (핵심 품질 보증)",
+              "children": [
+                {
+                  "id": "wCkfExfFSMCr",
+                  "text": "boundaries & isolation : core/에서 better-sqlite3 · conf · electron 직접 import 차단, index.ts에서 Node 전용 모듈 차단 확인",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954751547,
+                  "updatedAt": 1797955100786
+                },
+                {
+                  "id": "IyqFCklJ4ZSb",
+                  "text": "migrationRoundtrip.test.ts : 빈 DB → 최신 스키마, 그리고 v1 시드 DB → 테스트 전용 v2 데이터 무손실 검증 (출시한 v1 DB 파일은 보관해 이후 버전 테스트에 사용)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954751547,
+                  "updatedAt": 1797955100786
+                },
+                {
+                  "id": "Z9HtMUbavne1",
+                  "text": "repositories.test.ts : :memory: 및 os.tmpdir() 실파일에서 대화·승인·작업 대기열 CRUD · 트랜잭션 롤백 검증",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954751547,
+                  "updatedAt": 1797954751547
+                },
+                {
+                  "id": "c8rKiDXKGXdy",
+                  "text": "backupRestore.test.ts : db.backup()으로 스냅샷 생성 후 원본 손상 가정 → 백업 복원 및 integrity_check 통과 검증",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954751547,
+                  "updatedAt": 1797954751547
+                },
+                {
+                  "id": "HIuOLmAZs7FS",
+                  "text": "settingsAndSecrets.test.ts : conf 설정 저장/기본값 복원 + mock SecretHost 암호화 라운드트립 검증",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954751547,
+                  "updatedAt": 1797954751547
+                },
+                {
+                  "id": "nShzumyC63jD",
+                  "text": "migrationFailure.test.ts : 중간에 실패하는 마이그레이션 → 스키마 · 데이터가 실행 전과 같은지, 새 버전 DB를 열면 SCHEMA_MISMATCH가 나는지 검증",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797955100786,
+                  "updatedAt": 1797955100786
+                },
+                {
+                  "id": "GJk296t1HsBt",
+                  "text": "taskRecovery.test.ts : 작업 중복 선점 방지, running 상태로 강제 종료된 작업의 재시작 복구 검증",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797955100786,
+                  "updatedAt": 1797955100786
+                },
+                {
+                  "id": "9zs2K2AhlgMt",
+                  "text": "Electron 실행 확인 : 개발 실행과 패키징된 앱에서 better-sqlite3 로드 · DB 열기 확인",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797955100786,
+                  "updatedAt": 1797955100786
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797954751547,
+              "updatedAt": 1797955100786
+            },
+            {
+              "id": "uPejuc6b9tti",
+              "text": "Engine Storybook / Sandbox 콘솔 (pnpm --filter local-store dev:page)",
+              "children": [
+                {
+                  "id": "iphJy6LknCRs",
+                  "text": "동작 구조 : dev/vite.config.ts 로컬 미들웨어(/api/store/*)가 격리된 .sandbox/store.db 와 settings.json 에 실제 local-store Facade 실행",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954751547,
+                  "updatedAt": 1797954751547
+                },
+                {
+                  "id": "5ktbNS5WQK4L",
+                  "text": "홈 (DB & Store Inspector) : 테이블별 실시간 레코드 조회(sessions, approvals, tasks, workspace_snapshots), 샘플 레코드 삽입/삭제, WAL 상태 & DB 크기 표시",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954751547,
+                  "updatedAt": 1797954751547
+                },
+                {
+                  "id": "uIJQ2yqEAU7V",
+                  "text": "개별 기능 · 시나리오 페이지 : ① Migration Simulator (v1 시드 생성 → 업그레이드 실행 및 변환 전/후 Diff 확인) ② KV Settings & Secret Mock ③ Live Backup & Restore (.sandbox/backups/ 생성·복구 테스트)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954751547,
+                  "updatedAt": 1797954751547
+                },
+                {
+                  "id": "30VAOgtO5abp",
+                  "text": "저장소 .gitignore에 .sandbox/ 추가 완료 (테스트 DB 커밋 방지)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797955100786,
+                  "updatedAt": 1797956293552
+                },
+                {
+                  "id": "5sE92mYjcZrR",
+                  "text": "테스트 명령 : test:node(수정할 때마다) · test:browser(커밋 전, 화면 → 실제 SQLite) · test:electron(드라이버/Electron 버전 변경 · 배포 전)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797956293552,
+                  "updatedAt": 1797956293552
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797954751547,
+              "updatedAt": 1797956293552
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1797954751547,
+          "updatedAt": 1797954751547
+        },
+        {
+          "id": "XEtq41OiuQmh",
+          "text": "6. 구현 결과",
+          "children": [
+            {
+              "id": "6NHoYmHYWWJW",
+              "text": "2026-12-23 추가 : workspaces 리포지토리 (화면 배치 · 최근 문서), 대화 제목 바꾸기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798000252313,
+              "updatedAt": 1798000252313
+            },
+            {
+              "id": "ZAOMNn4b69oW",
+              "text": "스토리북 Conversations : 대화 목록 · 대화 검색 · 앱을 다시 켜도 배치와 최근 문서가 남는지 확인",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798000252313,
+              "updatedAt": 1798000252313
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1798000252313,
+          "updatedAt": 1798000252313
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "bullet",
+      "isCompleted": false,
+      "createdAt": 1797954751547,
+      "updatedAt": 1797954751547
+    }
+  ],
+  "defaultView": "bullets",
+  "createdAt": 1797954751547,
+  "updatedAt": 1798000252313
+}

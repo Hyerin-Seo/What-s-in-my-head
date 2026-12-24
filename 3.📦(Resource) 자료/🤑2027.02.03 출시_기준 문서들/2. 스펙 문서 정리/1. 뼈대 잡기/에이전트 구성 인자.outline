@@ -1,0 +1,219 @@
+{
+  "version": "1.0.0",
+  "id": "vVyud3PQ6JLN",
+  "title": "에이전트 구성 인자",
+  "rootNodes": [
+    {
+      "id": "st0bQSo70Ahg",
+      "text": "에이전트 구성 인자 개요",
+      "children": [
+        {
+          "id": "rO4Fjgq7x0TZ",
+          "text": "핵심 아이디어와 생각의 흐름을 여기에 작성하세요",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1798107939644,
+          "updatedAt": 1798107939644
+        },
+        {
+          "id": "ohBSIH631I3w",
+          "text": "늘어나는 것\t",
+          "children": [
+            {
+              "id": "Y292tY3fkCwg",
+              "text": "dto\t",
+              "children": [],
+              "createdAt": 1798107964655,
+              "updatedAt": 1798107967606
+            },
+            {
+              "id": "7E7Qj04iSVWL",
+              "text": "알리는 event",
+              "children": [],
+              "createdAt": 1798107967606,
+              "updatedAt": 1798107967606
+            }
+          ],
+          "nodeType": "bullet",
+          "createdAt": 1798107944856,
+          "updatedAt": 1798107964655,
+          "isFolded": true
+        },
+        {
+          "id": "kN6tr1Cy0DAZ",
+          "text": "context\t",
+          "children": [
+            {
+              "id": "z5R90Qasew3P",
+              "text": "ContextItem + 쓰임\t",
+              "children": [],
+              "createdAt": 1798107952167,
+              "updatedAt": 1798107956861
+            },
+            {
+              "id": "odacq0CJvbGS",
+              "text": "없음",
+              "children": [],
+              "createdAt": 1798107956861,
+              "updatedAt": 1798107956861
+            }
+          ],
+          "nodeType": "bullet",
+          "createdAt": 1798107944856,
+          "updatedAt": 1798107952167,
+          "isFolded": true
+        },
+        {
+          "id": "PutXIrSp6Dv2",
+          "text": "mark\t",
+          "children": [
+            {
+              "id": "BJmKEHmUa6Ly",
+              "text": "Mark\t",
+              "children": [],
+              "createdAt": 1798107971090,
+              "updatedAt": 1798107973525
+            },
+            {
+              "id": "WeOsa6Jmlyn8",
+              "text": "marks.changed",
+              "children": [],
+              "createdAt": 1798107973525,
+              "updatedAt": 1798107973525
+            }
+          ],
+          "nodeType": "bullet",
+          "createdAt": 1798107944856,
+          "updatedAt": 1798107971090,
+          "isFolded": true
+        },
+        {
+          "id": "48qicY6G82CQ",
+          "text": "activity\t",
+          "children": [
+            {
+              "id": "ilYWRa9S2fxl",
+              "text": "Activity + status\t",
+              "children": [],
+              "createdAt": 1798107976193,
+              "updatedAt": 1798107978609
+            },
+            {
+              "id": "tF67m1hf5L3m",
+              "text": "agent.acted",
+              "children": [],
+              "createdAt": 1798107978609,
+              "updatedAt": 1798107978609
+            }
+          ],
+          "nodeType": "bullet",
+          "createdAt": 1798107944856,
+          "updatedAt": 1798107976193,
+          "isFolded": false
+        },
+        {
+          "id": "RwXQrVzE39sn",
+          "text": "에디터\t",
+          "children": [
+            {
+              "id": "BPPO9cn98bCu",
+              "text": "EditorInfo (할 수 있는 일)\t",
+              "children": [],
+              "createdAt": 1798107982048,
+              "updatedAt": 1798107984609
+            },
+            {
+              "id": "usV1i8mEAR3b",
+              "text": "document.* 그대로",
+              "children": [],
+              "createdAt": 1798107984609,
+              "updatedAt": 1798107984609
+            }
+          ],
+          "nodeType": "bullet",
+          "createdAt": 1798107944856,
+          "updatedAt": 1798107982048,
+          "isFolded": false
+        },
+        {
+          "id": "rByZqHNoSraw",
+          "text": "연계\t",
+          "children": [
+            {
+              "id": "i3Af0TXoMxJv",
+              "text": "Piece (공통 조각), Link\t",
+              "children": [],
+              "createdAt": 1798107986623,
+              "updatedAt": 1798107988900
+            },
+            {
+              "id": "xhgmx767K6ZW",
+              "text": "links.changed",
+              "children": [],
+              "createdAt": 1798107988900,
+              "updatedAt": 1798107988900
+            }
+          ],
+          "nodeType": "bullet",
+          "createdAt": 1798107944856,
+          "updatedAt": 1798107986622,
+          "isFolded": false
+        },
+        {
+          "id": "Eh0hM1Qc6JnY",
+          "text": "서브 에이전트\t",
+          "children": [
+            {
+              "id": "EDtw1oY5URU1",
+              "text": "AgentInfo\t",
+              "children": [],
+              "createdAt": 1798107991183,
+              "updatedAt": 1798107995269
+            },
+            {
+              "id": "1deim7Df8xDP",
+              "text": "agent.acted, ended",
+              "children": [],
+              "createdAt": 1798107995269,
+              "updatedAt": 1798107995269
+            }
+          ],
+          "nodeType": "bullet",
+          "createdAt": 1798107944856,
+          "updatedAt": 1798107991183,
+          "isFolded": false
+        },
+        {
+          "id": "51AqEEkU9CaE",
+          "text": "번들\t",
+          "children": [
+            {
+              "id": "z0Xc9bkwyvks",
+              "text": "BundleInfo\t",
+              "children": [],
+              "createdAt": 1798107997662,
+              "updatedAt": 1798108000716
+            },
+            {
+              "id": "7rDwwO8ScMk5",
+              "text": "catalog.changed",
+              "children": [],
+              "createdAt": 1798108000716,
+              "updatedAt": 1798108000716
+            }
+          ],
+          "nodeType": "bullet",
+          "createdAt": 1798107944856,
+          "updatedAt": 1798107997662,
+          "isFolded": false
+        }
+      ],
+      "isFolded": false,
+      "createdAt": 1798107939644,
+      "updatedAt": 1798107939644
+    }
+  ],
+  "defaultView": "bullets",
+  "createdAt": 1798107939644,
+  "updatedAt": 1798109076187
+}

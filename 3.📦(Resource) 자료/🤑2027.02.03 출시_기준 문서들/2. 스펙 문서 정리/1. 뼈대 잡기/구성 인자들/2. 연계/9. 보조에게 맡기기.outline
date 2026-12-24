@@ -1,0 +1,336 @@
+{
+  "version": "1.0.0",
+  "id": "rfz4Yn1Vj2P3",
+  "title": "보조에게 맡기기",
+  "rootNodes": [
+    {
+      "id": "ecgofdTfXN0p",
+      "text": "나눠 맡기고, 번호로 돌려받는다",
+      "isFolded": false,
+      "nodeType": "bullet",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000,
+      "children": []
+    },
+    {
+      "id": "nBMRfxpcKO13",
+      "text": "언제 : 자료가 많을 때, 다른 눈으로 다시 볼 때",
+      "isFolded": false,
+      "nodeType": "bullet",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000,
+      "children": []
+    },
+    {
+      "id": "OCGOKgLwGvgC",
+      "text": "참여하는 것",
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000,
+      "children": [
+        {
+          "id": "EjljA1EAJEMR",
+          "text": "맡긴 에이전트 : 목표와 볼 것, 끝내는 때를 적어 준다",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        },
+        {
+          "id": "FkzV7VPm2drx",
+          "text": "보조 : 같은 command를 쓴다. 자기 번호가 붙는다",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        },
+        {
+          "id": "cA8zkIZqsVrr",
+          "text": "workbench 본체 : 보조를 만들고 권한과 한도를 나눠 준다",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "x05vUiugFxly",
+      "text": "차례",
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000,
+      "children": [
+        {
+          "id": "G6hdba9lYhVb",
+          "text": "1) 맡기기 : `command.agent.spawn` { brief } → `db.runs`에 줄 → `AgentInfo`",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        },
+        {
+          "id": "CwWQpjk4r7uy",
+          "text": "2) 일하기 : 보조 → `contract.host.executeCommand` { agentId } → `contract.workbench.agent.activity` { agentId } → <ActivityBoard>",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        },
+        {
+          "id": "B68oIryPDCPb",
+          "text": "3) 저장하기 : 보조가 마킹과 카드를 직접 저장한다. 같은 벌에 쌓인다",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        },
+        {
+          "id": "ATEvHrimQCgq",
+          "text": "4) 돌려주기 : 결론과 번호만. 읽은 글은 돌려주지 않는다",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        },
+        {
+          "id": "Ebcr6qobcVh6",
+          "text": "5) 다시 보기 : 판정은 다른 보조가 원문부터 다시 연다 → `command.verdict.save` { secondOf }",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "7ymjYZYNJ7rf",
+      "text": "이어 주는 번호",
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000,
+      "children": [
+        {
+          "id": "nl0fjVz4w7GC",
+          "text": "`AgentId`와 `parentId` : 누가 누구에게 맡겼는지",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        },
+        {
+          "id": "hUj6i5lgFTtR",
+          "text": "`Brief` : 앞의 대화를 모르므로 여기 적은 것만 안다",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "5PcpEChEtVb0",
+      "text": "지킬 것",
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000,
+      "children": [
+        {
+          "id": "GObxYq8fc2wR",
+          "text": "권한은 맡긴 쪽보다 넓어지지 않는다",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        },
+        {
+          "id": "d7uhq6WmONKt",
+          "text": "한도는 시킨 일 전체에 하나다. 보조는 거기서 떼어 쓴다",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        },
+        {
+          "id": "5XixaWn2Ss9e",
+          "text": "같은 문서를 둘이 고치지 않는다",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        },
+        {
+          "id": "uCt6JBIlDDqr",
+          "text": "정한 이름표는 함께 쓴다. 같은 뜻을 두 이름으로 적지 않는다",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "BCIyYKeA3SxQ",
+      "text": "끊기거나 안 되면",
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000,
+      "children": [
+        {
+          "id": "zUESC6Xd2HOr",
+          "text": "보조 하나가 실패하면 그 몫만 다시 맡긴다. 저장한 것은 남아 있다",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "WxFP3hd1RLgZ",
+      "text": "쓰는 것",
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000,
+      "children": [
+        {
+          "id": "4MabZ83UoK08",
+          "text": "command",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "GTa5tZKOyILq",
+              "text": "`command.agent.spawn` 보조에게 맡기기",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "mFLbC6HTgrBZ",
+          "text": "contract",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "jj2maXQZY5cZ",
+              "text": "`contract.workbench.agent.activity`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "fQ7Qpy2X521i",
+              "text": "`contract.host.executeCommand`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "rdQYlItS1ZpO",
+          "text": "event",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "5bsC3CbyuwYM",
+              "text": "`event.agent.acted`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "PRqJDUi4iWmJ",
+          "text": "상태",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "ug6ax2bJT6gT",
+              "text": "`state.agent`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "TAvJdR0dM7gV",
+          "text": "디스크",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "g4FvouXgft48",
+              "text": "`db.runs`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "BKkidKPFpQBQ",
+              "text": "`db.activities`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "defaultView": "bullets",
+  "createdAt": 1798070400000,
+  "updatedAt": 1798070400000
+}

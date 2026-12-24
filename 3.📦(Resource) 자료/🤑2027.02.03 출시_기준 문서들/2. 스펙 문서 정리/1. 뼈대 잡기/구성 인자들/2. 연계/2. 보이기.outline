@@ -1,0 +1,480 @@
+{
+  "version": "1.0.0",
+  "id": "VwrkxrxrDhSi",
+  "title": "보이기",
+  "rootNodes": [
+    {
+      "id": "HnaQVdkywahs",
+      "text": "에이전트가 하는 일은 모두 화면에 나온다",
+      "isFolded": false,
+      "nodeType": "bullet",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000,
+      "children": []
+    },
+    {
+      "id": "LSMFkrO7nBwF",
+      "text": "언제 : 부탁을 받을 때, 진행이 바뀔 때, 화면에 짚을 때",
+      "isFolded": false,
+      "nodeType": "bullet",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000,
+      "children": []
+    },
+    {
+      "id": "HJNVpgcjnv9T",
+      "text": "참여하는 것",
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000,
+      "children": [
+        {
+          "id": "FztankjaY5nm",
+          "text": "workbench 본체 : 무엇을 했는지 사실을 알린다",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        },
+        {
+          "id": "jEaBE25Gc3m0",
+          "text": "agent 본체 : 왜 하는지, 무엇을 짚는지를 말한다",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        },
+        {
+          "id": "vKQxCPpeI7YP",
+          "text": "화면 : event 하나로 바꿔 여러 곳에 알린다",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "9FAWymRspGsb",
+      "text": "차례",
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000,
+      "children": [
+        {
+          "id": "oWwHz92T0kek",
+          "text": "1) 사실 : `contract.workbench.agent.activity` → `event.agent.acted` → <AgentThread>, <ActivityBoard>, <DocumentView>, <TreeView>",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        },
+        {
+          "id": "IyZs1bIHZFkk",
+          "text": "2) 말 : `contract.agent.handleProgress` → `event.agent.progressed` → <AgentThread>, <TodoList>, <EvaluationCard>",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        },
+        {
+          "id": "Wc8ZCe1BDyY1",
+          "text": "3) 짚기 : `command.document.mark` → `contract.agent.view.mark` → <MarkerLayer>, <RendererView>, <ScrollMap>",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        },
+        {
+          "id": "gwiMHBn5wCtY",
+          "text": "4) 사람의 답 : `command.view.answerMark` → `contract.agent.view.answerMark` → 다음 `command.document.mark`의 답",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        },
+        {
+          "id": "7XixQE7a6yby",
+          "text": "5) 끝 : `contract.agent.handleProgress` { kind: \"end\" } → `event.agent.ended`",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "YySQGsPSfLGQ",
+      "text": "이어 주는 번호",
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000,
+      "children": [
+        {
+          "id": "FJ9kVLX4zsup",
+          "text": "`CallId` : 같은 줄을 고친다",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        },
+        {
+          "id": "vx2czzurMavy",
+          "text": "`MarkId` : 같은 표시를 고치거나 지운다",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        },
+        {
+          "id": "0Va9xGQzWrbv",
+          "text": "`Activity`의 `seq` : 늦게 온 옛 소식을 버린다",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "ozFzOqhMjrTx",
+      "text": "지킬 것",
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000,
+      "children": [
+        {
+          "id": "cRgWHSGhEeP7",
+          "text": "사람이 보던 화면을 옮기지 않는다. 「따라가기」를 켰을 때만 옮긴다",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        },
+        {
+          "id": "y8Qikaa0AGCu",
+          "text": "무엇을 했는지는 에이전트의 말이 아니라 workbench 본체의 소식을 믿는다",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        },
+        {
+          "id": "QzWWCPwv51W5",
+          "text": "그림은 소식에 싣지 않는다. 번호만 보내고 `contract.workbench.source.image`로 받는다",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        },
+        {
+          "id": "yVSucQefA2NX",
+          "text": "모르는 `kind`는 버리지 않는다. 함께 온 모양과 이름으로 보인다",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "opg8sWRtqebl",
+      "text": "끊기거나 안 되면",
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000,
+      "children": [
+        {
+          "id": "oxcEbhDAOQye",
+          "text": "소식이 빠지면 `contract.workbench.agent.getActivity`로 지금 모습을 통째로 받는다",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "6FfHXZFOyRLg",
+      "text": "쓰는 것",
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000,
+      "children": [
+        {
+          "id": "PbVXaFRCDKuj",
+          "text": "command",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "EysV5GEqFwdd",
+              "text": "`command.view.answerMark` 표시에 답하기",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "YLwuzdWc60s3",
+              "text": "`command.view.toggleFollow` 따라가기 켜고 끄기",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "23WWzJasoRCC",
+              "text": "`command.view.goToMark` 다음 · 이전 자리로 가기",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "X3JQOy7EHmBi",
+              "text": "`command.document.mark` 문서와 원문 위에 짚기",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "yagTTDBn8SE6",
+          "text": "contract",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "F1EXvWUZoqwm",
+              "text": "`contract.workbench.layout.save`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "BX55xJUgieEm",
+              "text": "`contract.workbench.agent.activity`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "ZG9Vwz9RVT21",
+              "text": "`contract.workbench.agent.getActivity`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "UNOUB68WuUK1",
+              "text": "`contract.workbench.agent.setExcluded`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "kAtWbDf2Pqsa",
+              "text": "`contract.workbench.source.image`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "Pu65zWivDXSw",
+              "text": "`contract.agent.handleProgress`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "dtuFMyaTh7pi",
+              "text": "`contract.agent.view.mark`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "faRneE0becCS",
+              "text": "`contract.agent.view.answerMark`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "lHzBoOTB5ivk",
+              "text": "`contract.host.executeCommand`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "r07YRTmkMzA4",
+          "text": "event",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "FriPkA3uv7u3",
+              "text": "`event.agent.acted`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "f6AaVOxFNnV3",
+              "text": "`event.agent.progressed`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "afCPXs1irQQB",
+              "text": "`event.agent.ended`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "UuPZWZ9Jd5MD",
+          "text": "상태",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "HLfEznH7DBaj",
+              "text": "`state.hit`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "Vdrap4lo0UNy",
+              "text": "`state.screenMark`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "ZtzMAynEkVbb",
+              "text": "`state.view`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "pZxOZ5xyioVF",
+          "text": "디스크",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "SfR5ilNQz5wK",
+              "text": "`db.approvals`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "zbr0bJJGeqBy",
+              "text": "`db.workspace_snapshots`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "BOrUPgzuxmWx",
+              "text": "`db.runs`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "defaultView": "bullets",
+  "createdAt": 1798070400000,
+  "updatedAt": 1798070400000
+}

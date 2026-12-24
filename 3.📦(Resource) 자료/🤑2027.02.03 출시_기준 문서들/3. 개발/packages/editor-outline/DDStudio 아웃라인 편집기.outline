@@ -1,0 +1,228 @@
+{
+  "version": "1.0.0",
+  "id": "uHxAJFlTFzxB",
+  "title": "DDStudio 아웃라인 편집기",
+  "rootNodes": [
+    {
+      "id": "63KBrPYruLDU",
+      "text": "DDStudio 아웃라인 편집기 (editor-outline — type: engine, .outline 파일 편집)",
+      "children": [
+        {
+          "id": "aRGc6R1FYM6F",
+          "text": "1. 하는 일과 경계",
+          "children": [
+            {
+              "id": "8zeD5vZaZ7Pj",
+              "text": "핵심 : 불릿으로 쓰고, 접고, 안으로 들어가고, 보드로 보는 편집기. editor-blocknote와 나란한 주요 기능",
+              "children": [],
+              "nodeType": "bullet",
+              "createdAt": 1798035942794,
+              "updatedAt": 1798035942794
+            },
+            {
+              "id": "ZhMlQU4Ophl7",
+              "text": "출발점 : 옵시디언용 Gaeddong Outliner(「선택」 불릿까지 들어간 최신본)를 2026-12-23에 옮김. 같은 .outline 파일을 씀",
+              "children": [],
+              "nodeType": "bullet",
+              "createdAt": 1798035942794,
+              "updatedAt": 1798035942794
+            },
+            {
+              "id": "cA5yTA1nkZj7",
+              "text": "층 구조 : index(규칙 · 파일 · 문서) · react(화면) → ui → session(되돌리기 · 초점 · 선택) · file(파일 모양 확인) → core(불릿 트리와 고치는 규칙)",
+              "children": [],
+              "nodeType": "bullet",
+              "createdAt": 1798035942794,
+              "updatedAt": 1798035942794
+            },
+            {
+              "id": "uCxbaXZ56mxi",
+              "text": "패키지 간 분리 : 다른 엔진을 직접 import하지 않음. 저장 · 링크 열기 · 문서 찾기 · 파일 보관은 앱이 OutlineHost로 연결",
+              "children": [],
+              "nodeType": "bullet",
+              "createdAt": 1798035942794,
+              "updatedAt": 1798035942794
+            }
+          ],
+          "nodeType": "bullet",
+          "createdAt": 1798035942794,
+          "updatedAt": 1798035942794
+        },
+        {
+          "id": "kGNvFhgyMhi3",
+          "text": "2. 쓰는 패키지",
+          "children": [
+            {
+              "id": "PhWkdTURceGz",
+              "text": "zustand (5.1.1, MIT) — 화면 상태",
+              "children": [],
+              "nodeType": "bullet",
+              "createdAt": 1798035942794,
+              "updatedAt": 1798035942794
+            },
+            {
+              "id": "q13R9ihXgh79",
+              "text": "zod (4.6.7, MIT) — 파일의 모양 확인",
+              "children": [],
+              "nodeType": "bullet",
+              "createdAt": 1798035942794,
+              "updatedAt": 1798035942794
+            },
+            {
+              "id": "V0de8iRe3APD",
+              "text": "@tanstack/react-virtual (3.15.4, MIT) — 보이는 줄만 그리기",
+              "children": [],
+              "nodeType": "bullet",
+              "createdAt": 1798035942794,
+              "updatedAt": 1798035942794
+            },
+            {
+              "id": "rMo93bRQEkj8",
+              "text": "design-kit — 메뉴 · 확인창 · 단추 · 색",
+              "children": [],
+              "nodeType": "bullet",
+              "createdAt": 1798035942794,
+              "updatedAt": 1798035942794
+            }
+          ],
+          "nodeType": "bullet",
+          "createdAt": 1798035942794,
+          "updatedAt": 1798035942794
+        },
+        {
+          "id": "5RlUxhgQLALJ",
+          "text": "3. 옮기면서 바꾼 것",
+          "children": [
+            {
+              "id": "OwaB4OZR3Re7",
+              "text": "큰 파일 : 모든 줄을 그리던 것을 보이는 줄만 그리게 함. 불릿 10,000개에서도 한 글자 입력이 화면 한 번(약 17ms) 안에 끝남 (개발 화면에서 잰 값)",
+              "children": [],
+              "nodeType": "bullet",
+              "createdAt": 1798035942794,
+              "updatedAt": 1798035942794
+            },
+            {
+              "id": "S4yLTTldBJyP",
+              "text": "되돌리기 : 노트도 이어 쓴 글이 한 번에 되돌아감. 메뉴를 쓴 뒤에도 Ctrl+Z가 됨",
+              "children": [],
+              "nodeType": "bullet",
+              "createdAt": 1798035942794,
+              "updatedAt": 1798035942794
+            },
+            {
+              "id": "ymgkacQXanOc",
+              "text": "순서 바꾸기 : 줄이 움직여도 쓰던 자리에 캐럿이 남음",
+              "children": [],
+              "nodeType": "bullet",
+              "createdAt": 1798035942794,
+              "updatedAt": 1798035942794
+            },
+            {
+              "id": "DH1f8CxforiN",
+              "text": "링크 · 태그 · 글자 모양 : 옵시디언이 그려 주던 것을 직접 그림. [[ 자동완성도 직접 띄움",
+              "children": [],
+              "nodeType": "bullet",
+              "createdAt": 1798035942794,
+              "updatedAt": 1798035942794
+            },
+            {
+              "id": "a4WL976nYdFk",
+              "text": "파일 : 모르는 칸과 칸의 순서를 그대로 지킴. 시각 칸이 없는 파일도 엶",
+              "children": [],
+              "nodeType": "bullet",
+              "createdAt": 1798035942794,
+              "updatedAt": 1798035942794
+            }
+          ],
+          "nodeType": "bullet",
+          "createdAt": 1798035942794,
+          "updatedAt": 1798035942794
+        },
+        {
+          "id": "q1aoJqBzGWTb",
+          "text": "4. 두고 온 것",
+          "children": [
+            {
+              "id": "Sxi2Vm0UmILD",
+              "text": "옵시디언 캔버스 보기 · 미러 · 그래프 색인 · 볼트 동기화",
+              "children": [],
+              "nodeType": "bullet",
+              "createdAt": 1798035942794,
+              "updatedAt": 1798035942794
+            },
+            {
+              "id": "GllSzeuq3X93",
+              "text": "독립 웹앱용 여러 문서 관리와 파일 묶음 가져오기 · 내보내기",
+              "children": [],
+              "nodeType": "bullet",
+              "createdAt": 1798035942794,
+              "updatedAt": 1798035942794
+            }
+          ],
+          "nodeType": "bullet",
+          "createdAt": 1798035942794,
+          "updatedAt": 1798035942794
+        },
+        {
+          "id": "JZbC6UwujXYT",
+          "text": "5. 다음에 넣을 것",
+          "children": [
+            {
+              "id": "ug1xAwCEcGqb",
+              "text": "앱에 연결 : 폴더 트리에서 열기 → 저장 → 문서 링크",
+              "children": [],
+              "nodeType": "todo",
+              "isCompleted": false,
+              "createdAt": 1798035942794,
+              "updatedAt": 1798035942794
+            },
+            {
+              "id": "LQZ7d2tBpVZn",
+              "text": "단계별 접기 · 걸러 보기 · 정렬",
+              "children": [],
+              "nodeType": "todo",
+              "isCompleted": false,
+              "createdAt": 1798035942794,
+              "updatedAt": 1798035942794
+            },
+            {
+              "id": "ZNmilWEVyY0u",
+              "text": "불릿을 문서로 빼기",
+              "children": [],
+              "nodeType": "todo",
+              "isCompleted": false,
+              "createdAt": 1798035942794,
+              "updatedAt": 1798035942794
+            },
+            {
+              "id": "650py5jA8ukz",
+              "text": "에이전트 도구로 연결 (applyPatch)",
+              "children": [],
+              "nodeType": "todo",
+              "isCompleted": false,
+              "createdAt": 1798035942794,
+              "updatedAt": 1798035942794
+            },
+            {
+              "id": "ImIh30dGJ8Cz",
+              "text": "표 · 다른 불릿 끼워 넣기",
+              "children": [],
+              "nodeType": "todo",
+              "isCompleted": false,
+              "createdAt": 1798035942794,
+              "updatedAt": 1798035942794
+            }
+          ],
+          "nodeType": "bullet",
+          "createdAt": 1798035942794,
+          "updatedAt": 1798035942794
+        }
+      ],
+      "nodeType": "bullet",
+      "createdAt": 1798035942794,
+      "updatedAt": 1798035942794
+    }
+  ],
+  "createdAt": 1798035942790,
+  "updatedAt": 1798035942795
+}

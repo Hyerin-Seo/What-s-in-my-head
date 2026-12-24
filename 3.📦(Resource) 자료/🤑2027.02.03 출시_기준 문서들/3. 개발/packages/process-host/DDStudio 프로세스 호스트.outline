@@ -1,0 +1,558 @@
+{
+  "version": "1.0.0",
+  "id": "l4muxWGER8QE",
+  "title": "DDStudio 프로세스 호스트",
+  "rootNodes": [
+    {
+      "id": "SAJwsfijWjG3",
+      "text": "DDStudio 프로세스 호스트 (process-host — type: engine)",
+      "children": [
+        {
+          "id": "x45Q4hKbtqzF",
+          "text": "1. 설계 원칙과 경계",
+          "children": [
+            {
+              "id": "sekpZ7dIvJbS",
+              "text": "역할 경계 : 하위 프로세스의 시작 · 종료 · 재시작 · 상태 확인 · 요청/응답 통신, 여러 프로세스에 일 나누기. 할 일 저장은 local-store, 무엇을 맡길지는 앱",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1798019604559
+            },
+            {
+              "id": "aDAbSrO5SVyb",
+              "text": "층 구조 : index(계약 · 코어) → core(상태 기계 · 재시작 정책) → adapter(vscode-jsonrpc · child_process · Electron)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "e3v81mwB0cyw",
+              "text": "출구 분리 : process-host(계약) ↔ process-host/node(호스트) ↔ process-host/electron(utilityProcess · MessageChannelMain) ↔ process-host/worker(하위 프로세스 쪽)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "zp2QwyVpTOhl",
+              "text": "Electron 모듈은 직접 import하지 않고 앱이 주입",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1797957159246,
+          "updatedAt": 1797957159246
+        },
+        {
+          "id": "ci43GUg6IYnx",
+          "text": "2. 설치할 패키지 목록",
+          "children": [
+            {
+              "id": "rrP9jCZmHAhQ",
+              "text": "1단계 (선택 확정)",
+              "children": [
+                {
+                  "id": "VNRNoknSrQst",
+                  "text": "vscode-jsonrpc (10.0.2, MIT) — 요청 · 알림 · 취소 · 추적(Trace.Verbose)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797957159246,
+                  "updatedAt": 1797957159246
+                },
+                {
+                  "id": "TFjc8176UppF",
+                  "text": "Electron MessageChannelMain · utilityProcess (Electron 내장, 추가 설치 없음)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797957159246,
+                  "updatedAt": 1797957159246
+                },
+                {
+                  "id": "A1Zs6qPhpaM6",
+                  "text": "Node 내장 node:child_process",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797957159246,
+                  "updatedAt": 1797957159246
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "d0OaRlC6YJFY",
+              "text": "제외 : pm2 (서버용, AGPL-3.0)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1798022871096
+            },
+            {
+              "id": "hFNPta7zkmPh",
+              "text": "개발 · 검증 도구 (devDependencies)",
+              "children": [
+                {
+                  "id": "9mkKpeFIO0tV",
+                  "text": "필수 : typescript, vitest, eslint, eslint-plugin-boundaries, typescript-eslint, @types/node",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797957159246,
+                  "updatedAt": 1797957159246
+                },
+                {
+                  "id": "UO0etLjfV9Eh",
+                  "text": "dev:page · 화면 테스트 : vite, @vitejs/plugin-react, react, react-dom, playwright, @vitest/browser-playwright, dev-book · design-kit (workspace:*)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797957159246,
+                  "updatedAt": 1797957159246
+                },
+                {
+                  "id": "pnUuyg2rSA4q",
+                  "text": "Electron 실행 확인용 : electron (apps/desktop과 같은 버전)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797957159246,
+                  "updatedAt": 1797957159246
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "2l362UTf3DUt",
+              "text": "외부 프로그램 · 스레드 · 상태 (앱에 들어감)",
+              "children": [
+                {
+                  "id": "2zyo3ftl5e2u",
+                  "text": "execa (10.2.1, MIT) — 외부 프로그램 실행 · 입출력 대화 : runCommand · findCommand",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798022871096,
+                  "updatedAt": 1798022871096
+                },
+                {
+                  "id": "a6Ev3vAhweOu",
+                  "text": "piscina (5.4.0, MIT) — 스레드에 계산 나누기 : createThreadPool",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798022871096,
+                  "updatedAt": 1798022871096
+                },
+                {
+                  "id": "jWeVFfXUQsD5",
+                  "text": "pidtree (1.0.0, MIT) — 딸린 프로그램 목록 : inspectTree",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798022871096,
+                  "updatedAt": 1798022871096
+                },
+                {
+                  "id": "RGU1VWhxaAT9",
+                  "text": "pidusage (4.1.1, MIT) — CPU · 메모리 사용량 : inspectTree",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798022871096,
+                  "updatedAt": 1798022871096
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798022871096,
+              "updatedAt": 1798022871096
+            },
+            {
+              "id": "Z32OPaQ41p4t",
+              "text": "스토리북 비교용 (devDependencies)",
+              "children": [
+                {
+                  "id": "3509MX4ZfZwR",
+                  "text": "tinyexec (1.6.0) · tinypool (2.2.0) · tree-kill (1.2.2) · birpc (4.2.0) — MIT",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798022871096,
+                  "updatedAt": 1798022871096
+                },
+                {
+                  "id": "ATUrhl94Tolm",
+                  "text": "comlink (4.4.2) — Apache-2.0",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798022871096,
+                  "updatedAt": 1798022871096
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798022871096,
+              "updatedAt": 1798022871096
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1797957159246,
+          "updatedAt": 1798022871096
+        },
+        {
+          "id": "QABh7xlE77bF",
+          "text": "3. 코어 기능 (src)",
+          "children": [
+            {
+              "id": "FWFHx3dazKEk",
+              "text": "lifecycle : starting → running → restarting → stopped / failed 상태 기계",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "FNbrLSrTbwyt",
+              "text": "restartPolicy : 비정상 종료 시 간격을 늘려 재시작, 정해진 시간 안에 횟수를 넘으면 failed",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "mywRC8DR3yz6",
+              "text": "healthCheck : 주기적 ping, 응답 없으면 강제 종료 후 재시작. 오래 막는 일은 mayBlockMs로 미리 알리면 기다림",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1798019604559
+            },
+            {
+              "id": "0lDzGAmmk4S5",
+              "text": "request / notify / onNotification : AbortSignal 취소 · 시간 제한 지원, 프로세스가 죽으면 대기 중 요청을 즉시 실패 처리",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "sF9hXOJ7cPIZ",
+              "text": "stop : 정상 종료 요청 → 제한 시간 뒤 프로세스 트리 강제 종료 (Windows taskkill /T /F, POSIX process group)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "furDnv0aKNCR",
+              "text": "trace : 주고받은 메시지 기록 콜백",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "QlLB3S0K6MhS",
+              "text": "cancelGraceMs : 취소 · 시간 초과 뒤 실제로 멈출 때까지 기다리고, 안 멈추면 강제 종료 (error.forced)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798019604559,
+              "updatedAt": 1798019604559
+            },
+            {
+              "id": "BYVBLczpYoNC",
+              "text": "onProgress : 요청마다 따로 받는 진행률",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798019604559,
+              "updatedAt": 1798019604559
+            },
+            {
+              "id": "X4sIta2d7bzZ",
+              "text": "output : 하위 프로세스의 마지막 출력 200줄, 죽으면 error.output에 붙임",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798019604559,
+              "updatedAt": 1798019604559
+            },
+            {
+              "id": "UTjtwAAgaizM",
+              "text": "createProcessPool : 정한 수만큼 동시 실행 · 줄 세우기 · 넘치면 거절 · 하나가 죽어도 나머지는 계속",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798019604559,
+              "updatedAt": 1798019604559
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1797957159246,
+          "updatedAt": 1798019604559
+        },
+        {
+          "id": "kSBvcgR1Gs1Y",
+          "text": "4. 테스트 자동화",
+          "children": [
+            {
+              "id": "irXghmxsbN84",
+              "text": "Node : 실제 하위 프로세스로 요청 · 취소 · 시간 제한 · 강제 종료 후 재시작 · 재시작 한도 · 손자 프로세스까지 종료",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "IyOw2DsrRNI8",
+              "text": "Chromium : 콘솔에서 실제 프로세스 제어",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "gZmQe7jv5iuN",
+              "text": "Electron : utilityProcess + MessageChannelMain 왕복 (test:electron)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "Lwzax502CfMs",
+              "text": "사고 대응 시험 19개 : 스토리북과 자동 테스트가 같은 목록(dev/scenarios.ts)을 사용",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798019604559,
+              "updatedAt": 1798019604559
+            },
+            {
+              "id": "dPOilONP7B5Y",
+              "text": "패키지 시험 28개 : 패키지마다 맡은 기능을 실제로 실행 (dev/packageChecks.ts, 스토리북과 같은 목록)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798022871096,
+              "updatedAt": 1798022871096
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1797957159246,
+          "updatedAt": 1798022871096
+        },
+        {
+          "id": "k7q9zk0O6qlJ",
+          "text": "5. Storybook (dev:page)",
+          "children": [
+            {
+              "id": "mhu0NK3pscYD",
+              "text": "Process Console : 시작 · 정지 · 강제 종료 · 멈춤 흉내, 상태 변화와 메시지 추적 표시",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "J6tiaGl3AJWQ",
+              "text": "역할과 구조 : 맡는 것과 맡지 않는 것, 상태, 실패 종류",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798019604559,
+              "updatedAt": 1798019604559
+            },
+            {
+              "id": "gPUOnWi9IEBi",
+              "text": "재시작 규칙 : 언제 다시 켜고 언제 포기하는지 계산",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798019604559,
+              "updatedAt": 1798019604559
+            },
+            {
+              "id": "46cKr5QyCXzr",
+              "text": "취소와 시간 제한 : 취소 뒤 정말 멈췄는지 실제 파일로 확인",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798019604559,
+              "updatedAt": 1798019604559
+            },
+            {
+              "id": "HV3AJEnf0XMc",
+              "text": "사고 대응 시험 : 준비된 사고 19개를 일으켜 기대와 실제를 비교해 판정",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798019604559,
+              "updatedAt": 1798019604559
+            },
+            {
+              "id": "hAhtOFL2SEXo",
+              "text": "여러 에이전트 돌리기 : 준비된 상황 4개 (나눠 쓰기 · 하나가 죽기 · 취소 안 듣기 · 몰리기)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798019604559,
+              "updatedAt": 1798019604559
+            },
+            {
+              "id": "hZHKZkQ0jq7m",
+              "text": "패키지 목록과 패키지별 쪽 15개 : 하는 일 · 못 하는 일 · 부르는 코드 · 실행 버튼",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798022871096,
+              "updatedAt": 1798022871096
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1797957159246,
+          "updatedAt": 1798022871096
+        },
+        {
+          "id": "w5cLWNLVvfLo",
+          "text": "6. 구현 결과",
+          "children": [
+            {
+              "id": "o52owd5zodPc",
+              "text": "코드 : packages/process-host/ · 사용법은 README.md",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797959257432,
+              "updatedAt": 1797959257432
+            },
+            {
+              "id": "0BRHuz3Q7fG8",
+              "text": "통과한 검사 (2026-12-23) : 테스트 68개 · typecheck · lint · 스토리북 화면 확인",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797959257432,
+              "updatedAt": 1798022871096
+            },
+            {
+              "id": "O3EjzTKZF0ho",
+              "text": "실제 Electron 45.8.2에서 왕복 · 진행률 · 강제 취소 · 마지막 출력 · 재시작 확인 (test:electron)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797959257432,
+              "updatedAt": 1798019604559
+            },
+            {
+              "id": "KMUaoRDBYAwe",
+              "text": "남은 것 : 앱(apps/desktop) 연결, macOS · Linux에서 딸린 프로그램 정리 확인",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798019604559,
+              "updatedAt": 1798019604559
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1797959257432,
+          "updatedAt": 1798019604559
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "bullet",
+      "isCompleted": false,
+      "createdAt": 1797957159246,
+      "updatedAt": 1797957159246
+    }
+  ]
+}

@@ -1,0 +1,497 @@
+{
+  "version": "1.0.0",
+  "id": "TzZDtzPgoVKi",
+  "title": "3. command의 구성 요소",
+  "rootNodes": [
+    {
+      "id": "R04X7hUBEHrO",
+      "text": "command 하나를 적을 때 채우는 칸이다. 샘플에 있던 칸에 일곱을 더했다",
+      "children": [],
+      "isFolded": false,
+      "nodeType": "bullet",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000
+    },
+    {
+      "id": "EDFFeisROzaN",
+      "text": "칸",
+      "children": [
+        {
+          "id": "IEmMjqL4BYm4",
+          "text": "이름 : `command.묶음.동작`",
+          "children": [
+            {
+              "id": "xt0e1owqXshh",
+              "text": "지금 있음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "aifVE6h20L59",
+          "text": "부르는 곳 : 메뉴, 단추, 단축키, 팔레트. 에이전트면 `contract.host.executeCommand`",
+          "children": [
+            {
+              "id": "1MlUYbZETclQ",
+              "text": "지금 있음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "XodCNDm7J5lD",
+          "text": "쓸 수 있는 때 : 조건이 아니면 흐리게. 눌렀을 때도 다시 본다",
+          "children": [
+            {
+              "id": "HY87ABznLBSh",
+              "text": "지금 있음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "zDWpJzBqCbey",
+          "text": "받는 값 : 이름과 모양. 비울 수 있으면 비웠을 때의 뜻도",
+          "children": [
+            {
+              "id": "NpVcclwEjfTD",
+              "text": "더함",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "VrR8GFLy1psG",
+          "text": "돌려주는 값 : 부른 쪽이 받는 것",
+          "children": [
+            {
+              "id": "FD7f0K1UUz45",
+              "text": "더함",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "RFuCPOdWMGld",
+          "text": "부르는 쪽과 권한 : 사람, 에이전트, 둘 다. 에이전트면 읽기, 기록하기, 고치기, 웹 가운데 하나",
+          "children": [
+            {
+              "id": "0nKVsp0KVS0A",
+              "text": "더함",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "1XZQyl3YKHvj",
+          "text": "하는 일 : 차례대로. 짧게",
+          "children": [
+            {
+              "id": "deMKf30tMCsy",
+              "text": "지금 있음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "0YMYG1M7cFDd",
+          "text": "쓰는 contract : 어느 쪽에 부탁하는지",
+          "children": [
+            {
+              "id": "CsSH15iSVKOm",
+              "text": "더함",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "WWrldxwwB1Je",
+          "text": "바꾸는 상태 : 어느 값에서 어느 값으로",
+          "children": [
+            {
+              "id": "ZR90uX5k2WSA",
+              "text": "지금 있음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "v90MkSesLA7U",
+          "text": "알리는 event : 다른 곳이 들어야 할 때만",
+          "children": [
+            {
+              "id": "wsm4zgRzBFAd",
+              "text": "더함",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "c5VF20kqWilt",
+          "text": "화면에 보일 말 : 시작, 하는 중, 끝, 막힘",
+          "children": [
+            {
+              "id": "GimQ5CQJOQ9y",
+              "text": "더함",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "Z7mwMv7GThO0",
+          "text": "실패 : 종류마다 무엇을 보이고 무엇이 남는지",
+          "children": [
+            {
+              "id": "MPWP4XZu1qU7",
+              "text": "지금 있음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "TaYDrLBIB3RK",
+          "text": "되돌리는 법과 멈추는 법 : 되돌릴 수 없으면 그렇다고 적는다",
+          "children": [
+            {
+              "id": "dSSRc7rVZ27W",
+              "text": "더함",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "N45maAgGlNRN",
+          "text": "정리 : 창이 닫힐 때 치울 것",
+          "children": [
+            {
+              "id": "MymlqCFYTPBf",
+              "text": "지금 있음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000
+    },
+    {
+      "id": "n59FG8nITYMv",
+      "text": "채운 보기",
+      "children": [
+        {
+          "id": "5RHJd7Ps13ML",
+          "text": "`command.edit.keep` 승인하기",
+          "children": [
+            {
+              "id": "YpsgOSYVzXmI",
+              "text": "부르는 쪽 : 사람",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "jeKTgKPOCym9",
+              "text": "있음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "qAbsguesVJqn",
+              "text": "keep(input: {\n  uri: Uri | null           // 문서. 비우면 이번 일에서 고친 문서 모두\n  hunkIds: HunkId[] | null  // 고른 곳. 비우면 그 문서 모두\n  group: string | null      // 「본문만」, 「표만」처럼 묶음으로 고를 때\n}): Promise<{\n  left: number  // 남은 승인 대기의 수\n}>",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "code",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "MgsoTMsSeo1v",
+              "text": "하는 일",
+              "children": [
+                {
+                  "id": "4b5hnt41eXjW",
+                  "text": "단추를 누르자마자 「저장하는 중」으로 바뀐다",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "createdAt": 1798070400000,
+                  "updatedAt": 1798070400000
+                },
+                {
+                  "id": "XgwEL5Fpa36D",
+                  "text": "승인한 곳은 새 글로, 남은 곳은 고치기 전 글로 파일에 쓴다",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "createdAt": 1798070400000,
+                  "updatedAt": 1798070400000
+                },
+                {
+                  "id": "myk9oCCQ4urz",
+                  "text": "각주를 승인했으면 각주와 자료를 잇는다",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "createdAt": 1798070400000,
+                  "updatedAt": 1798070400000
+                },
+                {
+                  "id": "mOibQGiXBO2A",
+                  "text": "다 쓴 뒤에만 보관한 글을 버린다. 못 쓰면 승인 대기로 그대로 둔다",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "createdAt": 1798070400000,
+                  "updatedAt": 1798070400000
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "dz15y2ML9suB",
+              "text": "쓰는 contract : `contract.workbench.files.write` · `contract.workbench.review.save` · `contract.workbench.links.save`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "7D5CY2VJTHYn",
+              "text": "알리는 event : `event.review.changed` · `event.files.marked` · `event.document.saved` · `event.links.changed`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "KubBp5AcvOlc",
+              "text": "바꾸는 상태 : `state.hunk` · `state.document`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "XJc0qDizYTkZ",
+              "text": "닿는 디스크 : `vault.documents` · `db.reviews` · `db.links`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "MKn3jbH8pZgp",
+              "text": "실패 : `conflict` · `denied` · `locked` · `io_error`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "D7stPriSzBvD",
+              "text": "되돌리는 법 : `command.edit.restore`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "6HYDMfV7T5eR",
+              "text": "나오는 시나리오 : 찾아 바꾸기 · 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000
+    },
+    {
+      "id": "YBdwltUx7KJq",
+      "text": "더한 까닭",
+      "children": [
+        {
+          "id": "Zs1AsHCdv94H",
+          "text": "받는 값과 돌려주는 값 : 에이전트는 화면을 못 보므로 이것이 있어야 부를 수 있다",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "Bs3tbXl8IO5U",
+          "text": "권한 : 부를 수 있는 command의 목록이 여기서 나온다",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "W4OqspreP2Bl",
+          "text": "보일 말 : command를 등록할 때 함께 적으면, 새 command도 저절로 대화에 보인다",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "El8KHeK1eYXy",
+          "text": "되돌리는 법 : 고치기와 저장하기를 나누는 기준이다",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000
+    }
+  ],
+  "defaultView": "bullets",
+  "createdAt": 1798070400000,
+  "updatedAt": 1798113142400
+}

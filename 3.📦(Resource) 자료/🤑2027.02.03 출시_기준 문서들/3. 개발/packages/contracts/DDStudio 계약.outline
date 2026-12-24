@@ -1,0 +1,346 @@
+{
+  "version": "1.0.0",
+  "id": "uBCa6ebZWlRu",
+  "title": "DDStudio 계약",
+  "rootNodes": [
+    {
+      "id": "jKNZFhUUBRwk",
+      "text": "DDStudio 계약 (contracts — 패키지 사이 약속)",
+      "children": [
+        {
+          "id": "ztA6o302CumK",
+          "text": "1. 설계 원칙과 경계",
+          "children": [
+            {
+              "id": "s4hFEwxnEOUF",
+              "text": "역할 경계 : 앱과 패키지가 주고받는 데이터 모양 · 포트 · 에러 코드만 정의, 실행 로직 없음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "OQb8C5SO5NV9",
+              "text": "단일 정본 : zod 스키마에서 TypeScript 타입과 JSON Schema를 함께 뽑아 이중 정의 방지",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "eByMpbOylUb7",
+              "text": "환경 분리 : DOM · Node · React 비의존 (어느 프로세스에서나 사용)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "FShRl3vXsbeH",
+              "text": "호환 규칙 : 선택 항목 추가는 허용, 항목 삭제 · 필수 전환은 프로토콜 버전 올림",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1797957159246,
+          "updatedAt": 1797957159246
+        },
+        {
+          "id": "QiiwR4VRI3xg",
+          "text": "2. 설치할 패키지 목록",
+          "children": [
+            {
+              "id": "nerA9KfFb06y",
+              "text": "1단계 (선택 확정)",
+              "children": [
+                {
+                  "id": "NkTcAdEkI0nF",
+                  "text": "zod (4.6.7, MIT) — 스키마 정의 · 검증 · JSON Schema 변환",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797957159246,
+                  "updatedAt": 1797957159246
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "STsapByJFH3o",
+              "text": "제외 : @typespec/compiler",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "qoVC6a6HTeWo",
+              "text": "개발 · 검증 도구 (devDependencies)",
+              "children": [
+                {
+                  "id": "1Ea3HwCsbDbo",
+                  "text": "필수 : typescript, vitest, eslint, eslint-plugin-boundaries, typescript-eslint, @types/node",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797957159246,
+                  "updatedAt": 1797957159246
+                },
+                {
+                  "id": "zl4jbWOwaDfO",
+                  "text": "dev:page · 화면 테스트 : vite, @vitejs/plugin-react, react, react-dom, playwright, @vitest/browser-playwright, dev-book · design-kit (workspace:*)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797957159246,
+                  "updatedAt": 1797957159246
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1797957159246,
+          "updatedAt": 1797957159246
+        },
+        {
+          "id": "obVFuulLfYtK",
+          "text": "3. 코어 기능 (src)",
+          "children": [
+            {
+              "id": "tvKJbpmht5bm",
+              "text": "errors : ErrorCode(not_found, conflict, read_only, denied, cancelled, auth_required) + 직렬화 가능한 에러 모양",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "2dDWoqH6sYX9",
+              "text": "anchor : text · node · page · cell · quote · time 위치 표현",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "E4FG3om7PBoi",
+              "text": "marker : evidence · search · change · warning · highlight",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "tMMe3BiH6Hz8",
+              "text": "annotation : attention · comment · reply · suggestion · tag",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "eIpqmPJ56qpA",
+              "text": "command : id · title · description · inputSchema · when",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "bitQZlZItREz",
+              "text": "agent : TaskRequest · Progress(12종) · ApprovalRequest / ApprovalDecision",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "XhgdcoITDtPa",
+              "text": "ports : IAgentClientPort($invoke · $cancel · $acceptAction) · IAgentHostPort($handleProgress · $requestApproval · $readFile …) 메서드별 입력/출력 스키마",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "8w8ZJGqzgRNQ",
+              "text": "protocol : 버전 상수, parse 도우미(실패 위치를 알려 주는 에러)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1797957159246,
+          "updatedAt": 1797957159246
+        },
+        {
+          "id": "Jd31z1RfIeGD",
+          "text": "4. 테스트 자동화",
+          "children": [
+            {
+              "id": "8dK1yioRqw53",
+              "text": "스키마마다 올바른 예시 통과 · 잘못된 예시 거부",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "6IloRXX0lcBf",
+              "text": "모든 스키마가 JSON Schema로 변환되는지",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "DSDy3Sv0we0V",
+              "text": "포트의 모든 메서드에 입력/출력 스키마가 있는지",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "5Uae9bLhd1zC",
+              "text": "경계 : zod 외 외부 모듈 · Node 모듈 import 차단",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1797957159246,
+          "updatedAt": 1797957159246
+        },
+        {
+          "id": "YPFJbL3pzZlM",
+          "text": "5. Storybook (dev:page)",
+          "children": [
+            {
+              "id": "6LoPI4eTWnun",
+              "text": "Contract Explorer : 계약을 고르고 JSON을 고치면 즉시 검증 결과와 JSON Schema 표시",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1797957159246,
+          "updatedAt": 1797957159246
+        },
+        {
+          "id": "Ov8ZtdRFgv71",
+          "text": "6. 구현 결과",
+          "children": [
+            {
+              "id": "m9pCfaXxQafU",
+              "text": "코드 : packages/contracts/ · 사용법은 README.md",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797959257432,
+              "updatedAt": 1797959257432
+            },
+            {
+              "id": "lSk0IPDImyTr",
+              "text": "통과한 검사 (2026-12-23) : 테스트 16개 · typecheck · lint · 스토리북 화면과 콘솔 오류 확인",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797959257432,
+              "updatedAt": 1797959257432
+            },
+            {
+              "id": "bA0xdPYHr1Kp",
+              "text": "바뀐 점 : Progress는 13종이 아니라 12종 (done · failed 포함)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797959257432,
+              "updatedAt": 1797959257432
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1797959257432,
+          "updatedAt": 1797959257432
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "bullet",
+      "isCompleted": false,
+      "createdAt": 1797957159246,
+      "updatedAt": 1797957159246
+    }
+  ]
+}

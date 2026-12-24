@@ -1,0 +1,5342 @@
+{
+  "version": "1.0.0",
+  "id": "0raxHzqKB3Lo",
+  "title": "DDStudio 에디터 기능",
+  "rootNodes": [
+    {
+      "id": "Lq1fsjURehJe",
+      "text": "DDStudio 에디터 기능",
+      "children": [
+        {
+          "id": "11r4cx0JNrMA",
+          "text": "텍스트",
+          "children": [
+            {
+              "id": "o0409vSGZTe1",
+              "text": "굵게 #2-kernel/notion/굵게",
+              "children": [
+                {
+                  "id": "UBX1skjPmiSj",
+                  "text": "단축키 : Ctrl + B",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "3KUs7veiTEh6",
+                  "text": "입력 : `**글자**`",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "mFkLkxKdKgLY",
+                  "text": "저장 : `**글자**`",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "3Br4C6ZtuXix",
+                  "text": "우리 쪽 : 있음 (StarterKit)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "JZx8qtikbn1K",
+                  "text": "추천 : 유지",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797908003872
+            },
+            {
+              "id": "bALR7srnFQev",
+              "text": "기울임 #2-kernel/notion/기울임",
+              "children": [
+                {
+                  "id": "NfESYbGs0t90",
+                  "text": "단축키 : Ctrl + I",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "To15F5xGhf6p",
+                  "text": "입력 : `*글자*`",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "gfICOEPt8MpM",
+                  "text": "저장 : `*글자*`",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "MyrS3fakotN0",
+                  "text": "우리 쪽 : 있음 (StarterKit)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "PpUNwMepsULj",
+                  "text": "추천 : 유지",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797908003872
+            },
+            {
+              "id": "kR9Gd9EoKhWs",
+              "text": "밑줄 #2-kernel/notion/밑줄",
+              "children": [
+                {
+                  "id": "rL4PccXzH96R",
+                  "text": "단축키 : Ctrl + U",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "l0SMSMlJD1sN",
+                  "text": "저장 : `<u>글자</u>` (HTML)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "bt1sMfvTiMNo",
+                  "text": "우리 쪽 : 있음 (StarterKit)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "LENsX6wtKxXq",
+                  "text": "추천 : 유지",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797908003872
+            },
+            {
+              "id": "CFhFR3X5Dpqs",
+              "text": "취소선 #2-kernel/notion/취소선",
+              "children": [
+                {
+                  "id": "yBhMQy8y7D8V",
+                  "text": "단축키 : Ctrl + Shift + S",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "3VT1xGbJA3VE",
+                  "text": "입력 : `~글자~`",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "cvWUqZbiV7Bg",
+                  "text": "저장 : `~~글자~~`",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "phogYURJ2kiJ",
+                  "text": "우리 쪽 : 있음 (StarterKit)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "CPKn4I08Q9bd",
+                  "text": "추천 : 유지",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797908003872
+            },
+            {
+              "id": "aay96ya9tP78",
+              "text": "인라인 코드 #2-kernel/notion/인라인-코드",
+              "children": [
+                {
+                  "id": "VXlygay0KpoW",
+                  "text": "단축키 : Ctrl + E",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "y2p2fxAVZ5Jf",
+                  "text": "입력 : `` `글자` ``",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "f8OkxhO4ZVEv",
+                  "text": "저장 : `` `글자` ``",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "QdZ1PeLFwxVu",
+                  "text": "우리 쪽 : 있음 (StarterKit)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "JwDRwL5bamyF",
+                  "text": "추천 : 유지",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797908003872
+            },
+            {
+              "id": "r6LN8vh2ajeu",
+              "text": "링크 #2-kernel/notion/링크",
+              "children": [
+                {
+                  "id": "rYb6xon98sxT",
+                  "text": "단축키 : Ctrl + K",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "Z0i4jflHGDB9",
+                  "text": "글자를 선택하고 URL 붙여 넣기",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "jPpPj924CgUS",
+                  "text": "저장 : `[글자](주소)`",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "FyLUqHj7iUj4",
+                  "text": "우리 쪽 : 있음 (StarterKit)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "DPbv5FQGNAGv",
+                  "text": "추천 : 유지",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797908003872
+            },
+            {
+              "id": "Jk9s812Vh3bK",
+              "text": "글자색 #2-kernel/notion/글자색",
+              "children": [
+                {
+                  "id": "QYZ5D9sCFbcp",
+                  "text": "메뉴 : /파란색",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "T0mgvwFto86m",
+                  "text": "단축키 : Ctrl + Shift + H (마지막 색 다시 적용)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "QH3tY6HY32rP",
+                  "text": "저장 : 표준 표기 없음",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "1DKrhQa9lwQS",
+                  "text": "우리 쪽 : Tiptap 확장 있음 (@tiptap/extension-text-style)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "hq1JQ5NEy2gv",
+                  "text": "추천 : 나중에",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797907954152
+            },
+            {
+              "id": "26CchkfWAiP6",
+              "text": "배경색 #2-kernel/notion/배경색",
+              "children": [
+                {
+                  "id": "Rq5Y4TzqoBiT",
+                  "text": "메뉴 : /파란색 배경",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "MjgKDgHWVUd9",
+                  "text": "블록 전체에도 적용",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "0ThHMHSjT9S3",
+                  "text": "저장 : `==글자==` (Obsidian 표기, 색 구분 없음)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "Dv57VvvsT5By",
+                  "text": "우리 쪽 : Tiptap 확장 있음 (@tiptap/extension-highlight)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "5h1lz6IdmsEa",
+                  "text": "추천 : 나중에",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797908003872
+            },
+            {
+              "id": "AbBuymsWFww5",
+              "text": "인라인 수식 #2-kernel/notion/인라인-수식",
+              "children": [
+                {
+                  "id": "dAGNO82IuZ0C",
+                  "text": "단축키 : Ctrl + Shift + E",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "lBs30Mop5BbU",
+                  "text": "입력 : `$$수식$$`",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "7O1jNy81GtAs",
+                  "text": "KaTeX로 표시",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "lkLjkMkZ6BWs",
+                  "text": "저장 : `$수식$` (GitHub, Obsidian 표기)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "Y3brnEM2LSzq",
+                  "text": "우리 쪽 : 있음 (@tiptap/extension-mathematics)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797988517002
+                },
+                {
+                  "id": "qhh8e94Y0Sfb",
+                  "text": "메뉴 : /수식, 글자를 고르면 뜨는 메뉴",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797988517002,
+                  "updatedAt": 1797988517002
+                },
+                {
+                  "id": "nG1YH6wpGMTF",
+                  "text": "추천 : 넣음",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797988517002
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797988517002
+            },
+            {
+              "id": "Bhsqv86Q2xrf",
+              "text": "이모지 #2-kernel/notion/이모지",
+              "children": [
+                {
+                  "id": "OS2R63rH2PPd",
+                  "text": "입력 : `:이름`",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "dZsuaK2oXfjb",
+                  "text": "메뉴 : /이모지",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "u2rmmcenkFPK",
+                  "text": "저장 : 이모지 글자 그대로",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "IHcZLGtlDlLz",
+                  "text": "우리 쪽 : 고르는 목록만 필요 (@tiptap/extension-emoji)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "YB311dYd5Os2",
+                  "text": "추천 : 나중에",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797907954152
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1797906538951,
+          "updatedAt": 1797906538951
+        },
+        {
+          "id": "1bfyV6qm0yH2",
+          "text": "블록",
+          "children": [
+            {
+              "id": "NMgp5qdmRo10",
+              "text": "텍스트 #2-kernel/notion/텍스트",
+              "children": [
+                {
+                  "id": "sVQ3xjMBI5rQ",
+                  "text": "단축키 : Ctrl + Shift + 0",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "ygKpn0C2eDsR",
+                  "text": "메뉴 : /텍스트",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "EXvHv07Z4A54",
+                  "text": "저장 : 문단",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "ta631I53whOv",
+                  "text": "우리 쪽 : 있음 (StarterKit)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "KfK5nTcIDetE",
+                  "text": "추천 : 유지",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797908003872
+            },
+            {
+              "id": "VIL1c5M6xlwA",
+              "text": "제목 1~3 #2-kernel/notion/제목-1-3",
+              "children": [
+                {
+                  "id": "YnxcrBq9dzcn",
+                  "text": "단축키 : Ctrl + Shift + 1, 2, 3",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "0Mpa1v4w0jxX",
+                  "text": "입력 : `#`, `##`, `###` + Space",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "quJ2IR18nAqB",
+                  "text": "메뉴 : /제목1",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "lTgCVXgE3LHk",
+                  "text": "저장 : `#`, `##`, `###`",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "nys0WCoGMRmu",
+                  "text": "우리 쪽 : 있음 (StarterKit)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "G1E5TxCtlJYs",
+                  "text": "추천 : 유지",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797908003872
+            },
+            {
+              "id": "yVnthhXJyRbR",
+              "text": "제목 4 #2-kernel/notion/제목-4",
+              "children": [
+                {
+                  "id": "1lFL3Vys4ttf",
+                  "text": "개발자 문서에만 있음 (heading_4)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "NhPpxkJ0MLl0",
+                  "text": "저장 : `####`",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "pFrRL2FtqwPw",
+                  "text": "우리 쪽 : 있음 (StarterKit)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "MPQo4w5v1s3e",
+                  "text": "추천 : 유지",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797908003872
+            },
+            {
+              "id": "mAz1tHLIo573",
+              "text": "제목 토글 #2-kernel/notion/제목-토글",
+              "children": [
+                {
+                  "id": "B6RqKVw1ReVX",
+                  "text": "제목 아래 내용 접기",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "Pxk4f4N0PMjj",
+                  "text": "⋮⋮ > 전환 > 제목 토글",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "Ra2oE7Hp6ve3",
+                  "text": "저장 : 접힌 상태는 표준 표기 없음",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "209IctSctHPU",
+                  "text": "우리 쪽 : 직접 만들기",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "v8t9r7i9COSp",
+                  "text": "추천 : 나중에",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797908003872
+            },
+            {
+              "id": "E0OREB5fMJov",
+              "text": "인용 #2-kernel/notion/인용",
+              "children": [
+                {
+                  "id": "y1gP7aIrA3XN",
+                  "text": "입력 : `\"` + Space",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "KEfVPQTYdenQ",
+                  "text": "메뉴 : /인용",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "T1LdF6UTU1wd",
+                  "text": "저장 : `> 글자`",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "aGrI65PcE1dK",
+                  "text": "우리 쪽 : 있음 (StarterKit), 입력은 `>` + Space",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "7qCbdiDKeScV",
+                  "text": "추천 : 유지",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797908003872
+            },
+            {
+              "id": "m4tqo2JmhhAk",
+              "text": "구분선 #2-kernel/notion/구분선",
+              "children": [
+                {
+                  "id": "qbTqRm5ZAAbE",
+                  "text": "입력 : `---`",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "mT1MWC4s8URV",
+                  "text": "메뉴 : /구분선",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "2eNxRZkPM1HH",
+                  "text": "저장 : `---`",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "dK5lkEtxDHih",
+                  "text": "우리 쪽 : 있음 (StarterKit)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "XYLdzoFbjomw",
+                  "text": "추천 : 유지",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797908003872
+            },
+            {
+              "id": "zbhw34YCPH3r",
+              "text": "코드 블록 #2-kernel/notion/코드-블록",
+              "children": [
+                {
+                  "id": "U03Kem4r0Ur8",
+                  "text": "단축키 : Ctrl + Shift + 8",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "H5WrRWRqUhWZ",
+                  "text": "메뉴 : /코드",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "QaR2W3IbuzXv",
+                  "text": "저장 : ` ```언어 `",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "DzWiNvcF86TK",
+                  "text": "우리 쪽 : 있음 (StarterKit)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "uYV8YJTDgw12",
+                  "text": "추천 : 유지",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797908003872
+            },
+            {
+              "id": "isE2YvMQP67T",
+              "text": "코드 블록 언어 선택과 색 구분 #2-kernel/notion/코드-블록-언어-선택과-색-구분",
+              "children": [
+                {
+                  "id": "QxWkxP4FE7pz",
+                  "text": "블록 왼쪽 위에서 언어 검색",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "WZlhWXRLvCr9",
+                  "text": "저장 : ` ```언어 `",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "kFBDj7hzrtqB",
+                  "text": "우리 쪽 : 있음 (@tiptap/extension-code-block-lowlight)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797912475686
+                },
+                {
+                  "id": "BoHE6BDpSh60",
+                  "text": "추천 : 넣음",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797908003872
+            },
+            {
+              "id": "krnEv9JlU1wb",
+              "text": "코드 블록 버튼 #2-kernel/notion/코드-블록-버튼",
+              "children": [
+                {
+                  "id": "6BY1p2XUdmgK",
+                  "text": "버튼",
+                  "children": [
+                    {
+                      "id": "HTRxqCRYK7IJ",
+                      "text": "복사",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1797906538951,
+                      "updatedAt": 1797906538951
+                    },
+                    {
+                      "id": "O1U4jyZ5fwhK",
+                      "text": "코드 줄 바꿈",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1797906538951,
+                      "updatedAt": 1797906538951
+                    },
+                    {
+                      "id": "ZSYNUSwjSc5z",
+                      "text": "캡션",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1797906538951,
+                      "updatedAt": 1797906538951
+                    }
+                  ],
+                  "isFolded": true,
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "W0R6U1h28wor",
+                  "text": "저장 : 캡션은 표준 표기 없음",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "MK2XImW6QVe7",
+                  "text": "우리 쪽 : 복사와 줄 바꿈 있음 (직접 만듦)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797912475686
+                },
+                {
+                  "id": "oSvvyh71e4Hb",
+                  "text": "추천 : 복사, 줄 바꿈만 넣음",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797907954152
+            },
+            {
+              "id": "051Km2jsELBW",
+              "text": "콜아웃 #2-kernel/notion/콜아웃",
+              "children": [
+                {
+                  "id": "V4f9ky1E44rS",
+                  "text": "메뉴 : /콜아웃",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "xQYbWeGJuo1T",
+                  "text": "아이콘",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "N8jcTJUNtZne",
+                  "text": "배경색",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "1Qdm1DzC52ro",
+                  "text": "안에 다른 블록 넣기",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "Oli3MiUrrRvi",
+                  "text": "저장 : 표준 표기 없음, `:::callout {type=\"note\"}`",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797917208814
+                },
+                {
+                  "id": "2Xi4sZ21SsmR",
+                  "text": "우리 쪽 : 있음 (직접 만듦), 아이콘과 배경색은 종류를 따름",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797912475686
+                },
+                {
+                  "id": "xi6ReICfxswA",
+                  "text": "추천 : 넣음",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797908003872
+            },
+            {
+              "id": "VvaNc3VL56XV",
+              "text": "토글 #2-kernel/notion/토글",
+              "children": [
+                {
+                  "id": "1x6gpU4234jg",
+                  "text": "단축키 : Ctrl + Shift + 7",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "6u844DvQmHNP",
+                  "text": "입력 : `>` + Space",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "KGCEZYgI2fD8",
+                  "text": "메뉴 : /토글",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "s51CiCY1Jp5p",
+                  "text": "모두 펼치기, 닫기 : Ctrl + Alt + T",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "QWOtaiU0bqQZ",
+                  "text": "저장 : 표준 표기 없음, `:::details`",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797917208814
+                },
+                {
+                  "id": "7Jkn6k33BGU1",
+                  "text": "우리 쪽 : Tiptap 확장 있음 (@tiptap/extension-details)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797917208814
+                },
+                {
+                  "id": "F0N7v5LsnmjB",
+                  "text": "추천 : 나중에",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797908003872
+            },
+            {
+              "id": "CNIcuZQm5eaF",
+              "text": "수식 블록 #2-kernel/notion/수식-블록",
+              "children": [
+                {
+                  "id": "XeX99061bltL",
+                  "text": "메뉴 : /수식 블록 (수학으로도 찾음)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797988517002
+                },
+                {
+                  "id": "35246w4YJARo",
+                  "text": "저장 : `$$` 블록 (GitHub, Obsidian 표기)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "hfWxXP0Hj425",
+                  "text": "우리 쪽 : 있음 (@tiptap/extension-mathematics)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797988517002
+                },
+                {
+                  "id": "7xkTMHyoWbvd",
+                  "text": "입력 : 빈 줄에서 `$$`와 한 칸",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797988517002,
+                  "updatedAt": 1797988517002
+                },
+                {
+                  "id": "LiPKIwXZWOBx",
+                  "text": "추천 : 넣음",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797988517002
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797988517002
+            },
+            {
+              "id": "OU7OV10Ttx01",
+              "text": "열 나누기 #2-kernel/notion/열-나누기",
+              "children": [
+                {
+                  "id": "v312aSG2Rbui",
+                  "text": "블록을 옆으로 끌어 놓기",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "YnIgjvLvDY1d",
+                  "text": "경계를 끌어 너비 조절",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "DGsTmciGc2Z5",
+                  "text": "저장 : 표준 표기 없음, `:::columns` 안에 `:::column {width=\"30\"}`",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797912475686
+                },
+                {
+                  "id": "yb9FViBHJhvN",
+                  "text": "우리 쪽 : 있음 (직접 만듦)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797912475686
+                },
+                {
+                  "id": "znI7yKe7X6qE",
+                  "text": "추천 : 넣음",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797907540254
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797907954152
+            },
+            {
+              "id": "Lzu1nWJcRulo",
+              "text": "탭 #2-kernel/notion/탭",
+              "children": [
+                {
+                  "id": "mkYlVOHMdUZu",
+                  "text": "개발자 문서에만 있음 (tab)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "v7pqsFN8xCSs",
+                  "text": "저장 : 표준 표기 없음, `:::tabs` 안에 `:::tab {title=\"이름\"}`",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797912475686
+                },
+                {
+                  "id": "lIwY3cDo5gv5",
+                  "text": "우리 쪽 : 있음 (직접 만듦)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797912475686
+                },
+                {
+                  "id": "sWFknD4Q8bX9",
+                  "text": "추천 : 넣음",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797907540254
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797907954152
+            },
+            {
+              "id": "dFSJbqQxN4x7",
+              "text": "목차 블록 #2-kernel/notion/목차-블록",
+              "children": [
+                {
+                  "id": "mD02dKHWOY4M",
+                  "text": "메뉴 : /목차",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "Cp3D7SPIl6AL",
+                  "text": "저장 : 표준 표기 없음, `:::toc :::`",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797912475686
+                },
+                {
+                  "id": "bNq66GT11QXa",
+                  "text": "우리 쪽 : 있음 (@tiptap/extension-table-of-contents, 블록은 직접 만듦)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797917208814
+                },
+                {
+                  "id": "yun6DEAe7dPy",
+                  "text": "추천 : 넣음",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797907540254
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797907954152
+            },
+            {
+              "id": "xFO0dzd6lfv3",
+              "text": "동기화 블록 #2-kernel/notion/동기화-블록",
+              "children": [
+                {
+                  "id": "xXhhVJz1uMyl",
+                  "text": "여러 곳에서 같은 내용 쓰기",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "O4ctOhEksNQX",
+                  "text": "⋮⋮ > 전환 > 동기화 블록",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "uVZnUEHlO8Eu",
+                  "text": "저장 : 표준 표기 없음, `:::syncedBlock {target=\"문서\" block=\"표시\"} :::`, 원본은 `:::syncedSource {#표시}`",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797917208814
+                },
+                {
+                  "id": "O4nLa24qZgN6",
+                  "text": "우리 쪽 : 있음 (직접 만듦)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797912475686
+                },
+                {
+                  "id": "gWfUuDrf5J71",
+                  "text": "추천 : 넣음",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797907540254
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797908003872
+            },
+            {
+              "id": "sKjqbxCRt3HE",
+              "text": "속성 #2-kernel/obsidian/속성",
+              "children": [
+                {
+                  "id": "egAeF7hDQAJJ",
+                  "text": "단축키 : Ctrl + ;",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797908141867,
+                  "updatedAt": 1797908141867
+                },
+                {
+                  "id": "3Bg9clTe0cAy",
+                  "text": "입력 : 문서 맨 위에서 `---`",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797908141867,
+                  "updatedAt": 1797908141867
+                },
+                {
+                  "id": "B6tHETV5xdwb",
+                  "text": "종류",
+                  "children": [
+                    {
+                      "id": "KDoPSF5alzC5",
+                      "text": "글자",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1797908141867,
+                      "updatedAt": 1797908141867
+                    },
+                    {
+                      "id": "LJ6u7KOF7ADR",
+                      "text": "목록",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1797908141867,
+                      "updatedAt": 1797908141867
+                    },
+                    {
+                      "id": "QLz5s98aS3WH",
+                      "text": "숫자",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1797908141867,
+                      "updatedAt": 1797908141867
+                    },
+                    {
+                      "id": "Nwgd4fUzGE0L",
+                      "text": "체크박스",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1797908141867,
+                      "updatedAt": 1797908141867
+                    },
+                    {
+                      "id": "hpfCQ2HNP62B",
+                      "text": "날짜",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1797908141867,
+                      "updatedAt": 1797908141867
+                    },
+                    {
+                      "id": "ehdbDOy6jfql",
+                      "text": "날짜와 시간",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1797908141867,
+                      "updatedAt": 1797908141867
+                    },
+                    {
+                      "id": "CatIP3jknDvQ",
+                      "text": "태그",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1797908141867,
+                      "updatedAt": 1797908141867
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797908141867,
+                  "updatedAt": 1797908141867
+                },
+                {
+                  "id": "QhSHgpUiX48M",
+                  "text": "보이기, 숨기기, 원문 중 선택",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797908141867,
+                  "updatedAt": 1797908141867
+                },
+                {
+                  "id": "qd4i2DoJD3PX",
+                  "text": "저장 : frontmatter (YAML)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797908141867,
+                  "updatedAt": 1797908141867
+                },
+                {
+                  "id": "bODpgcP7N4Jf",
+                  "text": "우리 쪽 : 있음 (yaml), 보이기와 숨기기 선택은 없음",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797908141867,
+                  "updatedAt": 1797912475686
+                },
+                {
+                  "id": "XOiGvLYDIQFD",
+                  "text": "추천 : 넣음",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797908141867,
+                  "updatedAt": 1797908141867
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797908141867,
+              "updatedAt": 1797908141867
+            },
+            {
+              "id": "ao5LTXT9CTOB",
+              "text": "HTML 원문 보존 #2-kernel/obsidian/HTML",
+              "children": [
+                {
+                  "id": "cP4i8IBpcj6C",
+                  "text": "저장 : HTML 그대로",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797908141867,
+                  "updatedAt": 1797908141867
+                },
+                {
+                  "id": "5ZGVfW8cbPHF",
+                  "text": "우리 쪽 : 있음 (직접 만듦)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797908141867,
+                  "updatedAt": 1797912475686
+                },
+                {
+                  "id": "WHGHsPaxld4N",
+                  "text": "추천 : 넣음",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797908141867,
+                  "updatedAt": 1797908141867
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797908141867,
+              "updatedAt": 1797908141867
+            },
+            {
+              "id": "XxaNjILdJGYO",
+              "text": "각주 #2-kernel/obsidian/각주",
+              "children": [
+                {
+                  "id": "53icOrL3YD0c",
+                  "text": "번호와 이름 모두 가능",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797908141867,
+                  "updatedAt": 1797908141867
+                },
+                {
+                  "id": "R9mmyCiJny04",
+                  "text": "한 줄 각주 : `^[글자]`",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797908141867,
+                  "updatedAt": 1797908141867
+                },
+                {
+                  "id": "FP0f2kSOYHJF",
+                  "text": "각주 목록 보기",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797908141867,
+                  "updatedAt": 1797908141867
+                },
+                {
+                  "id": "FQI2QSD2Mmt3",
+                  "text": "저장 : `[^1]`",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797908141867,
+                  "updatedAt": 1797908141867
+                },
+                {
+                  "id": "QZ7ocpJZOmSg",
+                  "text": "우리 쪽 : 있음 (직접 만듦), 한 줄 각주와 목록 보기는 없음",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797908141867,
+                  "updatedAt": 1797912475686
+                },
+                {
+                  "id": "UXszrh3u6DPl",
+                  "text": "추천 : 넣음",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797908141867,
+                  "updatedAt": 1797908141867
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797908141867,
+              "updatedAt": 1797908141867
+            },
+            {
+              "id": "k8WIT0PuNuAs",
+              "text": "도표 #2-kernel/obsidian/Mermaid",
+              "children": [
+                {
+                  "id": "3Iw51r2b8gsb",
+                  "text": "메뉴 : /도표",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797988517002,
+                  "updatedAt": 1797988517002
+                },
+                {
+                  "id": "H8pDU3ZvtsUg",
+                  "text": "입력 : 빈 줄에서 ` ```mermaid `와 한 칸",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797988517002,
+                  "updatedAt": 1797988517002
+                },
+                {
+                  "id": "R9f7Ztoc8L47",
+                  "text": "저장 : ` ```mermaid ` 코드 블록 (GitHub, Obsidian 표기)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797988517002,
+                  "updatedAt": 1797988517002
+                },
+                {
+                  "id": "432g8Ytp2tnQ",
+                  "text": "Mermaid로 그림, 문법이 틀리면 마지막 그림을 두고 알림",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797988517002,
+                  "updatedAt": 1797988517002
+                },
+                {
+                  "id": "9NoUL95Jfea4",
+                  "text": "우리 쪽 : 있음 (직접 만듦, mermaid)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797988517002,
+                  "updatedAt": 1797988517002
+                },
+                {
+                  "id": "ZWRkr3SDR9pe",
+                  "text": "추천 : 넣음",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797988517002,
+                  "updatedAt": 1797988517002
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797988517002,
+              "updatedAt": 1797988517002
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1797906538951,
+          "updatedAt": 1797988517002
+        },
+        {
+          "id": "aYcD1h7va6du",
+          "text": "목록",
+          "children": [
+            {
+              "id": "uUFD0nyKrw5R",
+              "text": "글머리 기호 #2-kernel/notion/글머리-기호",
+              "children": [
+                {
+                  "id": "mO1XJ4pMokDN",
+                  "text": "단축키 : Ctrl + Shift + 5",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "VTQVtNSu14mF",
+                  "text": "입력 : `-`, `*`, `+` + Space",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "6vhnfgIIKsDC",
+                  "text": "메뉴 : /글머리 기호",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "zgcWSvDbEkjE",
+                  "text": "저장 : `- 글자`",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "XS5FZjgL9dBW",
+                  "text": "우리 쪽 : 있음 (StarterKit)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "2YMvtConrYRp",
+                  "text": "추천 : 유지",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797908003872
+            },
+            {
+              "id": "wZIuw5mV0MMQ",
+              "text": "번호 매기기 #2-kernel/notion/번호-매기기",
+              "children": [
+                {
+                  "id": "odNEIlAfg3R5",
+                  "text": "단축키 : Ctrl + Shift + 6",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "zm3G1U04ogJ5",
+                  "text": "입력 : `1.`, `a.`, `i.` + Space",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "FdMJykiYHwg9",
+                  "text": "메뉴 : /번호",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "y5lor7d5wFA7",
+                  "text": "저장 : `1. 글자` (a, i는 표준 표기 없음)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "thVBbxrfxXsX",
+                  "text": "우리 쪽 : 있음 (StarterKit)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "8y8qsF1t20Y3",
+                  "text": "추천 : 유지",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797908003872
+            },
+            {
+              "id": "l5nwukuiKT1d",
+              "text": "할 일 #2-kernel/notion/할-일",
+              "children": [
+                {
+                  "id": "ZCersrNgqpED",
+                  "text": "단축키 : Ctrl + Shift + 4",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "lg1zu3pVwK5J",
+                  "text": "입력 : `[]` + Space",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "D4AuulA6EqEh",
+                  "text": "메뉴 : /할일",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "gemf44QA8mDc",
+                  "text": "체크 바꾸기 : Ctrl + Enter",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "6qjIoeG59nA3",
+                  "text": "저장 : `- [ ] 글자`",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "55XDB6fDTnOa",
+                  "text": "우리 쪽 : 있음 (@tiptap/extension-list), 단축키는 Ctrl + Shift + 9",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797912475686
+                },
+                {
+                  "id": "s96Yv3gXUL6c",
+                  "text": "추천 : 넣음",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797908003872
+            },
+            {
+              "id": "yGTQTegwb4Jx",
+              "text": "들여쓰기 #2-kernel/notion/들여쓰기",
+              "children": [
+                {
+                  "id": "sKqjVuqj4SQx",
+                  "text": "단축키 : Tab",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "uVK76VaXeN0b",
+                  "text": "내어쓰기 : Shift + Tab",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "PaItZ3P7sSNo",
+                  "text": "목록이 아닌 블록도 들여쓰기",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "iCYQg7ZWvBLA",
+                  "text": "저장 : 목록만 표준 표기 있음",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "7jiW8N3d75HH",
+                  "text": "우리 쪽 : 목록은 있음 (StarterKit)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "wSMF9bSUlj5x",
+                  "text": "추천 : 목록만 유지",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797908003872
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1797906538951,
+          "updatedAt": 1797906538951
+        },
+        {
+          "id": "d36Dq0krd7uQ",
+          "text": "표",
+          "children": [
+            {
+              "id": "7dbUQ5Vmv3s4",
+              "text": "간단한 표 #2-kernel/notion/간단한-표",
+              "children": [
+                {
+                  "id": "j4ocglXrsvrQ",
+                  "text": "메뉴 : /표",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "576Z6ldh3H0X",
+                  "text": "저장 : `| a | b |`",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "8Xl2R9KYkT8E",
+                  "text": "우리 쪽 : 있음 (@tiptap/extension-table)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797912475686
+                },
+                {
+                  "id": "Ib3S4vAmP0mN",
+                  "text": "추천 : 넣음",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797908003872
+            },
+            {
+              "id": "Ldgw0fYH79BA",
+              "text": "행과 열 추가 #2-kernel/notion/행과-열-추가",
+              "children": [
+                {
+                  "id": "siT5lsRBlJS4",
+                  "text": "표 끝의 + 버튼",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "FxU4St44Sfbf",
+                  "text": "모서리를 끌어 한꺼번에",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "22AY5jNHj9ib",
+                  "text": "우리 쪽 : 있음 (직접 만듦), 모서리 끌기는 없음",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797912475686
+                },
+                {
+                  "id": "Hkmmb5UbCSZG",
+                  "text": "추천 : 넣음",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797908003872
+            },
+            {
+              "id": "undH7ScEHU7r",
+              "text": "헤더 행 #2-kernel/notion/헤더-행",
+              "children": [
+                {
+                  "id": "Si62My9qpaCF",
+                  "text": "저장 : 표의 첫 행, 없으면 HTML 표",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797912475686
+                },
+                {
+                  "id": "yc9OSdjuXPwv",
+                  "text": "우리 쪽 : 있음 (@tiptap/extension-table)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797912475686
+                },
+                {
+                  "id": "DNh6FVsCv5Bt",
+                  "text": "추천 : 넣음",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797908003872
+            },
+            {
+              "id": "AH7i10Wm7vN5",
+              "text": "헤더 열 #2-kernel/notion/헤더-열",
+              "children": [
+                {
+                  "id": "BiG4Obog2alC",
+                  "text": "저장 : 표준 표기 없음, HTML 표",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797912475686
+                },
+                {
+                  "id": "gWSsVs3GqoX7",
+                  "text": "우리 쪽 : 있음 (@tiptap/extension-table)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797912475686
+                },
+                {
+                  "id": "tZWfX7U1JR55",
+                  "text": "추천 : 넣음",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797907540254
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797907954152
+            },
+            {
+              "id": "O6wQcSV5oZLj",
+              "text": "셀 병합 #2-kernel/notion/셀-병합",
+              "children": [
+                {
+                  "id": "PB1Pse8ZL3KN",
+                  "text": "저장 : 표준 표기 없음, HTML 표",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797912475686
+                },
+                {
+                  "id": "iVzzZQzIRrHQ",
+                  "text": "우리 쪽 : 있음 (@tiptap/extension-table)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797912475686
+                },
+                {
+                  "id": "c8VpKzZBUdmg",
+                  "text": "추천 : 넣음",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797907540254
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797907954152
+            },
+            {
+              "id": "MnwDzekGsZXZ",
+              "text": "열 너비 조절 #2-kernel/notion/열-너비-조절",
+              "children": [
+                {
+                  "id": "8E1xls97ZeOt",
+                  "text": "페이지 너비에 맞춤",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "qHCIFET86ONp",
+                  "text": "저장 : 표준 표기 없음",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "lAtU8N9JV4sF",
+                  "text": "우리 쪽 : Tiptap 확장 있음 (@tiptap/extension-table)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "Tv2A3SDx1iwH",
+                  "text": "추천 : 나중에",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797907954152
+            },
+            {
+              "id": "27XjpQOzOI3G",
+              "text": "셀 색 #2-kernel/notion/셀-색",
+              "children": [
+                {
+                  "id": "sf17BdU36KTO",
+                  "text": "저장 : 표준 표기 없음, HTML 표에 색 이름 (`data-color=\"yellow\"`)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797921288760
+                },
+                {
+                  "id": "JfiFL2B6ZsAP",
+                  "text": "우리 쪽 : 있음 (직접 만듦)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797912475686
+                },
+                {
+                  "id": "QxngHnoPeU5r",
+                  "text": "추천 : 넣음",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797907540254
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797907954152
+            },
+            {
+              "id": "8T36YMOnHMMH",
+              "text": "셀 채우기 #2-kernel/notion/셀-채우기",
+              "children": [
+                {
+                  "id": "I9QEpoWipXIH",
+                  "text": "단축키 : Ctrl + R (오른쪽), Ctrl + D (아래)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "cXPJ6zeQvN9a",
+                  "text": "우리 쪽 : 직접 만들기",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "EEFSTTKZsaMr",
+                  "text": "추천 : 나중에",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797907954152
+            },
+            {
+              "id": "IGCh4mFMlrCT",
+              "text": "열 맞춤 #2-kernel/obsidian/열-맞춤",
+              "children": [
+                {
+                  "id": "4otSap1BzHoN",
+                  "text": "왼쪽, 가운데, 오른쪽",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797908141867,
+                  "updatedAt": 1797908141867
+                },
+                {
+                  "id": "skklyq0YycCp",
+                  "text": "오른쪽 클릭으로 선택",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797908141867,
+                  "updatedAt": 1797908141867
+                },
+                {
+                  "id": "VDzM5rAfBHDs",
+                  "text": "저장 : `:--`, `:--:`, `--:`",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797908141867,
+                  "updatedAt": 1797908141867
+                },
+                {
+                  "id": "3Q6CiRIQEj37",
+                  "text": "우리 쪽 : 있음 (직접 만듦), 표 위의 버튼",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797908141867,
+                  "updatedAt": 1797912475686
+                },
+                {
+                  "id": "AAp89l9r980S",
+                  "text": "추천 : 넣음",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797908141867,
+                  "updatedAt": 1797908141867
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797908141867,
+              "updatedAt": 1797908141867
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1797906538951,
+          "updatedAt": 1797906538951
+        },
+        {
+          "id": "TsvPyO2Nv4iL",
+          "text": "미디어",
+          "children": [
+            {
+              "id": "o41GZ9zoryfh",
+              "text": "이미지 #2-kernel/notion/이미지",
+              "children": [
+                {
+                  "id": "2bzJWXqmKjcm",
+                  "text": "메뉴 : /이미지",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "K3HtQPSWyI2R",
+                  "text": "끌어 놓기",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "ptwc6vDG7bZk",
+                  "text": "URL로 넣기",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "kkAjP3yXlWCG",
+                  "text": "저장 : `![설명](주소)`",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "dNKKAA2dP52Q",
+                  "text": "우리 쪽 : 있음 (@tiptap/extension-image, 화면은 직접 만듦)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797917208814
+                },
+                {
+                  "id": "jJ0FNozfeD07",
+                  "text": "추천 : 넣음",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797908003872
+            },
+            {
+              "id": "b7T8bOmlOYbj",
+              "text": "이미지 대체 텍스트 #2-kernel/notion/이미지-대체-텍스트",
+              "children": [
+                {
+                  "id": "AEsW5jiyYWMq",
+                  "text": "저장 : `![설명](주소)`",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "26IXYATdkKm3",
+                  "text": "우리 쪽 : 있음 (직접 만듦)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797912475686
+                },
+                {
+                  "id": "GskyLluoFMrR",
+                  "text": "추천 : 넣음",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797908003872
+            },
+            {
+              "id": "Th1bgIE02mwU",
+              "text": "이미지 크기 조절 #2-kernel/notion/이미지-크기-조절",
+              "children": [
+                {
+                  "id": "g9j5SBpnxSt4",
+                  "text": "양쪽 끝 선 끌기",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "M7qdWh62Qtbg",
+                  "text": "저장 : 표준 표기 없음",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "HAkd84C2zQka",
+                  "text": "우리 쪽 : Tiptap 확장 있음 (@tiptap/extension-image)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "LLLR7JVK2yjC",
+                  "text": "추천 : 나중에",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797908003872
+            },
+            {
+              "id": "pt6lk7IlNVNc",
+              "text": "이미지 정렬 #2-kernel/notion/이미지-정렬",
+              "children": [
+                {
+                  "id": "tKpfLVTQM00p",
+                  "text": "왼쪽, 가운데, 오른쪽",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "c2P9pN7elJnT",
+                  "text": "저장 : 표준 표기 없음",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "IqICa05siv3y",
+                  "text": "우리 쪽 : 직접 만들기",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "j3jSXhu56406",
+                  "text": "추천 : 나중에",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797907954152
+            },
+            {
+              "id": "ZaMq0dpgVU6H",
+              "text": "이미지 자르기와 마스크 #2-kernel/notion/이미지-자르기와-마스크",
+              "children": [
+                {
+                  "id": "yhYvxLhjF5Zw",
+                  "text": "저장 : 잘라낸 그림을 새 파일로",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797912475686
+                },
+                {
+                  "id": "vhYR0ddsLEuI",
+                  "text": "우리 쪽 : 있음 (직접 만듦)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797912475686
+                },
+                {
+                  "id": "alF0BEw9Yhkr",
+                  "text": "추천 : 넣음",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797907540254
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797907954152
+            },
+            {
+              "id": "FoVz506VueKg",
+              "text": "캡션 #2-kernel/notion/캡션",
+              "children": [
+                {
+                  "id": "MNmkVkjSaymq",
+                  "text": "저장 : 표준 표기 없음",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "E40cAamrIgte",
+                  "text": "우리 쪽 : 직접 만들기",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "pWaeVh90lPzA",
+                  "text": "추천 : 나중에",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797907954152
+            },
+            {
+              "id": "3yOieXUQp7WV",
+              "text": "파일 #2-kernel/notion/파일",
+              "children": [
+                {
+                  "id": "IJhsPIXQeiXt",
+                  "text": "메뉴 : /파일",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "RKF7HRl9216x",
+                  "text": "저장 : `[파일 이름](주소)`",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "QTJzgBJ7F6DK",
+                  "text": "우리 쪽 : 링크로 대신",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "76XG8S3rPBPb",
+                  "text": "추천 : 나중에",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797908003872
+            },
+            {
+              "id": "KC0VQ1E3PQKL",
+              "text": "PDF #2-kernel/notion/PDF",
+              "children": [
+                {
+                  "id": "Cb7nPhd5YxZj",
+                  "text": "메뉴 : /pdf",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "35iMEnMjaOgW",
+                  "text": "저장 : 표준 표기 없음, `:::pdf {src=\"파일.pdf\"} :::`",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797917208814
+                },
+                {
+                  "id": "eKqA3hj2nARX",
+                  "text": "우리 쪽 : 있음 (직접 만듦)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797912475686
+                },
+                {
+                  "id": "vSppLcPGGwco",
+                  "text": "추천 : 넣음",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797907540254
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797908003872
+            },
+            {
+              "id": "1Wrs2bNXeikH",
+              "text": "동영상 #2-kernel/notion/동영상",
+              "children": [
+                {
+                  "id": "6i3WvQYutMjc",
+                  "text": "메뉴 : /동영상",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "fIU73IdxKfeF",
+                  "text": "YouTube, Vimeo 넣기",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "O0LgNUz6jxfi",
+                  "text": "저장 : 표준 표기 없음, YouTube는 `:::youtube {src=\"주소\"} :::`, 파일은 `:::video {src=\"파일.mp4\"} :::`",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797917208814
+                },
+                {
+                  "id": "eTun6fFK7zQg",
+                  "text": "우리 쪽 : 있음 (@tiptap/extension-youtube, 파일은 직접 만듦), Vimeo는 임베드로 넣음",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797917208814
+                },
+                {
+                  "id": "9dXX3zc4jwGR",
+                  "text": "추천 : 넣음",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797907540254
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797908003872
+            },
+            {
+              "id": "kQy2Btdr5bWA",
+              "text": "오디오 #2-kernel/notion/오디오",
+              "children": [
+                {
+                  "id": "2EdhvKX6fGUw",
+                  "text": "메뉴 : /오디오",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "0uV073i6wGLR",
+                  "text": "저장 : 표준 표기 없음, `:::audio {src=\"파일.mp3\"} :::`",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797917208814
+                },
+                {
+                  "id": "bn6F7y6MAGRu",
+                  "text": "우리 쪽 : 있음 (@tiptap/extension-audio, 화면은 직접 만듦)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797917208814
+                },
+                {
+                  "id": "kLnGzp37n97m",
+                  "text": "추천 : 넣음",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797907540254
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797908003872
+            },
+            {
+              "id": "DwLufZSCBeP3",
+              "text": "북마크 #2-kernel/notion/북마크",
+              "children": [
+                {
+                  "id": "Z21PHCxotdDv",
+                  "text": "메뉴 : /북마크",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "HrWMMAQ5UhKC",
+                  "text": "URL 미리보기 카드",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "4pa9zoV5Dp7D",
+                  "text": "저장 : 표준 표기 없음, `:::bookmark {url=\"주소\"} :::`",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797912475686
+                },
+                {
+                  "id": "PvBGHXob8rgW",
+                  "text": "우리 쪽 : 있음 (직접 만듦)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797912475686
+                },
+                {
+                  "id": "xyE7KIB5k5GA",
+                  "text": "추천 : 넣음",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797907540254
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797907954152
+            },
+            {
+              "id": "ACzCcElHSkw1",
+              "text": "임베드 #2-kernel/notion/임베드",
+              "children": [
+                {
+                  "id": "7ZouW8guJRTb",
+                  "text": "메뉴 : /임베드",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "EXZr8saGHptS",
+                  "text": "저장 : 표준 표기 없음, `:::embed {url=\"주소\"} :::`",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797912475686
+                },
+                {
+                  "id": "llN319oYs1xE",
+                  "text": "우리 쪽 : 있음 (직접 만듦)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797912475686
+                },
+                {
+                  "id": "bWvMHG11cPXw",
+                  "text": "추천 : 넣음",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797907540254
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797908003872
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1797906538951,
+          "updatedAt": 1797906538951
+        },
+        {
+          "id": "x6v0nTdzaxYo",
+          "text": "참조",
+          "children": [
+            {
+              "id": "woLO1yl3507E",
+              "text": "페이지 링크 #2-kernel/notion/페이지-링크",
+              "children": [
+                {
+                  "id": "tn2j9tI0AonB",
+                  "text": "입력 : `[[`, `@`, `+`",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "nxbx77ccHZkP",
+                  "text": "입력하면 페이지 검색 목록",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "gT3sW51N5V5P",
+                  "text": "제목이 바뀌면 링크도 바뀜",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "I1SDa0blRjAR",
+                  "text": "저장 : 표준 표기 없음, `[wikilink target=\"문서\"]`",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797917208814
+                },
+                {
+                  "id": "7oRe5pJ5F2D0",
+                  "text": "우리 쪽 : 있음 (직접 만듦), 입력은 `[[`와 `@`, 제목이 바뀔 때 고치기는 앱 쪽",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797912475686
+                },
+                {
+                  "id": "w1p4mx3aUrDI",
+                  "text": "추천 : 넣음",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797908003872
+            },
+            {
+              "id": "O3GmUXSwTUxX",
+              "text": "블록 링크 #2-kernel/notion/블록-링크",
+              "children": [
+                {
+                  "id": "e2rR75oWza6Z",
+                  "text": "⋮⋮ > 블록 링크 복사",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "dd48HmoQIPm5",
+                  "text": "저장 : 표준 표기 없음, Tiptap 표기로 정하기",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797917208814
+                },
+                {
+                  "id": "0rNGzpMAA5yh",
+                  "text": "우리 쪽 : 직접 만들기",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "MhGTDmGOsVtg",
+                  "text": "추천 : 나중에",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797908003872
+            },
+            {
+              "id": "ac3Cv9h8BO39",
+              "text": "백링크 #2-kernel/notion/백링크",
+              "children": [
+                {
+                  "id": "wwRqK23jR6pn",
+                  "text": "제목 근처에 이 페이지를 가리키는 페이지 표시",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "euN3UuTNcwZ2",
+                  "text": "우리 쪽 : 편집기 밖 (검색 쪽)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "YmGvEIylRORi",
+                  "text": "추천 : 나중에",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797908003872
+            },
+            {
+              "id": "ThBCQ4m1Gezm",
+              "text": "링크 멘션 #2-kernel/notion/링크-멘션",
+              "children": [
+                {
+                  "id": "GrFWpS24oQ7g",
+                  "text": "URL을 붙여 넣고 멘션 선택",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "ikTwJaZjFUL3",
+                  "text": "아이콘과 제목으로 표시",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "VlweAeXtzX3v",
+                  "text": "저장 : `[제목](주소)`",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "4bkJDZj5SPUx",
+                  "text": "우리 쪽 : 직접 만들기",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "tQjdzrpkDCzD",
+                  "text": "추천 : 나중에",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797907954152
+            },
+            {
+              "id": "L2Qink40xmTH",
+              "text": "사용자 멘션 #2-kernel/notion/사용자-멘션",
+              "children": [
+                {
+                  "id": "z46ALlkVWA24",
+                  "text": "입력 : `@이름`",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "3WfaNWUnascv",
+                  "text": "알림 전송",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "pxa2GjQIjWzA",
+                  "text": "저장 : 표준 표기 없음, `[@ id=\"아이디\" label=\"이름\"]`",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797917208814
+                },
+                {
+                  "id": "t4JfvBEirWUD",
+                  "text": "우리 쪽 : 있음 (@tiptap/extension-mention), 에이전트도 같은 목록에 뜸, 알림은 앱 쪽",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797917208814
+                },
+                {
+                  "id": "XCdINNXxvy64",
+                  "text": "추천 : 넣음",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797907540254
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797907954152
+            },
+            {
+              "id": "HmwhjDaZKEZL",
+              "text": "날짜와 리마인더 #2-kernel/notion/날짜와-리마인더",
+              "children": [
+                {
+                  "id": "e8N2r0we7Qlc",
+                  "text": "입력 : `@오늘`",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "9ZbbThZ55r8a",
+                  "text": "메뉴 : /날짜",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "9n3Ca5u8MZhV",
+                  "text": "저장 : 표준 표기 없음, `[date date=\"2026-12-22\" time=\"09:00\"]`",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797917208814
+                },
+                {
+                  "id": "Fi5SxOqeeOXt",
+                  "text": "우리 쪽 : 있음 (직접 만듦), 알림은 앱 쪽",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797912475686
+                },
+                {
+                  "id": "0U1JkS2kToco",
+                  "text": "추천 : 넣음",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797907540254
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797908003872
+            },
+            {
+              "id": "jpxpxSPlhR8I",
+              "text": "제목 링크 #2-kernel/obsidian/제목-링크",
+              "children": [
+                {
+                  "id": "3I46CR4lLg9U",
+                  "text": "입력 : `[[문서#`",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797908141867,
+                  "updatedAt": 1797908141867
+                },
+                {
+                  "id": "HKQyqb9QIq24",
+                  "text": "보관함 전체 제목 찾기 : `[[##`",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797908141867,
+                  "updatedAt": 1797908141867
+                },
+                {
+                  "id": "Ckb93Lwg98O6",
+                  "text": "저장 : 표준 표기 없음, `[wikilink target=\"문서\" heading=\"제목\"]`",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797908141867,
+                  "updatedAt": 1797917208814
+                },
+                {
+                  "id": "rg4rfLYcxfTT",
+                  "text": "우리 쪽 : 있음 (직접 만듦), `[[##`는 없음",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797908141867,
+                  "updatedAt": 1797912475686
+                },
+                {
+                  "id": "OG6eTbBNcg9Z",
+                  "text": "추천 : 넣음",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797908141867,
+                  "updatedAt": 1797908141867
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797908141867,
+              "updatedAt": 1797908141867
+            },
+            {
+              "id": "KpfEpwrXOKKF",
+              "text": "링크에 보일 글자 #2-kernel/obsidian/링크에-보일-글자",
+              "children": [
+                {
+                  "id": "cnp9JExS98t6",
+                  "text": "입력 : `|`",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797908141867,
+                  "updatedAt": 1797908141867
+                },
+                {
+                  "id": "MLNFiiX4foN2",
+                  "text": "저장 : 표준 표기 없음, `[wikilink target=\"문서\" label=\"보일 글자\"]`",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797908141867,
+                  "updatedAt": 1797917208814
+                },
+                {
+                  "id": "ujCrkjy3oRW0",
+                  "text": "우리 쪽 : 있음 (직접 만듦)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797908141867,
+                  "updatedAt": 1797912475686
+                },
+                {
+                  "id": "Bw1q23jxTVuf",
+                  "text": "추천 : 넣음",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797908141867,
+                  "updatedAt": 1797908141867
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797908141867,
+              "updatedAt": 1797908141867
+            },
+            {
+              "id": "yAetEEDu9DHA",
+              "text": "문서 넣기 #2-kernel/obsidian/문서-넣기",
+              "children": [
+                {
+                  "id": "hGAfMQqdxUN0",
+                  "text": "문서 전체, 제목 아래, 블록 하나",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797908141867,
+                  "updatedAt": 1797908141867
+                },
+                {
+                  "id": "rjYIHPHG8h3n",
+                  "text": "원본이 바뀌면 같이 바뀜",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797908141867,
+                  "updatedAt": 1797908141867
+                },
+                {
+                  "id": "fvtpMjfykTLC",
+                  "text": "저장 : 표준 표기 없음, `:::documentEmbed {target=\"문서\" heading=\"제목\"} :::`",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797908141867,
+                  "updatedAt": 1797917208814
+                },
+                {
+                  "id": "1OyW4RUaXLLT",
+                  "text": "우리 쪽 : 있음 (직접 만듦)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797908141867,
+                  "updatedAt": 1797912475686
+                },
+                {
+                  "id": "uNQEBttDzhy9",
+                  "text": "추천 : 넣음",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797908141867,
+                  "updatedAt": 1797908141867
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797908141867,
+              "updatedAt": 1797908141867
+            },
+            {
+              "id": "GUHKqabUFecG",
+              "text": "태그 #2-kernel/obsidian/태그",
+              "children": [
+                {
+                  "id": "tXw1qfH7NaGJ",
+                  "text": "입력 : `#태그`",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797908141867,
+                  "updatedAt": 1797908141867
+                },
+                {
+                  "id": "wVOdlBs9WqNz",
+                  "text": "`/`로 하위 태그",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797908141867,
+                  "updatedAt": 1797908141867
+                },
+                {
+                  "id": "rHRnBL5BMLCz",
+                  "text": "누르면 검색",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797908141867,
+                  "updatedAt": 1797908141867
+                },
+                {
+                  "id": "L137TKFEhshD",
+                  "text": "저장 : 표준 표기 없음, `[tag name=\"태그\"]`, frontmatter의 `tags`",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797908141867,
+                  "updatedAt": 1797917208814
+                },
+                {
+                  "id": "ebsf0W9yHpC3",
+                  "text": "우리 쪽 : 있음 (직접 만듦), 검색은 앱 쪽",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797908141867,
+                  "updatedAt": 1797912475686
+                },
+                {
+                  "id": "5zyoG6LluSFx",
+                  "text": "추천 : 넣음",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797908141867,
+                  "updatedAt": 1797908141867
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797908141867,
+              "updatedAt": 1797908141867
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1797906538951,
+          "updatedAt": 1797906538951
+        },
+        {
+          "id": "MfLsAzZEMcUD",
+          "text": "메뉴",
+          "children": [
+            {
+              "id": "FAouxuXDeb78",
+              "text": "/ 메뉴 #2-kernel/notion/슬래시-메뉴",
+              "children": [
+                {
+                  "id": "xFZGph3KWKzO",
+                  "text": "입력 : `/`",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "ocnrs19Yxuxh",
+                  "text": "블록 추가",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "HkO7GkM1xJKI",
+                  "text": "블록 전환",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "5gQfg6ruPERz",
+                  "text": "색",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "2bQlbMVP6kTE",
+                  "text": "복제, 옮기기, 삭제",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "NeUed1x4Mb5P",
+                  "text": "자주 쓴 블록이 위로",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "vYu6aHszQuC7",
+                  "text": "우리 쪽 : 있음 (@tiptap/suggestion, 화면은 직접 만듦), 색은 없음",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797912475686
+                },
+                {
+                  "id": "rvHo7JjpPvs6",
+                  "text": "추천 : 넣음",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797908003872
+            },
+            {
+              "id": "YJlh7H8BTZ4Y",
+              "text": "선택 메뉴 #2-kernel/notion/선택-메뉴",
+              "children": [
+                {
+                  "id": "pva0wntDVbXq",
+                  "text": "글자를 선택하면 뜸",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "HCqaAg3Bdo7O",
+                  "text": "우리 쪽 : 있음 (@tiptap/extension-bubble-menu, 화면은 직접 만듦)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797917208814
+                },
+                {
+                  "id": "LnF6dtjKKvCB",
+                  "text": "추천 : 넣음",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797907954152
+            },
+            {
+              "id": "z9bxFpQf6i3w",
+              "text": "+ 버튼 #2-kernel/notion/플러스-버튼",
+              "children": [
+                {
+                  "id": "bk1CeYNL8B6c",
+                  "text": "빈 줄 왼쪽에 뜸",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "a8v3fcpjgW2q",
+                  "text": "블록 추가 메뉴 열기",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "OO7fT5HCySqU",
+                  "text": "우리 쪽 : 있음 (@tiptap/extension-drag-handle, 화면은 직접 만듦), 모든 블록에 뜸",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797917208814
+                },
+                {
+                  "id": "32ytQgUzBjGM",
+                  "text": "추천 : 넣음",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797907954152
+            },
+            {
+              "id": "Gwh9MMZhLSoK",
+              "text": "⋮⋮ 손잡이 #2-kernel/notion/블록-손잡이",
+              "children": [
+                {
+                  "id": "KsDct0sv7Ui6",
+                  "text": "블록 왼쪽에 뜸",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "u2VClqzaP3n2",
+                  "text": "끌어서 이동",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "kjuc7RzajpDq",
+                  "text": "누르면 뜨는 메뉴",
+                  "children": [
+                    {
+                      "id": "Es9MEzAFVM9z",
+                      "text": "전환",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1797906538951,
+                      "updatedAt": 1797906538951
+                    },
+                    {
+                      "id": "G3pqTBH4fWt4",
+                      "text": "색",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1797906538951,
+                      "updatedAt": 1797906538951
+                    },
+                    {
+                      "id": "ADulG1nu920H",
+                      "text": "블록 링크 복사",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1797906538951,
+                      "updatedAt": 1797906538951
+                    },
+                    {
+                      "id": "cZestrPXXoXm",
+                      "text": "복제",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1797906538951,
+                      "updatedAt": 1797906538951
+                    },
+                    {
+                      "id": "UCbDnAHuPZuX",
+                      "text": "옮기기",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1797906538951,
+                      "updatedAt": 1797906538951
+                    },
+                    {
+                      "id": "3UWu63qoGsiO",
+                      "text": "삭제",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1797906538951,
+                      "updatedAt": 1797906538951
+                    },
+                    {
+                      "id": "6jXrjT1hUJsg",
+                      "text": "댓글",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1797906538951,
+                      "updatedAt": 1797906538951
+                    },
+                    {
+                      "id": "2y7VHNPm4jHM",
+                      "text": "수정 제안",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1797906538951,
+                      "updatedAt": 1797906538951
+                    },
+                    {
+                      "id": "L6xxTPnaEtio",
+                      "text": "AI로 편집",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1797906538951,
+                      "updatedAt": 1797906538951
+                    },
+                    {
+                      "id": "CgfednSQg9xw",
+                      "text": "AI에게 질문하기",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1797906538951,
+                      "updatedAt": 1797906538951
+                    },
+                    {
+                      "id": "fojFwt2dwCOF",
+                      "text": "단어 및 문자 수",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1797906538951,
+                      "updatedAt": 1797906538951
+                    }
+                  ],
+                  "isFolded": true,
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "6K2QRqKpdqdT",
+                  "text": "우리 쪽 : 있음 (@tiptap/extension-drag-handle, 화면은 직접 만듦), 메뉴는 전환, 복제, 옮기기, 삭제, 동기화 블록으로 복사",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797917208814
+                },
+                {
+                  "id": "9sKtJfHkxrkb",
+                  "text": "추천 : 넣음",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797907954152
+            },
+            {
+              "id": "VxZUCRSPrif3",
+              "text": "블록 편집 메뉴 #2-kernel/notion/블록-편집-메뉴",
+              "children": [
+                {
+                  "id": "HdrV7sOEZqs5",
+                  "text": "단축키 : Ctrl + /",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "9kF4A5iiK0oh",
+                  "text": "선택한 블록 모두에 적용",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "ryvoSovmZOTE",
+                  "text": "우리 쪽 : 직접 만들기",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "cZqTJcxYENuq",
+                  "text": "추천 : 나중에",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797907954152
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1797906538951,
+          "updatedAt": 1797906538951
+        },
+        {
+          "id": "dkxfaRDs3aGu",
+          "text": "Marker",
+          "children": [
+            {
+              "id": "EwMzIGNp0RMY",
+              "text": "Marker 달기",
+              "children": [
+                {
+                  "id": "NMHtVkBuvMBd",
+                  "text": "대상 하나에 번호와 설명 달기",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797921288760,
+                  "updatedAt": 1797929007677
+                },
+                {
+                  "id": "9T4LOUf4y3nt",
+                  "text": "나, 팀원, 에이전트가 같은 방식으로",
+                  "children": [
+                    {
+                      "id": "OPFrQSQkQ0dg",
+                      "text": "달기 : 선택 메뉴, ⋮⋮ 메뉴, / 메뉴",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1797929007677,
+                      "updatedAt": 1797929007677
+                    },
+                    {
+                      "id": "tncDz75dzAI9",
+                      "text": "고치기, 떼기 : 번호나 설명을 누르면 뜨는 카드",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1797929007677,
+                      "updatedAt": 1797929007677
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797929007677,
+                  "updatedAt": 1797929007677
+                },
+                {
+                  "id": "jaVgGDLuZXIA",
+                  "text": "대상을 고치거나 옮기면 따라가고, 지우면 사라지고, 되돌리면 돌아옴",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797929007677,
+                  "updatedAt": 1797929007677
+                },
+                {
+                  "id": "TjasFzRAGKyQ",
+                  "text": "종류를 고름 (아래 불릿 하나가 종류 하나)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797921288760,
+                  "updatedAt": 1797929765196
+                },
+                {
+                  "id": "y37qZBXCVMC1",
+                  "text": "대상이 직접 그리는 표시",
+                  "children": [
+                    {
+                      "id": "dqOCpXTeAAh6",
+                      "text": "글자는 색, 블록과 이미지와 속성과 옆 목차는 자기 테두리",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1797922569800,
+                      "updatedAt": 1797922569800
+                    },
+                    {
+                      "id": "0PMm9jPHoFGO",
+                      "text": "설명은 오른쪽에 모으거나 블록에 붙이기",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1797922569800,
+                      "updatedAt": 1797922569800
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797922569800,
+                  "updatedAt": 1797929007677
+                },
+                {
+                  "id": "v79gYZKzHzFA",
+                  "text": "저장 : 파일에 남기지 않고, 함께 고치는 문서에 본문과 따로 둠",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797921288760,
+                  "updatedAt": 1797929007677
+                },
+                {
+                  "id": "1JhASAYgKrWJ",
+                  "text": "우리 쪽 : 있음 (Tiptap Decorations 위에 직접 만듦)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797921288760,
+                  "updatedAt": 1797929007677
+                },
+                {
+                  "id": "9QxG0rB5x1OO",
+                  "text": "추천 : 넣음",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797921288760,
+                  "updatedAt": 1797921288760
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797921288760,
+              "updatedAt": 1797929765196
+            },
+            {
+              "id": "EKkWzlvkDLM6",
+              "text": "설명",
+              "children": [
+                {
+                  "id": "6YruPShXVQcE",
+                  "text": "대상이 무엇인지 알려 줌",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797929765196,
+                  "updatedAt": 1797929765196
+                },
+                {
+                  "id": "4GLo1AxCEhzQ",
+                  "text": "따로 고르지 않으면 이 종류",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797929765196,
+                  "updatedAt": 1797929765196
+                },
+                {
+                  "id": "6IiyFGwazBuh",
+                  "text": "우리 쪽 : 있음 (직접 만듦)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797929765196,
+                  "updatedAt": 1797929765196
+                },
+                {
+                  "id": "KatGOjRwnZPs",
+                  "text": "추천 : 넣음",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797929765196,
+                  "updatedAt": 1797929765196
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797929765196,
+              "updatedAt": 1797929765196
+            },
+            {
+              "id": "LadmqzxQpFEP",
+              "text": "근거",
+              "children": [
+                {
+                  "id": "mTwRjLxABZBp",
+                  "text": "글이 무엇을 보고 쓰였는지 보여 줌",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797929765196,
+                  "updatedAt": 1797929765196
+                },
+                {
+                  "id": "dwme0cveYwR7",
+                  "text": "우리 쪽 : 있음 (직접 만듦)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797929765196,
+                  "updatedAt": 1797929765196
+                },
+                {
+                  "id": "WmLgXubmFl7s",
+                  "text": "추천 : 넣음",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797929765196,
+                  "updatedAt": 1797929765196
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797929765196,
+              "updatedAt": 1797929765196
+            },
+            {
+              "id": "280mUvP4mxcY",
+              "text": "검색 결과",
+              "children": [
+                {
+                  "id": "AyLnpzrtdsey",
+                  "text": "에이전트가 찾은 곳을 모두에게 보여 줌",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797929765196,
+                  "updatedAt": 1797929765196
+                },
+                {
+                  "id": "4PxYmXD1Cf0m",
+                  "text": "우리 쪽 : 있음 (직접 만듦)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797929765196,
+                  "updatedAt": 1797929765196
+                },
+                {
+                  "id": "KbzRrrkKc4Y0",
+                  "text": "추천 : 넣음",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797929765196,
+                  "updatedAt": 1797929765196
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797929765196,
+              "updatedAt": 1797929765196
+            },
+            {
+              "id": "xBavI9ZSFMA7",
+              "text": "바뀐 곳",
+              "children": [
+                {
+                  "id": "jGvEbISAa16S",
+                  "text": "이미 고친 곳을 알림",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797929765196,
+                  "updatedAt": 1797929765196
+                },
+                {
+                  "id": "C14agRFZYMKm",
+                  "text": "우리 쪽 : 있음 (직접 만듦)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797929765196,
+                  "updatedAt": 1797929765196
+                },
+                {
+                  "id": "G0O86SCfGbpq",
+                  "text": "추천 : 넣음",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797929765196,
+                  "updatedAt": 1797929765196
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797929765196,
+              "updatedAt": 1797929765196
+            },
+            {
+              "id": "P4rQb05TMKOv",
+              "text": "경고",
+              "children": [
+                {
+                  "id": "ikaa1czoMgh2",
+                  "text": "틀렸거나 위험한 곳을 짚음",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797929765196,
+                  "updatedAt": 1797929765196
+                },
+                {
+                  "id": "Y73Sm7nluacR",
+                  "text": "우리 쪽 : 있음 (직접 만듦)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797929765196,
+                  "updatedAt": 1797929765196
+                },
+                {
+                  "id": "aLpK5LhaSX5G",
+                  "text": "추천 : 넣음",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797929765196,
+                  "updatedAt": 1797929765196
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797929765196,
+              "updatedAt": 1797929765196
+            },
+            {
+              "id": "ggj6nU4dXoxW",
+              "text": "강조",
+              "children": [
+                {
+                  "id": "eUgJNhlQBzVb",
+                  "text": "눈여겨볼 곳을 짚음",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797929765196,
+                  "updatedAt": 1797929765196
+                },
+                {
+                  "id": "FCbEl3cHEhGQ",
+                  "text": "우리 쪽 : 있음 (직접 만듦)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797929765196,
+                  "updatedAt": 1797929765196
+                },
+                {
+                  "id": "yoevQ74pYVlo",
+                  "text": "추천 : 넣음",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797929765196,
+                  "updatedAt": 1797929765196
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797929765196,
+              "updatedAt": 1797929765196
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1797929765196,
+          "updatedAt": 1797929765196
+        },
+        {
+          "id": "Qqidfjqd16pd",
+          "text": "선택과 이동",
+          "children": [
+            {
+              "id": "3os6UpLsDbt0",
+              "text": "블록 선택 #2-kernel/notion/블록-선택",
+              "children": [
+                {
+                  "id": "lFwCGyapKumP",
+                  "text": "단축키 : Esc",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "0qBbpk2zA44s",
+                  "text": "블록 안에서 Ctrl + A",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "TMf9W1lFdmV7",
+                  "text": "여백에서 끌어 여러 블록 선택",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "rW5wZ8hQhnyJ",
+                  "text": "Shift + 위, 아래",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "QbOfeAaUzK4l",
+                  "text": "우리 쪽 : 있음 (@tiptap/extension-node-range, 동작은 직접 만듦)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797912475686
+                },
+                {
+                  "id": "oIqexPfE2hvW",
+                  "text": "추천 : 넣음",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797907954152
+            },
+            {
+              "id": "jXF17FXftZG7",
+              "text": "블록 이동 #2-kernel/notion/블록-이동",
+              "children": [
+                {
+                  "id": "0n8NcNNgN2tO",
+                  "text": "단축키 : Ctrl + Shift + 방향키",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "cpRYe4U6M09G",
+                  "text": "끌어 놓기, 파란 선으로 위치 표시",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "CPZh81xaCdAG",
+                  "text": "우리 쪽 : 있음 (직접 만듦)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797912475686
+                },
+                {
+                  "id": "cSuAztoUyFx2",
+                  "text": "추천 : 넣음",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797907954152
+            },
+            {
+              "id": "4canhckhQydf",
+              "text": "블록 복제 #2-kernel/notion/블록-복제",
+              "children": [
+                {
+                  "id": "NfzBL6eOmXoe",
+                  "text": "단축키 : Ctrl + D",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "OC1l18kZFzOM",
+                  "text": "Alt + 끌기",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "9HxEEKvyAEir",
+                  "text": "우리 쪽 : 있음 (직접 만듦)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797912475686
+                },
+                {
+                  "id": "2coWkUEJmHqP",
+                  "text": "추천 : 넣음",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797907954152
+            },
+            {
+              "id": "z7YTVw11DUai",
+              "text": "블록 전환 #2-kernel/notion/블록-전환",
+              "children": [
+                {
+                  "id": "4kxxY5ZaLCz1",
+                  "text": "블록 종류 바꾸기",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "7StZPW4CVPgo",
+                  "text": "우리 쪽 : 있음 (직접 만듦)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797912475686
+                },
+                {
+                  "id": "BnPEoIDcIOt2",
+                  "text": "추천 : 넣음",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797907954152
+            },
+            {
+              "id": "jhyE03KhSkOc",
+              "text": "블록 안 줄 바꿈 #2-kernel/notion/블록-안-줄-바꿈",
+              "children": [
+                {
+                  "id": "H5FzZkYegxv2",
+                  "text": "단축키 : Shift + Enter",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "Y8KRT1h03bOh",
+                  "text": "저장 : 줄 끝 공백 두 칸 또는 `\\`",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "M2AF478VOuRS",
+                  "text": "우리 쪽 : 있음 (StarterKit)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "Fy26ZcaRY2GX",
+                  "text": "추천 : 유지",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797908003872
+            },
+            {
+              "id": "HUVtw3c30LZN",
+              "text": "되돌리기와 다시 실행 #2-kernel/notion/되돌리기와-다시-실행",
+              "children": [
+                {
+                  "id": "tDozzAMw5Tn4",
+                  "text": "우리 쪽 : 있음 (StarterKit), 함께 편집할 때는 자기가 고친 것만 되돌림 (@tiptap/extension-collaboration)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797917208814
+                },
+                {
+                  "id": "NFt6PknmaiLj",
+                  "text": "추천 : 유지",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797908003872
+            },
+            {
+              "id": "8G6qCUhaZwut",
+              "text": "페이지 안 검색 #2-kernel/notion/페이지-안-검색",
+              "children": [
+                {
+                  "id": "gKkfZmO9o9YW",
+                  "text": "단축키 : Ctrl + F",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "HLtgysiHGguc",
+                  "text": "우리 쪽 : 있음 (@tiptap/extension-find-and-replace, 화면은 직접 만듦)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797912475686
+                },
+                {
+                  "id": "cEuSC00NMqfL",
+                  "text": "추천 : 넣음",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797908003872
+            },
+            {
+              "id": "eIeJPBxjwRHB",
+              "text": "바꾸기 #2-kernel/obsidian/찾기와-바꾸기",
+              "children": [
+                {
+                  "id": "dy4FbMywvGFA",
+                  "text": "단축키 : Ctrl + H",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797908440616,
+                  "updatedAt": 1797908440616
+                },
+                {
+                  "id": "D36la6LH6uJi",
+                  "text": "모두 바꾸기",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797908440616,
+                  "updatedAt": 1797908440616
+                },
+                {
+                  "id": "2bNxRGIxkgmg",
+                  "text": "우리 쪽 : 있음 (@tiptap/extension-find-and-replace, 화면은 직접 만듦)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797908440616,
+                  "updatedAt": 1797912475686
+                },
+                {
+                  "id": "MWt5XXU1xHtG",
+                  "text": "추천 : 넣음",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797908440616,
+                  "updatedAt": 1797908440616
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797908440616,
+              "updatedAt": 1797908440616
+            },
+            {
+              "id": "N6kNba2SnEV0",
+              "text": "웹에서 붙여 넣기 #2-kernel/obsidian/웹에서-붙여-넣기",
+              "children": [
+                {
+                  "id": "IMgDYDdnbnDq",
+                  "text": "HTML을 Markdown으로 바꿈",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797908440616,
+                  "updatedAt": 1797908440616
+                },
+                {
+                  "id": "QvDWp88NiTF6",
+                  "text": "서식 없이 : Ctrl + Shift + V",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797908440616,
+                  "updatedAt": 1797908440616
+                },
+                {
+                  "id": "WOwMrWqYd8Ji",
+                  "text": "저장 : Markdown",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797908440616,
+                  "updatedAt": 1797908440616
+                },
+                {
+                  "id": "F0nI5tmOGCmb",
+                  "text": "우리 쪽 : 있음 (직접 만듦), 파일은 @tiptap/extension-file-handler",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797908440616,
+                  "updatedAt": 1797917208814
+                },
+                {
+                  "id": "shjZXeq55jTa",
+                  "text": "추천 : 넣음",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797908440616,
+                  "updatedAt": 1797908440616
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797908440616,
+              "updatedAt": 1797908440616
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1797906538951,
+          "updatedAt": 1797906538951
+        },
+        {
+          "id": "00DPSZ6e715Y",
+          "text": "검토",
+          "children": [
+            {
+              "id": "abAc5o8H5PgB",
+              "text": "댓글 #2-kernel/notion/댓글",
+              "children": [
+                {
+                  "id": "urU0WLhy83S5",
+                  "text": "단축키 : Ctrl + Shift + M",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "1rsb3B0ErQ7K",
+                  "text": "글자 일부에 달기",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "O4aMDscHLRdh",
+                  "text": "블록에 달기",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "lChgoPe2q5Ml",
+                  "text": "답글",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "UXxfGDnb1YGl",
+                  "text": "해결과 다시 열기",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "X6L4fpXnWE7v",
+                  "text": "댓글 창에서 모아 보기",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "tkEtVodHgalf",
+                  "text": "저장 : 표준 표기 없음",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "uZTrXRzpskiw",
+                  "text": "우리 쪽 : 직접 만들기 (초기 구성 > marker)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "u193eKca3Dml",
+                  "text": "추천 : 나중에",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797907954152
+            },
+            {
+              "id": "IB17FoK4WU0M",
+              "text": "편집 제안 #2-kernel/notion/편집-제안",
+              "children": [
+                {
+                  "id": "dv6Eiw4lpZyM",
+                  "text": "추가와 삭제를 제안으로 표시",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "kq027rNQKxSs",
+                  "text": "수락과 거절",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "LNU0dMbmtcBi",
+                  "text": "제안에 답글",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "xVeX1Tl0mkIH",
+                  "text": "텍스트, 할 일, 제목, 글머리 기호, 번호 목록만 가능",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "t47QiiF4JetB",
+                  "text": "저장 : 표준 표기 없음, `{++추가++}`, `{--삭제--}` (CriticMarkup)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797912475686
+                },
+                {
+                  "id": "ZlxxdNpnMI3J",
+                  "text": "우리 쪽 : 있음 (@handlewithcare/prosemirror-suggest-changes), 함께 편집할 때는 제안한 이의 이름 표시, 답글은 없음",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797921288760
+                },
+                {
+                  "id": "bZHQGN64nwyA",
+                  "text": "추천 : 넣음",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797907954152
+            },
+            {
+              "id": "XL35W13NFlAd",
+              "text": "맞춤법 검사 #2-kernel/notion/맞춤법-검사",
+              "children": [
+                {
+                  "id": "Sy1C3oKO86VS",
+                  "text": "데스크톱 앱에 내장",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "1Z5oWG5sB0db",
+                  "text": "오른쪽 클릭으로 켜고 끄기",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "zWj5p6wEzNdi",
+                  "text": "우리 쪽 : 편집기 밖 (앱 쪽)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "kDQqERddOnWI",
+                  "text": "추천 : 나중에",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797908003872
+            },
+            {
+              "id": "SoyvkTpZSlW4",
+              "text": "단어 수와 글자 수 #2-kernel/notion/단어-수와-글자-수",
+              "children": [
+                {
+                  "id": "T63sOIm96Ieg",
+                  "text": "선택한 블록 기준",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "nzM3WZEmbzgy",
+                  "text": "페이지 전체는 ••• 메뉴",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "HdlHS6bzJIAA",
+                  "text": "우리 쪽 : 있음 (@tiptap/extensions, 화면은 직접 만듦)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797917208814
+                },
+                {
+                  "id": "w05sZx8apJGN",
+                  "text": "추천 : 넣음",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797908003872
+            },
+            {
+              "id": "qUeyKzQr8uwi",
+              "text": "AI로 편집 #2-kernel/notion/AI로-편집",
+              "children": [
+                {
+                  "id": "lvW5iit7OcNV",
+                  "text": "블록이나 선택한 글자에 요청",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "ryyM2TK0uqv6",
+                  "text": "우리 쪽 : 편집기 밖 (에이전트 쪽)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "2tEMp8ZrMV0O",
+                  "text": "추천 : 나중에",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797907954152
+            },
+            {
+              "id": "xHEHTSloE2vw",
+              "text": "함께 편집",
+              "children": [
+                {
+                  "id": "vnWnNDUa5oAo",
+                  "text": "사람과 에이전트가 같은 문서를 동시에 고침",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797917208814,
+                  "updatedAt": 1797917208814
+                },
+                {
+                  "id": "vZNLDHTJzMtC",
+                  "text": "서로의 커서를 이름과 함께 표시",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797917208814,
+                  "updatedAt": 1797917208814
+                },
+                {
+                  "id": "EBj3Cl9R3GVL",
+                  "text": "우리 쪽 : 있음 (@tiptap/extension-collaboration, @tiptap/extension-collaboration-caret), 변경을 주고받는 것은 앱 쪽",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797917208814,
+                  "updatedAt": 1797917208814
+                },
+                {
+                  "id": "gQPTFF43VtAT",
+                  "text": "추천 : 넣음",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797917208814,
+                  "updatedAt": 1797917208814
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797917208814,
+              "updatedAt": 1797917208814
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1797906538951,
+          "updatedAt": 1797929765196
+        },
+        {
+          "id": "a3X6iExXQfSE",
+          "text": "페이지 화면",
+          "children": [
+            {
+              "id": "yapsdkIXa01x",
+              "text": "옆 목차 #2-kernel/notion/옆-목차",
+              "children": [
+                {
+                  "id": "rmYqwhFNhjgk",
+                  "text": "제목이 2개 이상이면 오른쪽에 표시",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "JLXPUIoxTH4g",
+                  "text": "우리 쪽 : 있음 (@tiptap/extension-table-of-contents, 화면은 직접 만듦)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797917208814
+                },
+                {
+                  "id": "gJEv73KwFIew",
+                  "text": "추천 : 넣음",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797908003872
+            },
+            {
+              "id": "KZ7BfmXOF3is",
+              "text": "글꼴 3가지 #2-kernel/notion/글꼴-3가지",
+              "children": [
+                {
+                  "id": "MuIoP7qW6kM4",
+                  "text": "기본, 세리프, 모노",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "9oST744iKVTy",
+                  "text": "우리 쪽 : 편집기 밖 (앱 설정)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "cuEsQoieUWPP",
+                  "text": "추천 : 나중에",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797907954152
+            },
+            {
+              "id": "wv0oMCMpteSf",
+              "text": "작은 텍스트 #2-kernel/notion/작은-텍스트",
+              "children": [
+                {
+                  "id": "1BBtUX5qVxEA",
+                  "text": "우리 쪽 : 편집기 밖 (앱 설정)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "m6Nc3pBoQOvY",
+                  "text": "추천 : 나중에",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797907954152
+            },
+            {
+              "id": "bGEVxpcAqcX3",
+              "text": "전체 너비 #2-kernel/notion/전체-너비",
+              "children": [
+                {
+                  "id": "tjkdj78FbvbD",
+                  "text": "우리 쪽 : 편집기 밖 (앱 설정)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "4h2tuHV4Q6aF",
+                  "text": "추천 : 나중에",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797908003872
+            },
+            {
+              "id": "PmQfp7Owhau8",
+              "text": "페이지 아이콘",
+              "children": [
+                {
+                  "id": "DskzGhzCdG1D",
+                  "text": "저장 : frontmatter",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "IGBw2ezyb0g7",
+                  "text": "우리 쪽 : 편집기 밖 (앱 쪽)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "1WrXDjheQPO4",
+                  "text": "추천 : 뺌",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797906538951
+            },
+            {
+              "id": "dfON2amNiGpy",
+              "text": "커버 이미지",
+              "children": [
+                {
+                  "id": "XbYcK0YHNVnq",
+                  "text": "저장 : frontmatter",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "SVNwASvK4Xaj",
+                  "text": "우리 쪽 : 편집기 밖 (앱 쪽)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                },
+                {
+                  "id": "jqec94ReyalN",
+                  "text": "추천 : 뺌",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1797906538951,
+                  "updatedAt": 1797906538951
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797906538951
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1797906538951,
+          "updatedAt": 1797906538951
+        },
+        {
+          "id": "26741P43vZdJ",
+          "text": "편집기 범위 밖",
+          "children": [
+            {
+              "id": "wHagd8Hb6ut8",
+              "text": "데이터베이스",
+              "children": [],
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797906538951
+            },
+            {
+              "id": "ZrRvbr8RO0DM",
+              "text": "하위 페이지",
+              "children": [],
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797906538951
+            },
+            {
+              "id": "ene880q9thl4",
+              "text": "버튼",
+              "children": [],
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797906538951
+            },
+            {
+              "id": "BaBYImUNjGzT",
+              "text": "이동 경로",
+              "children": [],
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797906538951
+            },
+            {
+              "id": "DHnfQxlfhTkL",
+              "text": "회의록",
+              "children": [],
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797906538951
+            },
+            {
+              "id": "1qxZXu47Fe8O",
+              "text": "커스텀 블록",
+              "children": [],
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797906538951
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1797906538951,
+          "updatedAt": 1797906538951
+        },
+        {
+          "id": "QOhTGOss1EX1",
+          "text": "직접 써 보며 확인할 것",
+          "children": [
+            {
+              "id": "soiZlq6Kivx7",
+              "text": "⋮⋮ 손잡이가 나타나는 위치와 시점",
+              "children": [],
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797906538951
+            },
+            {
+              "id": "dRoR5JE9mQ8Z",
+              "text": "끌어 옮길 때의 표시",
+              "children": [],
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797906538951
+            },
+            {
+              "id": "cyepmXW0xrAC",
+              "text": "선택 메뉴의 버튼 구성과 순서",
+              "children": [],
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797906538951
+            },
+            {
+              "id": "nhqBW0X787Tq",
+              "text": "Enter를 눌렀을 때 다음 블록의 종류",
+              "children": [],
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797906538951
+            },
+            {
+              "id": "Gr5Bx52bLdhO",
+              "text": "Backspace로 블록이 풀리는 순서",
+              "children": [],
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797906538951
+            },
+            {
+              "id": "ds2HeRK9LSp4",
+              "text": "여러 블록을 선택한 뒤 할 수 있는 동작",
+              "children": [],
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797906538951
+            },
+            {
+              "id": "wc0WKQKV2ibt",
+              "text": "외부 글과 Markdown을 붙여 넣은 결과",
+              "children": [],
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797906538951
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1797906538951,
+          "updatedAt": 1797906538951
+        },
+        {
+          "id": "PFyZU8N6mUve",
+          "text": "출처",
+          "children": [
+            {
+              "id": "bX588AMP4sM0",
+              "text": "확인일 : 2026-12-22",
+              "children": [],
+              "nodeType": "bullet",
+              "createdAt": 1797906538951,
+              "updatedAt": 1797906538951
+            },
+            {
+              "id": "9T3WMUOXi1su",
+              "text": "[키보드 단축키](",
+              "children": [],
+              "nodeType": "bullet",
+              "file": {
+                "target": "https://www.notion.com/ko/help/keyboard-shortcuts)"
+              },
+              "createdAt": 1797906538951,
+              "updatedAt": 1797906538951
+            },
+            {
+              "id": "1ebhb53rnCpW",
+              "text": "[쓰기와 편집 소개](",
+              "children": [],
+              "nodeType": "bullet",
+              "file": {
+                "target": "https://www.notion.com/ko/help/writing-and-editing-basics)"
+              },
+              "createdAt": 1797906538951,
+              "updatedAt": 1797906538951
+            },
+            {
+              "id": "O24fbPLsCRSa",
+              "text": "[페이지 형식 지정](",
+              "children": [],
+              "nodeType": "bullet",
+              "file": {
+                "target": "https://www.notion.com/ko/help/columns-headings-and-dividers)"
+              },
+              "createdAt": 1797906538951,
+              "updatedAt": 1797906538951
+            },
+            {
+              "id": "OAKz0SsCqsKh",
+              "text": "[페이지 스타일 지정과 맞춤화](",
+              "children": [],
+              "nodeType": "bullet",
+              "file": {
+                "target": "https://www.notion.com/ko/help/customize-and-style-your-content)"
+              },
+              "createdAt": 1797906538951,
+              "updatedAt": 1797906538951
+            },
+            {
+              "id": "Fs7P3hJVwaNf",
+              "text": "[코드 블록](",
+              "children": [],
+              "nodeType": "bullet",
+              "file": {
+                "target": "https://www.notion.com/ko/help/code-blocks)"
+              },
+              "createdAt": 1797906538951,
+              "updatedAt": 1797906538951
+            },
+            {
+              "id": "pCy1VK6b44Ky",
+              "text": "[수학 공식](",
+              "children": [],
+              "nodeType": "bullet",
+              "file": {
+                "target": "https://www.notion.com/ko/help/math-equations)"
+              },
+              "createdAt": 1797906538951,
+              "updatedAt": 1797906538951
+            },
+            {
+              "id": "ZvpRqJqIQiQc",
+              "text": "[이미지, 파일, 미디어](",
+              "children": [],
+              "nodeType": "bullet",
+              "file": {
+                "target": "https://www.notion.com/ko/help/images-files-and-media)"
+              },
+              "createdAt": 1797906538951,
+              "updatedAt": 1797906538951
+            },
+            {
+              "id": "S4TtXrULcxIr",
+              "text": "[링크와 백링크](",
+              "children": [],
+              "nodeType": "bullet",
+              "file": {
+                "target": "https://www.notion.com/ko/help/create-links-and-backlinks)"
+              },
+              "createdAt": 1797906538951,
+              "updatedAt": 1797906538951
+            },
+            {
+              "id": "QBvWcT0ptlBz",
+              "text": "[동기화 블록](",
+              "children": [],
+              "nodeType": "bullet",
+              "file": {
+                "target": "https://www.notion.com/ko/help/synced-blocks)"
+              },
+              "createdAt": 1797906538951,
+              "updatedAt": 1797906538951
+            },
+            {
+              "id": "K0s9L60CiRtn",
+              "text": "[댓글, 멘션, 반응](",
+              "children": [],
+              "nodeType": "bullet",
+              "file": {
+                "target": "https://www.notion.com/ko/help/comments-mentions-and-reminders)"
+              },
+              "createdAt": 1797906538951,
+              "updatedAt": 1797906538951
+            },
+            {
+              "id": "UTiYv6KYlCXG",
+              "text": "[편집 내용 제안](",
+              "children": [],
+              "nodeType": "bullet",
+              "file": {
+                "target": "https://www.notion.com/ko/help/suggested-edits)"
+              },
+              "createdAt": 1797906538951,
+              "updatedAt": 1797906538951
+            },
+            {
+              "id": "3BdVjRjKaNkq",
+              "text": "[개발자 문서: Block](",
+              "children": [],
+              "nodeType": "bullet",
+              "file": {
+                "target": "https://developers.notion.com/reference/block)"
+              },
+              "createdAt": 1797906538951,
+              "updatedAt": 1797906538951
+            },
+            {
+              "id": "fQ1HVUhx01qn",
+              "text": "[개발자 문서: Rich text](",
+              "children": [],
+              "nodeType": "bullet",
+              "file": {
+                "target": "https://developers.notion.com/reference/rich-text)"
+              },
+              "createdAt": 1797906538951,
+              "updatedAt": 1797906538951
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1797906538951,
+          "updatedAt": 1797906538951
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "bullet",
+      "createdAt": 1797906538951,
+      "updatedAt": 1797929765196
+    }
+  ],
+  "defaultView": "bullets",
+  "createdAt": 1797906536181,
+  "updatedAt": 1797988517002
+}

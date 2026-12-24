@@ -1,0 +1,489 @@
+{
+  "version": "1.0.0",
+  "id": "01mFnd6BxZ0y",
+  "title": "평가하고 다시 하기",
+  "rootNodes": [
+    {
+      "id": "RCuiJHh715DP",
+      "text": "결과를 스스로 견주고, 덜 됐으면 다시 한다",
+      "isFolded": false,
+      "nodeType": "bullet",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000,
+      "children": []
+    },
+    {
+      "id": "Qx3qunkxlCnD",
+      "text": "언제 : 결과를 내는 일이면 늘. 기준과 견주는 방법은 요청마다 다르다",
+      "isFolded": false,
+      "nodeType": "bullet",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000,
+      "children": []
+    },
+    {
+      "id": "aSiCYEkPRDjW",
+      "text": "참여하는 것",
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000,
+      "children": [
+        {
+          "id": "xcT0jX42m112",
+          "text": "agent 본체 : 기준을 짜고, 덜 된 점을 정한다",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        },
+        {
+          "id": "4AKineJGJAlt",
+          "text": "workbench 본체 : 셀 수 있는 것을 세고, 끝내도 되는지 본다",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        },
+        {
+          "id": "vvgRrlhTw8pg",
+          "text": "화면 : 회차마다의 모습을 보인다",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "RzkUm6dbTNfI",
+      "text": "차례",
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000,
+      "children": [
+        {
+          "id": "spaf516OQvaM",
+          "text": "1) 짜기 : `command.compare.list` → `command.evaluation.save`. 결과를 만들기 전이다",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        },
+        {
+          "id": "quX9E3j8Ruln",
+          "text": "2) 견주기 : `command.compare.run` { method, options } → `CompareResult`",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        },
+        {
+          "id": "XxqpGNtya5ju",
+          "text": "3) 짚기 : 덜 된 자리를 `command.document.mark`로 보인다",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        },
+        {
+          "id": "XUJ3ZqlIrai2",
+          "text": "4) 적기 : `command.evaluation.save` → `db.evaluations` → <EvaluationCard>",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        },
+        {
+          "id": "jYueaFhccEAY",
+          "text": "5) 다시 : 덜 된 점을 할 일에 더하고, 그 자리만 다시 한다",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        },
+        {
+          "id": "UtXVw9wteh6P",
+          "text": "6) 끝내기 : `command.task.finish` → 못 끝내면 까닭을 받아 다시 한다",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        },
+        {
+          "id": "e2KTxSd4zZYI",
+          "text": "7) 보기 : `command.evaluation.show` → `contract.workbench.agent.getEvaluation`",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "CMzPLOkz0tru",
+      "text": "이어 주는 번호",
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000,
+      "children": [
+        {
+          "id": "FBbbz67pV5ks",
+          "text": "`EvaluationId` 하나에 `Round`가 여럿",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        },
+        {
+          "id": "eqM5M5sJixIS",
+          "text": "`Gap`의 `criterionId` : 어느 기준에 걸렸는지",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "wKZWmsH3ZhNY",
+      "text": "지킬 것",
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000,
+      "children": [
+        {
+          "id": "CaKcXOYIIiaD",
+          "text": "평가의 기준과 화면을 하나로 정해 두지 않는다. 견주는 방법을 등록해서 늘린다",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        },
+        {
+          "id": "AlJb1vPorVkG",
+          "text": "기준은 도중에 느슨하게 하지 않는다. 바꾸면 바꾼 까닭이 남는다",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        },
+        {
+          "id": "0VZMW2iOjA2M",
+          "text": "셀 수 있는 것은 프로그램이 세고, 읽어야 아는 것만 에이전트가 본다",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "6QznLDdTvvY7",
+      "text": "끊기거나 안 되면",
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000,
+      "children": [
+        {
+          "id": "c4PQpGrIvqWV",
+          "text": "두 번 돌아도 나아지지 않거나 한도를 넘으면 멈추고, 남은 점을 밝힌다",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "JWFUHLNsCnZ6",
+      "text": "쓰는 것",
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000,
+      "children": [
+        {
+          "id": "4Pcw7xQ0Uu9S",
+          "text": "command",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "Ja9U6WEndUb5",
+              "text": "`command.evaluation.show` 평가 기록 보기",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "bfe0VrdSlxXO",
+              "text": "`command.compare.run` 견주기",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "2Lyr6lqSXXWj",
+              "text": "`command.evaluation.save` 평가와 결과 맡기기",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "VaLIXA94nXS9",
+              "text": "`command.task.finish` 끝내도 되는지 묻기",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "MJaD3Pujo4ae",
+          "text": "contract",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "N1n7Wo1c40pv",
+              "text": "`contract.workbench.agent.activity`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "JcaRjVm3gpXZ",
+              "text": "`contract.workbench.agent.getEvaluation`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "u6Pu0yqB2TFz",
+              "text": "`contract.workbench.source.image`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "mvC1xAB7WF5Q",
+              "text": "`contract.host.executeCommand`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "qNrUuRovRXIh",
+          "text": "event",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "xQAz5yakglaP",
+              "text": "`event.agent.acted`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "lffGJzgVGvw8",
+          "text": "상태",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "JrirGGJro67W",
+              "text": "`state.task`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "wJBCsgWcDqA1",
+              "text": "`state.evaluation`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "A3uHw3IaSY9B",
+              "text": "`state.view`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "jNJx3VWdMdot",
+          "text": "디스크",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "8tRnAVwOZyDT",
+              "text": "`db.tasks`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "KRbkzlXmn2zZ",
+              "text": "`db.runs`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "qTEU8FFzadXA",
+              "text": "`db.activities`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "vCkxVdmXNI5a",
+              "text": "`db.reviews`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "uDEb5KBj7t76",
+              "text": "`db.evaluations`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "fs2G4MtLtzBw",
+              "text": "`db.searches`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "RhQqsLet7H4z",
+              "text": "`db.links`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "6CnJ7CyILOjP",
+              "text": "`db.claims`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "jTExzQnajWAK",
+              "text": "`db.verdicts`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "xZUWbb0tGy0T",
+              "text": "`folder.snapshots`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "6XT3Malk2XJL",
+              "text": "`folder.images`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "defaultView": "bullets",
+  "createdAt": 1798070400000,
+  "updatedAt": 1798070400000
+}

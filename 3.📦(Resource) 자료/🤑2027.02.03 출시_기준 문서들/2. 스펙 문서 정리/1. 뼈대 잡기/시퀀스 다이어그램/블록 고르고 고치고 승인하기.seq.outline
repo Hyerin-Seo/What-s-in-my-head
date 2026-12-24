@@ -1,0 +1,212 @@
+{
+  "version": "1.0.0",
+  "id": "k9M2pQ7xR4vL",
+  "title": "블록 고르고 고치고 승인하기",
+  "rootNodes": [
+    {
+      "id": "a3F8cN1wZ6tB",
+      "text": "세로줄",
+      "children": [
+        {
+          "id": "h7J4mP9qV2sK",
+          "text": "사람",
+          "children": [],
+          "createdAt": 1798088766000,
+          "updatedAt": 1798088766000
+        },
+        {
+          "id": "d5R2xW8nY1gC",
+          "text": "화면",
+          "children": [],
+          "createdAt": 1798088766000,
+          "updatedAt": 1798088766000
+        },
+        {
+          "id": "b8T6zL3kF9pM",
+          "text": "agent 본체",
+          "children": [],
+          "createdAt": 1798088766000,
+          "updatedAt": 1798088766000
+        },
+        {
+          "id": "e4Q1vH7rN5jD",
+          "text": "workbench 본체",
+          "children": [],
+          "createdAt": 1798088766000,
+          "updatedAt": 1798088766000
+        }
+      ],
+      "createdAt": 1798088766000,
+      "updatedAt": 1798088766000
+    },
+    {
+      "id": "p2K9wX5cM8rT",
+      "text": "순서",
+      "children": [
+        {
+          "id": "5rySAR44eD4H",
+          "text": "사람 → 화면 : 고른 블록을 붙이기 `command.composer.addContext`",
+          "children": [],
+          "createdAt": 1798089147142,
+          "updatedAt": 1798089147142,
+          "note": "아직 에이전트에게 가지 않는다\n고침 : 새로 넣음. 스펙에서는 보내기와 다른 command다"
+        },
+        {
+          "id": "m6N3bV7qJ4fZ",
+          "text": "사람 → 화면 : 시킬 말 보내기 `command.agent.send`",
+          "children": [],
+          "createdAt": 1798088766000,
+          "updatedAt": 1798089147142,
+          "note": "맡기고 바로 끝난다. 뒤의 일은 작업 번호(taskId)로 이어진다\n고침 : 블록 붙이기를 앞 단계로 나누고 이름을 바꿈"
+        },
+        {
+          "id": "c1L8gR4yW9hS",
+          "text": "send는 여기서 끝",
+          "children": [],
+          "createdAt": 1798088766000,
+          "updatedAt": 1798088766000
+        },
+        {
+          "id": "f9D5tP2kB7vN",
+          "text": "화면 → agent 본체 : 일 맡기기 `contract.agent.invoke`",
+          "children": [],
+          "createdAt": 1798088766000,
+          "updatedAt": 1798089147142,
+          "note": "맡기지 못하면 : 쓴 말과 붙인 자리를 composer에 그대로 돌려놓고 까닭을 보인다\n고침 : 이름을 풀고 실패했을 때를 적음"
+        },
+        {
+          "id": "r4Y7jC1mX6qG",
+          "text": "agent 본체 → workbench 본체 : 블록 안내서 받기 `contract.host.executeCommand`",
+          "children": [],
+          "createdAt": 1798088766000,
+          "updatedAt": 1798089147142,
+          "note": "command.document.describe\n고침 : 이름을 풀고 부르는 command를 적음"
+        },
+        {
+          "id": "TdsZutocuuhz",
+          "text": "workbench 본체 → 화면 : 에이전트가 한 일 알리기 `contract.workbench.agent.activity`",
+          "children": [],
+          "createdAt": 1798089147142,
+          "updatedAt": 1798089147142,
+          "note": "시작, 끝, 막힘을 모두 알린다. 자동 승인이어도 건너뛰지 않는다\n화면은 event.agent.acted로 채팅에 보인다\n고침 : 새로 넣음. 에이전트가 하는 일은 모두 보여야 한다"
+        },
+        {
+          "id": "t8W2nF6pL3zK",
+          "text": "agent 본체 → 화면 : 고른 곳 읽기 `contract.agent.edit.read`",
+          "children": [],
+          "createdAt": 1798088766000,
+          "updatedAt": 1798089147142,
+          "note": "command.document.read. 저장하지 않은 글까지 읽는다\n고침 : 이름을 풀고 무엇을 읽는지 적음"
+        },
+        {
+          "id": "g5B1kM9dQ4sV",
+          "text": "화면 → agent 본체 : 지금 글 돌려주기 `contract.agent.edit.answer`",
+          "children": [],
+          "createdAt": 1798088766000,
+          "updatedAt": 1798089147142,
+          "note": "고침 : 이름을 풀어 씀"
+        },
+        {
+          "id": "x3P7vL2nH8cR",
+          "text": "[실험]",
+          "note": "빼도 이어진다",
+          "children": [
+            {
+              "id": "j2H6fT9wD1mQ",
+              "text": "agent 본체 → 화면 : 주목할 곳과 까닭 보이기 `contract.agent.view.mark`",
+              "children": [],
+              "createdAt": 1798088766000,
+              "updatedAt": 1798089147142,
+              "note": "command.document.focus\n고침 : 이름을 풀고 부르는 command를 적음"
+            },
+            {
+              "id": "n7S4zK8rG5pW",
+              "text": "agent 본체 → 화면 : 고칠 곳 미리 보이기 `contract.agent.view.mark`",
+              "children": [],
+              "createdAt": 1798088766000,
+              "updatedAt": 1798089147142,
+              "note": "command.document.plan. 고칠 곳마다 할 일도 함께 보인다. 새 내용을 쓰는 동안 사람이 끼어들 수 있다\n고침 : 이름을 풀고 부르는 command를 적음"
+            },
+            {
+              "id": "q8M5cJ3bY2tL",
+              "text": "사람 → 화면 : 빼기, 한마디",
+              "children": [],
+              "createdAt": 1798088766000,
+              "updatedAt": 1798088766000
+            },
+            {
+              "id": "w1V9dN6hK4xF",
+              "text": "화면 → agent 본체 : 사람의 답 전하기 `contract.agent.view.answerMark`",
+              "children": [],
+              "createdAt": 1798088766000,
+              "updatedAt": 1798089147142,
+              "note": "빼기 : 앱이 반드시 지킨다\n한마디 : 다음 단계에서 전해진다\n고침 : 이름을 풀고 빼기와 한마디의 차이를 적음"
+            }
+          ],
+          "createdAt": 1798088766000,
+          "updatedAt": 1798088766000
+        },
+        {
+          "id": "z6G3pR8tM1kB",
+          "text": "agent 본체 → 화면 : 임시로 고치기 `contract.agent.edit.apply`",
+          "children": [],
+          "createdAt": 1798088766000,
+          "updatedAt": 1798089147142,
+          "note": "command.document.applyBlocks\n그 사이 사람이 고쳤으면 : conflict. 에이전트가 다시 읽고 한다\n고침 : 사람이 먼저 고쳤을 때를 적음"
+        },
+        {
+          "id": "y9C4mW7qV2jH",
+          "text": "화면 → workbench 본체 : 승인 대기인 글 보관하기 `contract.workbench.review.save`",
+          "children": [],
+          "createdAt": 1798088766000,
+          "updatedAt": 1798089147142,
+          "note": "화면에 바꿔 넣기 전에 한다. 앱이 꺼져도 남는다. 문서 파일은 그대로다\n고침 : 이름을 풀고 까닭을 적음"
+        },
+        {
+          "id": "s5F2xN9kP6dM",
+          "text": "화면 → agent 본체 : 고쳤다고 답하기 `contract.agent.edit.answer`",
+          "children": [],
+          "createdAt": 1798088766000,
+          "updatedAt": 1798089147142,
+          "note": "고침 : 이름을 풀어 씀"
+        },
+        {
+          "id": "v3Q8bH1rT7gZ",
+          "text": "agent 본체 → 화면 : 일이 끝났다고 알리기 `contract.agent.handleProgress`",
+          "children": [],
+          "createdAt": 1798088766000,
+          "updatedAt": 1798089147142,
+          "note": "고침 : 이름을 풀어 씀"
+        },
+        {
+          "id": "u4K7tG2wL9nC",
+          "text": "사람 → 화면 : 승인하기 `command.edit.keep`",
+          "children": [],
+          "createdAt": 1798088766000,
+          "updatedAt": 1798089147142,
+          "note": "거절이면 : command.edit.revert. 화면을 고치기 전 글로 되돌리고 보관한 글을 버린다. 문서 파일은 처음부터 그대로다\n고침 : 거절했을 때를 적음"
+        },
+        {
+          "id": "l1R6jD5pX8yB",
+          "text": "화면 → workbench 본체 : 문서에 저장하기 `contract.workbench.files.write`",
+          "children": [],
+          "createdAt": 1798088766000,
+          "updatedAt": 1798089147142,
+          "note": "이때 처음으로 문서 파일이 바뀐다\n고침 : 이름을 풀고 언제 파일이 바뀌는지 적음"
+        },
+        {
+          "id": "jrwU76eK8yp8",
+          "text": "화면 → workbench 본체 : 보관한 글 버리기 `contract.workbench.review.save`",
+          "children": [],
+          "createdAt": 1798089147142,
+          "updatedAt": 1798089147142,
+          "note": "문서에 다 쓴 뒤에만 버린다\n고침 : 새로 넣음. 스펙에 있는데 빠져 있었다"
+        }
+      ],
+      "createdAt": 1798088766000,
+      "updatedAt": 1798089147142
+    }
+  ],
+  "createdAt": 1798088766000,
+  "updatedAt": 1798089147142
+}

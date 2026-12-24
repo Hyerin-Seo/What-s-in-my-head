@@ -1,0 +1,336 @@
+{
+  "version": "1.0.0",
+  "id": "OTu4pgostL1j",
+  "title": "DDStudio 에이전트 런타임",
+  "rootNodes": [
+    {
+      "id": "xn7vsBYUZRJs",
+      "text": "DDStudio 에이전트 런타임 (agent-runtime — type: registry)",
+      "children": [
+        {
+          "id": "PaOG6h9weL5X",
+          "text": "1. 설계 원칙과 경계",
+          "children": [
+            {
+              "id": "YTsQRLy1e2b6",
+              "text": "역할 경계 : 에이전트 연결 · 세션 실행과 취소 · 스트리밍 · 도구 등록 틀만 담당 (규칙 · 스킬은 agent-harness, 화면은 agent-ui)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "dC8O2AykOlro",
+              "text": "registry 규약 : contract → core(등록 · 고르기 · 실패 처리, provider 이름을 모름) → providers(종류마다 폴더 하나, 서로 모름) → testkit(모든 provider 공통 시험)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "EAPaOtWdYh5t",
+              "text": "승인 : 상태를 바꾸는 도구는 앱이 넘긴 승인 콜백을 통과해야만 실행",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "7DxMM4gRnWDC",
+              "text": "API 키는 앱이 주입, 패키지가 저장하거나 기록하지 않음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1797957159246,
+          "updatedAt": 1797957159246
+        },
+        {
+          "id": "aoERHyEWPzA3",
+          "text": "2. 설치할 패키지 목록",
+          "children": [
+            {
+              "id": "NOvgRYuuRwsX",
+              "text": "1단계 (선택 확정)",
+              "children": [
+                {
+                  "id": "CrYH3QsyKIWy",
+                  "text": "@google/adk (2.7.0, Apache-2.0) — 에이전트 실행 · 도구 호출 · 스트리밍. LICENSE · NOTICE 고지 필요",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797957159246,
+                  "updatedAt": 1797957159246
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "txHtrwvslshF",
+              "text": "함께 필요 : zod (도구 입력 스키마)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "Oh3UW29Dvq92",
+              "text": "제외 : google-adk (Python)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "b3r7BU9z6M4o",
+              "text": "개발 · 검증 도구 (devDependencies)",
+              "children": [
+                {
+                  "id": "3sox492m2EUK",
+                  "text": "필수 : typescript, vitest, eslint, eslint-plugin-boundaries, typescript-eslint, @types/node",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797957159246,
+                  "updatedAt": 1797957159246
+                },
+                {
+                  "id": "haOCL5SdgY5v",
+                  "text": "dev:page · 화면 테스트 : vite, @vitejs/plugin-react, react, react-dom, playwright, @vitest/browser-playwright, dev-book · design-kit (workspace:*)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797957159246,
+                  "updatedAt": 1797957159246
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1797957159246,
+          "updatedAt": 1797957159246
+        },
+        {
+          "id": "rDwnPUTzfj2d",
+          "text": "3. 코어 기능 (src)",
+          "children": [
+            {
+              "id": "os64U5Yp1ItV",
+              "text": "contract : AgentProvider · AgentEvent(text · tool_call · tool_result · done · error) · ToolDefinition",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "Pgz2DtGgE7QN",
+              "text": "core/registry : 등록 · 중복 거부 · 고르기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "vgmHqRJLCvwb",
+              "text": "core/runtime : run(스트림) · cancel · 동시 실행 제한(세션당 하나) · 예외를 error 이벤트로 변환",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "4QKftI9O8h7y",
+              "text": "core/tools : zod 입력 검증 · 읽기 전용/상태 변경 구분 · 승인 확인",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "rBhiH4vEnDFE",
+              "text": "providers/google-adk : ADK 이벤트를 AgentEvent로 변환, 모델은 이름 또는 직접 만든 LLM 객체",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "r90b2o57a9Co",
+              "text": "providers/scripted : 네트워크 없이 정해진 응답을 주는 시험용",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1797957159246,
+          "updatedAt": 1797957159246
+        },
+        {
+          "id": "V7qseVVKpqoS",
+          "text": "4. 테스트 자동화",
+          "children": [
+            {
+              "id": "5zZqU2JDP66o",
+              "text": "testkit : 스트리밍 순서 · 도구 호출 · 취소 · 에러를 두 provider에 똑같이 적용",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "egj7O5gV2lUd",
+              "text": "승인 거절 시 도구가 실행되지 않는지",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "jOp9mfukhMnN",
+              "text": "실제 Gemini 호출은 API 키가 있을 때만 (기본 제외)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1797957159246,
+          "updatedAt": 1797957159246
+        },
+        {
+          "id": "t1w8xj3JaOtw",
+          "text": "5. Storybook (dev:page)",
+          "children": [
+            {
+              "id": "4X2GWXS2BCJx",
+              "text": "Runtime Console : provider를 골라 실행, 이벤트 스트림 · 취소 · 승인 확인",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1797957159246,
+          "updatedAt": 1797957159246
+        },
+        {
+          "id": "IyiVycVPh1lP",
+          "text": "6. 구현 결과",
+          "children": [
+            {
+              "id": "MXHL8HlL4X3G",
+              "text": "코드 : packages/agent-runtime/ · 사용법은 README.md",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797959257432,
+              "updatedAt": 1797959257432
+            },
+            {
+              "id": "hMpmwqQHzEXY",
+              "text": "통과한 검사 (2026-12-23) : 테스트 22개 (1개 건너뜀) · typecheck · lint · 스토리북 화면과 콘솔 오류 확인",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797959257432,
+              "updatedAt": 1797959257432
+            },
+            {
+              "id": "zbZ3IcBKCAl4",
+              "text": "미확인 : 실제 Gemini 호출. GEMINI_API_KEY가 있으면 테스트가 자동으로 켜짐",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797959257432,
+              "updatedAt": 1797959257432
+            },
+            {
+              "id": "CE7pigDu6C3K",
+              "text": "Google ADK는 불러오는 데 몇 초 걸려 처음 실행할 때만 불러옴",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797959257432,
+              "updatedAt": 1797959257432
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1797959257432,
+          "updatedAt": 1797959257432
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "bullet",
+      "isCompleted": false,
+      "createdAt": 1797957159246,
+      "updatedAt": 1797957159246
+    }
+  ]
+}

@@ -1,0 +1,497 @@
+{
+  "version": "1.0.0",
+  "id": "TAJQtsfby1Hg",
+  "title": "DDStudio 렌더러",
+  "rootNodes": [
+    {
+      "id": "25X8XN9uRwLh",
+      "text": "DDStudio 렌더러 (renderer — type: registry + ui + headless)",
+      "children": [
+        {
+          "id": "KIiWigBv3SmB",
+          "text": "1. 설계 원칙과 경계",
+          "children": [
+            {
+              "id": "2jto9fFf7fME",
+              "text": "역할 경계 : 파일을 보여 주고, 사용자와 에이전트가 PDF에 표시 · 인용 · 편집하게 함. 파일 읽기와 쓰기는 앱이 바이트로 주고받음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1798013964088
+            },
+            {
+              "id": "DKphiYQkXUHC",
+              "text": "registry 규약 : contract(지원 형식 · 할 수 있는 일) → core(고르기) → providers(pdf · image, 서로 모름)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "5IlMAUq7FxNN",
+              "text": "위치 표현 : 쪽 + 정규화된 영역(0~1)이라 확대와 무관",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "sWeD4jUUWYVo",
+              "text": "명령 하나를 사용자 화면과 에이전트가 함께 씀 : 같은 검사 · 같은 실행 취소 기록",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798013964088,
+              "updatedAt": 1798013964088
+            },
+            {
+              "id": "j6SveWhVJWg1",
+              "text": "에이전트 권한 : 자기 표시만 고침. 쪽 지우기와 영구 가리기는 사용자 승인 필요",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798013964088,
+              "updatedAt": 1798013964088
+            },
+            {
+              "id": "dF1ctwSXhs57",
+              "text": "원본 PDF는 그대로 두고, 저장을 누를 때만 새 바이트를 앱에 넘김",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798013964088,
+              "updatedAt": 1798013964088
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1797957159246,
+          "updatedAt": 1797957159246
+        },
+        {
+          "id": "iKn2CETtjkKP",
+          "text": "2. 설치할 패키지 목록",
+          "children": [
+            {
+              "id": "mJ2TKFJHbhSe",
+              "text": "1단계 (선택 확정)",
+              "children": [
+                {
+                  "id": "TIAXcSpw2Q7q",
+                  "text": "@embedpdf/core (3.9.0, Apache-2.0) — 플러그인 · 문서 상태",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797957159246,
+                  "updatedAt": 1797957159246
+                },
+                {
+                  "id": "OzxzF6gbi5l9",
+                  "text": "@embedpdf/engine-core (3.9.0, Apache-2.0) — 엔진 계약 · 에러",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797957159246,
+                  "updatedAt": 1797957159246
+                },
+                {
+                  "id": "ZwZ5Fn9zMiWH",
+                  "text": "@embedpdf/react (3.9.0, Apache-2.0) — Viewer · Stage · RenderLayer · 선택 · 검색",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797957159246,
+                  "updatedAt": 1797957159246
+                },
+                {
+                  "id": "t2zbnnBfwgbo",
+                  "text": "zod (4.6.7) — 명령 입력 검사와 에이전트 도구의 입력 모양",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798013964088,
+                  "updatedAt": 1798013964088
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "gD090mi0iOOy",
+              "text": "함께 필요 : @embedpdf/engine (3.9.0) — 실제 PDFium WASM 엔진. 위 세 패키지만으로는 PDF가 열리지 않음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "ufxfKoK7fa0r",
+              "text": "고지 : EmbedPDF NOTICE + PDFium(BSD-3) + 내장 글꼴 고지",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "EQAMgfx21EE8",
+              "text": "제외 : pdfjs-dist, react-pdf, mupdf",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "Wrw0IJ4Pj4g4",
+              "text": "개발 · 검증 도구 (devDependencies)",
+              "children": [
+                {
+                  "id": "zrhJoGLu9u1h",
+                  "text": "필수 : typescript, vitest, eslint, eslint-plugin-boundaries, typescript-eslint, @types/node",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797957159246,
+                  "updatedAt": 1797957159246
+                },
+                {
+                  "id": "i6GpCiXXKo34",
+                  "text": "dev:page · 화면 테스트 : vite, @vitejs/plugin-react, react, react-dom, playwright, @vitest/browser-playwright, dev-book · design-kit (workspace:*)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797957159246,
+                  "updatedAt": 1797957159246
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1797957159246,
+          "updatedAt": 1797957159246
+        },
+        {
+          "id": "kfZBh2vk3o3T",
+          "text": "3. 컴포넌트와 코어 기능 (src)",
+          "children": [
+            {
+              "id": "LX9tx9GpkldR",
+              "text": "core/registry : MIME · 확장자로 provider 고르기, 없으면 안내 화면",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "aAWc9d2b1Uqj",
+              "text": "core/marker : 영역 정규화 · 쪽별 묶기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "ZqW0W4wBMDCs",
+              "text": "providers/pdf : 보기 · 도구 막대 · 옆 패널(목차 · 쪽 · 찾기 · 표시) · 글 고르기 메뉴 · 비밀번호 입력",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1798013964088
+            },
+            {
+              "id": "VSiVNqh2ZI8n",
+              "text": "providers/image : 확대 · 끌어서 이동 · 영역 표시",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1798013964088
+            },
+            {
+              "id": "pcpbemhvnUZy",
+              "text": "ui/RendererView : 파일을 받아 알맞은 provider로 표시, 읽기 실패 화면",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "JzfbkTCeFsPP",
+              "text": "core/quote : 인용문 찾기. 줄바꿈 · 빈칸 차이를 넘고, 두 쪽에 걸친 글도 찾고, 틀리면 비슷한 원문을 알려 줌",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798013964088,
+              "updatedAt": 1798013964088
+            },
+            {
+              "id": "dVipP0CSQCne",
+              "text": "core/evidence : 근거를 줄별 표시와 근거 태그로 바꿈",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798013964088,
+              "updatedAt": 1798013964088
+            },
+            {
+              "id": "inJIHGC2tr5M",
+              "text": "providers/pdf/session : 명령 27개 (읽기 · 근거 · 표시 · 양식 · 쪽 · 가리기 · 기록)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798013964088,
+              "updatedAt": 1798013964088
+            },
+            {
+              "id": "h5YZJE0enIMM",
+              "text": "renderer/node : 화면 없이 같은 명령을 쓰는 입구",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798013964088,
+              "updatedAt": 1798013964088
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1797957159246,
+          "updatedAt": 1797957159246
+        },
+        {
+          "id": "SolfxOv1XNmu",
+          "text": "4. 테스트 자동화",
+          "children": [
+            {
+              "id": "EGcWg5e6SBfT",
+              "text": "Node : 고르기 규칙 · 영역 계산 · 인용 찾기 · 실제 PDF로 명령 전체",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1798013964088
+            },
+            {
+              "id": "GlDKyvhYdPpa",
+              "text": "Chromium : 픽셀 위치 · 인용 이동 · 에이전트 표시 검토 · 양식과 가리기 승인 · 쪽 편집 · 저장 뒤 다시 열기 · 비밀번호 · 명령 27개",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1798013964088
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1797957159246,
+          "updatedAt": 1797957159246
+        },
+        {
+          "id": "rVqCuTRBdsTP",
+          "text": "5. Storybook (dev:page)",
+          "children": [
+            {
+              "id": "TJWaj19pyJIz",
+              "text": "시나리오 : 보고서와 근거 · 에이전트 표시 검토 · 양식과 가리기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1798013964088
+            },
+            {
+              "id": "mVg8ResUJHm3",
+              "text": "도구 : PDF 도구 · 명령 실험실 · 이미지와 그 밖의 파일",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798013964088,
+              "updatedAt": 1798013964088
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1797957159246,
+          "updatedAt": 1797957159246
+        },
+        {
+          "id": "guh1B7bigWkZ",
+          "text": "6. 이후",
+          "children": [
+            {
+              "id": "ZZnBVnKqZ6go",
+              "text": "Electron WebContentsView 웹 보기 (앱 연결 필요)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "giYosZMtqGGO",
+              "text": "격자형 · 시간형 보기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797957159246,
+              "updatedAt": 1797957159246
+            },
+            {
+              "id": "h9ur8pSpz346",
+              "text": "전자서명 · 치수 재기 (보류)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798013964088,
+              "updatedAt": 1798013964088
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1797957159246,
+          "updatedAt": 1797957159246
+        },
+        {
+          "id": "ob4mfCC5WjdU",
+          "text": "7. 구현 결과",
+          "children": [
+            {
+              "id": "nXRzmrdL5HQQ",
+              "text": "코드 : packages/renderer/ · 사용법은 README.md",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797959257432,
+              "updatedAt": 1797959257432
+            },
+            {
+              "id": "ywNHqmlBB6QT",
+              "text": "통과한 검사 (2026-12-23) : Node 18개 · Chromium 11개 · 저장소 전체 typecheck · lint · 의존성 규칙",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797959257432,
+              "updatedAt": 1798013964088
+            },
+            {
+              "id": "vCC6aH80MhZM",
+              "text": "120쪽 PDF에서 확대 · 쪽 이동 뒤에도 표시가 같은 자리에 있는지 픽셀 색으로 확인",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797959257432,
+              "updatedAt": 1797959257432
+            },
+            {
+              "id": "34jTsDaU6Vxx",
+              "text": "스토리북 6쪽 : 직접 써 보며 표시 · 회전한 쪽의 자리 · 저장 뒤 유지 · 영구 가리기 확인",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797959257432,
+              "updatedAt": 1798013964088
+            },
+            {
+              "id": "Jy3cz1M0Aqdz",
+              "text": "추가 : 고른 글의 쪽 · 자리 · 내용을 알려 주는 onPickText",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797959257432,
+              "updatedAt": 1797959257432
+            },
+            {
+              "id": "9fcjdVKKrPIe",
+              "text": "남은 일 : 앱에 한글 글꼴 싣기(없으면 메모와 양식의 한글이 네모) · 진짜 에이전트 연결 · 저작권 고지 화면",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797959257432,
+              "updatedAt": 1798013964088
+            },
+            {
+              "id": "RTa07UJOCtHA",
+              "text": "주의 : EmbedPDF의 Windows용 네이티브 엔진은 Node에서 문서를 열 때 죽어서 WebAssembly로 고정",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798013964088,
+              "updatedAt": 1798013964088
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1797959257432,
+          "updatedAt": 1797959257432
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "bullet",
+      "isCompleted": false,
+      "createdAt": 1797957159246,
+      "updatedAt": 1797957159246
+    }
+  ]
+}

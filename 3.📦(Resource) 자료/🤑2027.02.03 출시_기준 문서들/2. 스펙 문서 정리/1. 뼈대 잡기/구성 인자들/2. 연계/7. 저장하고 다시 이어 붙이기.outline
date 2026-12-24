@@ -1,0 +1,741 @@
+{
+  "version": "1.0.0",
+  "id": "Zt6uM1pPJmZZ",
+  "title": "7. 저장하고 다시 이어 붙이기",
+  "rootNodes": [
+    {
+      "id": "GBcQHCFON8n5",
+      "text": "껐다 켜도 하던 자리가 남는다",
+      "children": [],
+      "isFolded": false,
+      "nodeType": "bullet",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000
+    },
+    {
+      "id": "bNjXKk866x1f",
+      "text": "언제 : 앱을 켤 때, 문서나 자료를 다시 열 때, 끊긴 일을 이어 할 때",
+      "children": [],
+      "isFolded": false,
+      "nodeType": "bullet",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000
+    },
+    {
+      "id": "f022jXcL3Kvm",
+      "text": "참여하는 것",
+      "children": [
+        {
+          "id": "0Vy44KsFPgMu",
+          "text": "workbench 본체 : 저장한 것을 돌려준다",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "4GH0JLSddOkV",
+          "text": "화면 : 다시 그린다. 스스로 저장해 두지 않는다",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000
+    },
+    {
+      "id": "mjF6rwmNi7c8",
+      "text": "차례",
+      "children": [
+        {
+          "id": "Ddxgkg8doTgt",
+          "text": "1) 앱 : `command.workspace.open` → `contract.workbench.layout.load` → `db.workspace_snapshots`",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "tIAL5bu8cPXX",
+          "text": "2) 대화 : `contract.workbench.conversation.list`, `contract.workbench.conversation.load` → `db.sessions`, `db.messages`",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "8Ij18eeqf9Y0",
+          "text": "3) 한 일 : `contract.workbench.agent.getActivity` → `db.activities`",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "TC2xIdSqqqkt",
+          "text": "4) 문서 : `command.document.open` → `contract.workbench.files.read`와 `contract.workbench.review.load`",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "3Ht2r3CxCcBK",
+          "text": "5) 자료 : `contract.workbench.source.load` → 자료, 마킹, 카드, 주장, 판정, 이어진 것",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "Ygru8Qa7qbxv",
+          "text": "6) 파일의 표시 : `contract.workbench.files.marks`. 남아 있는 마킹과 승인 대기에서 다시 센다",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "Oxt0MBYInf2v",
+          "text": "7) 끊긴 일 : `contract.workbench.agent.getUnfinished` → 사람이 「이어 하기」 → `command.agent.resume` → `command.task.read`",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000
+    },
+    {
+      "id": "qokJNcjpD498",
+      "text": "이어 주는 번호",
+      "children": [
+        {
+          "id": "n5rZADFzQrwM",
+          "text": "`ConversationId` → `TaskId` → `CallId`",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "pNJ1GvsfXqqL",
+          "text": "`Uri` 또는 `SourceId` → `MarkSetId` → `MarkId`",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000
+    },
+    {
+      "id": "rikhZtHzTSGp",
+      "text": "지킬 것",
+      "children": [
+        {
+          "id": "BWVfdm1hnVib",
+          "text": "저장된 것에서 다시 만들 수 있는 것은 저장하지 않는다. 파일의 표시, 「다시 확인 필요」, 「1/17」",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "WYDNAVAl0c5g",
+          "text": "끊긴 일은 저절로 이어 하지 않는다. 사람이 누른다",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000
+    },
+    {
+      "id": "VHQnmQQhs2x8",
+      "text": "끊기거나 안 되면",
+      "children": [
+        {
+          "id": "Vk0S8BRuZd2f",
+          "text": "저장한 것이 없으면 비어 있는 모습으로 연다. 없는 것과 못 읽은 것을 가려 말한다",
+          "children": [],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000
+    },
+    {
+      "id": "XuPOEreR1wqY",
+      "text": "쓰는 것",
+      "children": [
+        {
+          "id": "dxWz9aD8kN3T",
+          "text": "command",
+          "children": [
+            {
+              "id": "62yZE2Qrsp3y",
+              "text": "`command.agent.resume` 이어 하기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "GberOScr0W1S",
+              "text": "`command.document.open` 문서 열기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "XlZbKgh5IhHd",
+              "text": "`command.document.close` 문서 닫기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "3e9jTex0h3cX",
+              "text": "`command.conversation.open` 지난 대화 열기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "45hU0mjFMZq4",
+              "text": "`command.view.openLink` 웹 페이지 열기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "cMyTFOfpcIVV",
+              "text": "`command.workspace.open` 작업 폴더 열기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "bZRCTPPOp8qR",
+              "text": "`command.sidebar.toggleLeft` 왼쪽 사이드바 접기 · 펼치기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "2WhZB0H68Lar",
+              "text": "`command.source.keep` 스크랩으로 남기기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "YoiQP6iOltSE",
+          "text": "contract",
+          "children": [
+            {
+              "id": "iHO6P5j6Sv3U",
+              "text": "`contract.workbench.layout.load`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "Bd17L4dhx1i1",
+              "text": "`contract.workbench.layout.save`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "169sQnMhGYcI",
+              "text": "`contract.workbench.workspace.pick`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "3e3kCkEyRAE7",
+              "text": "`contract.workbench.workspace.reopen`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "45mgTj2k4tAy",
+              "text": "`contract.workbench.files.list`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "1as1HtK1vqxw",
+              "text": "`contract.workbench.files.read`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "SsXhfQT3Q49Q",
+              "text": "`contract.workbench.files.readBytes`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "BG5OROAcrLW9",
+              "text": "`contract.workbench.files.write`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "zHQSl7aiUf8m",
+              "text": "`contract.workbench.files.marks`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "CqS7qa8EZOc5",
+              "text": "`contract.workbench.review.load`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "iNRsiRFh5Ing",
+              "text": "`contract.workbench.agent.begin`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "eMFTnwvFOTvU",
+              "text": "`contract.workbench.agent.activity`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "wgAWhgnDEyrx",
+              "text": "`contract.workbench.agent.getActivity`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "wjIoBW8qi6iT",
+              "text": "`contract.workbench.agent.getUnfinished`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "MzanLIwXLzEd",
+              "text": "`contract.workbench.conversation.load`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "z1eaEPdV2m5f",
+              "text": "`contract.workbench.conversation.list`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "cPCDi3IpHN4R",
+              "text": "`contract.workbench.source.load`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "zBDlodMSf1U4",
+              "text": "`contract.workbench.source.keep`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "wBoOwlkZqGRA",
+              "text": "`contract.workbench.shell.openLink`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "GIGcjmIjjflB",
+              "text": "`contract.agent.invoke`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "HdttOMzM7AVE",
+              "text": "`contract.host.executeCommand`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "EVcdc5Q8QhC7",
+          "text": "event",
+          "children": [
+            {
+              "id": "5U05PFThOf5p",
+              "text": "`event.workspace.opened`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "mzIoAEkrobu2",
+              "text": "`event.document.opened`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "HSFgMQdz6xoh",
+              "text": "`event.document.activated`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "fW34IKyvN8Ts",
+              "text": "`event.document.closed`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "EfXqOM0gMHWl",
+              "text": "`event.files.changed`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "QUzr54U0ZiRv",
+              "text": "`event.files.marked`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "Fu1TuTNQVXwS",
+              "text": "`event.agent.acted`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "hu0NcDptgRhy",
+          "text": "상태",
+          "children": [
+            {
+              "id": "LdGKScuqx7ZG",
+              "text": "`state.task`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "Ess2BBXMvwN7",
+              "text": "`state.panels`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "WGufULDu2wZ0",
+              "text": "`state.tab`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "I87e0dqBNyGi",
+              "text": "`state.view`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "w3TbNhn9AxgO",
+              "text": "`state.conversation`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "Qor0uyE9oCdx",
+          "text": "디스크",
+          "children": [
+            {
+              "id": "58A2DIdK9uUC",
+              "text": "`vault.documents`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "bKUGgNojMoqq",
+              "text": "`vault.attachments`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "3ku6PQEwRmS5",
+              "text": "`vault.scraps`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "r5TJbkJk7hVo",
+              "text": "`db.sessions`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "0FQvb77MDRFN",
+              "text": "`db.messages`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "aIpvjYGU1fyi",
+              "text": "`db.approvals`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "S1RPS4BEYp2H",
+              "text": "`db.workspace_snapshots`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "Vwdcveo72rsL",
+              "text": "`db.runs`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "PPhWeUk17y30",
+              "text": "`db.activities`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "ww2BP2Kex6Zl",
+              "text": "`db.reviews`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "JkWifa2IUQFp",
+              "text": "`db.marks`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "Iu9N5xYepjae",
+              "text": "`folder.sources`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000
+    }
+  ],
+  "defaultView": "bullets",
+  "createdAt": 1798070400000,
+  "updatedAt": 1798070400000
+}

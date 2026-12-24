@@ -1,0 +1,543 @@
+{
+  "version": "1.0.0",
+  "id": "qdLEx39DJLZj",
+  "title": "오래 걸리는 일",
+  "rootNodes": [
+    {
+      "id": "izKsR28skWlA",
+      "text": "맡겨 두고 다른 일을 하다가, 되면 이어 한다",
+      "isFolded": false,
+      "nodeType": "bullet",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000,
+      "children": []
+    },
+    {
+      "id": "OzDsyJbeNgAT",
+      "text": "언제 : 자료 뜯어보기, 글자 인식처럼 몇 분이 걸릴 때",
+      "isFolded": false,
+      "nodeType": "bullet",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000,
+      "children": []
+    },
+    {
+      "id": "F0SPgSTX4wLf",
+      "text": "참여하는 것",
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000,
+      "children": [
+        {
+          "id": "xHwdy6jXCzzW",
+          "text": "agent 본체 : 맡기고 번호를 받는다",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        },
+        {
+          "id": "ltEbhgTyL49A",
+          "text": "workbench 본체 : 줄을 세우고, 끝나면 깨운다",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        },
+        {
+          "id": "LobDzlNIDYoz",
+          "text": "일꾼 : 한 쪽씩 하고 돌려준다",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        },
+        {
+          "id": "L1Wik7cKxlAK",
+          "text": "화면 : 몇 개 가운데 몇 개인지 보인다",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "7Ag9Z4ouCui4",
+      "text": "차례",
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000,
+      "children": [
+        {
+          "id": "DZyNRJjUzHYg",
+          "text": "1) agent 본체 → workbench 본체 : `command.source.inspect` → 바로 `JobId`",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        },
+        {
+          "id": "MgfurnZULFag",
+          "text": "2) workbench 본체 → 디스크 : `db.tasks`에 줄. 실패와 다시 하기는 `db.task_runs`",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        },
+        {
+          "id": "Q5gAneTuiuIk",
+          "text": "3) workbench 본체 → 일꾼 : `worker.document`, `worker.ocr`",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        },
+        {
+          "id": "t60YOmyInf9J",
+          "text": "4) 일꾼 → workbench 본체 → 디스크 : 쪽마다 `db.pieces`, `folder.images`",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        },
+        {
+          "id": "HLuOtOv7xO4F",
+          "text": "5) workbench 본체 → 화면 : `contract.workbench.agent.activity` { done: 43, total: 100, jobId }",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        },
+        {
+          "id": "qDvcaCAGTlgc",
+          "text": "6) workbench 본체 → agent 본체 : `contract.host.notifyAgent`. 정체를 정해야 하거나, 검사에 떨어졌거나, 다 됐을 때",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        },
+        {
+          "id": "V9uYLbdtthos",
+          "text": "7) agent 본체 → workbench 본체 : `command.job.read`로 나온 것을 받는다",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        },
+        {
+          "id": "qoAjooWNnEJa",
+          "text": "8) 사람 : `command.job.control`로 건너뛰거나 먼저 하게 한다",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "itzsoWNfFTyN",
+      "text": "이어 주는 번호",
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000,
+      "children": [
+        {
+          "id": "bcxgPhmd9k5E",
+          "text": "`JobId` : 맡긴 일. local-store의 `tasks.id`다",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        },
+        {
+          "id": "xBKlU8hNVv4Y",
+          "text": "`TaskId` : 그 일을 시킨 사람의 일. 멈추면 함께 멈춘다",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "MFtqU6MWrvj7",
+      "text": "지킬 것",
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000,
+      "children": [
+        {
+          "id": "BfOLKkLmRbOd",
+          "text": "같은 자료를 두 번 맡겨도 한 번만 한다",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        },
+        {
+          "id": "qsjkEZ3wCCio",
+          "text": "끝난 쪽은 바로 쓸 수 있다. 다 끝날 때까지 기다리지 않는다",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        },
+        {
+          "id": "UpYeFRU7kw8y",
+          "text": "기다리는 동안에는 문서의 잠금을 푼다",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "GtjJxbPD0Btd",
+      "text": "끊기거나 안 되면",
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000,
+      "children": [
+        {
+          "id": "k5vFtONZ6JKy",
+          "text": "앱이 꺼지면 켤 때 `db.tasks`에서 남은 쪽부터 한다",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        },
+        {
+          "id": "NHTxfYRy5ACp",
+          "text": "일꾼이 죽으면 다시 띄우고 그 쪽만 다시 한다",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "D2i5F1goLsAQ",
+      "text": "쓰는 것",
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000,
+      "children": [
+        {
+          "id": "sr27TKJqNuXP",
+          "text": "command",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "jOMP277nMiYA",
+              "text": "`command.job.control` 맡긴 일 다루기",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "szUCAOVOvJmg",
+              "text": "`command.source.inspect` 자료 뜯어보기",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "ps9YSszvHF7o",
+              "text": "`command.source.split` 한 파일을 여러 자료로 나누기",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "gzBevSE6qJ9b",
+              "text": "`command.source.saveCard` 자료 카드 맡기기",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "PyeevBm0TvBW",
+              "text": "`command.source.saveText` 직접 읽은 글 맡기기",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "FA5icqNI6Hwf",
+              "text": "`command.job.read` 맡긴 일에서 나온 것 받기",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "JFQnc2x5bn51",
+              "text": "`command.reference.saveSummary` 본보기 정리 맡기기",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "HIrmcSr9IK9j",
+          "text": "contract",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "hQRFzacKxy6q",
+              "text": "`contract.workbench.agent.activity`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "rHYmMRdyJqj4",
+              "text": "`contract.workbench.job.control`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "CeQGB7BPf6bT",
+              "text": "`contract.workbench.source.changed`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "2oykOcPnkQPA",
+              "text": "`contract.host.executeCommand`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "T6ov4v7eHd4x",
+              "text": "`contract.host.notifyAgent`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "AscAGsN2tKp1",
+          "text": "event",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "eiO4f9yqdd0u",
+              "text": "`event.agent.acted`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "LgIVO2LyLPUW",
+              "text": "`event.sources.changed`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "HgE8Vz8QM7sm",
+          "text": "상태",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "DGjt7Hoth8zH",
+              "text": "`state.job`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "2TmQJ1zutMkV",
+              "text": "`state.source`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "oGAhiGUmwXEE",
+          "text": "디스크",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "vg9hEAWy5SrX",
+              "text": "`vault.documents`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "q993rmzSqSoA",
+              "text": "`db.tasks`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "dbzh6LbjX9Lt",
+              "text": "`db.task_runs`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "wO8f1slb3aUh",
+              "text": "`db.activities`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "sBzDG0dVV16Z",
+              "text": "`db.sources`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "zgZ5yA6r6F6M",
+              "text": "`db.pieces`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "tGBmuN2jAGEP",
+              "text": "`folder.sources`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "wdzLF6xcByc4",
+              "text": "`folder.images`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "b8OmzLr8uJq5",
+              "text": "`worker.document`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "BJ9Clegors2k",
+              "text": "`worker.ocr`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "defaultView": "bullets",
+  "createdAt": 1798070400000,
+  "updatedAt": 1798070400000
+}

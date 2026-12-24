@@ -1036,7 +1036,7 @@
                   "updatedAt": 1797316179568
                 }
               ],
-              "isFolded": false,
+              "isFolded": true,
               "nodeType": "bullet",
               "createdAt": 1797316179568,
               "updatedAt": 1797479046818
@@ -1141,7 +1141,7 @@
               "updatedAt": 1797479033380
             }
           ],
-          "isFolded": true,
+          "isFolded": false,
           "createdAt": 1797315482187,
           "updatedAt": 1797315967130
         },
@@ -1191,18 +1191,223 @@
                   "children": [
                     {
                       "id": "9qTNkPAO3lze",
-                      "text": "package -> Log 체계를 package 별로 세팅하는 안건에 대하여",
-                      "children": [],
+                      "text": "package 공통 ",
+                      "children": [
+                        {
+                          "id": "nQ4A465K1imj",
+                          "text": "-> Log 체계를 package 별로 세팅하는 안건에 대하여",
+                          "children": [
+                            {
+                              "id": "u21b4Jmykzdg",
+                              "text": "-> 파이프라인으로 따로 구성하도록",
+                              "children": [],
+                              "createdAt": 1797927567040,
+                              "updatedAt": 1797927577588
+                            },
+                            {
+                              "id": "PfZESlzsSPjW",
+                              "text": "-> 전용 따로 만드는걸로",
+                              "children": [],
+                              "createdAt": 1797927579732,
+                              "updatedAt": 1797927587349
+                            }
+                          ],
+                          "createdAt": 1797915379246,
+                          "updatedAt": 1797927588476,
+                          "isCompleted": true,
+                          "completedAt": 1797927588476,
+                          "isFolded": true
+                        },
+                        {
+                          "id": "c1IMjWj1zb3H",
+                          "text": "-> agent 의 접근 port 에 대한 세팅(api)",
+                          "children": [],
+                          "createdAt": 1797916590461,
+                          "updatedAt": 1797916616898
+                        },
+                        {
+                          "id": "R0v4oX6CFCvs",
+                          "text": "-> 이벤트 범위? ( 그 teardrop? ), Action",
+                          "children": [],
+                          "createdAt": 1797916609160,
+                          "updatedAt": 1797921063339
+                        }
+                      ],
                       "createdAt": 1797878934498,
-                      "updatedAt": 1797878956404
+                      "updatedAt": 1797915379245
+                    },
+                    {
+                      "id": "oLl7XFrCLPYB",
+                      "text": "Tiptap Base Editor Core",
+                      "children": [
+                        {
+                          "id": "q4qTKQQqvZnd",
+                          "text": "Editor 구현",
+                          "children": [],
+                          "createdAt": 1797908565587,
+                          "updatedAt": 1797917755821,
+                          "isCompleted": true,
+                          "completedAt": 1797917755821
+                        },
+                        {
+                          "id": "l4Qdasa0k6cV",
+                          "text": "Style 관리 방법",
+                          "children": [
+                            {
+                              "id": "LOBap0OnnZCb",
+                              "text": "기능 - 스타일 분리",
+                              "children": [],
+                              "createdAt": 1797916044619,
+                              "updatedAt": 1797916049791
+                            }
+                          ],
+                          "createdAt": 1797910852583,
+                          "updatedAt": 1797915395307
+                        },
+                        {
+                          "id": "ILdKBSSpqIUb",
+                          "text": "Agent Handle 장착",
+                          "children": [],
+                          "createdAt": 1797908820996,
+                          "updatedAt": 1797919699986
+                        },
+                        {
+                          "id": "Pj4rjaFrgoJh",
+                          "text": "통합적 에디터 UI",
+                          "children": [
+                            {
+                              "id": "oidoGA0mKXTd",
+                              "text": "inline bar",
+                              "children": [],
+                              "createdAt": 1797915406859,
+                              "updatedAt": 1797915412767
+                            },
+                            {
+                              "id": "zqEfI2Qhy26h",
+                              "text": "floating bar",
+                              "children": [],
+                              "createdAt": 1797915412985,
+                              "updatedAt": 1797915415790
+                            },
+                            {
+                              "id": "l5wBWdir2lys",
+                              "text": "미니맵",
+                              "children": [],
+                              "createdAt": 1797921008313,
+                              "updatedAt": 1797921011328
+                            }
+                          ],
+                          "createdAt": 1797910856906,
+                          "updatedAt": 1797915405272
+                        },
+                        {
+                          "id": "ehKeq7W3Hqpz",
+                          "text": "Wiki 구성 및 관리",
+                          "children": [
+                            {
+                              "id": "h3vpBMODZ5Yi",
+                              "text": "체험 -> 블록마다 멘션 -> 멘션 페이지 링크",
+                              "children": [],
+                              "createdAt": 1797915440249,
+                              "updatedAt": 1797915464678
+                            },
+                            {
+                              "id": "8GT2EBtNW111",
+                              "text": "각 페이지별 agent handle, Event 설명 추가 (ex. 각주)",
+                              "children": [],
+                              "createdAt": 1797915465163,
+                              "updatedAt": 1797915488780
+                            },
+                            {
+                              "id": "Q4L76aprpX4u",
+                              "text": "설명",
+                              "children": [],
+                              "createdAt": 1797915879250,
+                              "updatedAt": 1797915880718
+                            },
+                            {
+                              "id": "tnUdZnd7fRHw",
+                              "text": "구현 베이스 - tiptap? 자체? 뭐 이런 것들",
+                              "children": [],
+                              "createdAt": 1797915880846,
+                              "updatedAt": 1797915895784
+                            },
+                            {
+                              "id": "1oVYmfwEXa6Y",
+                              "text": "marking? annotation? 표기?",
+                              "children": [],
+                              "createdAt": 1797917394067,
+                              "updatedAt": 1797917416057
+                            },
+                            {
+                              "id": "IedX4RYheddx",
+                              "text": "기타 코어 '약속? API 명세'",
+                              "children": [],
+                              "createdAt": 1797917776527,
+                              "updatedAt": 1797917786392
+                            }
+                          ],
+                          "createdAt": 1797915428208,
+                          "updatedAt": 1797915440079
+                        },
+                        {
+                          "id": "qlq4Av6fPQNe",
+                          "text": "성능 로그 - Performence 측정 세팅",
+                          "children": [],
+                          "createdAt": 1797908808684,
+                          "updatedAt": 1797927604071,
+                          "isCompleted": true,
+                          "completedAt": 1797927604071
+                        },
+                        {
+                          "id": "U2EFK3RujDDT",
+                          "text": "Outline 포함 여부",
+                          "children": [],
+                          "createdAt": 1797908831734,
+                          "updatedAt": 1797908838908
+                        },
+                        {
+                          "id": "I0pw8n7v8lNI",
+                          "text": "Editor 주변 기기 ",
+                          "children": [
+                            {
+                              "id": "tXNKZEQAlX8Z",
+                              "text": "Inline-toolbar",
+                              "children": [],
+                              "createdAt": 1797920163576,
+                              "updatedAt": 1797920172689
+                            },
+                            {
+                              "id": "9R6NTd51vWYT",
+                              "text": "floating-toolbar",
+                              "children": [],
+                              "createdAt": 1797920172962,
+                              "updatedAt": 1797920176597
+                            },
+                            {
+                              "id": "yVTraHbRRnQi",
+                              "text": "decorations",
+                              "children": [],
+                              "createdAt": 1797920176877,
+                              "updatedAt": 1797920181212
+                            }
+                          ],
+                          "createdAt": 1797909189100,
+                          "updatedAt": 1797909193964
+                        }
+                      ],
+                      "createdAt": 1797908551382,
+                      "updatedAt": 1797908565458
                     }
                   ],
                   "createdAt": 1797878911482,
-                  "updatedAt": 1797878931507
+                  "updatedAt": 1797878931507,
+                  "isFolded": true
                 }
               ],
               "createdAt": 1797878907842,
-              "updatedAt": 1797878911225
+              "updatedAt": 1797878911225,
+              "isFolded": true
             }
           ],
           "isFolded": false,
@@ -1244,7 +1449,16 @@
               "isFolded": true,
               "createdAt": 1797315835833,
               "updatedAt": 1797315835833
-            },
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1797315835833,
+          "updatedAt": 1797315967130
+        },
+        {
+          "id": "Jf3jPNzTB7Xs",
+          "text": "12.29",
+          "children": [
             {
               "id": "u74TDwVSK1sA",
               "text": "1차 Feature Freeze · 스펙/컷라인 동결 완료",
@@ -1259,17 +1473,8 @@
               ],
               "isFolded": true,
               "createdAt": 1797315835833,
-              "updatedAt": 1797479111578
-            }
-          ],
-          "isFolded": false,
-          "createdAt": 1797315835833,
-          "updatedAt": 1797315967130
-        },
-        {
-          "id": "Jf3jPNzTB7Xs",
-          "text": "12.29",
-          "children": [
+              "updatedAt": 1797914426864
+            },
             {
               "id": "d5hHePnYfjzm",
               "text": "법인 계좌 개설 및 홈택스 세팅 완료",
@@ -1312,7 +1517,7 @@
               "updatedAt": 1797315835833
             }
           ],
-          "isFolded": true,
+          "isFolded": false,
           "createdAt": 1797315835833,
           "updatedAt": 1797315967130
         },
@@ -1353,7 +1558,7 @@
               "updatedAt": 1797315835833
             }
           ],
-          "isFolded": true,
+          "isFolded": false,
           "createdAt": 1797315835833,
           "updatedAt": 1797315967130
         },
@@ -6125,5 +6330,5 @@
   ],
   "defaultView": "bullets",
   "createdAt": 1796968209703,
-  "updatedAt": 1797878956405
+  "updatedAt": 1798035187436
 }

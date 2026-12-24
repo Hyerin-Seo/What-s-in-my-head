@@ -1,0 +1,615 @@
+{
+  "version": "1.0.0",
+  "id": "1ffLaBbFJ3EN",
+  "title": "고치고 승인받기",
+  "rootNodes": [
+    {
+      "id": "npQ7THCFOrK4",
+      "text": "파일은 사람이 승인할 때 처음 바뀐다",
+      "isFolded": false,
+      "nodeType": "bullet",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000,
+      "children": []
+    },
+    {
+      "id": "OLelmXMeMYR8",
+      "text": "언제 : 에이전트가 문서를 고칠 때, 각주를 넣을 때, 제안을 붙일 때",
+      "isFolded": false,
+      "nodeType": "bullet",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000,
+      "children": []
+    },
+    {
+      "id": "Uquj9W2oqZ5h",
+      "text": "참여하는 것",
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000,
+      "children": [
+        {
+          "id": "snxfBmVuldAl",
+          "text": "agent 본체 : 할 일 묶음을 보낸다",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        },
+        {
+          "id": "Ha1YVj4W42zn",
+          "text": "workbench 본체 : 권한과 쓰임, 뺀 자리를 본다. 보관하고, 파일에 쓴다",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        },
+        {
+          "id": "4daVQ2HYFzVO",
+          "text": "화면 : 그 자리에 바꿔 보이고, 사람의 승인을 받는다",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "Pjl7XVrx0qXM",
+      "text": "차례",
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000,
+      "children": [
+        {
+          "id": "JRLpMriD0Umn",
+          "text": "1) agent 본체 → workbench 본체 : `command.document.applyBlocks` { batchId, snapshotId, operations }",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        },
+        {
+          "id": "PhpqwYyckuOo",
+          "text": "2) workbench 본체 → 화면 : `contract.agent.edit.apply`. 붙인 것의 쓰임이 「고칠 곳」이 아니면 여기까지 오지 못한다",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        },
+        {
+          "id": "XIDT1Uv6zGFo",
+          "text": "3) 화면 : 모두 되는지 먼저 맞춰 본다. 하나라도 안 되면 하나도 고치지 않는다",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        },
+        {
+          "id": "EaMeXsjOxCBF",
+          "text": "4) 화면 → workbench 본체 : `contract.workbench.review.save`. 고치기 전 글을 `db.reviews`에 적는다",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        },
+        {
+          "id": "or0pHa5h8HKn",
+          "text": "5) 화면 : 글을 바꾸고 `state.hunk`를 승인 대기로 한다. `event.document.changed`, `event.review.changed`",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        },
+        {
+          "id": "hfZt48y5UIcX",
+          "text": "6) 화면 → workbench 본체 : `contract.agent.edit.answer`. 사본에도 새 글이 들어간다",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        },
+        {
+          "id": "1sRT5vvNBJdp",
+          "text": "7) 사람 : `command.edit.keep` → `contract.workbench.files.write` → `vault.documents` → `event.document.saved`",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        },
+        {
+          "id": "0jJ6DEQRR9Fm",
+          "text": "8) 사람 : `command.edit.revert`. 파일은 건드리지 않고 화면의 글과 `db.reviews`만 되돌린다",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "rUwxsW0oruaR",
+      "text": "이어 주는 번호",
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000,
+      "children": [
+        {
+          "id": "Od17wHKHfBd4",
+          "text": "`SnapshotId` : 어느 때의 블록 번호인지",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        },
+        {
+          "id": "TrhmTbvKu8Sj",
+          "text": "`BatchId` : `Ctrl+Z` 한 번의 크기",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        },
+        {
+          "id": "IJ48UbKmiYjC",
+          "text": "`HunkId` : 승인과 거절의 크기",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        },
+        {
+          "id": "nqQQjliDQ7ic",
+          "text": "`Version` : 그사이 파일이 바뀌었는지",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "BRHxS473miIX",
+      "text": "지킬 것",
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000,
+      "children": [
+        {
+          "id": "BjRnMHXpm9Pv",
+          "text": "보관이 먼저, 바꾸기가 다음이다. 보관하지 못하면 고치지 않는다",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        },
+        {
+          "id": "D7x07nSZAeyn",
+          "text": "파일을 다 쓴 뒤에만 보관한 글을 버린다",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        },
+        {
+          "id": "ceW6h5ZEjEeD",
+          "text": "사람이 저장해도 승인 대기인 곳은 고치기 전 글로 쓴다",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        },
+        {
+          "id": "UhJUodcPp2wG",
+          "text": "사람이 먼저 고친 블록은 바꾸지 않고 제안으로 붙인다",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "7sWKvlQbPDjB",
+      "text": "끊기거나 안 되면",
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000,
+      "children": [
+        {
+          "id": "7wswv0Om0IUS",
+          "text": "고친 뒤 앱이 꺼지면 다시 열 때 `contract.workbench.review.load`로 승인 대기를 되살린다",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        },
+        {
+          "id": "FuUiCaMIBUXk",
+          "text": "저장하다 `conflict`면 지금 파일을 읽어 합친다. 못 합치면 제안으로 남긴다",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "ky9lN88oqDVp",
+      "text": "쓰는 것",
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000,
+      "children": [
+        {
+          "id": "HZLm7U5JbF2a",
+          "text": "command",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "yQ7gFGGWTcR8",
+              "text": "`command.edit.keep` 승인하기",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "xMjgtOz8w3gI",
+              "text": "`command.edit.revert` 거절하기",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "9cbIVWJfV2HE",
+              "text": "`command.edit.restore` 방금 정한 것 되살리기",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "ATPLarTA7ope",
+              "text": "`command.edit.includeSkipped` 건너뛴 곳도 바꾸기",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "zN8HVTfZBtz8",
+              "text": "`command.document.save` 저장하기",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "r8urySx2yDVa",
+              "text": "`command.document.applyBlocks` 블록으로 고치기",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "dvO2pvOxeBDZ",
+              "text": "`command.document.applyNodes` 줄로 고치기",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "h748sBwSJKXM",
+          "text": "contract",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "zMnF4NEN8wnd",
+              "text": "`contract.workbench.files.write`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "RnOM9ZMNuwL6",
+              "text": "`contract.workbench.review.save`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "0myxeev630Nf",
+              "text": "`contract.workbench.review.load`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "3mqzn6ZH7dIc",
+              "text": "`contract.workbench.agent.activity`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "16KzCFkTNJcX",
+              "text": "`contract.workbench.links.save`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "VOZhw64Jg1Eq",
+              "text": "`contract.agent.edit.apply`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "6Il781sUPiXS",
+              "text": "`contract.agent.edit.answer`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "HVziYjP1hxF4",
+              "text": "`contract.host.executeCommand`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "OtGCEF7xo9Xw",
+          "text": "event",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "NGQZLtvH1mVE",
+              "text": "`event.document.changed`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "x2u0bnwyKYBJ",
+              "text": "`event.document.saved`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "UO63hgbi5bph",
+              "text": "`event.files.marked`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "kuR2cvPntV8T",
+              "text": "`event.review.changed`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "XuKWpql8CHzr",
+              "text": "`event.agent.acted`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "DIwjRcVZjBcV",
+              "text": "`event.links.changed`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "BvhMmBBTBN7c",
+          "text": "상태",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "JnmA2QnBljRg",
+              "text": "`state.document`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "mdKv9tXa1wJ5",
+              "text": "`state.snapshot`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "tMbAbUrts25M",
+              "text": "`state.lock`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "QqL34Ff8JyyD",
+              "text": "`state.hit`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "dDI6iheBpp3l",
+              "text": "`state.hunk`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "wQop8wd5F70L",
+          "text": "디스크",
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000,
+          "children": [
+            {
+              "id": "nkRd4nopox0W",
+              "text": "`vault.documents`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "8V9gHDGAVtAt",
+              "text": "`db.runs`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "u5zE6VIx0PuD",
+              "text": "`db.activities`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "Yq6UFLCqOTta",
+              "text": "`db.reviews`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "PKMZQJQyXvoA",
+              "text": "`db.links`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            },
+            {
+              "id": "EZaURojPm8rO",
+              "text": "`folder.snapshots`",
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000,
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "defaultView": "bullets",
+  "createdAt": 1798070400000,
+  "updatedAt": 1798070400000
+}

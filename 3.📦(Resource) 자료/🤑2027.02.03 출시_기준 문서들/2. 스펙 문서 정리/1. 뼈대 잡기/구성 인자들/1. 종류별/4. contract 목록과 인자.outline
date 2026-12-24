@@ -1,0 +1,4026 @@
+{
+  "version": "1.0.0",
+  "id": "kYiCDXE0yTY6",
+  "title": "4. contract 목록과 인자",
+  "rootNodes": [
+    {
+      "id": "oEieiHcJSSvh",
+      "text": "모두 50개 : 있음 10, 고침 13, 새로 27",
+      "children": [],
+      "isFolded": false,
+      "nodeType": "bullet",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000
+    },
+    {
+      "id": "Dft3qJpmn9eg",
+      "text": "앞머리는 세 변이다. `contract.workbench.`는 화면과 workbench 본체, `contract.agent.`는 화면과 에이전트가 함께 일하는 것, `contract.host.`는 agent 본체와 workbench 본체 사이다",
+      "children": [],
+      "isFolded": false,
+      "nodeType": "bullet",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000
+    },
+    {
+      "id": "e2DEGivt2gCY",
+      "text": "화살표가 한 방향이고 돌려주는 값이 없으면 알림이다. 답을 기다리지 않는다",
+      "children": [],
+      "isFolded": false,
+      "nodeType": "bullet",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000
+    },
+    {
+      "id": "4IOgAJ2iDXmK",
+      "text": "`contract.workbench.` 폴더와 파일",
+      "children": [
+        {
+          "id": "um1KR0xDu6T7",
+          "text": "`contract.workbench.layout.load` 레이아웃 가져오기",
+          "children": [
+            {
+              "id": "WXSLRPz7Z677",
+              "text": "화면 → workbench 본체",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "sDs2Bke8I2TI",
+              "text": "있음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "xXwa8cUmAZqG",
+              "text": "load(input: {\n  kind: 'panels' | 'tabs'  // 패널인지 탭인지\n}): Promise<{\n  content: Record<string, unknown> | null  // 내용. 처음이면 없음\n}>",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "code",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "csPHhzGlDwYD",
+              "text": "실패 : `io_error`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "qMVFAYAQcR2y",
+              "text": "닿는 디스크 : `db.workspace_snapshots`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "kUTjdgWe7fiG",
+              "text": "쓰는 command : `command.workspace.open`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "gBvGDFHDefNb",
+              "text": "나오는 시나리오 : 찾아 바꾸기 · 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "WYdNnJJbnsuS",
+          "text": "`contract.workbench.layout.save` 레이아웃 저장하기",
+          "children": [
+            {
+              "id": "Fh4mvaGFQeia",
+              "text": "화면 → workbench 본체",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "b7dBQkWZceQG",
+              "text": "있음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "LAKvoj90lYcA",
+              "text": "save(input: {\n  kind: 'panels' | 'tabs'           // 패널인지 탭인지\n  content: Record<string, unknown>  // 내용. workbench 본체는 뜻을 모른다\n}): Promise<void>",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "code",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "2aK6e4YidpUW",
+              "text": "실패 : `io_error`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "L6RIViF8yaTk",
+              "text": "닿는 디스크 : `db.workspace_snapshots`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "8olFOuTtoMXh",
+              "text": "쓰는 command : `command.view.toggleFollow` · `command.marks.switchSet` · `command.sidebar.toggleLeft`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "XL3DrqrrqGVU",
+              "text": "나오는 시나리오 : 찾아 바꾸기 · 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "CLgBdAv1FTxe",
+          "text": "`contract.workbench.workspace.pick` 폴더 고르는 창 띄우기",
+          "children": [
+            {
+              "id": "SihS0b0JMVaS",
+              "text": "화면 → workbench 본체",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "3oN2KtgAxvf7",
+              "text": "있음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "MVWQOptn9WfK",
+              "text": "pick(): Promise<{\n  workspace: WorkspaceInfo | null  // 취소하면 없음\n}>",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "code",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "dUx7r0j7plKh",
+              "text": "실패 : `denied`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "AhhiLqtbPBBF",
+              "text": "닿는 디스크 : 없음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "F86qewEL2KcC",
+              "text": "쓰는 command : `command.workspace.open`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "0AKKx2Fo7sPv",
+              "text": "나오는 시나리오 : 찾아 바꾸기 · 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "9X38DJAwIYl8",
+          "text": "`contract.workbench.workspace.reopen` 최근 폴더 다시 열기",
+          "children": [
+            {
+              "id": "fR2Ac7pu8oND",
+              "text": "화면 → workbench 본체",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "6G5CyN9grl4F",
+              "text": "있음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "wduIpbfQwQPV",
+              "text": "reopen(input: {\n  id: string  // 폴더 번호\n}): Promise<{\n  workspace: WorkspaceInfo  // 연 폴더\n}>",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "code",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "vwDUcVWYFhA0",
+              "text": "실패 : `not_found` · `denied`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "BLIbE1mWwHKo",
+              "text": "닿는 디스크 : 없음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "iN7RTIEdPLhC",
+              "text": "쓰는 command : `command.workspace.open`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "c5JXxLvsDdrC",
+              "text": "나오는 시나리오 : 찾아 바꾸기 · 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "0ZCejwiQJt0f",
+          "text": "`contract.workbench.files.list` 폴더 내용",
+          "children": [
+            {
+              "id": "xNuzEdAGbuSw",
+              "text": "화면 → workbench 본체",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "pgbtZggK0L9F",
+              "text": "있음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "yedCq4vxn8NC",
+              "text": "list(input: {\n  uri: Uri  // 폴더. 맨 위는 빈 글\n}): Promise<{\n  entries: FileEntry[]  // 바로 아래 한 단계만\n}>",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "code",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "Hmx4YDcXRt9c",
+              "text": "실패 : `not_found` · `denied` · `outside`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "5omoutHkawHb",
+              "text": "닿는 디스크 : `vault.documents`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "ApyAP5UzkIZ2",
+              "text": "쓰는 command : `command.workspace.open`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "ZwGWhrynUPIT",
+              "text": "나오는 시나리오 : 찾아 바꾸기 · 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "wxtuIAIKvpEA",
+          "text": "`contract.workbench.files.read` 글 읽기",
+          "children": [
+            {
+              "id": "gHmAAl1bVssr",
+              "text": "화면 → workbench 본체",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "ZPFglP4oi9m7",
+              "text": "있음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "wCWvyLuDPM2X",
+              "text": "read(input: {\n  uri: Uri  // 문서\n}): Promise<{\n  content: string   // 글\n  version: Version  // 버전\n}>",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "code",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "QR5xATUzzESX",
+              "text": "실패 : `not_found` · `denied` · `locked` · `too_large` · `outside`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "KagTN2vBdh25",
+              "text": "닿는 디스크 : `vault.documents`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "l0Iijk3qrRZQ",
+              "text": "쓰는 command : `command.document.open`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "HdZzNjcOHhhV",
+              "text": "나오는 시나리오 : 찾아 바꾸기 · 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "phLYvtZoMJSJ",
+          "text": "`contract.workbench.files.readBytes` 그림 · PDF 읽기",
+          "children": [
+            {
+              "id": "s0fUrF5ERHyq",
+              "text": "화면 → workbench 본체",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "7lNqjQmxlfp7",
+              "text": "고침 : 있는데 고쳐야 한다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "YDPqzuH3muf5",
+              "text": "readBytes(input: {\n  uri: Uri | null            // 작업 폴더 안의 파일\n  sourceId: SourceId | null  // 작업 폴더 밖의 자료\n}): Promise<{\n  bytes: Uint8Array  // 내용\n  version: Version   // 버전\n}>",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "code",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "R1L09743pHwE",
+              "text": "실패 : `not_found` · `denied` · `locked` · `too_large` · `outside`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "0axNVBk5h61a",
+              "text": "닿는 디스크 : `vault.documents` · `folder.sources`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "QOnguNvn9sMv",
+              "text": "쓰는 command : `command.document.open`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "QvDc6IreQQyr",
+              "text": "자료 번호로도 열 수 있게 고친다. 작업 폴더 밖의 PDF를 근거로 쓰면 화면이 열 방법이 없다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "Titv0Va1S0Eq",
+              "text": "나오는 시나리오 : 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "rwP7o21FyD6p",
+          "text": "`contract.workbench.files.write` 글 쓰기",
+          "children": [
+            {
+              "id": "pgcmyyICPwYb",
+              "text": "화면 → workbench 본체",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "h0X6BFvOmfbn",
+              "text": "있음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "8BW3oneROA68",
+              "text": "write(input: {\n  uri: Uri                 // 문서\n  content: string          // 글 전체\n  version: Version | null  // 읽을 때 받은 버전. 새 파일이면 없음\n}): Promise<{\n  version: Version  // 새 버전\n}>",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "code",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "wlR5rqPU6sik",
+              "text": "실패 : `conflict` · `denied` · `locked` · `outside` · `io_error`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "K6AS0raD9qdr",
+              "text": "닿는 디스크 : `vault.documents`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "xVRc0iVuhMEn",
+              "text": "쓰는 command : `command.edit.keep` · `command.edit.restore` · `command.document.close` · `command.document.save`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "2amt7uJQosG4",
+              "text": "버전이 다르면 쓰지 않는다. 쓰다가 꺼져도 앞 내용이나 새 내용 하나는 온전하다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "l2bViZ9k12mL",
+              "text": "나오는 시나리오 : 찾아 바꾸기 · 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "DqoZxKrAGZYy",
+          "text": "`contract.workbench.files.saveAttachment` 첨부 파일 넣기",
+          "children": [
+            {
+              "id": "hTcahrZcQqoP",
+              "text": "화면 → workbench 본체",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "o3JYl7DWecyh",
+              "text": "새로 만든다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "Xy1AjzwTCk8X",
+              "text": "saveAttachment(input: {\n  document: Uri      // 어느 문서에 넣는지\n  name: string       // 이름\n  bytes: Uint8Array  // 내용\n}): Promise<{\n  uri: Uri  // 저장한 자리. 같은 그림이 있으면 그것\n}>",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "code",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "iyz6TzE6ZPYX",
+              "text": "실패 : `denied` · `io_error` · `too_large`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "1EdfeLVrCx7I",
+              "text": "닿는 디스크 : `vault.attachments`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "kmfsgrV4tr41",
+              "text": "쓰는 command : 없음. 본체가 스스로 부르거나 화면이 상태를 맞출 때 부른다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "gPfaCIMUwVgP",
+              "text": "나오는 시나리오 : 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "f4j6fhx0dFrP",
+          "text": "`contract.workbench.files.changed` 파일이 바뀜",
+          "children": [
+            {
+              "id": "G7Pj9jhq1kkC",
+              "text": "workbench 본체 → 화면",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "5nYToARUYj5X",
+              "text": "있음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "99EaRGwGx5xV",
+              "text": "changed(input: {\n  changes: FileChange[]  // 바뀐 파일들\n}): void",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "code",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "5um7hjLCzg5z",
+              "text": "실패 : 없음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "gRkctXGkzp2A",
+              "text": "닿는 디스크 : `vault.documents`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "DnBmDI9khVjg",
+              "text": "쓰는 command : 없음. 본체가 스스로 부르거나 화면이 상태를 맞출 때 부른다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "pXJFjE9hMYzj",
+              "text": "내용은 담지 않는다. 짧은 사이의 변화를 모아 한 번에 보낸다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "geQjQimvSGFX",
+              "text": "나오는 시나리오 : 찾아 바꾸기 · 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "rrKA5kWelEee",
+          "text": "`contract.workbench.files.marks` 파일의 표시",
+          "children": [
+            {
+              "id": "EEJ3UwSPDI48",
+              "text": "workbench 본체 → 화면",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "Y7BzSUlOXNg9",
+              "text": "새로 만든다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "tryl0OpOrBXX",
+              "text": "marks(input: {\n  marks: FileMark[]  // 파일마다의 표시\n  replace: boolean   // 폴더를 연 처음이면 통째로, 아니면 바뀐 것만\n}): void",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "code",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "uDfcKrWpCDbG",
+              "text": "실패 : 없음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "EhnaoSZnl89e",
+              "text": "닿는 디스크 : `db.marks` · `db.reviews` · `db.sources`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "Du1FIbdYhHcC",
+              "text": "쓰는 command : 없음. 본체가 스스로 부르거나 화면이 상태를 맞출 때 부른다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "rlqROodqcLNY",
+              "text": "표시는 저장하지 않는다. 남겨 둔 마킹과 승인 대기에서 다시 만든다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "sYHO03NGn68z",
+              "text": "나오는 시나리오 : 찾아 바꾸기 · 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000
+    },
+    {
+      "id": "qfTrqMQ8yiYw",
+      "text": "`contract.workbench.` 승인과 사본",
+      "children": [
+        {
+          "id": "jR5EqQmxdsg1",
+          "text": "`contract.workbench.review.save` 승인 대기 보관하기",
+          "children": [
+            {
+              "id": "TtEIYisha2t1",
+              "text": "화면 → workbench 본체",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "mDLw7G5HtmIx",
+              "text": "고침 : 있는데 고쳐야 한다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "z8DC5QcF61fy",
+              "text": "save(input: {\n  uri: Uri                   // 문서\n  review: ReviewFile | null  // 고치기 전 글, 새 글, 고친 곳, 건너뛴 곳. 다 정했으면 없음\n}): Promise<void>",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "code",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "htFd2bbm044x",
+              "text": "실패 : `io_error`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "0XKTvx9dXOow",
+              "text": "닿는 디스크 : `db.reviews`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "sAxPVB7Rsxv4",
+              "text": "쓰는 command : `command.edit.keep` · `command.edit.revert` · `command.edit.restore` · `command.edit.includeSkipped` · `command.document.applyBlocks` · `command.document.applyNodes`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "zWi6I3Z7wvLi",
+              "text": "이것이 끝난 뒤에 화면의 글을 바꾼다. 보관하지 못하면 고치지 않는다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "1IWzYEhPrZOp",
+              "text": "나오는 시나리오 : 찾아 바꾸기 · 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "8NFJwpHEyLCY",
+          "text": "`contract.workbench.review.load` 승인 대기 가져오기",
+          "children": [
+            {
+              "id": "BKDaO1yU83Ao",
+              "text": "화면 → workbench 본체",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "eAUOOeOQhmEY",
+              "text": "고침 : 있는데 고쳐야 한다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "kC6H0ss89oZd",
+              "text": "load(input: {\n  uri: Uri  // 문서\n}): Promise<{\n  review: ReviewFile | null  // 없으면 없음\n}>",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "code",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "vlV8f0NVc1Vh",
+              "text": "실패 : `io_error`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "YWq2CgOHfAI9",
+              "text": "닿는 디스크 : `db.reviews`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "uZEgMfDZBdwp",
+              "text": "쓰는 command : `command.document.open`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "isfDevNvePwB",
+              "text": "나오는 시나리오 : 찾아 바꾸기 · 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "bdlRdlnCEWBz",
+          "text": "`contract.workbench.snapshot.save` 열린 문서의 지금 모습 맡기기",
+          "children": [
+            {
+              "id": "W4cT1zWR0fFp",
+              "text": "화면 → workbench 본체",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "7gSHiKoQcYOP",
+              "text": "새로 만든다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "tgT2sX3Ptqdg",
+              "text": "save(input: {\n  taskId: TaskId              // 어느 일의 것인지\n  documents: SnapshotInput[]  // 문서마다 글과 블록 번호, 너비\n}): Promise<{\n  snapshots: Snapshot[]  // 사본의 번호\n}>",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "code",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "d4mf8fGuBNg2",
+              "text": "실패 : `io_error`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "ffHMCJ44P6Hd",
+              "text": "닿는 디스크 : `folder.snapshots` · `db.snapshots`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "yKdE7OiJP8d8",
+              "text": "쓰는 command : `command.agent.send`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "MYuV7SJADJoi",
+              "text": "나오는 시나리오 : 찾아 바꾸기 · 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "eZ0TlXgy5cel",
+          "text": "`contract.workbench.snapshot.discard` 맡긴 사본 버리기",
+          "children": [
+            {
+              "id": "IfSW7dmkZVmy",
+              "text": "화면 → workbench 본체",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "YSuhLBOFNxJ4",
+              "text": "새로 만든다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "2OXaM5wvRlHa",
+              "text": "discard(input: {\n  taskId: TaskId  // 어느 일의 것인지\n}): Promise<void>",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "code",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "FnadwHGYWUTr",
+              "text": "실패 : `io_error`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "DXAwlsmGiRaR",
+              "text": "닿는 디스크 : `folder.snapshots` · `db.snapshots`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "rRGbUMK6tvT0",
+              "text": "쓰는 command : `command.agent.send`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "s6CTlV5RvaDc",
+              "text": "웹 사본과 승인 대기는 지우지 않는다. 멈춘 일의 것은 남긴다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "KW3cwwiuxjmV",
+              "text": "나오는 시나리오 : 찾아 바꾸기 · 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000
+    },
+    {
+      "id": "7WMNkr6iS082",
+      "text": "`contract.workbench.` 에이전트의 일",
+      "children": [
+        {
+          "id": "jGvkwI8TDDhI",
+          "text": "`contract.workbench.agent.begin` 시킨 일 적어 두기",
+          "children": [
+            {
+              "id": "7E9RzwIGUYj8",
+              "text": "화면 → workbench 본체",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "EwiJkjYR5wob",
+              "text": "새로 만든다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "wFbFB2P3u9zC",
+              "text": "begin(input: {\n  // 맡길 일 한 묶음. 볼 수 있는 범위, 권한, 한도, 붙인 것의 쓰임이 들어 있다\n  request: TaskRequest\n}): Promise<{\n  allowed: string[]  // 사람이 「늘 허락」한 것\n}>",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "code",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "WLGcHbsDrsTv",
+              "text": "실패 : `io_error` · `invalid`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "50hdvFA1bnd1",
+              "text": "닿는 디스크 : `db.runs` · `db.approvals`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "GA0wS2RM1IFF",
+              "text": "쓰는 command : `command.agent.send` · `command.agent.resume`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "DMAt77Ute5PO",
+              "text": "그림에 없던 것이다. 권한과 범위를 검사하는 곳은 workbench 본체인데, 그림에서는 그 값이 agent 본체에만 갔다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "faY41NPjrZhs",
+              "text": "이것이 끝나야 `contract.agent.invoke`를 부른다. 적혀 있지 않은 `TaskId`로 온 부탁은 모두 `denied`다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "WduyGNFpUpiH",
+              "text": "나오는 시나리오 : 찾아 바꾸기 · 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "P28X6h5T9752",
+          "text": "`contract.workbench.agent.end` 끝났다고 적기",
+          "children": [
+            {
+              "id": "3HnTFhCOPmkj",
+              "text": "화면 → workbench 본체",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "HZIlrF7oCBgI",
+              "text": "새로 만든다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "4PETCyVda7Ma",
+              "text": "end(input: {\n  taskId: TaskId                      // 어느 일\n  how: 'done' | 'stopped' | 'failed'  // 다 됨, 멈춤, 실패\n}): Promise<void>",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "code",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "Ip8d0V348Byy",
+              "text": "실패 : `not_found`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "mkZQjaamkqni",
+              "text": "닿는 디스크 : `db.runs` · `db.tasks`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "uv6TopfL6NA0",
+              "text": "쓰는 command : `command.agent.send` · `command.agent.cancel`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "Imx1YLSt6t1X",
+              "text": "이 뒤로 그 일의 부탁은 받지 않는다. 멈춤이나 실패면 맡긴 일과 보조도 함께 멈춘다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "g3BQnlshrmNI",
+              "text": "이것 없이 앱이 꺼지면 다음에 켤 때 「끊김」이 된다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "kAg29K3ljG1m",
+              "text": "나오는 시나리오 : 찾아 바꾸기 · 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "NfYUzUOg0080",
+          "text": "`contract.workbench.agent.activity` 에이전트가 한 일 알리기",
+          "children": [
+            {
+              "id": "rLxpXSXj5IhE",
+              "text": "workbench 본체 → 화면",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "6R3pEcc3IR20",
+              "text": "있음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "pPxfAmoPshjs",
+              "text": "activity(input: {\n  activity: Activity  // 줄 하나의 지금 모습\n}): void",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "code",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "AwsAN6ZLqOGT",
+              "text": "실패 : 없음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "jXpy4G6acjrD",
+              "text": "닿는 디스크 : `db.activities`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "ARns2eMNtlq6",
+              "text": "쓰는 command : 에이전트의 command 모두 (40개)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "RgVaCYqU1Boi",
+              "text": "본체가 부탁을 받은 순간 스스로 알린다. 에이전트의 말에 맡기지 않는다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "QQ6fbLSoQ6nB",
+              "text": "끌 수 없다. 끝과 실패는 늦더라도 꼭 간다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "9kYA7cdnYyKl",
+              "text": "나오는 시나리오 : 찾아 바꾸기 · 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "NSGHIa8NS5rX",
+          "text": "`contract.workbench.agent.getActivity` 지금까지의 소식 받기",
+          "children": [
+            {
+              "id": "tZoA71qCxGZc",
+              "text": "화면 → workbench 본체",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "gXsc3SkvuWRA",
+              "text": "새로 만든다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "75gsrkl6NqrA",
+              "text": "getActivity(input: {\n  taskId: TaskId           // 어느 일\n  afterSeq: number | null  // 이 차례 뒤의 것만. 비우면 지금 모습 통째로\n}): Promise<{\n  activities: Activity[]  // 소식들\n}>",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "code",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "Psi40v9UFoAT",
+              "text": "실패 : `not_found`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "CrscuI8sgc77",
+              "text": "닿는 디스크 : `db.activities`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "iiamqW00CusK",
+              "text": "쓰는 command : `command.conversation.open`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "8g57hVLi51q8",
+              "text": "나오는 시나리오 : 찾아 바꾸기 · 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "v5k7Rj3vFSYS",
+          "text": "`contract.workbench.agent.answer` 물음에 답하기",
+          "children": [
+            {
+              "id": "EAsc1wDys1gx",
+              "text": "화면 → workbench 본체",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "lj8ax9645dbn",
+              "text": "새로 만든다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "Eje06Vkmg6t4",
+              "text": "answer(input: {\n  answer: Answer   // 허락도 물음의 답도 이것 하나로\n  ask: Ask | null  // agent 본체가 직접 물은 것이면 그 물음도. 보관만 한다\n}): Promise<void>",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "code",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "gGxS6bgfdmJN",
+              "text": "실패 : `not_found`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "WcQfMDI7ihsN",
+              "text": "닿는 디스크 : `db.approvals`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "ybbd6ICJWJTW",
+              "text": "쓰는 command : `command.agent.answerApproval` · `command.agent.answerQuestion` · `command.web.search` · `command.web.read` · `command.agent.askUser`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "sfi7T5m5UNKE",
+              "text": "나오는 시나리오 : 찾아 바꾸기 · 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "yQQQ96v5y4NH",
+          "text": "`contract.workbench.agent.setExcluded` 사람이 뺀 자리 알리기",
+          "children": [
+            {
+              "id": "HMB8SBaGOXEF",
+              "text": "화면 → workbench 본체",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "Fb6Tj71kLHgr",
+              "text": "새로 만든다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "PbTJPBKUPifE",
+              "text": "setExcluded(input: {\n  taskId: TaskId     // 어느 일\n  targets: Target[]  // 고치면 안 되는 자리 모두\n}): Promise<void>",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "code",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "yqpJb3Od9UQe",
+              "text": "실패 : `not_found`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "nr3p4r1lutBS",
+              "text": "닿는 디스크 : `db.runs`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "ayWWBIloo0Pt",
+              "text": "쓰는 command : `command.view.answerMark`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "4IBIMIRFhAR2",
+              "text": "그림에는 화면 → agent 본체만 있다. 앱이 꼭 지키려면 검사하는 workbench 본체도 알아야 한다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "DiXOexlNwfnM",
+              "text": "나오는 시나리오 : 찾아 바꾸기 · 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "4aYWdTQng0yE",
+          "text": "`contract.workbench.agent.getEvaluation` 평가 기록 받기",
+          "children": [
+            {
+              "id": "clFwEeMHRoy7",
+              "text": "화면 → workbench 본체",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "9FP8shGNtU9O",
+              "text": "새로 만든다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "A77rxNu2gnxw",
+              "text": "getEvaluation(input: {\n  taskId: TaskId  // 어느 일\n}): Promise<{\n  evaluation: Evaluation | null  // 처음부터 지금까지\n}>",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "code",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "PvC4BPTWld3s",
+              "text": "실패 : `not_found`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "wNMpUuabJBXO",
+              "text": "닿는 디스크 : `db.evaluations`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "4T0uYJHJ2x4n",
+              "text": "쓰는 command : `command.evaluation.show`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "TQ7KmfKdRGxZ",
+              "text": "나오는 시나리오 : 찾아 바꾸기 · 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "EfaWaMBXYFoo",
+          "text": "`contract.workbench.agent.getUnfinished` 끊긴 일 받기",
+          "children": [
+            {
+              "id": "QgRyAzFh2sXF",
+              "text": "화면 → workbench 본체",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "U9m8e8Vgv79w",
+              "text": "새로 만든다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "GbIIcwBppIfS",
+              "text": "getUnfinished(): Promise<{\n  runs: RunRecord[]  // 끝나지 않은 일\n}>",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "code",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "ataUm10uFBu4",
+              "text": "실패 : `io_error`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "ArNkk7aZ1aNh",
+              "text": "닿는 디스크 : `db.runs`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "GMo6foOHe1T7",
+              "text": "쓰는 command : `command.workspace.open`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "gz936oVZQ1Ve",
+              "text": "앱을 다시 켰을 때 「이어 하기」를 보이려면 필요하다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "twGNjuMbNXrs",
+              "text": "나오는 시나리오 : 찾아 바꾸기 · 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "7K2dYjsNRyLp",
+          "text": "`contract.workbench.job.control` 맡긴 일 다루기",
+          "children": [
+            {
+              "id": "1uzwBsRE6qXy",
+              "text": "화면 → workbench 본체",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "yeYHN2Yw0wQa",
+              "text": "새로 만든다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "xlsoHpq1WGAp",
+              "text": "control(input: {\n  jobId: JobId                       // 어느 일\n  action: 'skip' | 'first' | 'stop'  // 건너뛰기, 먼저 하기, 멈추기\n  pages: number[] | null             // 쪽만 고르면\n}): Promise<{\n  job: JobInfo  // 바뀐 일\n}>",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "code",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "5R5S5eY5tc2a",
+              "text": "실패 : `not_found`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "ubMjcEGEsPiZ",
+              "text": "닿는 디스크 : `db.tasks`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "WOR9UFTzJL1h",
+              "text": "쓰는 command : `command.job.control`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "1YnxXjg2KwY5",
+              "text": "나오는 시나리오 : 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "rTFtLCZkEznP",
+          "text": "`contract.workbench.conversation.append` 대화 남기기",
+          "children": [
+            {
+              "id": "uUkhv5s8CaVM",
+              "text": "화면 → workbench 본체",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "BvW4IKIzfHcx",
+              "text": "새로 만든다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "QCx4atkwkVID",
+              "text": "append(input: {\n  conversationId: ConversationId   // 어느 대화\n  messages: ConversationMessage[]  // 새 말\n}): Promise<void>",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "code",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "NEc3GDOISgUJ",
+              "text": "실패 : `io_error`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "73SSQ2A5O3ne",
+              "text": "닿는 디스크 : `db.sessions` · `db.messages`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "uRndntFu5UXQ",
+              "text": "쓰는 command : `command.agent.send` · `command.agent.addMessage`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "oHQCz9D0rpEm",
+              "text": "그림에 없던 것이다. local-store에 표는 있는데 화면에서 가는 길이 없었다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "hlJNKXBzr1U5",
+              "text": "나오는 시나리오 : 찾아 바꾸기 · 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "323TtwefVoU1",
+          "text": "`contract.workbench.conversation.load` 대화 가져오기",
+          "children": [
+            {
+              "id": "sg0hSK2mXq8Q",
+              "text": "화면 → workbench 본체",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "oTbOvOtK8xzt",
+              "text": "새로 만든다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "YgD9irPLe03R",
+              "text": "load(input: {\n  conversationId: ConversationId  // 어느 대화\n}): Promise<{\n  messages: ConversationMessage[]  // 말들\n}>",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "code",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "BEeVpHW4zp4Z",
+              "text": "실패 : `not_found`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "1rodmBWwkuic",
+              "text": "닿는 디스크 : `db.messages`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "lCJfxQ5z1Ccr",
+              "text": "쓰는 command : `command.conversation.open`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "u00mqP5rEPJB",
+              "text": "나오는 시나리오 : 찾아 바꾸기 · 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "7u21Yknaw1Ir",
+          "text": "`contract.workbench.conversation.list` 대화 목록",
+          "children": [
+            {
+              "id": "MIcUCBxEmrGk",
+              "text": "화면 → workbench 본체",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "VT9SqjIHpuN6",
+              "text": "새로 만든다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "7bHoMz8isVAE",
+              "text": "list(): Promise<{\n  conversations: ConversationInfo[]  // 최근에 바뀐 차례\n}>",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "code",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "aqIawoM7Bfmt",
+              "text": "실패 : `io_error`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "1TVwo5u4x5qh",
+              "text": "닿는 디스크 : `db.sessions`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "CwP82zw2ICck",
+              "text": "쓰는 command : `command.workspace.open`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "3vvQ3aKgh2Iw",
+              "text": "나오는 시나리오 : 찾아 바꾸기 · 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000
+    },
+    {
+      "id": "pvr5lqALX8GC",
+      "text": "`contract.workbench.` 자료와 근거",
+      "children": [
+        {
+          "id": "g1D7rRR92wR5",
+          "text": "`contract.workbench.source.summarize` 붙인 폴더의 자료 수",
+          "children": [
+            {
+              "id": "Phsbib3BaBRP",
+              "text": "화면 → workbench 본체",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "sXIMMoK8mZfT",
+              "text": "새로 만든다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "uVf2juP8Rr5J",
+              "text": "summarize(input: {\n  targets: Target[]  // 붙인 자료나 폴더\n}): Promise<{\n  stats: SourceStats  // 자료 수와 쪽 수\n}>",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "code",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "Yd3hVrO1ZR6R",
+              "text": "실패 : `not_found` · `denied`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "tAFoYQ1xOisP",
+              "text": "닿는 디스크 : `vault.documents` · `db.sources`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "2XzEeQvwN32c",
+              "text": "쓰는 command : `command.composer.addContext`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "ykFjQJ2KYBJb",
+              "text": "나오는 시나리오 : 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "6tAjXNLxA9cj",
+          "text": "`contract.workbench.source.add` 작업 폴더 밖의 자료 들이기",
+          "children": [
+            {
+              "id": "xrFcn2EZz0l6",
+              "text": "화면 → workbench 본체",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "hg7P9pT5jMnp",
+              "text": "새로 만든다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "onIxZzQleQ2P",
+              "text": "add(input: {\n  pick: boolean             // 고르는 창을 띄울지\n  name: string | null       // 끌어 놓은 파일의 이름\n  bytes: Uint8Array | null  // 끌어 놓은 파일의 내용\n}): Promise<{\n  sources: SourceInfo[]  // 들인 자료. 취소하면 빈 목록\n}>",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "code",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "3dug4TkoJCrb",
+              "text": "실패 : `denied` · `too_large` · `io_error`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "N5f5O0tVuyS6",
+              "text": "닿는 디스크 : `folder.sources` · `db.sources`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "NxBP3u9BkQ5Y",
+              "text": "쓰는 command : `command.composer.addContext`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "nL4oBMNBmRp9",
+              "text": "그림에 없던 것이다. 작업 폴더 밖의 자료는 그림에 나오지만, 들어오는 길이 없었다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "T156Sw32WRo5",
+              "text": "컴퓨터의 전체 경로는 화면에 넘기지 않는다. 사본을 두고 `SourceId`로만 가리킨다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "dpmnkKNatZ4v",
+              "text": "나오는 시나리오 : 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "pxAN4JhCPlFq",
+          "text": "`contract.workbench.source.load` 남겨 둔 것 받기",
+          "children": [
+            {
+              "id": "ajLdvzaBLQrk",
+              "text": "화면 → workbench 본체",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "tklMfDKhosCy",
+              "text": "새로 만든다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "udENCxpvCud8",
+              "text": "load(input: {\n  target: Target  // 내 문서나 자료\n}): Promise<{\n  source: SourceInfo | null  // 자료의 상태\n  card: SourceCard | null    // 자료 카드\n  sets: MarkSet[]            // 마킹 벌\n  marks: Mark[]              // 마킹\n  links: Link[]              // 이어진 것\n  cards: ExcerptCard[]       // 발췌 카드\n  claims: Claim[]            // 내 문서면 주장\n  verdicts: Verdict[]        // 내 문서면 판정\n}>",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "code",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "tfG2lNDMYln1",
+              "text": "실패 : `not_found`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "yYaL7Q9Z8Qjo",
+              "text": "닿는 디스크 : `db.sources` · `db.mark_sets` · `db.marks` · `db.links` · `db.cards` · `db.claims` · `db.verdicts`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "77kFP0x2Cx0m",
+              "text": "쓰는 command : `command.document.open` · `command.marks.switchSet`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "VPve9wlAGokF",
+              "text": "내 문서로 부르면 주장과 판정이, 자료로 부르면 마킹이 온다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "SOBZXIuIwFYT",
+              "text": "나오는 시나리오 : 찾아 바꾸기 · 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "7xEurXEzh5kQ",
+          "text": "`contract.workbench.source.read` 자료의 글 조각 받기",
+          "children": [
+            {
+              "id": "f7ycCRTt0kXd",
+              "text": "화면 → workbench 본체",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "oYltPDhc2SGA",
+              "text": "새로 만든다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "NwBzHBnQ8fgU",
+              "text": "read(input: {\n  sourceId: SourceId   // 자료\n  page: number | null  // 한 쪽만\n}): Promise<{\n  pieces: Piece[]  // 글 조각과 자리\n}>",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "code",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "tyiUi2bF9GXB",
+              "text": "실패 : `not_found`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "h3LZ3TsgNRyt",
+              "text": "닿는 디스크 : `db.pieces` · `folder.sources`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "fmX6C6NvueT7",
+              "text": "쓰는 command : `command.source.view`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "rz4vPUBJnSXs",
+              "text": "나오는 시나리오 : 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "mezXyxM5mbQH",
+          "text": "`contract.workbench.source.image` 번호로 그림 받기",
+          "children": [
+            {
+              "id": "pc8IqLCG21Fx",
+              "text": "화면 → workbench 본체",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "xErxs7I2NGLc",
+              "text": "새로 만든다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "2MYSDBZaTAPg",
+              "text": "image(input: {\n  imageId: ImageId      // 그림 번호\n  width: number | null  // 작게 받을 때\n}): Promise<{\n  bytes: Uint8Array  // 그림\n}>",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "code",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "Vai4fe6GtqpU",
+              "text": "실패 : `not_found`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "RuvZ0e9Zsohd",
+              "text": "닿는 디스크 : `folder.images`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "bfo8YmOOcp7d",
+              "text": "쓰는 command : `command.source.view` · `command.evaluation.show`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "zcX88hT0UfKb",
+              "text": "나오는 시나리오 : 찾아 바꾸기 · 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "1BWupuguHfWi",
+          "text": "`contract.workbench.source.correct` 사람이 바로잡은 것 보관하기",
+          "children": [
+            {
+              "id": "1ABEJrwWKFL5",
+              "text": "화면 → workbench 본체",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "KVDOXmFHrpPG",
+              "text": "새로 만든다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "Mh4aSPiUHNo9",
+              "text": "correct(input: {\n  fix: UserFix  // 글, 정체, 뼈대, 나눈 곳\n}): Promise<void>",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "code",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "WbV0cUw0cgg2",
+              "text": "실패 : `not_found` · `io_error`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "qhUZhE3l13HU",
+              "text": "닿는 디스크 : `db.pieces` · `db.sources` · `db.marks`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "pBZZNIQ37HTG",
+              "text": "쓰는 command : `command.source.correct`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "LbHE3mCZ8bLE",
+              "text": "나오는 시나리오 : 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "U3Y86C98iK5p",
+          "text": "`contract.workbench.source.keep` 스크랩으로 남기기",
+          "children": [
+            {
+              "id": "qzb5Mm2g1Of8",
+              "text": "화면 → workbench 본체",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "yVnqUykVwRUc",
+              "text": "새로 만든다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "EM0zIJr3GDKi",
+              "text": "keep(input: {\n  sourceId: SourceId  // 웹 사본\n}): Promise<{\n  uri: Uri  // 새 문서\n}>",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "code",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "NqcCLKxZnseo",
+              "text": "실패 : `io_error` · `denied`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "g3KeyWrIll8K",
+              "text": "닿는 디스크 : `vault.scraps` · `vault.attachments` · `folder.sources`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "CUmvPHin7tZz",
+              "text": "쓰는 command : `command.source.keep`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "nxRihtxh68Sc",
+              "text": "나오는 시나리오 : 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "lKVjuIbKqsEs",
+          "text": "`contract.workbench.source.changed` 자료나 근거가 바뀜",
+          "children": [
+            {
+              "id": "SVkKsa6Lmy4u",
+              "text": "workbench 본체 → 화면",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "rQHYRL4NyvGP",
+              "text": "새로 만든다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "clbDKN9KxfO0",
+              "text": "changed(input: {\n  refs: Ref[]                         // 바뀐 것의 번호. 마킹, 주장, 판정, 카드, 자료\n  what: 'source' | 'marks' | 'links'  // 무엇이 바뀌었는지. 화면이 어느 event로 나눌지 정한다\n}): void",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "code",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "GaxkuaAjHmDr",
+              "text": "실패 : 없음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "DjhQngg6NhZI",
+              "text": "닿는 디스크 : `db.sources` · `db.marks` · `db.links` · `db.claims` · `db.verdicts`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "qASnfZFv2UPq",
+              "text": "쓰는 command : `command.web.read` · `command.source.list` · `command.source.inspect` · `command.source.split` · `command.source.saveCard` · `command.source.saveText` · `command.marks.createSet` · `command.marks.updateSet` · `command.marks.add` · `command.marks.link` · `command.cards.save` · `command.claims.save` · `command.verdict.save` · `command.reference.look` · `command.reference.saveSummary`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "JOPELL51RciJ",
+              "text": "그림에 없던 것이다. `activity`에는 마킹의 내용이 없어서, 옅은 표시를 진하게 바꿀 때 화면이 자리를 알 수 없었다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "CbA2QSsp5kzf",
+              "text": "내용은 담지 않는다. 화면이 `contract.workbench.source.load`로 받는다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "Q5nLrVakJp6H",
+              "text": "나오는 시나리오 : 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "IQBxJlXgTuwV",
+          "text": "`contract.workbench.links.save` 이은 것 남기기",
+          "children": [
+            {
+              "id": "Ue8G3VMsYU7z",
+              "text": "화면 → workbench 본체",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "PHvXVcbtrU05",
+              "text": "새로 만든다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "p5hPlXUwkiAt",
+              "text": "save(input: {\n  links: Link[]     // 새로 이은 것\n  remove: string[]  // 지울 것\n}): Promise<void>",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "code",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "uNudTBO3lDTO",
+              "text": "실패 : `io_error`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "sdMamoclmHCe",
+              "text": "닿는 디스크 : `db.links`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "YNuhzO2hApjk",
+              "text": "쓰는 command : `command.edit.keep`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "wdd5sS9YU5fo",
+              "text": "사람이 각주를 승인하면 각주와 자료를 잇고, 거절하면 지운다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "arXVNo8XHsQE",
+              "text": "나오는 시나리오 : 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "S2UESp3qr3mw",
+          "text": "`contract.workbench.shell.openLink` 브라우저로 열기",
+          "children": [
+            {
+              "id": "YrV5SaDWgZsL",
+              "text": "화면 → workbench 본체",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "qmsFYbK3hGvs",
+              "text": "새로 만든다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "rGeUT3BlGIM5",
+              "text": "openLink(input: {\n  url: string  // 주소\n}): Promise<void>",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "code",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "Y9RonUfuNvKt",
+              "text": "실패 : `denied`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "hWiTSquHXdNt",
+              "text": "닿는 디스크 : 없음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "s1AhrYztsXhh",
+              "text": "쓰는 command : `command.view.openLink`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "df2todh26BO3",
+              "text": "나오는 시나리오 : 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000
+    },
+    {
+      "id": "6N2wUlYK7VcI",
+      "text": "`contract.agent.` 화면과 에이전트",
+      "children": [
+        {
+          "id": "KfxaL3e7XCyd",
+          "text": "`contract.agent.invoke` 일 맡기기",
+          "children": [
+            {
+              "id": "ERqsxLeH7tNz",
+              "text": "화면 → agent 본체",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "TTmMp4SCVjFB",
+              "text": "고침 : 있는데 고쳐야 한다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "aRvceXQKhvng",
+              "text": "invoke(input: {\n  request: TaskRequest  // 시킨 말, 붙인 것, 사본, 권한, 한도\n}): Promise<{\n  accepted: boolean  // 맡았는지\n}>",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "code",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "wal5dTkuc3d6",
+              "text": "실패 : `invalid` · `cancelled`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "RmGOj5JG5DVG",
+              "text": "닿는 디스크 : 없음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "Fyd9bE8Cvv1Z",
+              "text": "쓰는 command : `command.agent.send` · `command.agent.resume`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "LgEZSAXtHDf2",
+              "text": "나오는 시나리오 : 찾아 바꾸기 · 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "Z2YOAmsPp406",
+          "text": "`contract.agent.cancel` 멈추기",
+          "children": [
+            {
+              "id": "WaCtj4BpTcms",
+              "text": "화면 → agent 본체",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "BYj44Aku0f5S",
+              "text": "있음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "f9lPyqgo7iFr",
+              "text": "cancel(input: {\n  taskId: TaskId  // 어느 일\n}): Promise<void>",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "code",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "EP6fEOrSOHhC",
+              "text": "실패 : `not_found`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "ymRoEp58AFtL",
+              "text": "닿는 디스크 : 없음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "vOnESTyQRfHh",
+              "text": "쓰는 command : `command.agent.cancel`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "GquXr5z2XkBW",
+              "text": "나오는 시나리오 : 찾아 바꾸기 · 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "IKm7zKL0lCXP",
+          "text": "`contract.agent.addMessage` 더한 말 전하기",
+          "children": [
+            {
+              "id": "CbCjMr10qS6n",
+              "text": "화면 → agent 본체",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "0IE0MvieOPay",
+              "text": "새로 만든다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "ZlcvlTOXB6Sy",
+              "text": "addMessage(input: {\n  taskId: TaskId      // 어느 일\n  addition: Addition  // 더한 말과 전할 때\n}): Promise<void>",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "code",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "YVE2SzqUtnxX",
+              "text": "실패 : `not_found` · `cancelled`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "KyTNejXYa2vG",
+              "text": "닿는 디스크 : 없음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "ZHlJEOx0GC33",
+              "text": "쓰는 command : `command.agent.addMessage`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "knmAQWGRYaQs",
+              "text": "나오는 시나리오 : 찾아 바꾸기 · 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "u2zwCEqq6VSg",
+          "text": "`contract.agent.handleProgress` 에이전트의 말",
+          "children": [
+            {
+              "id": "LXompbvlvEUa",
+              "text": "agent 본체 → 화면",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "7S1qHuk3uhB0",
+              "text": "고침 : 있는데 고쳐야 한다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "au6oczaOH03X",
+              "text": "handleProgress(input: {\n  progress: Progress  // 생각, 할 일, 평가, 끝\n}): void",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "code",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "vK266fw43KLR",
+              "text": "실패 : 없음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "35l6DuxJlsbP",
+              "text": "닿는 디스크 : 없음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "eyAiAP5QJRsC",
+              "text": "쓰는 command : 없음. 본체가 스스로 부르거나 화면이 상태를 맞출 때 부른다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "FFQajggAVFwl",
+              "text": "할 일의 목록 같은 짧은 것만 담는다. 고치기와 짚기는 담지 않는다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "fGIYDugZ9MbQ",
+              "text": "나오는 시나리오 : 찾아 바꾸기 · 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "3bxJb1Prxvyh",
+          "text": "`contract.agent.requestApproval` 에이전트가 직접 묻기",
+          "children": [
+            {
+              "id": "2GsfvHbROrzT",
+              "text": "agent 본체 → 화면",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "3GA8OCRAiPnF",
+              "text": "고침 : 있는데 고쳐야 한다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "AeQc6SLpUHyd",
+              "text": "requestApproval(input: {\n  ask: Ask  // 한도를 넘었을 때, 에이전트가 가진 웹 검색을 쓸 때\n}): Promise<{\n  answer: Answer  // 사람의 답\n}>",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "code",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "OVeb5kUU49Dn",
+              "text": "실패 : `cancelled`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "XuFIfo9FbXaC",
+              "text": "닿는 디스크 : 없음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "vAJEMgXpM7aZ",
+              "text": "쓰는 command : `command.agent.answerApproval`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "6fUDjAG7GW5E",
+              "text": "workbench 본체를 거치지 않는 일에만 쓴다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "fCBRTkQleSPj",
+              "text": "나오는 시나리오 : 찾아 바꾸기 · 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "hPLeLMKwprMY",
+          "text": "`contract.agent.edit.read` 쓰던 글 달라고 하기",
+          "children": [
+            {
+              "id": "YOW0mP9JpJH8",
+              "text": "workbench 본체 → 화면",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "zrESMJ111gJo",
+              "text": "고침 : 있는데 고쳐야 한다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "7YfYaKTeXFYy",
+              "text": "read(input: {\n  requestId: RequestId  // 답이 돌아올 번호\n  uri: Uri              // 문서\n}): void",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "code",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "MSuvQ4S7Pjcw",
+              "text": "실패 : `not_found`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "5ez4AjYgFmw4",
+              "text": "닿는 디스크 : 없음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "B3zdcejvPA9W",
+              "text": "쓰는 command : `command.document.read`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "2r2RwVk7M7sK",
+              "text": "사본이 없는데 화면에 열려 있는 문서에만 쓴다. 답은 `contract.agent.edit.answer`로 온다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "gWH73nnQ7Fg4",
+              "text": "나오는 시나리오 : 찾아 바꾸기 · 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "RRpNrRGhUj5u",
+          "text": "`contract.agent.edit.apply` 화면에서 고치기",
+          "children": [
+            {
+              "id": "rDBPvUvTdGLw",
+              "text": "workbench 본체 → 화면",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "6syI6KKrd7nc",
+              "text": "고침 : 있는데 고쳐야 한다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "Haat6a6Be9q7",
+              "text": "apply(input: {\n  request: EditRequest  // 할 일 묶음\n}): void",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "code",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "k27nrOo2Empt",
+              "text": "실패 : `invalid` · `text_changed` · `conflict` · `not_found` · `io_error`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "1H4IF6dMMI3o",
+              "text": "닿는 디스크 : 없음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "uPXsgSuaYfvu",
+              "text": "쓰는 command : `command.document.applyBlocks` · `command.document.applyNodes`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "NO4pe6yoOYv9",
+              "text": "그림에서는 agent 본체 → 화면으로 줄여 그렸다. 실제로는 `contract.host.executeCommand`로 온 것을 workbench 본체가 검사하고 넘긴다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "Iv3vnAra4jth",
+              "text": "나오는 시나리오 : 찾아 바꾸기 · 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "IAGSk2zCDDxJ",
+          "text": "`contract.agent.edit.answer` 읽기와 고치기의 답",
+          "children": [
+            {
+              "id": "rB47kRX7v3xf",
+              "text": "화면 → workbench 본체",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "TDAPppZlpyYH",
+              "text": "고침 : 있는데 고쳐야 한다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "gbHFS5qA6WAX",
+              "text": "answer(input: {\n  requestId: RequestId            // 어느 부탁인지\n  snapshot: SnapshotInput | null  // 읽기의 답\n  result: EditResult | null       // 고치기의 답\n  error: ErrorShape | null        // 안 됐으면\n}): Promise<void>",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "code",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "klyHHxeXDwYr",
+              "text": "실패 : 없음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "4S6hLwypXU1C",
+              "text": "닿는 디스크 : 없음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "PfkIPMmV490d",
+              "text": "쓰는 command : `command.document.read` · `command.document.applyBlocks` · `command.document.applyNodes`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "74vlmvUVOrPQ",
+              "text": "부탁마다 꼭 한 번 답한다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "b8kjRA2ytjbo",
+              "text": "나오는 시나리오 : 찾아 바꾸기 · 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "WGtBT6OAp04B",
+          "text": "`contract.agent.view.mark` 화면에 짚기",
+          "children": [
+            {
+              "id": "OMXpw1SH2AXj",
+              "text": "workbench 본체 → 화면",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "q84txg1eUYXv",
+              "text": "고침 : 있는데 고쳐야 한다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "AMioffqPKI3J",
+              "text": "mark(input: {\n  marks: ScreenMark[]  // 보일 표시. 여럿을 한 번에\n  remove: MarkId[]     // 지울 표시\n}): void",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "code",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "T1c6IJtZ8lPq",
+              "text": "실패 : 없음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "kXpfJq2NaAsH",
+              "text": "닿는 디스크 : 없음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "5D1AhOeh4Ahk",
+              "text": "쓰는 command : `command.document.mark`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "HRaHs137dRqB",
+              "text": "스펙에는 표시 하나씩이다. 23곳을 짚으려면 묶음이어야 한다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "my1RiV6Yztuo",
+              "text": "나오는 시나리오 : 찾아 바꾸기 · 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "XdDtJUOCScDb",
+          "text": "`contract.agent.view.answerMark` 표시에 답하기",
+          "children": [
+            {
+              "id": "GlxKPTRKi2dN",
+              "text": "화면 → agent 본체",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "KdIQIQOKuDai",
+              "text": "고침 : 있는데 고쳐야 한다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "tCRpSLlE0ouA",
+              "text": "answerMark(input: {\n  taskId: TaskId      // 어느 일\n  answer: MarkAnswer  // 빼기, 넣기, 한마디\n}): Promise<void>",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "code",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "28SM3VBhsFR7",
+              "text": "실패 : `not_found`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "vrMZspwUaiGE",
+              "text": "닿는 디스크 : 없음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "AQj5S978UNIH",
+              "text": "쓰는 command : `command.view.answerMark` · `command.document.mark`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "yE3A2Pw1e8L9",
+              "text": "나오는 시나리오 : 찾아 바꾸기 · 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000
+    },
+    {
+      "id": "HVc6OPrqOAYU",
+      "text": "`contract.host.` 에이전트와 본체",
+      "children": [
+        {
+          "id": "27W9ApqZGR02",
+          "text": "`contract.host.executeCommand` command 실행하기",
+          "children": [
+            {
+              "id": "lRvI1GxvEWeZ",
+              "text": "agent 본체 → workbench 본체",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "oU4bCtRsMUEi",
+              "text": "고침 : 있는데 고쳐야 한다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "hIfNWpRI24M2",
+              "text": "executeCommand(input: {\n  taskId: TaskId                  // 어느 일\n  agentId: AgentId                // 누가 부르는지\n  command: string                 // command 이름\n  input: Record<string, unknown>  // 그 command의 받는 값\n}): Promise<{\n  output: Record<string, unknown>  // 그 command의 돌려주는 값\n}>",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "code",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "eskGZBd0XniH",
+              "text": "실패 : `not_found` · `denied` · `locked` · `too_large` · `outside` · `conflict` · `io_error` · `invalid` · `text_changed` · `cancelled` · `timeout` · `needs_login`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "vjVEAP21kqsI",
+              "text": "닿는 디스크 : `db.runs` · `db.approvals`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "uobdaAAVxx0g",
+              "text": "쓰는 command : 에이전트의 command 모두 (40개)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "VZmWuVdgexuY",
+              "text": "그 일의 권한, 범위, 쓰임을 `db.runs`에서 보고 나서 실행한다. 그다음에 닿는 디스크는 command마다 다르다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "onVbusHNAE6o",
+              "text": "고칠 것 : 지금 코드에는 `taskId`와 `agentId`가 없다. 누가 어느 일에서 불렀는지 모르면 권한도 기록도 못 한다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "D9KiVboX1GLt",
+              "text": "코드에서는 `$executeCommand`라고 쓴다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "BwIbTFnbJaaV",
+              "text": "나오는 시나리오 : 찾아 바꾸기 · 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "KambSlr0odVw",
+          "text": "`contract.host.getCommands` 부를 수 있는 command 받기",
+          "children": [
+            {
+              "id": "RvWxHIWxlphP",
+              "text": "agent 본체 → workbench 본체",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "XKRythOYlXjW",
+              "text": "고침 : 있는데 고쳐야 한다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "juklIq5XKhAc",
+              "text": "getCommands(input: {\n  taskId: TaskId  // 권한에 맞는 것만 받으려고\n}): Promise<{\n  commands: CommandInfo[]  // 이름, 설명, 값의 모양\n}>",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "code",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "3FTL1VuyxGUn",
+              "text": "실패 : `not_found`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "9XWtJ6z5OeI4",
+              "text": "닿는 디스크 : `app.registry`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "YR9LzaMAnVl4",
+              "text": "쓰는 command : 없음. 본체가 스스로 부르거나 화면이 상태를 맞출 때 부른다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "8vavcCDV51sP",
+              "text": "나오는 시나리오 : 찾아 바꾸기 · 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        },
+        {
+          "id": "BZaXKTRgMYb7",
+          "text": "`contract.host.notifyAgent` 에이전트 깨우기",
+          "children": [
+            {
+              "id": "U7Ik0c78WHzq",
+              "text": "workbench 본체 → agent 본체",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "cUdAgTT9B06x",
+              "text": "새로 만든다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "55t95jHrZY1Q",
+              "text": "notifyAgent(input: {\n  taskId: TaskId    // 어느 일\n  agentId: AgentId  // 누구를\n  job: JobInfo      // 맡긴 일과 무엇이 필요한지\n}): void",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "code",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "l0SVhn7vMhuL",
+              "text": "실패 : 없음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "6LnfbVyNqA6M",
+              "text": "닿는 디스크 : 없음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "wOSlUK5lVlb0",
+              "text": "쓰는 command : `command.source.inspect`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "fQ4ixV2OgRF9",
+              "text": "글은 싣지 않는다. 에이전트가 `command.job.read`로 받아 간다",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            },
+            {
+              "id": "FTchWJ696p5s",
+              "text": "나오는 시나리오 : 찾아 바꾸기 · 근거 찾아오기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "createdAt": 1798070400000,
+              "updatedAt": 1798070400000
+            }
+          ],
+          "isFolded": true,
+          "nodeType": "bullet",
+          "createdAt": 1798070400000,
+          "updatedAt": 1798070400000
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "h2",
+      "createdAt": 1798070400000,
+      "updatedAt": 1798070400000
+    }
+  ],
+  "defaultView": "bullets",
+  "createdAt": 1798070400000,
+  "updatedAt": 1798113153525
+}
