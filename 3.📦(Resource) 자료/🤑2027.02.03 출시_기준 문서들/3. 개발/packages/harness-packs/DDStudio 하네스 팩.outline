@@ -1,0 +1,348 @@
+{
+  "version": "1.0.0",
+  "id": "DZ4dJt7QwePp",
+  "title": "DDStudio 하네스 팩",
+  "rootNodes": [
+    {
+      "id": "MWmXL51sYcZD",
+      "text": "DDStudio 하네스 팩 (harness-packs — type: kit (선언 자료))",
+      "children": [
+        {
+          "id": "u1Sgq0txneG6",
+          "text": "1. 설계 원칙과 경계",
+          "children": [
+            {
+              "id": "8auxBGT8vDUj",
+              "text": "역할 경계 : 에이전트가 지킬 규칙 · 도구 설명 · 스킬을 글(.json · .md)로만 둠. 실행은 agent-runtime/harness",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "FkIZbaSFUyC5",
+              "text": "부르는 이름 : \"팩:경로\" (예 core:rules/workspace-head.md)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "zvboJsZGsxRY",
+              "text": "팩마다 pack.json 하나. compose에 어떤 글을 어떤 차례로 이을지 적음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1798477313570,
+          "updatedAt": 1798477313570
+        },
+        {
+          "id": "2u0ha0eLvt5b",
+          "text": "2. 설치할 패키지 목록",
+          "children": [
+            {
+              "id": "C7VJBSyJ6wRu",
+              "text": "1단계 (선택 확정)",
+              "children": [
+                {
+                  "id": "a9AfIoiD3UU8",
+                  "text": "없음 (다른 패키지에 기대지 않음)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "7kczZU3Er6Yf",
+              "text": "개발 · 검증 도구 (devDependencies) : typescript, eslint, eslint-plugin-boundaries, typescript-eslint, dev-book (workspace:*)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1798477313570,
+          "updatedAt": 1798477313570
+        },
+        {
+          "id": "FRTAnFWUYQj6",
+          "text": "3. 코어 기능 (src)",
+          "children": [
+            {
+              "id": "kOCo6SVem4Rv",
+              "text": "desktop : 데스크톱 앱의 에이전트가 지킬 것 — show(보이기) · work · evidence(근거) · loop(다시 하기) · helper(도우미)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "iOWGrCD2ueHo",
+              "text": "core : 공통 규칙 · 샌드박스 · 어휘집 · 설정",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "z4L5m5qnO5g1",
+              "text": "authoring : 변경안 검사 · 바로 시키는 일",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "EOR5sfuqsZOU",
+              "text": "markdown : Markdown 도구 · 규칙 · 스킬",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "JfqG7BK5NlY0",
+              "text": "outline : 아웃라인 도구 · 규칙 · 스킬",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "AhJztHKfltaI",
+              "text": "resource : 자료와 지식 덱 도구 · 출처 규칙",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "57TYUSDeNJhT",
+              "text": "index : 브라우저용. 묶을 때 글을 모두 담음 (BUILTIN_HARNESS_PACKS)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "yEqH3LYeEVVb",
+              "text": "node : 폴더에서 바로 읽기. 고치면 다시 켜지 않아도 반영 (createDiskPackReader)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1798477313570,
+          "updatedAt": 1798477313570
+        },
+        {
+          "id": "FbJzYtmyqd9L",
+          "text": "4. 테스트 자동화",
+          "children": [
+            {
+              "id": "7TQe5Qa3W0Au",
+              "text": "이 패키지에는 시험이 없음. agent-runtime의 시험(harness-and-core)이 팩을 읽어 확인",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1798477313570,
+          "updatedAt": 1798477313570
+        },
+        {
+          "id": "UjX9VQHJlLLK",
+          "text": "5. Storybook (dev:page)",
+          "children": [
+            {
+              "id": "Ey8KnXsBVN7A",
+              "text": "자기 스토리북은 없음. agent-runtime 스토리북의 「규칙 팩과 변경안 검사」에서 봄",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1798477313570,
+          "updatedAt": 1798477313570
+        },
+        {
+          "id": "xJiQDDOVJRU6",
+          "text": "6. 구현 결과",
+          "children": [
+            {
+              "id": "W8GvHRd66XrN",
+              "text": "코드 : packages/harness-packs/ · 사용법은 README.md",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "wNMNZ85EVj6R",
+              "text": "앱이 쓰는 것 : desktop과 core 팩. 도구 이름은 앱에 등록된 command와 같음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1798477313570,
+          "updatedAt": 1798477313570
+        },
+        {
+          "id": "fNuOZjqygNsw",
+          "text": "7. 지금 코드 (main 기준, 2026-12-29)",
+          "children": [
+            {
+              "id": "fqIyI2qepNMX",
+              "text": "출구 : `harness-packs` · `harness-packs/node`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "JFlec6ldd47w",
+              "text": "앱에서 쓰는 곳 : `apps/desktop/src/sessions/contrib/providers`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "2Vv1KNbJ1MCl",
+              "text": "쓰는 패키지 (dependencies)",
+              "children": [
+                {
+                  "id": "kBhOcssGMNDd",
+                  "text": "없음 (다른 패키지에 기대지 않음)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "zcmQZWbIsz9O",
+              "text": "파일 (`src/`)",
+              "children": [
+                {
+                  "id": "BJONzSbhZJvY",
+                  "text": "`index.ts` : `BUILTIN_HARNESS_PACKS` · `PACK_NAMES`",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "1VLYp3RO53Nf",
+                  "text": "`node.ts` : `HARNESS_PACKS_ROOT` · `loadHarnessPacksFromDisk` · `createDiskPackReader`",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1798477313570,
+          "updatedAt": 1798477313570
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "bullet",
+      "isCompleted": false,
+      "createdAt": 1798477313570,
+      "updatedAt": 1798477313570
+    }
+  ]
+}

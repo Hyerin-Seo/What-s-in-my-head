@@ -1,0 +1,937 @@
+{
+  "version": "1.0.0",
+  "id": "nJazuwt6DeZb",
+  "title": "DDStudio 재기와 기록",
+  "rootNodes": [
+    {
+      "id": "pvDYQH4wzmKc",
+      "text": "DDStudio 재기와 기록 (telemetry — type: engine + ui)",
+      "children": [
+        {
+          "id": "GRNGRAh9XXqL",
+          "text": "1. 설계 원칙과 경계",
+          "children": [
+            {
+              "id": "aeWVqzzG7oL8",
+              "text": "역할 경계 : 걸린 시간 · 로그 · 값 · 사용 기록을 모아 정한 곳에 남기기. 시간을 재고 잇는 일은 OpenTelemetry",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "JxM7LzktM5j8",
+              "text": "층 구조 : contract → core → sinks(남길 곳) · agent · browser · node · ui",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "MpUt0jOYk1Hg",
+              "text": "지금은 개발 서버(pnpm dev)나 --telemetry로 켰을 때만 잼. 밖으로 보내기와 동의는 나중",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "38TFMsN4W5JH",
+              "text": "가리기(redact)에 실패한 기록은 남기지 않고 버림",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "uyWhYimPXaFk",
+              "text": "남길 곳이 느리거나 실패해도 앱은 기다리지 않음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1798477313570,
+          "updatedAt": 1798477313570
+        },
+        {
+          "id": "lauaE9t7ooSM",
+          "text": "2. 설치할 패키지 목록",
+          "children": [
+            {
+              "id": "xC35TcqwrZef",
+              "text": "1단계 (선택 확정)",
+              "children": [
+                {
+                  "id": "VPVY2JhEUTWp",
+                  "text": "@opentelemetry/api (1.10.0, Apache-2.0) — 재기의 바탕",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "IbKfIQOE2jnK",
+                  "text": "@opentelemetry/context-async-hooks (3.2.0, Apache-2.0) — Node에서 어디 안이었는지 기억",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "sOlE0w0mCQrq",
+                  "text": "@opentelemetry/core (3.2.0, Apache-2.0) — 시간 재기의 공통 부분",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "NrhEAj55OXqe",
+                  "text": "@opentelemetry/sdk-trace (3.2.0, Apache-2.0) — 걸린 시간 모으기",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "zU4xvHKEaxuN",
+                  "text": "design-kit (workspace:*)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "EozGOGpg4KZy",
+                  "text": "web-vitals (6.2.3, Apache-2.0) — 화면의 반응 시간",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "ycnQdYh54TD7",
+                  "text": "zod (4.6.7, MIT) — 모양 확인",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "TTf0zaWniYnC",
+              "text": "개발 · 검증 도구 (devDependencies)",
+              "children": [
+                {
+                  "id": "WX2TTtOTkglo",
+                  "text": "필수 : typescript, vitest, eslint, eslint-plugin-boundaries, typescript-eslint, @types/node",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "XdKJnPwFrd7G",
+                  "text": "dev:page · 화면 테스트 : vite, @vitejs/plugin-react, react, react-dom, playwright, @vitest/browser-playwright, dev-book · design-kit (workspace:*)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "XlkEiV51hMsV",
+                  "text": "시험 · 스토리북용 : @google/adk · agent-runtime · editor-blocknote · pipeline",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1798477313570,
+          "updatedAt": 1798477313570
+        },
+        {
+          "id": "L4qzptoksLTM",
+          "text": "3. 코어 기능 (src)",
+          "children": [
+            {
+              "id": "OQrJq42hfpRj",
+              "text": "core/telemetry · measurement : measure(재기) · log · 다른 프로세스와 잇기(carrier · receive)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "HCXmTk5W9oZp",
+              "text": "core/stages : measureStages — pipeline의 모든 단계 재기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "OgiLFjhw1GR2",
+              "text": "core/redact : 경로 · 메일 · 주소 · 열쇠 · 에이전트와 나눈 글 가리기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "8kccVyNdZJQ8",
+              "text": "core/stats · groupBy : 이름별 시간 모아 보기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "PYZFwG0SGr0C",
+              "text": "sinks : 메모리 · OTLP(밖으로 보내기). node/fileSink : 파일",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "M7U8UFCV9sWw",
+              "text": "agent : 에이전트 · 모델 · 도구 · 승인 · 평가 재기, 실행 기록과 사용 장부(ledger)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "9ktynBj6gYDu",
+              "text": "browser : 화면이 멈칫한 일 · 반응 시간 · 받는 곳이 없는 오류",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "xsdEFZw5aktv",
+              "text": "node : CPU와 메모리 · ADK처럼 스스로 재는 라이브러리 잇기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "fDxsI3s6FYdE",
+              "text": "ui : TraceView · SummaryTable",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1798477313570,
+          "updatedAt": 1798477313570
+        },
+        {
+          "id": "4F4JwtOkbYPV",
+          "text": "4. 테스트 자동화",
+          "children": [
+            {
+              "id": "vGSnJ5uAG36v",
+              "text": "Node : 재기 · 남길 곳 · 하네스(ADK) · 장부 · 경계 규칙",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "3TucfDLJrNJC",
+              "text": "Chromium : 스토리북의 시험을 그대로 실행",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1798477313570,
+          "updatedAt": 1798477313570
+        },
+        {
+          "id": "YWuoN9TXEgqw",
+          "text": "5. Storybook (dev:page)",
+          "children": [
+            {
+              "id": "Js33ayJPRxKi",
+              "text": "기능 : 걸린 시간 재기 · 화면의 반응 · 남길 곳, 동의, 가리기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "4yibCmcxoCZt",
+              "text": "써 보기 : 하네스 재기 · 편집기 재기 · 이름별 시간 표 · 앱이 남긴 기록",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "gpucTpWDUert",
+              "text": "전체 7쪽 (5186)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1798477313570,
+          "updatedAt": 1798477313570
+        },
+        {
+          "id": "VKNzqILAARTY",
+          "text": "6. 구현 결과",
+          "children": [
+            {
+              "id": "ULvHwQe1TMIE",
+              "text": "코드 : packages/telemetry/ · 사용법은 README.md",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "dRqQ7uRFIeje",
+              "text": "검사 (2026-12-29) : 시험 59개. 58개 통과",
+              "children": [
+                {
+                  "id": "u4aRkn1FPdQX",
+                  "text": "「화면에서 시킨 일과 다른 프로세스의 ADK」 1개는 다른 시험과 함께 돌리면 시간 안에 끝나지 않을 때가 있고, 따로 돌리면 통과",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "zPozA4Mcupoo",
+              "text": "앱에 이음 : %APPDATA%/DDStudio/telemetry에 파트별 폴더(app · workspace · editor · files · commands · ipc · web · errors)로 남김",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "AhcaIvEoKW9H",
+              "text": "남은 일 : 동의 화면과 밖으로 보내기 (출시 뒤에 정함)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1798477313570,
+          "updatedAt": 1798477313570
+        },
+        {
+          "id": "1xJg7rEEGEOv",
+          "text": "7. 지금 코드 (main 기준, 2026-12-29)",
+          "children": [
+            {
+              "id": "7nJfpb5sTgDt",
+              "text": "출구 : `telemetry` · `telemetry/agent` · `telemetry/browser` · `telemetry/node` · `telemetry/react`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "22rng6ZRBVSC",
+              "text": "앱에서 쓰는 곳 : `apps/desktop/src/platform/telemetry` · `platform/agentHost/node`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "ILywHAzsyVTx",
+              "text": "쓰는 패키지 (dependencies)",
+              "children": [
+                {
+                  "id": "WYC51BLXZ7YD",
+                  "text": "@opentelemetry/api (1.10.0, Apache-2.0) — 재기의 바탕",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "icrpm7Rt5tAY",
+                  "text": "@opentelemetry/context-async-hooks (3.2.0, Apache-2.0) — Node에서 어디 안이었는지 기억",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "6BMAMOqnm71S",
+                  "text": "@opentelemetry/core (3.2.0, Apache-2.0) — 시간 재기의 공통 부분",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "jPVSHhctVOzX",
+                  "text": "@opentelemetry/sdk-trace (3.2.0, Apache-2.0) — 걸린 시간 모으기",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "ScHmEICTpmJS",
+                  "text": "design-kit (workspace:*)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "kioE5gFdubFJ",
+                  "text": "web-vitals (6.2.3, Apache-2.0) — 화면의 반응 시간",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "EcwvRpQuvl2A",
+                  "text": "zod (4.6.7, MIT) — 모양 확인",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "UJzb4hMwO07u",
+              "text": "파일 (`src/`)",
+              "children": [
+                {
+                  "id": "mgKAeZ9pDKvi",
+                  "text": "`agent/`",
+                  "children": [
+                    {
+                      "id": "qWnyVWTQtBXY",
+                      "text": "`agentMeasures.ts` : `GEN_AI` · `measureAgent` · `recordEvaluation`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477313570,
+                      "updatedAt": 1798477313570
+                    },
+                    {
+                      "id": "7hhiGdZgUBJa",
+                      "text": "`ledger.ts` : `createAgentLedger`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477313570,
+                      "updatedAt": 1798477313570
+                    },
+                    {
+                      "id": "ymKUeaOQxi33",
+                      "text": "`runTrace.ts` : `createRunTrace`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477313570,
+                      "updatedAt": 1798477313570
+                    },
+                    {
+                      "id": "MTo9cAk7zSdl",
+                      "text": "`summarizeRun.ts` : `summarizeAgentRun`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477313570,
+                      "updatedAt": 1798477313570
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "31n8juGXakbV",
+                  "text": "`browser/`",
+                  "children": [
+                    {
+                      "id": "VNAgtBxYA3Zb",
+                      "text": "`observeBrowser.ts` : `observeBrowser` · `untilPainted`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477313570,
+                      "updatedAt": 1798477313570
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "yhFxVWMqyqqM",
+                  "text": "`contract/`",
+                  "children": [
+                    {
+                      "id": "of3sDZTlxRzz",
+                      "text": "`records.ts` : `Attributes` · `ErrorInfo` · `SpanRecord` · `LEVELS` · `LogRecord` · `MetricRecord` · `UsageRecord` · `TelemetryRecord`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477313570,
+                      "updatedAt": 1798477313570
+                    },
+                    {
+                      "id": "NfdcDPfTEjXJ",
+                      "text": "`sink.ts` : `Processor` · `Sink` · `SinkStatus`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477313570,
+                      "updatedAt": 1798477313570
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "0FoGGARQkNKR",
+                  "text": "`core/`",
+                  "children": [
+                    {
+                      "id": "QpWjBbDC01v9",
+                      "text": "`errors.ts` : `describeError` · `isCancelledError`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477313570,
+                      "updatedAt": 1798477313570
+                    },
+                    {
+                      "id": "lkCxylhN3Csm",
+                      "text": "`groupBy.ts` : `groupBy`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477313570,
+                      "updatedAt": 1798477313570
+                    },
+                    {
+                      "id": "JqxD11WXayBi",
+                      "text": "`hub.ts` : `Hub`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477313570,
+                      "updatedAt": 1798477313570
+                    },
+                    {
+                      "id": "qfg9zWLCo1iq",
+                      "text": "`measurement.ts` : `createMeasures`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477313570,
+                      "updatedAt": 1798477313570
+                    },
+                    {
+                      "id": "tJ1KLaleznb3",
+                      "text": "`redact.ts` : `maskText` · `redact`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477313570,
+                      "updatedAt": 1798477313570
+                    },
+                    {
+                      "id": "GQtZqY2KbMS5",
+                      "text": "`spans.ts` : `CANCELLED` · `cleanAttributes` · `toRecord` · `SpanCollector`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477313570,
+                      "updatedAt": 1798477313570
+                    },
+                    {
+                      "id": "iNYupOZKRKwf",
+                      "text": "`stages.ts` : `measureStages`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477313570,
+                      "updatedAt": 1798477313570
+                    },
+                    {
+                      "id": "slBN7lyqpTJo",
+                      "text": "`stats.ts` : `percentile` · `summarize` · `coveredMs` · `buildTraces`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477313570,
+                      "updatedAt": 1798477313570
+                    },
+                    {
+                      "id": "ZBOQf8oiaUR7",
+                      "text": "`telemetry.ts` : `createTelemetry`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477313570,
+                      "updatedAt": 1798477313570
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "dx8xk28LLjj1",
+                  "text": "`node/`",
+                  "children": [
+                    {
+                      "id": "LPLDijkmpEmR",
+                      "text": "`fileSink.ts` : `createFileSink` · `readRecords`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477313570,
+                      "updatedAt": 1798477313570
+                    },
+                    {
+                      "id": "YhUkDTNv1mG0",
+                      "text": "`processSampler.ts` : `sampleProcess`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477313570,
+                      "updatedAt": 1798477313570
+                    },
+                    {
+                      "id": "IKFCU8Zu2FGj",
+                      "text": "`tracing.ts` : `asyncContext` · `installGlobalTracing`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477313570,
+                      "updatedAt": 1798477313570
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "Wkvysi6jYHMQ",
+                  "text": "`sinks/`",
+                  "children": [
+                    {
+                      "id": "KjHbT6TEscVE",
+                      "text": "`memorySink.ts` : `createMemorySink`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477313570,
+                      "updatedAt": 1798477313570
+                    },
+                    {
+                      "id": "bmQn9q10Swm6",
+                      "text": "`otlpSink.ts` : `toOtlpTraces` · `toOtlpLogs` · `createOtlpSink`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477313570,
+                      "updatedAt": 1798477313570
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "iGAH1AvTJLUr",
+                  "text": "`ui/`",
+                  "children": [
+                    {
+                      "id": "EzFqiQvFM4cR",
+                      "text": "`SummaryTable.tsx` : `SummaryTable`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477313570,
+                      "updatedAt": 1798477313570
+                    },
+                    {
+                      "id": "dZMPzpuB9D2q",
+                      "text": "`TraceView.tsx` : `TraceView`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477313570,
+                      "updatedAt": 1798477313570
+                    },
+                    {
+                      "id": "pTcXNJM1OPEQ",
+                      "text": "`messages.ts` : `messagesFor` · `formatMs`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477313570,
+                      "updatedAt": 1798477313570
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "96KotlMktzYK",
+                  "text": "`agent.ts` : 출구",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "dopfgz17H5jq",
+                  "text": "`browser.ts` : 출구",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "K6eKxDHkxdsn",
+                  "text": "`index.ts` : 출구",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "LP8zid3AT4CQ",
+                  "text": "`node.ts` : 출구",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "nyqNMEHQFh7D",
+                  "text": "`react.ts` : 출구",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1798477313570,
+          "updatedAt": 1798477313570
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "bullet",
+      "isCompleted": false,
+      "createdAt": 1798477313570,
+      "updatedAt": 1798477313570
+    }
+  ]
+}

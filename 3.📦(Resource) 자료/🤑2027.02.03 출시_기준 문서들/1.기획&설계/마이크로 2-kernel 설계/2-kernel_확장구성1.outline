@@ -1,0 +1,3668 @@
+{
+  "version": "1.0.0",
+  "id": "fupkwd2bMGTy",
+  "title": "2-kernel_확장구성1",
+  "rootNodes": [
+    {
+      "id": "1VwKDOkGhep2",
+      "text": "2-kernel_확장구성1 개요",
+      "children": [
+        {
+          "id": "K69cDVhouM33",
+          "text": "출처 : just-demo (packages 섹터 전용)",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1798476937940,
+          "updatedAt": 1798476937940
+        },
+        {
+          "id": "1eyHUcMWSzZy",
+          "text": "원칙 : 중복 제외 · 패키지 승급 대상만 · 실전 엔진 유추 · UI/UX 우선 및 시스템적 누락 방지",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1798476937940,
+          "updatedAt": 1798476937940
+        }
+      ],
+      "isFolded": false,
+      "createdAt": 1798474833069,
+      "updatedAt": 1798476937940
+    },
+    {
+      "id": "Y1cUNTxQNN9B",
+      "text": "packages",
+      "children": [
+        {
+          "id": "GASdNek91fL1",
+          "text": "공통 약속",
+          "children": [
+            {
+              "id": "g7HnEqmWA8ya",
+              "text": "작성 범위",
+              "children": [
+                {
+                  "id": "wQDSj4kJ9Zle",
+                  "text": "just-demo 기준 신규 패키지 승급 대상만",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1798476937940,
+                  "updatedAt": 1798476937940
+                },
+                {
+                  "id": "haXSgKVA4sWN",
+                  "text": "기존 초기 구성 · 실제 설치 리스트 중복 제외",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1798476937940,
+                  "updatedAt": 1798476937940
+                },
+                {
+                  "id": "II7rJinfuuil",
+                  "text": "UI/UX는 just-demo 우선",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1798476937940,
+                  "updatedAt": 1798476937940
+                }
+              ],
+              "isFolded": true,
+              "createdAt": 1798476937940,
+              "updatedAt": 1798476937940
+            },
+            {
+              "id": "ZueDKwFfM0gp",
+              "text": "UI/UX 누락 방지",
+              "children": [
+                {
+                  "id": "Apwu4TNTEVrL",
+                  "text": "파리티 매니페스트",
+                  "children": [
+                    {
+                      "id": "1GPGDEcpGJQ1",
+                      "text": "tooling/ui-ux-parity.manifest.json",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "zgy2DtbrDIp4",
+                      "text": "화면 · 인터랙션 · 단축키별 고유 ID (UX-001~)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "uVwAIc0djmgl",
+                      "text": "원본 파일 · 소유 패키지 · 상태 · 테스트 경로 1:1 연결",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1798476937940,
+                  "updatedAt": 1798476937940
+                },
+                {
+                  "id": "S5iPJNnOfSo6",
+                  "text": "자동 검사 (CI)",
+                  "children": [
+                    {
+                      "id": "qihITpkPASL6",
+                      "text": "scripts/check-ui-ux-parity.mjs",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "YnSWn7BTmby1",
+                      "text": "pnpm lint:repo에 편입",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "TM2pLdAKUTSd",
+                      "text": "미배정 항목 · 테스트 누락 시 실패",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "kIAH1IL4mTMT",
+                      "text": "just-demo 소스 스냅샷 대비 누락 파일 검출",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1798476937940,
+                  "updatedAt": 1798476937940
+                },
+                {
+                  "id": "6sCcZdlheOmH",
+                  "text": "수용 검증",
+                  "children": [
+                    {
+                      "id": "fUX343RiQ8LP",
+                      "text": "dev-book 1:1 상태 대조 스토리",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "0ReqQsquHFJE",
+                      "text": "빈 상태 · 로딩 · 선택 · 분할 · 좁은 창",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "hZACwmfZheVv",
+                      "text": "다크 · 라이트 테마",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "6jIverf9l50W",
+                      "text": "한글 IME 조합 충돌 검사",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1798476937940,
+                  "updatedAt": 1798476937940
+                },
+                {
+                  "id": "76RhylYLSNCE",
+                  "text": "기존 패키지 UI/UX 델타 (중복 패키지 미생성 · UI/UX만 이식)",
+                  "children": [
+                    {
+                      "id": "4jg3Hk0LIS1N",
+                      "text": "editor-markdown · editor-blocknote",
+                      "children": [
+                        {
+                          "id": "dnO88w0Bt40D",
+                          "text": "라이브 프리뷰 · 소스 · 읽기 3모드 (Ctrl+E)",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "kzN3ynoV8jqv",
+                          "text": "포커스 이탈 시 마크다운 기호 숨김",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "WdUauY4G4tE4",
+                          "text": "제니 식 블록 핸들 (+ · ⋮⋮ · ✨)",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "L5O8NbVZJiE1",
+                          "text": "목록 서브트리 단위 드래그",
+                          "children": [
+                            {
+                              "id": "BIUPLwuGqqhW",
+                              "text": "포인터 가로 위치로 깊이 선택",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1798476937940,
+                              "updatedAt": 1798476937940
+                            },
+                            {
+                              "id": "pnKbIb5kdc97",
+                              "text": "번호 목록 자동 재정렬",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1798476937940,
+                              "updatedAt": 1798476937940
+                            }
+                          ],
+                          "isFolded": true,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "vqEij5PXe01e",
+                          "text": "블록 ⋮⋮ 메뉴 (변환 · 강조 · 복제 · 삭제 · AI · 검토)",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "BxNEdzrwKfW1",
+                          "text": "링크 호버 미리보기 (인용 팝오버 충돌 방지)",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "uuL19pz9rzfr",
+                          "text": "첨부 저장 위치 4종 · 웹 HTML 자동 변환",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "cuPWXHPgdeWt",
+                          "text": "상단 슬림 액션 바 · 우하단 단어 수 배지",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "rTinMFMKtLqJ",
+                      "text": "editor-outline",
+                      "children": [
+                        {
+                          "id": "3ZZEF7xluC8r",
+                          "text": "마크다운 내 라이브 양방향 임베드 (![[x.outline]] · ```vibe-outline)",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "NN69lh1bbbXJ",
+                          "text": "아웃라인 호버 댓글 핀 · 선택 바 · 인라인 인용 클릭 · 하단 References",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "SLl72ICRETFM",
+                          "text": "첨부 표시 크기 3단계 (제목만 · 작게 · 크게)",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "PKAnmiRzGmMT",
+                      "text": "agent-ui",
+                      "children": [
+                        {
+                          "id": "ZwMJxoxafNm0",
+                          "text": "우하단 컴팩트 플로팅 AI 채팅 런처 (닫힘 상태)",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "gpQD4EBBtlOt",
+                          "text": "문장 중간 라이브 컨텍스트 칩 컴포저 (#L 줄범위 · 폴더 · 불릿 · 인용)",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "xAdsuIAGHCxn",
+                          "text": "캡처 이미지 썸네일 첨부",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "M9XUCCegmhHA",
+                          "text": "패널 전역 드래그앤드롭 컨텍스트 추가",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "bosSsYa9BQBd",
+                          "text": "응답 사고 시간 · 출처 번들 · 후속 질문 · 대화 기록 팝오버",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "W4zSW4EFQ0Dq",
+                      "text": "workspace-layout",
+                      "children": [
+                        {
+                          "id": "loRv41hE1MjQ",
+                          "text": "탭 연결 (Link with tab)",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "RwaWkEhweXwn",
+                          "text": "탭별 뒤로 · 앞으로 · 닫은 탭 복구",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "SiTzLFEeN556",
+                          "text": "분할선 더블클릭 균등화 · 가장자리 드롭 미리보기",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "MxEUQnUXdS52",
+                          "text": "외부 링크 클릭 시 분할 웹뷰어 자동 열기",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "L1pejToMJFOe",
+                      "text": "navigator",
+                      "children": [
+                        {
+                          "id": "S7SxCqpNwy0R",
+                          "text": "6종 정렬 (자연수 정렬) · 열린 파일 자동 추적",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "RBKSZ7Xu7pvY",
+                          "text": "다중 선택 일괄 이동 · 접힌 폴더 호버 자동 펼침",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "TdZkCprCYTfm",
+                          "text": "OS 파일 · 폴더 재귀 드롭 임포트",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "IPv73ImxYG6l",
+                          "text": "본문 드롭 시 [[링크]] / ![[임베드]] 삽입 (Alt+드롭 열기)",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "z8rlvlKkVaLY",
+                      "text": "renderer",
+                      "children": [
+                        {
+                          "id": "MeBSV6wenXVE",
+                          "text": "PDF #page · selection 정밀 하이라이트",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "h81AUNLVT9v8",
+                          "text": "PDF 선택 우클릭 (Copy · Copy as quote · Copy link)",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "qlMKBLDgHIAt",
+                          "text": "창 폭 변경 시 현재 쪽 · 스크롤 유지",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "G3iPHXMRxZtb",
+                          "text": "한 쪽 · 두 쪽 보기 · 다크 배경 적응",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "sjLtMgtFfIZX",
+                      "text": "comment · marker (기존 Annotation)",
+                      "children": [
+                        {
+                          "id": "GHR5glXPRi0l",
+                          "text": "블록 · 선택 · 아웃라인 노드 호버 💬+ 버튼",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "VOSMv7hKC1IK",
+                          "text": "물방울 아바타 핀 (사용자 · 리서치 · 레퍼런스 · 리소스)",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "2H1V931xbmpb",
+                          "text": "스레드 단일 채택 (ON/OFF) · 채택 이력 도트 레일",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "ufCcPqtwicgW",
+                          "text": "근거 카드 클릭 원문 분할 열기 · 집중 스레드 모달 (↗)",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "a7UQqpRErKpH",
+                      "text": "app · vault · 명령 팔레트",
+                      "children": [
+                        {
+                          "id": "5KGefbJidF2N",
+                          "text": "좌측 하단 볼트 프로필 · 볼트 전환 · Manage vaults",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "jCZErzn3KJhf",
+                          "text": "퍼지 매칭 하이라이트 빠른 전환기 (Ctrl+O) · 명령 팔레트 (Ctrl+P)",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1798476937940,
+                  "updatedAt": 1798476937940
+                },
+                {
+                  "id": "4ohHH96zGvkS",
+                  "text": "전수 감사 결과",
+                  "children": [
+                    {
+                      "id": "34ZU3XPlHvza",
+                      "text": "just-demo 소스 : 100개 (+ packages/outliner)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "V3Qs84BlnKv4",
+                      "text": "신규 승급 패키지 : 9개",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "tHtdTExGqPhT",
+                      "text": "미매핑 파일 : 0개",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1798476937940,
+                  "updatedAt": 1798476937940
+                }
+              ],
+              "isFolded": true,
+              "createdAt": 1798476937940,
+              "updatedAt": 1798476937940
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1798476937940,
+          "updatedAt": 1798476937940
+        },
+        {
+          "id": "UvyIZLh2GZTv",
+          "text": "에이전트",
+          "children": [
+            {
+              "id": "5mBL1rVQdxD5",
+              "text": "inline-completion",
+              "children": [
+                {
+                  "id": "0WaiQLcUWhjs",
+                  "text": "인라인 Ghost 예측",
+                  "children": [
+                    {
+                      "id": "jpy8FJWMTYJC",
+                      "text": "회색 미리보기 · 커서 배지",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "wiv3LCFtxQGF",
+                      "text": "인용 칩 동시 제안",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "IgZZC96CPuF3",
+                      "text": "수락 · 거절 (Tab / → · Esc)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "m6ShsvvyTVYA",
+                      "text": "하단 플로팅 바 (수락 · 다듬기 · 👍 · 👎)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "Qjv8OdQ3yctP",
+                      "text": "제안 다듬기 팝오버",
+                      "children": [
+                        {
+                          "id": "V2PgXug7na0y",
+                          "text": "자유 입력",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "Sw5WDawlI6Wb",
+                          "text": "작성 프리셋 (주제 집중 · 문단 완성 · 근거 이어쓰기)",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "txlP5ISLLwzF",
+                          "text": "다듬기 프리셋 (참신함 · 단순화 · 간결화)",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "mem2zYs7PL7Q",
+                          "text": "인용 프리셋 (인용 없이 · 근거 검증 · 라이브러리 인용)",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1798476937940,
+                  "updatedAt": 1798476937940
+                },
+                {
+                  "id": "4Ebwre4iaaCF",
+                  "text": "선택 영역 AI 편집",
+                  "children": [
+                    {
+                      "id": "EGzGjNek20DX",
+                      "text": "선택 플로팅 바",
+                      "children": [
+                        {
+                          "id": "me0UFtVNu8Zj",
+                          "text": "AI 편집 (Ctrl+L)",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "uDnBX8i673Bx",
+                          "text": "댓글 (Ctrl+Shift+M)",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "08pdVpNk5au1",
+                          "text": "검토",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "YinsYD2cYCy6",
+                          "text": "빈칸 채우기 · 메모 열기 (Alt+\\)",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "pYZxJdoTOYCh",
+                          "text": "선택 단어 수",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "2axoRdEHUjMg",
+                      "text": "AI 편집 모달 · 인라인 Diff",
+                      "children": [
+                        {
+                          "id": "QazdVZLAJ3MK",
+                          "text": "웹 · 라이브러리 토글",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "daiO9cwaR6du",
+                          "text": "퀵 액션 (글쓰기 강화 · 변환 · 학술 스타일)",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "grlaAGxFel90",
+                          "text": "실행 중 중지",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "ckhXWbGAOMdq",
+                          "text": "See edits 토글 (원문 취소선 숨김)",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "JYTHlvWFqB4c",
+                          "text": "변경 이유 설명 아코디언",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "fP35UGLlmRRd",
+                          "text": "적용 · 실행 취소 · 다시 적용 · 다시 시도",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1798476937940,
+                  "updatedAt": 1798476937940
+                },
+                {
+                  "id": "m6yFhMAYbMqi",
+                  "text": "엔진 (유추)",
+                  "children": [
+                    {
+                      "id": "GqAUxQopKDLH",
+                      "text": "FIM 스트리밍 예측 파이프라인",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "exlyAnTDkpB6",
+                      "text": "에디터 어댑터 (CodeMirror · BlockNote)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "DfLZWWYAlUk4",
+                      "text": "단일 Undo 트랜잭션 보장",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1798476937940,
+                  "updatedAt": 1798476937940
+                },
+                {
+                  "id": "iKsr9NkmbLYE",
+                  "text": "성능 · 제어 (유추)",
+                  "children": [
+                    {
+                      "id": "u52eb6eyKors",
+                      "text": "타이핑 속도 적응형 디바운스",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "gn6a2Ng1ADyZ",
+                      "text": "이전 요청 즉시 취소 (AbortController)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "GJb5pRNuta6L",
+                      "text": "prefix 일치 프리페치 캐시",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "PwYXLKQfpY94",
+                      "text": "한글 IME 조합 중 예측 억제",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "2WQ4koctug7M",
+                      "text": "경량 모델 라우팅 · 호출 한도",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1798476937940,
+                  "updatedAt": 1798476937940
+                },
+                {
+                  "id": "zXewE6688Vhr",
+                  "text": "데이터 (유추)",
+                  "children": [
+                    {
+                      "id": "Qd6O98fpGsUT",
+                      "text": "자동완성 설정 영속화",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "csW123dd1ltw",
+                      "text": "수락률 · 프리셋 선택 텔레메트리 (동의 시)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1798476937940,
+                  "updatedAt": 1798476937940
+                },
+                {
+                  "id": "AF1svA9OI1mt",
+                  "text": "locales",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1798476937940,
+                  "updatedAt": 1798476937940
+                },
+                {
+                  "id": "JNjEm5g4uh67",
+                  "text": "meta",
+                  "children": [
+                    {
+                      "id": "HECMrPXKOKws",
+                      "text": "tier : 1",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "CaFx52Kbim2q",
+                      "text": "type : registry + headless + ui",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "dSNLKiXvKZyA",
+                      "text": "status : ",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "msMtAMQ8fpKC",
+                      "text": "외부",
+                      "children": [
+                        {
+                          "id": "2qCaWmcXHbZr",
+                          "text": "diff 계산",
+                          "children": [
+                            {
+                              "id": "ycixisspaRlx",
+                              "text": "fast-diff",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1798476937940,
+                              "updatedAt": 1798476937940
+                            },
+                            {
+                              "id": "ATGUdT5Lkc0y",
+                              "text": "diff-match-patch",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1798476937940,
+                              "updatedAt": 1798476937940
+                            }
+                          ],
+                          "isFolded": true,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "LP2c6Q7tNBQI",
+                          "text": "모델 호출",
+                          "children": [
+                            {
+                              "id": "wXOZlGgjRyqm",
+                              "text": "앱 포트 → agent-runtime 경유",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1798476937940,
+                              "updatedAt": 1798476937940
+                            }
+                          ],
+                          "isFolded": true,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "4KWLO3x0C15v",
+                      "text": "참조",
+                      "children": [
+                        {
+                          "id": "n2vZznQtOa25",
+                          "text": "packages/editor/src/ghost-suggest.ts",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "IXCLsW3XN6yW",
+                          "text": "packages/editor/src/inline-diff.ts",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "tmfMq3wnjGNV",
+                          "text": "apps/mockup/src/jenni/useInlineGhost.ts",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "GFtN5mfk3FfV",
+                          "text": "apps/mockup/src/jenni/EditorChrome.tsx",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "JXJIGRTks1tk",
+                          "text": "apps/mockup/src/jenni/Modals.tsx",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1798476937940,
+                  "updatedAt": 1798476937940
+                }
+              ],
+              "isFolded": true,
+              "createdAt": 1798476937940,
+              "updatedAt": 1798476937940
+            },
+            {
+              "id": "exLkqKeORrfp",
+              "text": "doc-review",
+              "children": [
+                {
+                  "id": "VhnIfXRVb8Ny",
+                  "text": "검토 카테고리",
+                  "children": [
+                    {
+                      "id": "2PrePkD4qvRT",
+                      "text": "주장 신뢰도",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "OT3jsNSpymlt",
+                      "text": "동료 심사",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "WiRvsdBEXci3",
+                      "text": "출처 품질",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "OrkWxkujXQH7",
+                      "text": "문체 톤",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "MvCs7CteH3Kq",
+                      "text": "교정",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1798476937940,
+                  "updatedAt": 1798476937940
+                },
+                {
+                  "id": "oVxp6kIWWa9l",
+                  "text": "화면 · 인터랙션",
+                  "children": [
+                    {
+                      "id": "Xt6aYUmVlLpU",
+                      "text": "우측 검토 패널 (개별 · 전체 스캔)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "UqWv4DE1Ga7M",
+                      "text": "진행 상태 · 정상 / 이슈 수 · 마지막 실행 시각",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "Y6rbtk4oUOVz",
+                      "text": "진입점 (리본 · 선택 바 · 블록 ⋮⋮ · 아웃라인)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "r1nZeXwMLvO2",
+                      "text": "이슈 클릭 시 본문 앵커 이동 · 원클릭 인라인 Diff",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "OwDtAHkhCX4V",
+                      "text": "이슈 무시 (Ignore)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1798476937940,
+                  "updatedAt": 1798476937940
+                },
+                {
+                  "id": "TgonBwEBScvD",
+                  "text": "엔진 (유추)",
+                  "children": [
+                    {
+                      "id": "wovxNzZkY3db",
+                      "text": "검사기 레지스트리 (규칙 · LLM · 외부 서지 하이브리드)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "aOzSd7QnL3ON",
+                      "text": "도메인별 검토 팩 확장",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "nkoG7YYZyJRR",
+                      "text": "카테고리별 병렬 실행 · 개별 취소 · 부분 스트리밍",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1798476937940,
+                  "updatedAt": 1798476937940
+                },
+                {
+                  "id": "fJ9ZqaFxtuVZ",
+                  "text": "성능 · 데이터 (유추)",
+                  "children": [
+                    {
+                      "id": "e7iUja8oyyQp",
+                      "text": "문단 해시 기반 증분 재검토 캐시",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "kbcA8biLPR0G",
+                      "text": "검토 스냅샷 · 무시 규칙 저장 (local-store)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "pxXRbh8fygTj",
+                      "text": "편집 시 이슈 위치 재매핑 (anchor)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1798476937940,
+                  "updatedAt": 1798476937940
+                },
+                {
+                  "id": "R5YRcTtj8ZEJ",
+                  "text": "locales",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1798476937940,
+                  "updatedAt": 1798476937940
+                },
+                {
+                  "id": "NAII9rhtoIbH",
+                  "text": "meta",
+                  "children": [
+                    {
+                      "id": "0h5A2N9oqTgx",
+                      "text": "tier : 2",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "4T4ZybcY092F",
+                      "text": "type : registry + headless + ui",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "VSHOsFmp6qgD",
+                      "text": "status : ",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "WmJ8HwqkPInT",
+                      "text": "외부",
+                      "children": [
+                        {
+                          "id": "RHZ6fv1RPATR",
+                          "text": "로컬 문체 · 교정",
+                          "children": [
+                            {
+                              "id": "uCK18rN46fsj",
+                              "text": "retext",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1798476937940,
+                              "updatedAt": 1798476937940
+                            },
+                            {
+                              "id": "RPUZLpL8ZnpH",
+                              "text": "unified",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1798476937940,
+                              "updatedAt": 1798476937940
+                            }
+                          ],
+                          "isFolded": true,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "Mf1G6b5g2WTI",
+                          "text": "LLM 심사",
+                          "children": [
+                            {
+                              "id": "CIWlTYdpi7uG",
+                              "text": "앱 포트 → agent-runtime · pipeline 경유",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1798476937940,
+                              "updatedAt": 1798476937940
+                            }
+                          ],
+                          "isFolded": true,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        }
+                      ],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "S1UaWxtK1VWz",
+                      "text": "참조",
+                      "children": [
+                        {
+                          "id": "9mQZ3u0FEOvy",
+                          "text": "apps/mockup/src/jenni/RightAiPanel.tsx",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "0bKAYWdPUXbo",
+                          "text": "apps/mockup/src/jenni/dummy-data.ts",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "Jmxybfbr0Sdc",
+                          "text": "apps/mockup/src/jenni/store.ts",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        }
+                      ],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    }
+                  ],
+                  "isFolded": false,
+                  "createdAt": 1798476937940,
+                  "updatedAt": 1798476937940
+                }
+              ],
+              "isFolded": true,
+              "createdAt": 1798476937940,
+              "updatedAt": 1798476937940
+            },
+            {
+              "id": "UCJzo3dXqVd5",
+              "text": "content-router",
+              "children": [
+                {
+                  "id": "fEwdxnTho6Kv",
+                  "text": "전송 대상",
+                  "children": [
+                    {
+                      "id": "K5XyMIpP15mI",
+                      "text": "마크다운 커서 (Ghost 미리보기)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "Hs4N6d16kPrd",
+                      "text": "마크다운 문서 끝 (Shift+클릭)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "6OMwS1Y6JAeH",
+                      "text": "마크다운 인라인 Diff",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "vW7Cb6vKeRFs",
+                      "text": "아웃라인 불릿 추가",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "q7gSqWtABc75",
+                      "text": "스캐폴드 새 섹션 추가",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "aWMvk9Iol1Vn",
+                      "text": "Notes 카드 저장",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "8xImD7wJo9JL",
+                      "text": "Library 하이라이트 저장",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "MfgaQsDaq8Dc",
+                      "text": "AI 채팅 컨텍스트 첨부",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1798476937940,
+                  "updatedAt": 1798476937940
+                },
+                {
+                  "id": "KeYCrgLG9osC",
+                  "text": "화면 · 인터랙션",
+                  "children": [
+                    {
+                      "id": "YCK4hlLqj6Hu",
+                      "text": "스마트 1클릭 기본 전송 (+)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "e6wRDt5z6Sow",
+                      "text": "대상 선택 팝오버 (SendToTargetPopover)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "9m27sUUD35Rk",
+                      "text": "응답 전체 · 섹션 · 불릿 · 드래그 선택 단위 전송",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "WWTfTxjCTCCN",
+                      "text": "채팅 → 에디터 · 아웃라인 직접 드래그 삽입",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1798476937940,
+                  "updatedAt": 1798476937940
+                },
+                {
+                  "id": "BsqkyeqjhuFV",
+                  "text": "엔진 · 데이터 (유추)",
+                  "children": [
+                    {
+                      "id": "JCe38ihss3qg",
+                      "text": "타깃 어댑터 레지스트리 (패키지 직접 참조 금지)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "3a0aoNYxOakw",
+                      "text": "ChatSegment · HTML · Markdown · OutlineNode 무손실 변환",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "dMPnnlldoxbw",
+                      "text": "인용 괄호 내부 커서 안전 우회",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "2ZvsPQO9acWI",
+                      "text": "닫힌 파일 대상 충돌 검사 · 단일 Undo 원자성",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1798476937940,
+                  "updatedAt": 1798476937940
+                },
+                {
+                  "id": "N6VFNYSkQW91",
+                  "text": "locales",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1798476937940,
+                  "updatedAt": 1798476937940
+                },
+                {
+                  "id": "28Xbve8YxddJ",
+                  "text": "meta",
+                  "children": [
+                    {
+                      "id": "5vYn0d27ENhI",
+                      "text": "tier : 2",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "Gn4hRvVL8GQV",
+                      "text": "type : registry + headless + ui",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "w5dJVtGnZsPW",
+                      "text": "status : ",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "kuFh8uAMkJpk",
+                      "text": "외부",
+                      "children": [
+                        {
+                          "id": "y0q8dfeA3AzD",
+                          "text": "코어",
+                          "children": [
+                            {
+                              "id": "sYmnPVxHfw4y",
+                              "text": "순수 TypeScript · 앱 포트 주입",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1798476937940,
+                              "updatedAt": 1798476937940
+                            }
+                          ],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        }
+                      ],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "d5QfKw2uBbvE",
+                      "text": "참조",
+                      "children": [
+                        {
+                          "id": "0Uo6AWPxHVG3",
+                          "text": "apps/mockup/src/jenni/SendToTargetMenu.tsx",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "bUN9RXIrJOFP",
+                          "text": "apps/mockup/src/jenni/RightAiPanel.tsx",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    }
+                  ],
+                  "isFolded": false,
+                  "createdAt": 1798476937940,
+                  "updatedAt": 1798476937940
+                }
+              ],
+              "isFolded": true,
+              "createdAt": 1798476937940,
+              "updatedAt": 1798476937940
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1798476937940,
+          "updatedAt": 1798476937940
+        },
+        {
+          "id": "duetG6LIBMB5",
+          "text": "문서",
+          "children": [
+            {
+              "id": "OaGLdubLDzWM",
+              "text": "citation-manager",
+              "children": [
+                {
+                  "id": "tryurJlTium5",
+                  "text": "인용 검색 (@인용)",
+                  "children": [
+                    {
+                      "id": "zySBolxSum1Q",
+                      "text": "전체 · 발견 · 라이브러리 3탭",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "mKFYHwFhBUKz",
+                      "text": "정렬 순환 (관련도 · 최신 연도 · 인용 수)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "TIfpB2NoTX2h",
+                      "text": "OPEN ACCESS 필터",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "pT1NIs4QMbkQ",
+                      "text": "사용자 정의 인용 즉석 등록",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1798476937940,
+                  "updatedAt": 1798476937940
+                },
+                {
+                  "id": "2PJF8j6Cf5TU",
+                  "text": "통합 인용 카드 (inline · list 공용)",
+                  "children": [
+                    {
+                      "id": "QlKEaQil1IZv",
+                      "text": "괄호형 ↔ 서술형 전환",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "0Qp8YlCuIh0Z",
+                      "text": "서지 정보 인라인 수정",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "u88Zbni7z501",
+                      "text": "라이브러리 저장 토글",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "7909l8rGRKww",
+                      "text": "볼트 자료 링크 ↔ 임베드 원클릭 전환",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "8BkFR0HdxbIN",
+                      "text": "원문 분할 열기 · 인용 구절 점프",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "GVAXEZxqcr9u",
+                      "text": "유형별 분기 (학술 배지 · 볼트 미디어 · 하이라이트)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1798476937940,
+                  "updatedAt": 1798476937940
+                },
+                {
+                  "id": "lrsX4MO1VjSV",
+                  "text": "본문 연동",
+                  "children": [
+                    {
+                      "id": "kPAUqmjaPMre",
+                      "text": "backdrop 없는 즉시 전환 인용 팝오버",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "U4vcbjzNJlS9",
+                      "text": "본문 ↔ 라이브러리 호버 교차 하이라이트",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "AWc4I06sOcdn",
+                      "text": "문서 하단 자동 References · Links to this page",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1798476937940,
+                  "updatedAt": 1798476937940
+                },
+                {
+                  "id": "rtW5mWerg2Sp",
+                  "text": "엔진 (유추)",
+                  "children": [
+                    {
+                      "id": "xe2GgjxWNmjx",
+                      "text": "CSL-JSON 서지 모델 · 중복 병합",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "Q8p6v9ik93aE",
+                      "text": "파서 (BibTeX · RIS · EndNote · DOI · ISBN · arXiv)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "FSapOGq0dez3",
+                      "text": "CSL 스타일 포맷터 (APA · MLA · Chicago · IEEE · KCI)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "V2zm71dt1zIl",
+                      "text": "학술 검색 프로바이더 레지스트리 (OpenAlex · Semantic Scholar · Crossref · PubMed · KCI)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "6BcHi5yOzEtD",
+                      "text": "Open Access 원문 PDF 해석",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1798476937940,
+                  "updatedAt": 1798476937940
+                },
+                {
+                  "id": "26RgXlWL0haQ",
+                  "text": "성능 · 데이터 (유추)",
+                  "children": [
+                    {
+                      "id": "YEcpQdtiQLfr",
+                      "text": "서지 DB 영속화 (local-store)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "KXyR2j8elgDd",
+                      "text": "검색 결과 TTL · 오프라인 캐시 · 레이트 리밋",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "ESbxo43aWySh",
+                      "text": "본문 인용 역인덱스 · 미사용 참고문헌 정리 · 깨진 인용 감지",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1798476937940,
+                  "updatedAt": 1798476937940
+                },
+                {
+                  "id": "PXZxejAE8qiz",
+                  "text": "locales",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1798476937940,
+                  "updatedAt": 1798476937940
+                },
+                {
+                  "id": "VmN1ZdUYjh5x",
+                  "text": "meta",
+                  "children": [
+                    {
+                      "id": "6Lzw0OYxA8fw",
+                      "text": "tier : 1",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "gPpxOGmlAWJi",
+                      "text": "type : registry + headless + ui",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "GK1qBm3MmrJA",
+                      "text": "status : ",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "BRgG6cO6Y59Y",
+                      "text": "외부",
+                      "children": [
+                        {
+                          "id": "VvHo9J6TkUH6",
+                          "text": "서지 파싱 · 포맷",
+                          "children": [
+                            {
+                              "id": "U1aqYwj5Ygrw",
+                              "text": "@citation-js/core",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1798476937940,
+                              "updatedAt": 1798476937940
+                            },
+                            {
+                              "id": "SGF8g60L7wkL",
+                              "text": "csl-styles",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1798476937940,
+                              "updatedAt": 1798476937940
+                            }
+                          ],
+                          "isFolded": true,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "z66P2LO89gYg",
+                          "text": "라이선스 주의",
+                          "children": [
+                            {
+                              "id": "HynHpWAlRw80",
+                              "text": "citeproc-js (CPAL · AGPL 검토 필요)",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1798476937940,
+                              "updatedAt": 1798476937940
+                            }
+                          ],
+                          "isFolded": true,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "FY9xBsGPI1Ss",
+                          "text": "학술 API",
+                          "children": [
+                            {
+                              "id": "pQhNIXarRk5r",
+                              "text": "OpenAlex",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1798476937940,
+                              "updatedAt": 1798476937940
+                            },
+                            {
+                              "id": "4rBrCmY2CU13",
+                              "text": "Crossref",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1798476937940,
+                              "updatedAt": 1798476937940
+                            },
+                            {
+                              "id": "X6QZzMvQrQqO",
+                              "text": "Semantic Scholar",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1798476937940,
+                              "updatedAt": 1798476937940
+                            },
+                            {
+                              "id": "UWoZ32eqyyEv",
+                              "text": "Unpaywall",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1798476937940,
+                              "updatedAt": 1798476937940
+                            }
+                          ],
+                          "isFolded": true,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "vKAujn2PMYbW",
+                      "text": "참조",
+                      "children": [
+                        {
+                          "id": "UrRPQTvuIxSN",
+                          "text": "apps/mockup/src/jenni/CitationCardView.tsx",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "9pP9ZNNER01C",
+                          "text": "apps/mockup/src/jenni/Modals.tsx",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "YSZJJWkLk9lA",
+                          "text": "packages/editor/src/citation-links.ts",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "bqVTydt4er5i",
+                          "text": "apps/mockup/src/jenni/EditorChrome.tsx",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "AieWhDuwRJX2",
+                          "text": "apps/mockup/src/jenni/types.ts",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1798476937940,
+                  "updatedAt": 1798476937940
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1798476937940,
+              "updatedAt": 1798476937940
+            },
+            {
+              "id": "EKapwQcLa4yM",
+              "text": "doc-scaffold",
+              "children": [
+                {
+                  "id": "tvaLRdQuYIyI",
+                  "text": "통합 스캐폴드 사이드바",
+                  "children": [
+                    {
+                      "id": "REVfsiP9w11G",
+                      "text": "너비 드래그 조절 (248~460px) · 영속화",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "edJcEI39T629",
+                      "text": "접기 · 플로팅 복원 버튼",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "VgHR1nehJo7N",
+                      "text": "문서별 활성 탭 기억 (Outline · Library · Notes)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "2Ctx471RhLFt",
+                      "text": "상단 미니 그래프 + 하단 탭 통합",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1798476937940,
+                  "updatedAt": 1798476937940
+                },
+                {
+                  "id": "9ucXblo2JjVj",
+                  "text": "양방향 구조 편집 (Outline ↔ Markdown)",
+                  "children": [
+                    {
+                      "id": "K5Jb9G3bvNHh",
+                      "text": "싱글클릭 스크롤 이동 · 현재 커서 헤딩 강조",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "7NuaBztiphe0",
+                      "text": "더블클릭 제목 인라인 편집",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "X9tQaVR6BMLW",
+                      "text": "드래그 · Tab / Shift+Tab 섹션 재배치 · 헤딩 레벨 승격/강등",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "FmkXTUcE7oWJ",
+                      "text": "목차 검색 필터",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1798476937940,
+                  "updatedAt": 1798476937940
+                },
+                {
+                  "id": "UuPBP5ZeEkDz",
+                  "text": "섹션 집중 줌인",
+                  "children": [
+                    {
+                      "id": "hMyZS7UqbQTb",
+                      "text": "불릿 점 클릭 시 해당 섹션만 표시",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "gMUAED0yYNU3",
+                      "text": "범위 밖 본문 · 프론트매터 · 표 · 임베드 · 거터 숨김",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "dPJ0hKf3agmB",
+                      "text": "상단 줌 Breadcrumb · 전체 문서 복귀",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1798476937940,
+                  "updatedAt": 1798476937940
+                },
+                {
+                  "id": "AsG932nU1d4v",
+                  "text": "Workflowy 크로스-파일 미러",
+                  "children": [
+                    {
+                      "id": "8z59SEpfjG2j",
+                      "text": "node.id 공유 기반 .outline ↔ .md 스캐폴드 실시간 동기화",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "lEteYik60A6O",
+                      "text": "2곳 이상 공유 노드 다이아몬드 불릿 (◆)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "5vF8uUntGGSl",
+                      "text": "미러 위치 목록 보기 · 즉시 점프",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "7cxQK6QLRLDY",
+                      "text": "미러 분리 (Detach Mirror)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1798476937940,
+                  "updatedAt": 1798476937940
+                },
+                {
+                  "id": "5v8owlu6WB0O",
+                  "text": "엔진 · 성능 · 데이터 (유추)",
+                  "children": [
+                    {
+                      "id": "lN64ry8OR1vh",
+                      "text": "AST 기반 무손실 양방향 동기화 (코드블록 · 프론트매터 · 마커 보존)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "jybpq9k7Emnr",
+                      "text": "에디터 ↔ 스캐폴드 순환 갱신 방지 락 · 단일 Undo 원자성",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "FsLl3OPvonRd",
+                      "text": "nodeId ↔ locations 역인덱스 (local-store)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "AzL3NdNQkAb2",
+                      "text": "닫힌 파일 백그라운드 미러 전파 큐 · 3-way 충돌 병합 · 고아 미러 복구",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "X4QFn0VCbzsj",
+                      "text": "에디터 독립 줌 어댑터 (CodeMirror · BlockNote)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1798476937940,
+                  "updatedAt": 1798476937940
+                },
+                {
+                  "id": "9gs7z9Mmv2x1",
+                  "text": "locales",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1798476937940,
+                  "updatedAt": 1798476937940
+                },
+                {
+                  "id": "xRPHc469noMs",
+                  "text": "meta",
+                  "children": [
+                    {
+                      "id": "qVMItm9qKJL2",
+                      "text": "tier : 1",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "Gj9oom5Q7Swv",
+                      "text": "type : headless + ui",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "f6pV0yf5u28M",
+                      "text": "status : ",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "YyMID3uJF7XL",
+                      "text": "외부",
+                      "children": [
+                        {
+                          "id": "fNr2k4snPqCN",
+                          "text": "Markdown AST",
+                          "children": [
+                            {
+                              "id": "UBb2hmsRxhSU",
+                              "text": "mdast",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1798476937940,
+                              "updatedAt": 1798476937940
+                            },
+                            {
+                              "id": "kL6CpW5eXGuZ",
+                              "text": "unified",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1798476937940,
+                              "updatedAt": 1798476937940
+                            }
+                          ],
+                          "isFolded": true,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "QcTBDPRsV0Eb",
+                      "text": "참조",
+                      "children": [
+                        {
+                          "id": "j67s9X4PgYkH",
+                          "text": "apps/mockup/src/jenni/ScaffoldSidebar.tsx",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "nILwnSwhvYK5",
+                          "text": "apps/mockup/src/jenni/scaffold-sync.ts",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "oQgiNlMqYnn7",
+                          "text": "packages/editor/src/section-zoom.ts",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "JXiTzaCSFDrX",
+                          "text": "apps/mockup/src/outline/mirror-registry.ts",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "dXoz7fYvjXCZ",
+                          "text": "apps/mockup/src/jenni/OnThisPageToc.tsx",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1798476937940,
+                  "updatedAt": 1798476937940
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1798476937940,
+              "updatedAt": 1798476937940
+            },
+            {
+              "id": "5DimzBDb3686",
+              "text": "doc-library",
+              "children": [
+                {
+                  "id": "LvlPOqEgQUsE",
+                  "text": "문서별 2단 소스 볼트",
+                  "children": [
+                    {
+                      "id": "hhKLqyozpaa5",
+                      "text": "전체 소스 (PDF · 이미지 · 동영상 · 웹 · 노트 · 아웃라인 · 논문)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "fzcDfWWEUQjl",
+                      "text": "하이라이트 · 클립 (내 밑줄 · AI 발췌 · 코멘트 근거)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "bO0qJeeCuGCG",
+                      "text": "AI 참조 체크박스 · 전체 선택/해제 · 검색 필터",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1798476937940,
+                  "updatedAt": 1798476937940
+                },
+                {
+                  "id": "97lKir87OM0K",
+                  "text": "본문 교차 연동",
+                  "children": [
+                    {
+                      "id": "FWDPi8QJwebT",
+                      "text": "본문 출현 횟수 배지 · 클릭 시 출현 위치 순환 점프",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "SWTKEAnV8qJo",
+                      "text": "호버 시 본문 일치 인용 · 링크 동시 하이라이트",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "C3QPZzF6hT5d",
+                      "text": "본문 인용 클릭 시 라이브러리 항목 동기 강조",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1798476937940,
+                  "updatedAt": 1798476937940
+                },
+                {
+                  "id": "j9NJ1vaZS9og",
+                  "text": "소스 추가 · 관리",
+                  "children": [
+                    {
+                      "id": "UG1YkrNw8IRW",
+                      "text": "볼트 파일 피커 · 웹 URL · 하이라이트 직접 입력",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "uZpsMy1Z9yFk",
+                      "text": "로컬 파일 업로드 · 드래그앤드롭 존",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "Xe68Kk0mSqmc",
+                      "text": "항목 메뉴 (본문 삽입 · 임베드 전환 · 원문 보기 · AI 채팅 첨부 · 삭제)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1798476937940,
+                  "updatedAt": 1798476937940
+                },
+                {
+                  "id": "U5T3gRJ0KC06",
+                  "text": "엔진 · 성능 · 데이터 (유추)",
+                  "children": [
+                    {
+                      "id": "s9uk22Rpdw3B",
+                      "text": "문서 ↔ 소스 · 하이라이트 다대다 관계 테이블 (local-store)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "Aer92Qj1dKp1",
+                      "text": "파일 이동 · 이름 변경 자동 경로 추적 · 깨진 소스 복구",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "HsyS5muPiTNt",
+                      "text": "변경 블록 단위 증분 출현 위치 인덱서",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "sMyQRO2Vcb0l",
+                      "text": "체크된 소스 토큰 예산 집계 · 파싱/색인 백그라운드 트리거",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1798476937940,
+                  "updatedAt": 1798476937940
+                },
+                {
+                  "id": "o5PG5XAgbWDu",
+                  "text": "locales",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1798476937940,
+                  "updatedAt": 1798476937940
+                },
+                {
+                  "id": "p8X2edYiUDGp",
+                  "text": "meta",
+                  "children": [
+                    {
+                      "id": "dYwpfrUYXsND",
+                      "text": "tier : 1",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "o8SQd47nPzvA",
+                      "text": "type : headless + ui",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "18utZjvdU11e",
+                      "text": "status : ",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "pqVWLTgMh3p5",
+                      "text": "외부",
+                      "children": [
+                        {
+                          "id": "XUdlEStGialp",
+                          "text": "저장소",
+                          "children": [
+                            {
+                              "id": "dPeom02MO5za",
+                              "text": "앱 포트 → local-store 경유",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1798476937940,
+                              "updatedAt": 1798476937940
+                            }
+                          ],
+                          "isFolded": true,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "FjgqLixJcEic",
+                      "text": "참조",
+                      "children": [
+                        {
+                          "id": "SoNQ2t3JaBMr",
+                          "text": "apps/mockup/src/jenni/DocLibraryTab.tsx",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "IfOcYMO3ELQH",
+                          "text": "apps/mockup/src/jenni/doc-library-store.ts",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "aNHZ3PnOjsrz",
+                          "text": "packages/editor/src/citation-links.ts",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1798476937940,
+                  "updatedAt": 1798476937940
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1798476937940,
+              "updatedAt": 1798476937940
+            },
+            {
+              "id": "zhhxiQfiJl5a",
+              "text": "slot-notes",
+              "children": [
+                {
+                  "id": "DwFPq0ABh0gO",
+                  "text": "인라인 빈칸 채우기 (Slot Memo)",
+                  "children": [
+                    {
+                      "id": "xF3IAhI6QXRX",
+                      "text": "마크다운 줄 · 아웃라인 불릿 공용 단일 팝오버 (Alt+\\)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "POrscPErZqMK",
+                      "text": "우측 여백 각주 번호 배지 · 연결 문장 하이라이트",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "30p3qE5mWuIp",
+                      "text": "생성 · 재생성 → 본문 회색 Ghost 미리보기",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "NxwVR3GFMFcy",
+                      "text": "초안 리비전 이력 · 완료(Resolve) 아카이브",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1798476937940,
+                  "updatedAt": 1798476937940
+                },
+                {
+                  "id": "LwKMCZvlRRjq",
+                  "text": "멀티모달 인라인 아웃라인 프롬프트",
+                  "children": [
+                    {
+                      "id": "vBwqVz1aD9OR",
+                      "text": "불릿 계층 편집 · 접기 · 크로스 불릿 드래그 선택",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "8e4gdMNqlq5u",
+                      "text": "문장 중간 @ 멘션 · 드래그로 라이브 칩 삽입 (@[label](ref:id))",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "BPOn895rzAwS",
+                      "text": "위키링크 · URL 붙여넣기 시 자동 칩 변환",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "d8jZ2UpuYmMm",
+                      "text": "첨부 썸네일 덱 (이미지 라이트박스 · PDF 1쪽 커버 자동 렌더)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "WUFPEYdNTRUs",
+                      "text": "노트별 소스 포함/제외 체크리스트 · 소스 비활성화 토글",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1798476937940,
+                  "updatedAt": 1798476937940
+                },
+                {
+                  "id": "yWg9yrQifGxa",
+                  "text": "좌측 Notes 탭 · 프롬프트 드로어",
+                  "children": [
+                    {
+                      "id": "jf1X5nwxp0ut",
+                      "text": "문서 Overview 브리프",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "zDAogKvXtgTc",
+                      "text": "구조화 기준 카드 아코디언 (AI 채팅 양방향 업데이트 · AI 배지)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "bS1E08sSEIWH",
+                      "text": "슬롯 목록 ↔ 전체 확대 편집 전환",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "Q3x0YSRIwsnx",
+                      "text": "문서 · 섹션 프롬프트 드로어 (섹션별 소스 바인딩 · 생성)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1798476937940,
+                  "updatedAt": 1798476937940
+                },
+                {
+                  "id": "ZLGITwJybZRu",
+                  "text": "엔진 · 성능 · 데이터 (유추)",
+                  "children": [
+                    {
+                      "id": "GWtzLNsmjIiV",
+                      "text": "문서별 격리 영속 저장소 (local-store)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "YOED27Cxi9xF",
+                      "text": "편집 시 슬롯 줄 위치 자동 재고정 (anchor)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "sz8X1R2xjD9v",
+                      "text": "멀티모달 프롬프트 컴파일러 (불릿 · @ref 실체 · Overview · 토큰 예산)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "obhygviDLZTR",
+                      "text": "PDF 커버 · 이미지 썸네일 Worker/디스크 LRU 캐시",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "zR3qQtFZ184j",
+                      "text": "AI ↔ Notes 양방향 구조화 패치 · 복구 이력",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1798476937940,
+                  "updatedAt": 1798476937940
+                },
+                {
+                  "id": "kaxbmLM1m81l",
+                  "text": "locales",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1798476937940,
+                  "updatedAt": 1798476937940
+                },
+                {
+                  "id": "87JdxXPwBXDv",
+                  "text": "meta",
+                  "children": [
+                    {
+                      "id": "C2q02vPbHEc5",
+                      "text": "tier : 1",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "oGuonUJoYzXi",
+                      "text": "type : headless + ui",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "l8DqFDSjwOEt",
+                      "text": "status : ",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "nDH2ktXB5f3Y",
+                      "text": "외부",
+                      "children": [
+                        {
+                          "id": "7fBFvYd9chNf",
+                          "text": "실행 · 고정",
+                          "children": [
+                            {
+                              "id": "6liuHVY4lDb3",
+                              "text": "앱 포트 → agent-runtime · anchor · local-store 경유",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1798476937940,
+                              "updatedAt": 1798476937940
+                            }
+                          ],
+                          "isFolded": true,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "ub8SjBtJCnt2",
+                      "text": "참조",
+                      "children": [
+                        {
+                          "id": "DuAjHHdg1BJD",
+                          "text": "apps/mockup/src/jenni/SlotMemoOverlay.tsx",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "W8txjyKLn3X9",
+                          "text": "apps/mockup/src/jenni/slot-memo-store.ts",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "lDfmArJ17HtY",
+                          "text": "apps/mockup/src/jenni/JenniNotesTab.tsx",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "Fo5apwTz7L82",
+                          "text": "apps/mockup/src/jenni/DocNotesTab.tsx",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "lHKDTTVzpTFA",
+                          "text": "apps/mockup/src/jenni/doc-notes-store.ts",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "mcB309moW3xh",
+                          "text": "apps/mockup/src/jenni/InlinePromptEditor.tsx",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "jzWi4Ea6Glrs",
+                          "text": "apps/mockup/src/jenni/InlineOutlinePrompt.tsx",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "Qvp3HYBoRfpl",
+                          "text": "apps/mockup/src/jenni/InlineNotePopover.tsx",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "YfVKx0mdR0NB",
+                          "text": "apps/mockup/src/jenni/OutlineInteractiveLayer.tsx",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "O6EolTBthYT1",
+                          "text": "apps/mockup/src/jenni/EditorChrome.tsx",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1798476937940,
+                  "updatedAt": 1798476937940
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1798476937940,
+              "updatedAt": 1798476937940
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1798476937940,
+          "updatedAt": 1798476937940
+        },
+        {
+          "id": "z5In3lfAhGsW",
+          "text": "화면",
+          "children": [
+            {
+              "id": "Y105lUHZy5Vv",
+              "text": "knowledge-graph",
+              "children": [
+                {
+                  "id": "Q3VEj3AX4Nr5",
+                  "text": "화면 · 인터랙션",
+                  "children": [
+                    {
+                      "id": "ImvQMhiyhNqt",
+                      "text": "사이드바 미니 그래프 (접기 · Local/Global · 리셋 · 전체화면 모달)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "dSKHcDipMcR3",
+                      "text": "현재 문서 노드 강조",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "b1wsQuypagZa",
+                      "text": "호버 시 1-hop 이웃 강조 · 나머지 디밍",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "nqdrmDF19zMn",
+                      "text": "노드 드래그 물리 반발 · 휠 줌 · 배경 팬 · 클릭 이동",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "KIOHkXzcBn6i",
+                      "text": "라이트 · 다크 테마 색상 캐시 동기화",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1798476937940,
+                  "updatedAt": 1798476937940
+                },
+                {
+                  "id": "YfT4b6WfHM1M",
+                  "text": "엔진 · 성능 · 데이터 (유추)",
+                  "children": [
+                    {
+                      "id": "R0rTE0k4V2w7",
+                      "text": "링크 변경 기반 증분 인접 리스트 인덱스",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "kcDRGfIrBc6e",
+                      "text": "멀티타입 노드 (문서 · 아웃라인 · 태그 · 인용 · 미생성 링크)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "qdT8xEqgj8O6",
+                      "text": "Web Worker 물리 시뮬레이션 (Barnes-Hut Quadtree O(N log N))",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "qgglwUg35hFr",
+                      "text": "뷰포트 컬링 · 라벨 LOD · 대규모 WebGL 렌더러 폴백",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "trqI2zAXwFPs",
+                      "text": "깊이 · 폴더 · 태그 · 고아 필터 · 커뮤니티 클러스터",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "WBlBUrK10v8h",
+                      "text": "고정 좌표 · 뷰포트 상태 저장 (local-store)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1798476937940,
+                  "updatedAt": 1798476937940
+                },
+                {
+                  "id": "XLUyRoW9OC8P",
+                  "text": "locales",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1798476937940,
+                  "updatedAt": 1798476937940
+                },
+                {
+                  "id": "4aXxrv01wYyd",
+                  "text": "meta",
+                  "children": [
+                    {
+                      "id": "hrA3bsNhfNdN",
+                      "text": "tier : 2",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "tdenhG4Lu1ry",
+                      "text": "type : headless + ui",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "rNtS2wqWHoBF",
+                      "text": "status : ",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "VKF2XkRiPrYw",
+                      "text": "외부",
+                      "children": [
+                        {
+                          "id": "hfkIMCdWK6Xy",
+                          "text": "물리 레이아웃",
+                          "children": [
+                            {
+                              "id": "Ld1erBos14vg",
+                              "text": "d3-force",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1798476937940,
+                              "updatedAt": 1798476937940
+                            }
+                          ],
+                          "isFolded": true,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "SDQhM4pY6CCE",
+                          "text": "대규모 그래프 (선택)",
+                          "children": [
+                            {
+                              "id": "4TvTCzxnUzuc",
+                              "text": "sigma",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1798476937940,
+                              "updatedAt": 1798476937940
+                            },
+                            {
+                              "id": "LohfM4VRAHPj",
+                              "text": "graphology",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1798476937940,
+                              "updatedAt": 1798476937940
+                            },
+                            {
+                              "id": "Cntu6gGpwisJ",
+                              "text": "pixi.js",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1798476937940,
+                              "updatedAt": 1798476937940
+                            }
+                          ],
+                          "isFolded": true,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "GVnpJIia86Em",
+                      "text": "참조",
+                      "children": [
+                        {
+                          "id": "YA5MKvXPwQok",
+                          "text": "apps/mockup/src/jenni/InteractiveGraph.tsx",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "tIqzeXE1myTb",
+                          "text": "apps/mockup/src/jenni/OnThisPageToc.tsx",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1798476937940,
+                  "updatedAt": 1798476937940
+                }
+              ],
+              "isFolded": true,
+              "createdAt": 1798476937940,
+              "updatedAt": 1798476937940
+            },
+            {
+              "id": "gPzyTB00C8Ba",
+              "text": "source-study",
+              "children": [
+                {
+                  "id": "UVL8xGu5oZwW",
+                  "text": "공용 리딩 바 · 내장 웹 리딩",
+                  "children": [
+                    {
+                      "id": "azUAlvg40yGb",
+                      "text": "상단 2단 바 (라이브러리 추가 · AI 요약 · 그림 및 표 · AI 채팅)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "eL9rwQzVisU2",
+                      "text": "페이지 썸네일 · 쪽 이동 · 확대/축소 · 맞춤 · 양면 · 다크 적응",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "RKF19af5LAOF",
+                      "text": "문서 내 검색 (Ctrl+F · CSS Custom Highlight · 대소문자)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "kgBP4C6oqdgx",
+                      "text": "내장 웹 뷰어 (주소창 · 앞/뒤 히스토리 · URL AI 컨텍스트 첨부)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1798476937940,
+                  "updatedAt": 1798476937940
+                },
+                {
+                  "id": "JqvwKV67xF3o",
+                  "text": "시각 영역 캡처 (선택 항목 설명)",
+                  "children": [
+                    {
+                      "id": "blOh8Ad67wr0",
+                      "text": "PDF 캔버스 · HTML 페이지 사각형 드래그 PNG 크롭",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "JVIcrqhABjSH",
+                      "text": "겹치는 텍스트 레이어 동시 추출",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "HG7taDSKAeKF",
+                      "text": "멀티모달 이미지+텍스트 AI 채팅 첨부 (Esc 취소)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "HCeAw3cr8TGq",
+                      "text": "텍스트 드래그 플로팅 \"AI 채팅에 추가\" (Ctrl+L)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1798476937940,
+                  "updatedAt": 1798476937940
+                },
+                {
+                  "id": "NrZS7EaU4Ycl",
+                  "text": "출처 AI 요약 · 그림 및 표",
+                  "children": [
+                    {
+                      "id": "VbcizRyTOAfV",
+                      "text": "헤드라인 · 핵심 불릿 · 섹션 요약 · 그림/표 목록",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "c5pwuyLvRh3G",
+                      "text": "항목 클릭 시 원문 페이지 · 패시지 펄스 하이라이트 점프",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "eU4qrrpcy9ow",
+                      "text": "항목 호버 도구 (하단 질문창 인용 첨부 · 내 글에 인용 삽입)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "DczbInbSHhV9",
+                      "text": "하단 출처 질문창 (전송 시 채팅 전환 · 기존 입력/스크롤 유지)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1798476937940,
+                  "updatedAt": 1798476937940
+                },
+                {
+                  "id": "V9wDiWML7wEz",
+                  "text": "리딩 레이아웃 오케스트레이션",
+                  "children": [
+                    {
+                      "id": "DECC1FrcG0Gn",
+                      "text": "출처 분할 열기 시 좌측 탐색기 자동 접힘 (내부 스캐폴드 유지)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "TJJCaT5UEz4w",
+                      "text": "마지막 출처 닫을 때 접힌 사이드바 자동 원복",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "L9k5CHzWL6pv",
+                      "text": "분할 폭 변화 시 작성 줄 Y좌표 스크롤 보정",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "KtNpBkfqWFim",
+                      "text": "코멘트 · 인용 진입 출처 원위치 복귀 배너",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1798476937940,
+                  "updatedAt": 1798476937940
+                },
+                {
+                  "id": "iryV8QAlj3yh",
+                  "text": "엔진 · 성능 · 데이터 (유추)",
+                  "children": [
+                    {
+                      "id": "YZhv4OElmytH",
+                      "text": "레이아웃 분석 + LLM 구조화 요약 (page + bbox/passageId 근거 바인딩)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "yvt1mto39HSP",
+                      "text": "파일 해시 기반 요약 · 도표 인덱스 캐시 (local-store)",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "mhAOP4KEL8Jq",
+                      "text": "스캔본 PDF 대응 OCR · 멀티모달 비전 폴백",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "ziDSwmXYAv8O",
+                      "text": "OffscreenCanvas 고DPI 크롭 · 압축 · 메모리 해제",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "4n9I9qvdKdiY",
+                      "text": "Electron WebContentsView 기반 X-Frame-Options 무제한 웹 리딩 · 캡처",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "yfAkKQ1jnhpE",
+                      "text": "대용량 PDF 검색 워커화 · 썸네일 지연 가상화",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1798476937940,
+                  "updatedAt": 1798476937940
+                },
+                {
+                  "id": "bKoTRK43rWXK",
+                  "text": "locales",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1798476937940,
+                  "updatedAt": 1798476937940
+                },
+                {
+                  "id": "8ouEQi9kBv0w",
+                  "text": "meta",
+                  "children": [
+                    {
+                      "id": "zXbwSgrhSLwY",
+                      "text": "tier : 1",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "wIeA5JbDYmgG",
+                      "text": "type : registry + headless + ui",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "06mf6uFyIa6Z",
+                      "text": "status : ",
+                      "children": [],
+                      "isFolded": false,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "ihAJFZZ9Dz23",
+                      "text": "외부",
+                      "children": [
+                        {
+                          "id": "Yv7omwRh1x07",
+                          "text": "파일 렌더링 위임",
+                          "children": [
+                            {
+                              "id": "EpCFsZfYmNz4",
+                              "text": "기존 renderer 패키지 사용 (중복 금지)",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1798476937940,
+                              "updatedAt": 1798476937940
+                            }
+                          ],
+                          "isFolded": true,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "83gCQb4EmVAW",
+                          "text": "영역 캡처 · 웹 리딩",
+                          "children": [
+                            {
+                              "id": "qNl50rt4d7iq",
+                              "text": "OffscreenCanvas",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1798476937940,
+                              "updatedAt": 1798476937940
+                            },
+                            {
+                              "id": "ufyNNVHuwWDe",
+                              "text": "Electron webContents.capturePage()",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1798476937940,
+                              "updatedAt": 1798476937940
+                            },
+                            {
+                              "id": "GGzsnRIBtVwa",
+                              "text": "Electron WebContentsView",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1798476937940,
+                              "updatedAt": 1798476937940
+                            }
+                          ],
+                          "isFolded": true,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "J5t8UBO2rvuG",
+                          "text": "검색 하이라이트",
+                          "children": [
+                            {
+                              "id": "qtEWEHDFvUCQ",
+                              "text": "CSS Custom Highlight API",
+                              "children": [],
+                              "isFolded": false,
+                              "createdAt": 1798476937940,
+                              "updatedAt": 1798476937940
+                            }
+                          ],
+                          "isFolded": true,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    },
+                    {
+                      "id": "0QjoQbIsxCTV",
+                      "text": "참조",
+                      "children": [
+                        {
+                          "id": "aGG2h1PE5ztg",
+                          "text": "apps/mockup/src/jenni/PdfAiOverlay.tsx",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "g0YoRwacGQUX",
+                          "text": "apps/mockup/src/jenni/PdfSourceLeaf.tsx",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "94VYovlix7AX",
+                          "text": "apps/mockup/src/jenni/ReaderBars.tsx",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "HHzEbEc7gjUu",
+                          "text": "apps/mockup/src/jenni/ReaderFindBar.tsx",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "8BoUSj56o4Bs",
+                          "text": "apps/mockup/src/jenni/SourceReaderPanel.tsx",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "xGNkfgYn3MtD",
+                          "text": "apps/mockup/src/jenni/SourceSummaryPane.tsx",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "mw35hZC2ByK0",
+                          "text": "apps/mockup/src/jenni/source-summary.ts",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "ZOQR2Pgfjgta",
+                          "text": "apps/mockup/src/jenni/pdf-summary.ts",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "V5gddPEUZDKv",
+                          "text": "apps/mockup/src/jenni/render-page.ts",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "jzpHzjIyO0Yp",
+                          "text": "apps/mockup/src/jenni/WebViewerLeaf.tsx",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        },
+                        {
+                          "id": "9KRP1pC74g37",
+                          "text": "apps/mockup/src/jenni/store.ts",
+                          "children": [],
+                          "isFolded": false,
+                          "createdAt": 1798476937940,
+                          "updatedAt": 1798476937940
+                        }
+                      ],
+                      "isFolded": true,
+                      "createdAt": 1798476937940,
+                      "updatedAt": 1798476937940
+                    }
+                  ],
+                  "isFolded": true,
+                  "createdAt": 1798476937940,
+                  "updatedAt": 1798476937940
+                }
+              ],
+              "isFolded": true,
+              "createdAt": 1798476937940,
+              "updatedAt": 1798476937940
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1798476937940,
+          "updatedAt": 1798476937940
+        }
+      ],
+      "isFolded": false,
+      "createdAt": 1798476937940,
+      "updatedAt": 1798476937940
+    }
+  ],
+  "defaultView": "bullets",
+  "createdAt": 1798474833069,
+  "updatedAt": 1798477353384
+}

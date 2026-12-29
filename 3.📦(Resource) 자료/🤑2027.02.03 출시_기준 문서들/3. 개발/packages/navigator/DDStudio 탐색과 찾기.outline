@@ -83,6 +83,26 @@
               "updatedAt": 1798000252313
             },
             {
+              "id": "aG7UOnZHCmRO",
+              "text": "core/marks : 항목의 색 · 글자 · 설명, 위 폴더에 점 붙이기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "d77WcJWrmclh",
+              "text": "core/queryStore : 찾는 말과 결과의 상태",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
               "id": "OEoPOVIHQu5d",
               "text": "adapters/files : filesystem을 트리 · 파일 열기 · 본문 검색에 연결",
               "children": [],
@@ -207,23 +227,23 @@
             },
             {
               "id": "AHNcGeviTNEt",
-              "text": "통과한 검사 (2026-12-23) : 테스트 41개 · typecheck · lint",
+              "text": "통과한 검사 (2026-12-29) : 시험 42개",
               "children": [],
               "isFolded": false,
               "nodeType": "bullet",
               "isCompleted": false,
               "createdAt": 1798000252313,
-              "updatedAt": 1798000252313
+              "updatedAt": 1798477347347
             },
             {
               "id": "1wgMFPd38wpB",
-              "text": "남은 일 : 큰 폴더를 위한 색인 검색 엔진 (지금은 파일을 차례로 읽음)",
+              "text": "큰 폴더의 색인 검색 : search-index 패키지가 맡고 앱이 SearchProvider로 이음. files 어댑터의 본문 검색은 파일을 차례로 읽음",
               "children": [],
               "isFolded": false,
               "nodeType": "bullet",
               "isCompleted": false,
               "createdAt": 1798000252313,
-              "updatedAt": 1798000252313
+              "updatedAt": 1798477347347
             }
           ],
           "isFolded": false,
@@ -231,6 +251,323 @@
           "isCompleted": false,
           "createdAt": 1798000252313,
           "updatedAt": 1798000252313
+        },
+        {
+          "id": "sz6qoS9bLgEy",
+          "text": "6. 지금 코드 (main 기준, 2026-12-29)",
+          "children": [
+            {
+              "id": "ed3EuB24Jlh1",
+              "text": "출구 : `navigator` · `navigator/react` · `navigator/files` · `navigator/testkit`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "fzhT4OM0fsEZ",
+              "text": "앱에서 쓰는 곳 : `apps/desktop/src/workbench/contrib/files` (탐색기) · `quickaccess` (팔레트) · `search` (찾기) · `sessions/contrib/contextSources`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "iloO35ufPhY3",
+              "text": "쓰는 패키지 (dependencies)",
+              "children": [
+                {
+                  "id": "Tz4uvrdVPQkb",
+                  "text": "@base-ui/react (1.10.0, MIT)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "iIMwjb2YAiHg",
+                  "text": "@headless-tree/core (1.8.1, MIT)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "JxY8yA4YRMF2",
+                  "text": "@headless-tree/react (1.8.1, MIT)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "n9HXhcfZ6JbU",
+                  "text": "@tanstack/react-virtual (3.15.4, MIT)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "Cs3fZIPIqhg6",
+                  "text": "design-kit (workspace:*)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "UtunHA2fq2RY",
+                  "text": "lucide-react (1.95.0, ISC) — 아이콘",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "m3Kk7vmoa5KQ",
+              "text": "파일 (`src/`)",
+              "children": [
+                {
+                  "id": "zABJ7dhS5l0Y",
+                  "text": "`adapters/`",
+                  "children": [
+                    {
+                      "id": "AurgravExkmW",
+                      "text": "`files.ts` : `moveIds` · `createFileTreeProvider` · `createFileOpenProvider` · `createFileSearchProvider`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "ui2VtT8YHhGp",
+                  "text": "`core/`",
+                  "children": [
+                    {
+                      "id": "2XPMKH38c1lS",
+                      "text": "`errors.ts` : `messageOf`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "z28HGdMeDxMX",
+                      "text": "`marks.ts` : `markFolders`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "99InrItd5ukG",
+                      "text": "`match.ts` : `highlightLabel` · `rankItems` · `createListProvider` · `findInText`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "SnJsicXZ7JnB",
+                      "text": "`queryStore.ts` : `createQueryStore`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "y2kRSLXAhvoo",
+                      "text": "`treeStore.ts` : `createTreeStore`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "Dh1uZBl9isJO",
+                      "text": "`types.ts` : `TreeItem` · `IdMap` · `TreeProvider` · `PaletteItem` · `PaletteProvider` · `TextRange` · `SearchQuery` · `SearchMatch` · `SearchGroup` · `SearchResult` · `SearchProvider`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "VmhmCkJ9ZOcY",
+                  "text": "`testkit/`",
+                  "children": [
+                    {
+                      "id": "RZi5VHps5m6j",
+                      "text": "`index.ts` : `createMemoryTreeProvider` · `findTreeProviderProblems`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "t2nh8uo2rz91",
+                  "text": "`ui/`",
+                  "children": [
+                    {
+                      "id": "wAOnwBVy9VVZ",
+                      "text": "`Highlight.tsx` : `Highlight`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "vw4vt3fzGrh3",
+                      "text": "`Palette.tsx` : `Palette`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "qWP5I4co5Nnw",
+                      "text": "`SearchView.tsx` : `SearchView`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "10MT2xZroeRx",
+                      "text": "`TreeView.tsx` : `TreeView`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "FqlS8qNUMGMU",
+                      "text": "`messages.ts` : `messagesFor`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "A4nL730QL1tC",
+                  "text": "`files.ts` : 출구",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "TYgnfRlJpdtF",
+                  "text": "`index.ts` : 출구",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "MBDU4cjh2sh6",
+                  "text": "`react.ts` : 출구",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1798477347347,
+          "updatedAt": 1798477347347
         }
       ],
       "isFolded": false,
@@ -239,5 +576,6 @@
       "createdAt": 1798000252313,
       "updatedAt": 1798000252313
     }
-  ]
+  ],
+  "updatedAt": null
 }

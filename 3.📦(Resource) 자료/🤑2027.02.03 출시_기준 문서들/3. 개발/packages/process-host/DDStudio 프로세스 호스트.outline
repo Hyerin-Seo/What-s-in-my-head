@@ -512,13 +512,13 @@
             },
             {
               "id": "0BRHuz3Q7fG8",
-              "text": "통과한 검사 (2026-12-23) : 테스트 68개 · typecheck · lint · 스토리북 화면 확인",
+              "text": "통과한 검사 (2026-12-29) : 시험 68개 (사고 대응 19 · 패키지 28 포함)",
               "children": [],
               "isFolded": false,
               "nodeType": "bullet",
               "isCompleted": false,
               "createdAt": 1797959257432,
-              "updatedAt": 1798022871096
+              "updatedAt": 1798477347347
             },
             {
               "id": "O3EjzTKZF0ho",
@@ -532,13 +532,23 @@
             },
             {
               "id": "KMUaoRDBYAwe",
-              "text": "남은 것 : 앱(apps/desktop) 연결, macOS · Linux에서 딸린 프로그램 정리 확인",
+              "text": "앱에 이음 : 에이전트는 프로세스 하나(createProcessHost), 문서 읽기와 웹 글 뽑기는 풀(createProcessPool). 남은 것 : macOS · Linux에서 딸린 프로그램 정리 확인",
               "children": [],
               "isFolded": false,
               "nodeType": "bullet",
               "isCompleted": false,
               "createdAt": 1798019604559,
-              "updatedAt": 1798019604559
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "TC3SYNybHOdc",
+              "text": "스토리북 22쪽 (5178)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
             }
           ],
           "isFolded": false,
@@ -546,6 +556,331 @@
           "isCompleted": false,
           "createdAt": 1797959257432,
           "updatedAt": 1798019604559
+        },
+        {
+          "id": "BtwUtk2gbZFm",
+          "text": "7. 지금 코드 (main 기준, 2026-12-29)",
+          "children": [
+            {
+              "id": "wSSlnW6ucxJT",
+              "text": "출구 : `process-host` · `process-host/node` · `process-host/electron` · `process-host/worker`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "9yJGaJVpe7te",
+              "text": "앱에서 쓰는 곳 : `apps/desktop/src/platform/agentHost` (에이전트) · `documentReader` · `webContentExtractor` (일꾼 2개씩) · `utilityProcess` · `ipc`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "3fXMYdmxW5h3",
+              "text": "쓰는 패키지 (dependencies)",
+              "children": [
+                {
+                  "id": "9e8ahSep35O7",
+                  "text": "execa (10.2.1, MIT)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "5evngpyPsOW9",
+                  "text": "pidtree (1.0.0, MIT)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "IJizPMuaA2NC",
+                  "text": "pidusage (4.1.1, MIT)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "ZXX6fS6sx6D3",
+                  "text": "piscina (5.4.0, MIT)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "bNcjF7lgaQeu",
+                  "text": "vscode-jsonrpc (10.0.2, MIT)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "vUCRrwAhuZ9s",
+              "text": "파일 (`src/`)",
+              "children": [
+                {
+                  "id": "DrtGUF9fhlmM",
+                  "text": "`adapter/`",
+                  "children": [
+                    {
+                      "id": "YkZPqF8bbxJL",
+                      "text": "`command.ts` : `findCommand` · `runCommand`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "MLeaShdywCGs",
+                      "text": "`electronProcess.ts` : `electronProcess`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "hCt5L7EgcZjM",
+                      "text": "`inspectTree.ts` : `inspectTree`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "RzgfSCaS4TKp",
+                      "text": "`killTree.ts` : `killTree`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "oqXSWQwx8qfo",
+                      "text": "`nodeProcess.ts` : `nodeProcess`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "93Zx8kwQHfGe",
+                      "text": "`output.ts` : `readOutput`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "OFQdn69Q2ayJ",
+                      "text": "`portShim.ts` : `toNodePort`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "UW2hpevCt7LD",
+                      "text": "`rpcLink.ts` : `createRpcLink`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "49bWSrRlhXfE",
+                      "text": "`threadPool.ts` : `createThreadPool`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "d9b7aUoOsWym",
+                  "text": "`core/`",
+                  "children": [
+                    {
+                      "id": "rHoewSUVBOkI",
+                      "text": "`errors.ts` : `ProcessHostError`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "XXjWX34FRtyo",
+                      "text": "`outputTail.ts` : `createOutputTail`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "9YCEIq13FLjT",
+                      "text": "`processHost.ts` : `createProcessHost`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "iZbgp0tpAg8h",
+                      "text": "`processPool.ts` : `createProcessPool`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "eBAWsGeczKJx",
+                      "text": "`protocol.ts` : `PING` · `SHUTDOWN` · `PORT_HANDSHAKE` · `PROGRESS`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "w3N9Jy885OLx",
+                      "text": "`restartPolicy.ts` : `DEFAULT_RESTART` · `nextRestartDelay`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "eKG6gCfgbi0U",
+                      "text": "`types.ts` : `ProcessState` · `ExitInfo` · `OutputLine` · `TraceEntry` · `ProcessLink` · `Launcher` · `RestartPolicy` · `ProcessHostOptions` · `ProcessStatus` · `RequestOptions` · `ProcessHost` · `ProcessPoolOptions` · `PoolStatus` · `ProcessPool`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "tJXmoppbishC",
+                  "text": "`electron.ts` : 출구",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "ZItMJIbxiOqo",
+                  "text": "`index.ts` : 출구",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "qprG4QIncgrT",
+                  "text": "`node.ts` : 출구",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "Aab0OQIxxLYp",
+                  "text": "`worker.ts` : `serveProcess`",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1798477347347,
+          "updatedAt": 1798477347347
         }
       ],
       "isFolded": false,
@@ -554,5 +889,6 @@
       "createdAt": 1797957159246,
       "updatedAt": 1797957159246
     }
-  ]
+  ],
+  "updatedAt": null
 }

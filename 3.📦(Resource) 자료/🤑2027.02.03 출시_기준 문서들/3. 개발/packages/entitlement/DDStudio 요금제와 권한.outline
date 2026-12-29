@@ -1,0 +1,625 @@
+{
+  "version": "1.0.0",
+  "id": "qZyKeSNyO7ab",
+  "title": "DDStudio 요금제와 권한",
+  "rootNodes": [
+    {
+      "id": "vUzEq8gkHj7i",
+      "text": "DDStudio 요금제와 권한 (entitlement — type: registry)",
+      "children": [
+        {
+          "id": "f65ihhltqvgA",
+          "text": "1. 설계 원칙과 경계",
+          "children": [
+            {
+              "id": "BNzSKEV2FD3T",
+              "text": "역할 경계 : 요금제로 무엇이 되는지 답하기만. 막는 일은 그 기능을 맡은 쪽이 함",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "ig0dVj4uPAW1",
+              "text": "누가 로그인했는지와 요금표의 내용은 앱이 넣어 줌. 코드는 요금제 이름이 아니라 기능 이름표를 물음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "BmcHQh9lgAbG",
+              "text": "registry 규약 : contract → core(판정) → providers(fixed · signed, 서로 모름) → testkit",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "L8Et3Jino8o5",
+              "text": "적지 않은 이름표는 바로 위를 따름 : ai.source.analyze → ai.source → ai",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "QundqupGpVCy",
+              "text": "모르면 막음 : 목록에 없는 이름 · 모르는 요금제 · 아직 받지 못한 권한",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "Gv1Ynkj2griW",
+              "text": "팀 규칙은 좁히기만 함. 여는 칸이 없음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "ojeSWNT9n4py",
+              "text": "요금제가 내려가도 있던 것은 두고, 더하는 것만 막음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1798477313570,
+          "updatedAt": 1798477313570
+        },
+        {
+          "id": "fqcYjtQXIvit",
+          "text": "2. 설치할 패키지 목록",
+          "children": [
+            {
+              "id": "6BTvtEUO6E3u",
+              "text": "1단계 (선택 확정)",
+              "children": [
+                {
+                  "id": "3NWu0h76oovG",
+                  "text": "jose (6.3.1, MIT) — 권한 증서의 서명 확인",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "hGgqOzJc7tmi",
+                  "text": "zod (4.6.7, MIT) — 모양 확인",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "LFajOnUpMdle",
+              "text": "개발 · 검증 도구 (devDependencies)",
+              "children": [
+                {
+                  "id": "f73HLYm0bacC",
+                  "text": "필수 : typescript, vitest, eslint, eslint-plugin-boundaries, typescript-eslint, @types/node",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "QmiD1mapqEIi",
+                  "text": "dev:page · 화면 테스트 : vite, @vitejs/plugin-react, react, react-dom, playwright, @vitest/browser-playwright, dev-book · design-kit (workspace:*)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1798477313570,
+          "updatedAt": 1798477313570
+        },
+        {
+          "id": "9ECHRTYEfAbI",
+          "text": "3. 코어 기능 (src)",
+          "children": [
+            {
+              "id": "92O6MOKPcMpg",
+              "text": "contract/catalog : 요금표 (기능 이름표 · 개수 제한 · 요금제)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "gSLCOs5NJSuL",
+              "text": "core/entitlements : check(되는지) · checkLimit(하나 더 두어도 되는지) · maxOf(몇 개까지) · setSubject · refresh",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "uTNoCtBS627U",
+              "text": "core/resolve · limits · narrow : 이름표 거슬러 오르기 · 개수 판정 · 팀 규칙으로 좁히기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "CJyJCQVPbOP5",
+              "text": "core/lease : 인터넷이 없을 때 쓰는 기한과 봐주는 시간 (기본 이레). 시계를 되돌리면 믿지 않음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "WyhuFNCHoXLW",
+              "text": "providers/fixed : 정해 둔 요금제",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "V1TlRITJgxcr",
+              "text": "providers/signed : 서버가 서명한 증서. 증서 모양은 임시",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "qdUz64OWQ0QU",
+              "text": "testkit : 요금제를 알아 오는 새 방식이 지켜야 할 시험",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1798477313570,
+          "updatedAt": 1798477313570
+        },
+        {
+          "id": "ujVnfnvUfi2A",
+          "text": "4. 테스트 자동화",
+          "children": [
+            {
+              "id": "DwOyXfTZPjQE",
+              "text": "Node : 요금제마다의 판정 · 기한과 가짜 증서 · 경계 규칙",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "EUwOZQkRvhf1",
+              "text": "Chromium : 스토리북의 시험을 그대로 실행",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1798477313570,
+          "updatedAt": 1798477313570
+        },
+        {
+          "id": "RCqJ2iIQiRVb",
+          "text": "5. Storybook (dev:page)",
+          "children": [
+            {
+              "id": "DyUlwVHMG618",
+              "text": "요금제마다 열리는 기능 · 볼트 수 · 연결할 수 있는 AI · 기능 하나만 떼어 제한하기 · 요금제를 낮췄을 때 · 팀 규칙으로 좁히기 · 인터넷이 없을 때와 가짜 증서",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "FWKvClX5GSTH",
+              "text": "전체 7쪽 (5192)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1798477313570,
+          "updatedAt": 1798477313570
+        },
+        {
+          "id": "KtZUEBhVvinL",
+          "text": "6. 구현 결과",
+          "children": [
+            {
+              "id": "ZmoIFDpz0VJT",
+              "text": "코드 : packages/entitlement/ · 사용법은 README.md",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "XR8oplIzBrb9",
+              "text": "통과한 검사 (2026-12-29) : 시험 51개",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "2xivNdo9eW6b",
+              "text": "남은 일 : 앱에 잇기 · 서버의 증서 모양에 맞추기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "B7B3bS7ShZMY",
+              "text": "주의 : 앱을 뜯어고치는 것은 막지 못함. 돈이 드는 일은 서버가 한 번 더 봐야 함",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1798477313570,
+          "updatedAt": 1798477313570
+        },
+        {
+          "id": "OcuC6cqFRWiw",
+          "text": "7. 지금 코드 (main 기준, 2026-12-29)",
+          "children": [
+            {
+              "id": "ELxtr5KBTJVv",
+              "text": "출구 : `entitlement` · `entitlement/providers/fixed` · `entitlement/providers/signed` · `entitlement/testkit`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "5DDP3zERIbNg",
+              "text": "앱에서 쓰는 곳 : 아직 잇지 않음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "f1SUZ7L0120t",
+              "text": "쓰는 패키지 (dependencies)",
+              "children": [
+                {
+                  "id": "KU4n55qXcTgl",
+                  "text": "jose (6.3.1, MIT) — 권한 증서의 서명 확인",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "Yh1kLYUBItHq",
+                  "text": "zod (4.6.7, MIT) — 모양 확인",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "UtU4uGiA0SDv",
+              "text": "파일 (`src/`)",
+              "children": [
+                {
+                  "id": "mS7eNkyGxeO1",
+                  "text": "`contract/`",
+                  "children": [
+                    {
+                      "id": "bTL761CJkDul",
+                      "text": "`catalog.ts` : `Plan` · `Catalog` · `defineCatalog`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477313570,
+                      "updatedAt": 1798477313570
+                    },
+                    {
+                      "id": "rPNxbra2dLwZ",
+                      "text": "`decision.ts` : `ALLOWED` · `deny`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477313570,
+                      "updatedAt": 1798477313570
+                    },
+                    {
+                      "id": "ENGNzRfpVp5o",
+                      "text": "`provider.ts` : `isSameSubject` · `Policy` · `Grant`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477313570,
+                      "updatedAt": 1798477313570
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "neDF8y0tY6aO",
+                  "text": "`core/`",
+                  "children": [
+                    {
+                      "id": "D86UQwLThjEQ",
+                      "text": "`entitlements.ts` : `createEntitlements`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477313570,
+                      "updatedAt": 1798477313570
+                    },
+                    {
+                      "id": "2nn97ivTbixT",
+                      "text": "`lease.ts` : `leaseOf`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477313570,
+                      "updatedAt": 1798477313570
+                    },
+                    {
+                      "id": "q7eCw1ayRFD4",
+                      "text": "`limits.ts` : `decideLimit` · `effectiveMax`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477313570,
+                      "updatedAt": 1798477313570
+                    },
+                    {
+                      "id": "RCFwnXlXkDkM",
+                      "text": "`narrow.ts` : `isDenied` · `policyMax`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477313570,
+                      "updatedAt": 1798477313570
+                    },
+                    {
+                      "id": "p0mdj2gClYiw",
+                      "text": "`resolve.ts` : `lineage` · `hasFeature` · `maxOf` · `lowestPlan`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477313570,
+                      "updatedAt": 1798477313570
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "EkzIFOntIn5F",
+                  "text": "`providers/`",
+                  "children": [
+                    {
+                      "id": "9wYxYJTrNDzc",
+                      "text": "`fixed/`",
+                      "children": [
+                        {
+                          "id": "A3XgEB1EJ9CG",
+                          "text": "`index.ts` : `createFixedProvider`",
+                          "children": [],
+                          "isFolded": false,
+                          "nodeType": "bullet",
+                          "isCompleted": false,
+                          "createdAt": 1798477313570,
+                          "updatedAt": 1798477313570
+                        }
+                      ],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477313570,
+                      "updatedAt": 1798477313570
+                    },
+                    {
+                      "id": "GU1F8OM67POt",
+                      "text": "`signed/`",
+                      "children": [
+                        {
+                          "id": "uUZAKF32UgCh",
+                          "text": "`index.ts` : `createSignedProvider`",
+                          "children": [],
+                          "isFolded": false,
+                          "nodeType": "bullet",
+                          "isCompleted": false,
+                          "createdAt": 1798477313570,
+                          "updatedAt": 1798477313570
+                        }
+                      ],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477313570,
+                      "updatedAt": 1798477313570
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "OwgBswFOpfea",
+                  "text": "`testkit/`",
+                  "children": [
+                    {
+                      "id": "usfMoKiQTG7e",
+                      "text": "`index.ts` : `providerCases`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477313570,
+                      "updatedAt": 1798477313570
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "taZMPT9jltL3",
+                  "text": "`index.ts` : 출구",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1798477313570,
+          "updatedAt": 1798477313570
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "bullet",
+      "isCompleted": false,
+      "createdAt": 1798477313570,
+      "updatedAt": 1798477313570
+    }
+  ]
+}

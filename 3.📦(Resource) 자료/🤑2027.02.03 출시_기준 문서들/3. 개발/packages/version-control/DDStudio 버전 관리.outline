@@ -583,7 +583,7 @@
         },
         {
           "id": "H0tnJY4dhiDf",
-          "text": "4. 표준 계약 & 직접 구현할 모듈 목록 (src/index.ts · core · adapter)",
+          "text": "4. 표준 계약과 모듈 목록 (2026-12-29 지금 코드로 고침)",
           "children": [
             {
               "id": "sZthxa8zrwOE",
@@ -591,13 +591,13 @@
               "children": [
                 {
                   "id": "JyhJMHcf1Tb1",
-                  "text": "createVersionControl(host) : 체크포인트 생성·조회·복원, 다층 Diff 계산, 3-Way 병합, Annotation 사이드카 조회 API 공개",
+                  "text": "createVersionControl(storage, { formats }) : 체크포인트 저장 · 복원, 견주기, 병합, 반영, 바뀐 파일 추적. 파일은 WorkspaceHost로 읽고 씀",
                   "children": [],
                   "isFolded": false,
                   "nodeType": "bullet",
                   "isCompleted": false,
                   "createdAt": 1797956132434,
-                  "updatedAt": 1797956132434
+                  "updatedAt": 1798477347347
                 }
               ],
               "isFolded": false,
@@ -608,183 +608,173 @@
             },
             {
               "id": "5IXL5QOhELi8",
-              "text": "표준 Diff 결과 모델 (DiffResult 공용 타입)",
+              "text": "공통 모양 (contract/types.ts)",
               "children": [
                 {
-                  "id": "xGUnGCOfjCrM",
-                  "text": "kind 분류 : workspace | text | outline | properties | table | json | binary | conflict",
+                  "id": "SjkTFbcenmpp",
+                  "text": "ReviewChange : 바뀐 곳 하나. 어떤 형식이든 이 모양으로 말함",
                   "children": [],
                   "isFolded": false,
                   "nodeType": "bullet",
                   "isCompleted": false,
-                  "createdAt": 1797956132434,
-                  "updatedAt": 1797956132434
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
                 },
                 {
-                  "id": "9PAAKLrM6zkp",
-                  "text": "요약 지표(DiffStats) : filesAdded/Modified/Deleted/Moved, linesAdded/Removed, blocksMoved, brokenLinks",
+                  "id": "jyBotGGw1sdS",
+                  "text": "FileReview : 파일 하나를 견준 결과",
                   "children": [],
                   "isFolded": false,
                   "nodeType": "bullet",
                   "isCompleted": false,
-                  "createdAt": 1797956132434,
-                  "updatedAt": 1797956132434
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
                 },
                 {
-                  "id": "5Dzz7Mab2ZuS",
-                  "text": "AnnotationSidecar : { hunks/nodeIds → authorType(human|agent), agentRunId?, reason?, timestamp }",
+                  "id": "I0PyvK1wJhTf",
+                  "text": "FileOperation : 파일에 할 일",
                   "children": [],
                   "isFolded": false,
                   "nodeType": "bullet",
                   "isCompleted": false,
-                  "createdAt": 1797956132434,
-                  "updatedAt": 1797956132434
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "uq2SCn03roJi",
+                  "text": "Checkpoint · Annotation : 저장한 시점과 누가 왜 고쳤는지",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
                 }
               ],
               "isFolded": false,
               "nodeType": "bullet",
               "isCompleted": false,
               "createdAt": 1797956132434,
-              "updatedAt": 1797956132434
+              "updatedAt": 1798477347347
             },
             {
               "id": "OcPeZC8mzp5o",
-              "text": "src/core/ (순수 도메인 로직 — 외부 라이브러리 직접 호출 금지)",
+              "text": "흐름 (형식을 모름)",
               "children": [
                 {
-                  "id": "l6icaRc60JRQ",
-                  "text": "checkpointPlanner.ts : 변경된 상대 경로만 해시 비교해 증분 체크포인트 매니페스트 구성 (중복 콘텐츠 저장 방지)",
+                  "id": "n867tGT6FRkB",
+                  "text": "contract/ : 주고받는 모양 (FormatHandler · ReviewChange · FileOperation)",
                   "children": [],
                   "isFolded": false,
                   "nodeType": "bullet",
                   "isCompleted": false,
-                  "createdAt": 1797956132434,
-                  "updatedAt": 1797956132434
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
                 },
                 {
-                  "id": "nqJioLqnA8k8",
-                  "text": "renameDetector.ts : 삭제+생성 파일 간 콘텐츠 해시/유사도를 비교해 Rename / Move 자동 판별",
+                  "id": "IcBAI8hJZZy8",
+                  "text": "review/ : 형식 고르기(registry) · 파일 견주기(fileReview) · 수락과 거절(reviewSession) · 폴더 견주기(workspaceDiff) · 링크 확인(links)",
                   "children": [],
                   "isFolded": false,
                   "nodeType": "bullet",
                   "isCompleted": false,
-                  "createdAt": 1797956132434,
-                  "updatedAt": 1797956132434
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
                 },
                 {
-                  "id": "jCHt0TYAlWu7",
-                  "text": "workspaceDiff.ts : 두 매니페스트(A↔B) 간 폴더/파일 트리 Diff 및 폴더별 건수 Rollup 계산",
+                  "id": "QqCi6xNi6ByS",
+                  "text": "apply/ : 할 일 반영(operations) · 합치기(merge) · 충돌(conflicts)",
                   "children": [],
                   "isFolded": false,
                   "nodeType": "bullet",
                   "isCompleted": false,
-                  "createdAt": 1797956132434,
-                  "updatedAt": 1797956132434
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
                 },
                 {
-                  "id": "IOirURY0mmBE",
-                  "text": "outlineDiff.ts : .outline JSON(12자 ID 기반) 전용 노드 이동·부모변경·체크토글·텍스트 수정 Diff",
+                  "id": "TdWnNkR1MKNF",
+                  "text": "checkpoints/ : 저장과 복원(checkpoints) · 바뀐 파일만 읽기(workspaceIndex) · 기준 시점에서 달라진 파일 추적(changeTracker)",
                   "children": [],
                   "isFolded": false,
                   "nodeType": "bullet",
                   "isCompleted": false,
-                  "createdAt": 1797956132434,
-                  "updatedAt": 1797956132434
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
                 },
                 {
-                  "id": "RZwpvxX6Y7oo",
-                  "text": "frontmatterDiff.ts & markdownBlockDiff.ts : YAML 속성 테이블 Diff 및 블록 순서/속성 변화 분류",
+                  "id": "oE3Mu75nKL6N",
+                  "text": "lib/ : 경로 · 순서 · 닮은 정도 · JSON 읽기 · 나란히 하기",
                   "children": [],
                   "isFolded": false,
                   "nodeType": "bullet",
                   "isCompleted": false,
-                  "createdAt": 1797956132434,
-                  "updatedAt": 1797956132434
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
                 },
                 {
-                  "id": "J5nH5I6LiK74",
-                  "text": "annotationSidecar.ts : 체크포인트 ID ↔ 에이전트 Trace/사유 사이드카 결합 및 부분 선택(Selective Revert) 계산",
+                  "id": "KDLsxbLuJ7dV",
+                  "text": "ui/ : ReviewView · ConflictView · MergeView · CheckpointTimeline · changeMarks (파일 트리 표시)",
                   "children": [],
                   "isFolded": false,
                   "nodeType": "bullet",
                   "isCompleted": false,
-                  "createdAt": 1797956132434,
-                  "updatedAt": 1797956132434
-                },
-                {
-                  "id": "6DrR32rSW1ba",
-                  "text": "restorePlanner.ts : 목표 체크포인트 복원 시 현재 미저장 변경과의 충돌 사전 검사 및 안전한 롤백 플랜 산출",
-                  "children": [],
-                  "isFolded": false,
-                  "nodeType": "bullet",
-                  "isCompleted": false,
-                  "createdAt": 1797956132434,
-                  "updatedAt": 1797956132434
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
                 }
               ],
               "isFolded": false,
               "nodeType": "bullet",
               "isCompleted": false,
               "createdAt": 1797956132434,
-              "updatedAt": 1797956132434
+              "updatedAt": 1798477347347
             },
             {
               "id": "6nFE4Hu3dV0n",
-              "text": "src/adapter/ (외부 라이브러리 격리 어댑터)",
+              "text": "형식과 라이브러리",
               "children": [
                 {
-                  "id": "kFeEFoaVZhPp",
-                  "text": "textDiffAdapter.ts : diff(jsdiff) 기반 Line / Word / Char Diff 및 Unified/Split hunk 생성",
+                  "id": "Vy2yNOcmzDbK",
+                  "text": "formats/ : binary · outline · json · csv · text (문서와 글). 형식끼리 서로 모름",
                   "children": [],
                   "isFolded": false,
                   "nodeType": "bullet",
                   "isCompleted": false,
-                  "createdAt": 1797956132434,
-                  "updatedAt": 1797956132434
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
                 },
                 {
-                  "id": "G900uPalJ4wn",
-                  "text": "merge3Adapter.ts : node-diff3 기반 3-Way 병합 및 충돌 마커/청크 파싱",
+                  "id": "UA7DlV5VrafU",
+                  "text": "adapter/tools : diff · node-diff3를 부르는 유일한 곳",
                   "children": [],
                   "isFolded": false,
                   "nodeType": "bullet",
                   "isCompleted": false,
-                  "createdAt": 1797956132434,
-                  "updatedAt": 1797956132434
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
                 },
                 {
-                  "id": "HgQAZ9pR4k1y",
-                  "text": "jsonDiffAdapter.ts : microdiff (2단계 jsondiffpatch) 기반 JSON Path Diff",
+                  "id": "cELxr9rON1Uv",
+                  "text": "adapter/diskStorage : 체크포인트를 폴더에 압축 저장",
                   "children": [],
                   "isFolded": false,
                   "nodeType": "bullet",
                   "isCompleted": false,
-                  "createdAt": 1797956132434,
-                  "updatedAt": 1797956132434
-                },
-                {
-                  "id": "Vtxd3VlXab1T",
-                  "text": "snapshotStoreAdapter.ts : 메모리 목(테스트용) ↔ 호스트 주입(local-store + filesystem 연결용) 어댑터",
-                  "children": [],
-                  "isFolded": false,
-                  "nodeType": "bullet",
-                  "isCompleted": false,
-                  "createdAt": 1797956132434,
-                  "updatedAt": 1797956132434
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
                 }
               ],
               "isFolded": false,
               "nodeType": "bullet",
               "isCompleted": false,
               "createdAt": 1797956132434,
-              "updatedAt": 1797956132434
+              "updatedAt": 1798477347347
             }
           ],
           "isFolded": false,
           "nodeType": "bullet",
           "isCompleted": false,
           "createdAt": 1797956132434,
-          "updatedAt": 1797956132434
+          "updatedAt": 1798477347347
         },
         {
           "id": "A3S5EUeLpcPb",
@@ -796,63 +786,53 @@
               "children": [
                 {
                   "id": "ED9Ov1LqlF4Q",
-                  "text": "boundaries & isolation : core/에서 diff · node-diff3 · microdiff 직접 import 차단 검증",
+                  "text": "view.test.ts : 흐름은 형식을 모르고 형식끼리도 서로 모르는지, 라이브러리는 adapter만 아는지",
                   "children": [],
                   "isFolded": false,
                   "nodeType": "bullet",
                   "isCompleted": false,
                   "createdAt": 1797956132434,
-                  "updatedAt": 1797956132434
+                  "updatedAt": 1798477347347
                 },
                 {
                   "id": "p1FgSGThtqzb",
-                  "text": "workspaceAndRename.test.ts : 폴더 내 파일 추가/삭제/이동/이름변경(Rename·Move 통합 감지) 및 폴더 Rollup 검증",
+                  "text": "workspace · workspaceIndex · changeTracker.test.ts : 폴더의 추가 · 삭제 · 옮김, 바뀐 파일만 읽기, 기준 시점에서 달라진 파일",
                   "children": [],
                   "isFolded": false,
                   "nodeType": "bullet",
                   "isCompleted": false,
                   "createdAt": 1797956132434,
-                  "updatedAt": 1797956132434
+                  "updatedAt": 1798477347347
                 },
                 {
                   "id": "8QOH5eAr2YPv",
-                  "text": "textAndOutlineDiff.test.ts : 자연어 단어 인라인 Diff, 문단 분리, .outline 노드 부모 이동/완료 토글/수정 Diff 검증",
+                  "text": "text.test.ts · structured.test.ts · csv.test.ts : 글과 문단, 아웃라인 · JSON · 속성, 표",
                   "children": [],
                   "isFolded": false,
                   "nodeType": "bullet",
                   "isCompleted": false,
                   "createdAt": 1797956132434,
-                  "updatedAt": 1797956132434
-                },
-                {
-                  "id": "qBmcZf7E7peY",
-                  "text": "propertiesAndJsonDiff.test.ts : Frontmatter 속성 테이블 Diff 및 JSON Path Diff 검증",
-                  "children": [],
-                  "isFolded": false,
-                  "nodeType": "bullet",
-                  "isCompleted": false,
-                  "createdAt": 1797956132434,
-                  "updatedAt": 1797956132434
+                  "updatedAt": 1798477347347
                 },
                 {
                   "id": "tRq6e76MaEc1",
-                  "text": "merge3AndConflict.test.ts : Base/Local/Agent 3-Way 자동 병합 및 충돌 구간 검출 검증",
+                  "text": "outlineMerge.test.ts : 아웃라인을 노드와 칸마다 합치기와 충돌",
                   "children": [],
                   "isFolded": false,
                   "nodeType": "bullet",
                   "isCompleted": false,
                   "createdAt": 1797956132434,
-                  "updatedAt": 1797956132434
+                  "updatedAt": 1798477347347
                 },
                 {
-                  "id": "ypnZE4F77MaD",
-                  "text": "checkpointRestore.test.ts : 다중 체크포인트 생성 → Annotation 사이드카 기록 → 부분/전체 복원 왕복 검증",
+                  "id": "CHpGhYY8hLNj",
+                  "text": "review · storybook.browser.test.tsx : 검토 화면과 스토리북",
                   "children": [],
                   "isFolded": false,
                   "nodeType": "bullet",
                   "isCompleted": false,
-                  "createdAt": 1797956132434,
-                  "updatedAt": 1797956132434
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
                 }
               ],
               "isFolded": false,
@@ -915,7 +895,7 @@
             },
             {
               "id": "scfcT9tAr2Eh",
-              "text": "2026-12-23 전면 보강 : 4절 · 5절의 파일 이름은 처음 계획이며, 실제 구성은 아래와 같음 (폴더 구성은 그 뒤의 '형식 Registry로 바꿈'을 따름)",
+              "text": "2026-12-23 전면 보강 : 실제 구성은 아래와 같음 (폴더 구성은 그 뒤의 '형식 Registry로 바꿈'을 따름)",
               "children": [
                 {
                   "id": "iw0ba6BOUooh",
@@ -982,7 +962,7 @@
               "nodeType": "bullet",
               "isCompleted": false,
               "createdAt": 1798009937900,
-              "updatedAt": 1798029736908
+              "updatedAt": 1798477347347
             },
             {
               "id": "5bX6qYtA0md7",
@@ -1050,16 +1030,6 @@
               "text": "남은 일",
               "children": [
                 {
-                  "id": "tn95EhS0TTwS",
-                  "text": "앱에 잇기 : 에이전트 실행 전후로 체크포인트를 남기고 검토 화면을 여는 일은 앱이 맡음",
-                  "children": [],
-                  "isFolded": false,
-                  "nodeType": "bullet",
-                  "isCompleted": false,
-                  "createdAt": 1798009937900,
-                  "updatedAt": 1798009937900
-                },
-                {
                   "id": "W6lsjRU1ICYq",
                   "text": "폴더별 변경 건수, 표의 칸 단위 결정과 셀 병합 · 배경색, 마커 · 제안 상태, 캔버스 · 다이어그램 비교, 템플릿 미리보기는 아직 없음",
                   "children": [],
@@ -1085,6 +1055,87 @@
               "isCompleted": false,
               "createdAt": 1798009937900,
               "updatedAt": 1798009937900
+            },
+            {
+              "id": "x7ySzMtneikk",
+              "text": "2026-12-23 뒤에 더한 것",
+              "children": [
+                {
+                  "id": "6wa471KSUsYt",
+                  "text": "아웃라인 합치기 : 노드 id와 칸마다 따로 봄. 같은 칸을 다르게 고쳤을 때만 충돌",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "VPjtf58CEB59",
+                  "text": "바뀐 파일만 읽기 : 크기와 고친 시각이 같은 파일은 읽지 않음. storeAhead로 미리 담아 두기",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "CGnNRyj9O8h2",
+                  "text": "파일 트리 표시 : trackChanges와 changeMarks (M 고침 · A 새로 생김 · R 옮김 · D 지움)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "q1jDb8YESzeb",
+                  "text": "MergeView : 두 글을 합치며 고르는 화면",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "F1DAcYuktFO8",
+              "text": "앱에 이음 : 에이전트에게 맡기기 전 체크포인트 · 검토 화면 · 버전 저장",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "a9yIC6rdTUuN",
+              "text": "통과한 검사 (2026-12-29) : 시험 84개",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "LilDSVJTzqQb",
+              "text": "스토리북 7쪽",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
             }
           ],
           "isFolded": false,
@@ -1092,6 +1143,843 @@
           "isCompleted": false,
           "createdAt": 1797959257432,
           "updatedAt": 1798009937900
+        },
+        {
+          "id": "u97UjFCRhGzz",
+          "text": "7. 지금 코드 (main 기준, 2026-12-29)",
+          "children": [
+            {
+              "id": "opqL0jLV2ggY",
+              "text": "출구 : `version-control` · `version-control/react` · `version-control/node`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "nKU1R8jIgNLd",
+              "text": "앱에서 쓰는 곳 : `apps/desktop/src/platform/textMerge` (합치기) · `workbench/contrib/versions` (체크포인트) · `review` (검토) · `workbench/services/textfile`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "HfY7LNs9Nnca",
+              "text": "쓰는 패키지 (dependencies)",
+              "children": [
+                {
+                  "id": "5cp3cBJ91F7d",
+                  "text": "@noble/hashes (2.5.1, MIT)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "G108IbUtURSC",
+                  "text": "@pierre/diffs (1.7.3, Apache-2.0)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "a1CK5FUnDIyV",
+                  "text": "design-kit (workspace:*)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "qgVuj7uv5kWd",
+                  "text": "diff (9.0.0, BSD-3-Clause)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "kGo9ChHS5RrH",
+                  "text": "lucide-react (1.95.0, ISC) — 아이콘",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "6bKV80Wdfn4i",
+                  "text": "node-diff3 (4.0.0, MIT)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "WFB641fJJwxH",
+                  "text": "yaml (2.9.1, ISC)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "REBMxOhdgw9N",
+              "text": "파일 (`src/`)",
+              "children": [
+                {
+                  "id": "B9MyCk1k1jJH",
+                  "text": "`adapter/`",
+                  "children": [
+                    {
+                      "id": "zBYXpi12mC4e",
+                      "text": "`diskStorage.ts` : `createDiskStorage`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "QDI9EF8mFi5B",
+                      "text": "`tools.ts` : `diffTools` · `createPatch`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "tWne20aTnnum",
+                  "text": "`apply/`",
+                  "children": [
+                    {
+                      "id": "Ao4ALr3wCHPO",
+                      "text": "`conflicts.ts` : `resolveConflict`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "joaYLHD6QRlq",
+                      "text": "`merge.ts` : `mergeTexts` · `resolveMerge`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "qSJhE0du84fP",
+                      "text": "`operations.ts` : `prepareOperations` · `applyOperations`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "K436zdBFesZD",
+                  "text": "`checkpoints/`",
+                  "children": [
+                    {
+                      "id": "PLxsadBGHWgD",
+                      "text": "`changeTracker.ts` : `createChangeTracker`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "5QSUPYFCiv5q",
+                      "text": "`checkpoints.ts` : `metaOf` · `createCheckpoints` · `createMemoryStorage`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "FTKrOeou8V42",
+                      "text": "`workspaceIndex.ts` : `createWorkspaceIndex`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "PshZAWB1Jb0n",
+                  "text": "`contract/`",
+                  "children": [
+                    {
+                      "id": "rc8VzbPqMUCy",
+                      "text": "`format.ts` : `FormatInput` · `Comparison` · `FormatHandler` · `FormatMerge` · `FormatRegistry`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "1TdRbcmnm7VD",
+                      "text": "`types.ts` : `AuthorType` · `FileContent` · `WorkspaceFile` · `InlineSpan` · `AlignedPairs` · `DiffTools` · `FileMeta` · `Annotation` · `Checkpoint` · `CheckpointStorage` · `IndexedFile` · `FileChangeKind` · `FileDiffEntry` · `WorkspaceDiffStats` 외 12개",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "sRz8yXrcUT0f",
+                  "text": "`formats/`",
+                  "children": [
+                    {
+                      "id": "EZByXIynEeQP",
+                      "text": "`binary/`",
+                      "children": [
+                        {
+                          "id": "WVIgeSpUUIfY",
+                          "text": "`index.ts` : `binaryFormat`",
+                          "children": [],
+                          "isFolded": false,
+                          "nodeType": "bullet",
+                          "isCompleted": false,
+                          "createdAt": 1798477347347,
+                          "updatedAt": 1798477347347
+                        }
+                      ],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "Ls0KF1Z9Vsn0",
+                      "text": "`csv/`",
+                      "children": [
+                        {
+                          "id": "eNXhRVTqBUzF",
+                          "text": "`index.ts` : `csvFormat`",
+                          "children": [],
+                          "isFolded": false,
+                          "nodeType": "bullet",
+                          "isCompleted": false,
+                          "createdAt": 1798477347347,
+                          "updatedAt": 1798477347347
+                        }
+                      ],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "A0vaKLdrOQWi",
+                      "text": "`json/`",
+                      "children": [
+                        {
+                          "id": "yCLmeXqYdMRX",
+                          "text": "`index.ts` : `jsonFormat`",
+                          "children": [],
+                          "isFolded": false,
+                          "nodeType": "bullet",
+                          "isCompleted": false,
+                          "createdAt": 1798477347347,
+                          "updatedAt": 1798477347347
+                        }
+                      ],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "xCI0gM4aiw5b",
+                      "text": "`outline/`",
+                      "children": [
+                        {
+                          "id": "cKLwiqLQogGH",
+                          "text": "`index.ts` : `outlineFormat`",
+                          "children": [],
+                          "isFolded": false,
+                          "nodeType": "bullet",
+                          "isCompleted": false,
+                          "createdAt": 1798477347347,
+                          "updatedAt": 1798477347347
+                        },
+                        {
+                          "id": "wTJhUlavM67A",
+                          "text": "`merge.ts` : `mergeOutlines`",
+                          "children": [],
+                          "isFolded": false,
+                          "nodeType": "bullet",
+                          "isCompleted": false,
+                          "createdAt": 1798477347347,
+                          "updatedAt": 1798477347347
+                        },
+                        {
+                          "id": "0jHQG2owZkH8",
+                          "text": "`tree.ts` : `isOutline` · `indexOutline`",
+                          "children": [],
+                          "isFolded": false,
+                          "nodeType": "bullet",
+                          "isCompleted": false,
+                          "createdAt": 1798477347347,
+                          "updatedAt": 1798477347347
+                        }
+                      ],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "XBMAHOIS24UR",
+                      "text": "`text/`",
+                      "children": [
+                        {
+                          "id": "JcSnRV9tsDyh",
+                          "text": "`compare.ts` : `reviewText`",
+                          "children": [],
+                          "isFolded": false,
+                          "nodeType": "bullet",
+                          "isCompleted": false,
+                          "createdAt": 1798477347347,
+                          "updatedAt": 1798477347347
+                        },
+                        {
+                          "id": "yXBmi7ssU4uh",
+                          "text": "`index.ts` : `documentFormat` · `textFormat`",
+                          "children": [],
+                          "isFolded": false,
+                          "nodeType": "bullet",
+                          "isCompleted": false,
+                          "createdAt": 1798477347347,
+                          "updatedAt": 1798477347347
+                        },
+                        {
+                          "id": "dVo1bCmhp2WJ",
+                          "text": "`markdownBlocks.ts` : `splitLines` · `makeBlock` · `markdownBlocks`",
+                          "children": [],
+                          "isFolded": false,
+                          "nodeType": "bullet",
+                          "isCompleted": false,
+                          "createdAt": 1798477347347,
+                          "updatedAt": 1798477347347
+                        },
+                        {
+                          "id": "KPgNr06n3Xnj",
+                          "text": "`properties.ts` : `splitFrontmatter` · `reviewProperties`",
+                          "children": [],
+                          "isFolded": false,
+                          "nodeType": "bullet",
+                          "isCompleted": false,
+                          "createdAt": 1798477347347,
+                          "updatedAt": 1798477347347
+                        },
+                        {
+                          "id": "CitRFBEZuYfG",
+                          "text": "`suggestion.ts` : `toSuggestion`",
+                          "children": [],
+                          "isFolded": false,
+                          "nodeType": "bullet",
+                          "isCompleted": false,
+                          "createdAt": 1798477347347,
+                          "updatedAt": 1798477347347
+                        },
+                        {
+                          "id": "b6QZE6YRCJkb",
+                          "text": "`tableDiff.ts` : `diffTables`",
+                          "children": [],
+                          "isFolded": false,
+                          "nodeType": "bullet",
+                          "isCompleted": false,
+                          "createdAt": 1798477347347,
+                          "updatedAt": 1798477347347
+                        },
+                        {
+                          "id": "EWq9CuZqH5gE",
+                          "text": "`types.ts` : `TextBlock` · `TextRow` · `PropertyRow` · `TextBody`",
+                          "children": [],
+                          "isFolded": false,
+                          "nodeType": "bullet",
+                          "isCompleted": false,
+                          "createdAt": 1798477347347,
+                          "updatedAt": 1798477347347
+                        }
+                      ],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "6eAoHSxoRsOJ",
+                  "text": "`lib/`",
+                  "children": [
+                    {
+                      "id": "FX2q3gjTjqRf",
+                      "text": "`content.ts` : `sameContent`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "2H2QQkkzBwmv",
+                      "text": "`jsonText.ts` : `isJsonPath` · `readJson`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "7mZhTqScQ294",
+                      "text": "`order.ts` : `insertByNeighbor` · `keptInOrder`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "PKzbuDtqN9lC",
+                      "text": "`parallel.ts` : `eachInParallel`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "CEnwW8yQg0EP",
+                      "text": "`paths.ts` : `normalizePath` · `dirname` · `basename` · `extension`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "1VqwH56lR0Z0",
+                      "text": "`similarity.ts` : `similarity`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "iDGa0jQY92g6",
+                  "text": "`review/`",
+                  "children": [
+                    {
+                      "id": "8exxCHxJRnzC",
+                      "text": "`fileReview.ts` : `reviewFile`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "h2FRYKCmi4CP",
+                      "text": "`links.ts` : `createLinkCheck`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "uX3n79kz0ods",
+                      "text": "`registry.ts` : `createFormatRegistry`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "t8G3rTmNK93x",
+                      "text": "`reviewSession.ts` : `createReviewSession`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "oCFf8zB4sCUO",
+                      "text": "`workspaceDiff.ts` : `diffWorkspace` · `countKinds`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "mtdsefvitRVI",
+                  "text": "`ui/`",
+                  "children": [
+                    {
+                      "id": "fn0cToIasMlt",
+                      "text": "`ChangeCard.tsx` : `KIND_COLOR` · `DecisionButtons` · `ChangeCard`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "f4ZYGjGEUQvn",
+                      "text": "`CheckpointTimeline.tsx` : `CheckpointTimeline`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "dZ3h3JA0lghU",
+                      "text": "`ConflictView.tsx` : `ConflictView`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "J7wMPYc9Duqh",
+                      "text": "`FileList.tsx` : `FileList`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "6SF3dZRin0Bn",
+                      "text": "`Fold.tsx` : `foldRows` · `Fold`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "clCRxSOcXpjr",
+                      "text": "`InlineText.tsx` : `InlineText`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "FWwIC9Oq96Am",
+                      "text": "`MergeView.tsx` : `MergeView`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "91YMprTDJtvS",
+                      "text": "`ReviewView.tsx` : `ReviewView`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "DADuSGjPEKpt",
+                      "text": "`SourceBody.tsx` : `SourceBody`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "SoLLm0ljgksI",
+                      "text": "`changeMarks.ts` : `changeMarks`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "DJXWcROSUlpg",
+                      "text": "`formatView.ts` : `FormatView`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "VVffxuRv4Ols",
+                      "text": "`formats/`",
+                      "children": [
+                        {
+                          "id": "IreoGKARWxyT",
+                          "text": "`CsvBody.tsx` : `CsvBody`",
+                          "children": [],
+                          "isFolded": false,
+                          "nodeType": "bullet",
+                          "isCompleted": false,
+                          "createdAt": 1798477347347,
+                          "updatedAt": 1798477347347
+                        },
+                        {
+                          "id": "MlgPrvW9nYPV",
+                          "text": "`DocumentBody.tsx` : `DocumentBody`",
+                          "children": [],
+                          "isFolded": false,
+                          "nodeType": "bullet",
+                          "isCompleted": false,
+                          "createdAt": 1798477347347,
+                          "updatedAt": 1798477347347
+                        },
+                        {
+                          "id": "cf8NezEbiIle",
+                          "text": "`OutlineBody.tsx` : `OutlineBody`",
+                          "children": [],
+                          "isFolded": false,
+                          "nodeType": "bullet",
+                          "isCompleted": false,
+                          "createdAt": 1798477347347,
+                          "updatedAt": 1798477347347
+                        },
+                        {
+                          "id": "eRCo1yn4EiN6",
+                          "text": "`Pictures.tsx` : `Pictures`",
+                          "children": [],
+                          "isFolded": false,
+                          "nodeType": "bullet",
+                          "isCompleted": false,
+                          "createdAt": 1798477347347,
+                          "updatedAt": 1798477347347
+                        },
+                        {
+                          "id": "WG0zfLaEv7Be",
+                          "text": "`ValueTable.tsx` : `PropertiesBody` · `ValuesBody`",
+                          "children": [],
+                          "isFolded": false,
+                          "nodeType": "bullet",
+                          "isCompleted": false,
+                          "createdAt": 1798477347347,
+                          "updatedAt": 1798477347347
+                        },
+                        {
+                          "id": "g2qW1Ejx1Bb0",
+                          "text": "`index.tsx` : `viewFor`",
+                          "children": [],
+                          "isFolded": false,
+                          "nodeType": "bullet",
+                          "isCompleted": false,
+                          "createdAt": 1798477347347,
+                          "updatedAt": 1798477347347
+                        }
+                      ],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "ik05uMc7O3aD",
+                      "text": "`messages.ts` : `messagesFor`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "imlPt3JjWmSc",
+                      "text": "`reviewContext.ts` : `ReviewContext` · `useReview`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "pnsgJJKObgZf",
+                  "text": "`index.ts` : `createVersionControl` · `readWorkspace`",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "EYqPlJsMpQzx",
+                  "text": "`node.ts` : 출구",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "lOs86pvorjk8",
+                  "text": "`react.ts` : 출구",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1798477347347,
+          "updatedAt": 1798477347347
         }
       ],
       "isFolded": false,
@@ -1103,5 +1991,5 @@
   ],
   "defaultView": "bullets",
   "createdAt": 1797956132434,
-  "updatedAt": 1798009937900
+  "updatedAt": 1798477347347
 }

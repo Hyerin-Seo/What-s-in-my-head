@@ -167,7 +167,7 @@
             },
             {
               "id": "LKyBreSW4FFR",
-              "text": "공통 개발/검증 도구 (devDependencies) : typescript, vitest, @vitest/browser-playwright, playwright, eslint, eslint-plugin-boundaries, @vitejs/plugin-react, vite",
+              "text": "공통 개발/검증 도구 (devDependencies) : typescript, vitest, @vitest/browser-playwright, playwright, eslint, eslint-plugin-boundaries, @vitejs/plugin-react, vite, 데모용 filesystem · navigator (workspace:*)",
               "children": [],
               "isFolded": false,
               "nodeType": "bullet",
@@ -364,13 +364,13 @@
                 },
                 {
                   "id": "f4QUSsk2N9Vi",
-                  "text": "창 제어 브릿지 : openPopoutWindow / closePopoutWindow (Electron 멀티 창 대응)",
+                  "text": "창 제어 : popoutUrl (주지 않으면 Dockview 기본 동작)",
                   "children": [],
                   "isFolded": false,
                   "nodeType": "bullet",
                   "isCompleted": false,
                   "createdAt": 1797953480182,
-                  "updatedAt": 1797953480182
+                  "updatedAt": 1798477347347
                 }
               ],
               "isFolded": false,
@@ -467,13 +467,13 @@
               "children": [
                 {
                   "id": "4zY0l2atsktT",
-                  "text": "명령 목록 : closeActiveTab, reopenClosedTab, splitRight, splitDown, focusNextGroup, focusGroupByIndex(1..9), toggleLeftSidebar, toggleRightSidebar, toggleBottomPanel, popoutActiveTab, resetLayout",
+                  "text": "명령 목록 : closeActiveTab, reopenClosedTab, splitRight, splitDown, togglePinActiveTab, focusNextGroup, toggleLeftSidebar, toggleRightSidebar, toggleBottomPanel, floatActiveGroup, popoutActiveGroup, resetLayout",
                   "children": [],
                   "isFolded": false,
                   "nodeType": "bullet",
                   "isCompleted": false,
                   "createdAt": 1797953480182,
-                  "updatedAt": 1797953480182
+                  "updatedAt": 1798477347347
                 },
                 {
                   "id": "UJGAfWFuG0GT",
@@ -505,7 +505,7 @@
           "children": [
             {
               "id": "QsM2MW9Y73wk",
-              "text": "DockviewThemeBridge (dockview-dd.css)",
+              "text": "DockviewThemeBridge (dockviewTheme.css)",
               "children": [
                 {
                   "id": "ZExH7piLdT84",
@@ -542,7 +542,7 @@
               "nodeType": "bullet",
               "isCompleted": false,
               "createdAt": 1797953480182,
-              "updatedAt": 1797953480182
+              "updatedAt": 1798477347347
             },
             {
               "id": "DhPL1lTclbz7",
@@ -671,13 +671,13 @@
           "children": [
             {
               "id": "eEN1BV6Qn9PY",
-              "text": "Popout 멀티 윈도우 : Dockview createPopoutGroup + Electron setWindowOpenHandler / 스타일시트(base.css + dockview-dd.css) 전달",
+              "text": "Popout 멀티 윈도우 : Dockview createPopoutGroup + Electron setWindowOpenHandler / 스타일시트(base.css + dockviewTheme.css) 전달",
               "children": [],
               "isFolded": false,
               "nodeType": "bullet",
               "isCompleted": false,
               "createdAt": 1797953480182,
-              "updatedAt": 1797953480182
+              "updatedAt": 1798477347347
             },
             {
               "id": "C5lte2mks5zC",
@@ -872,6 +872,46 @@
               "isCompleted": false,
               "createdAt": 1798000252313,
               "updatedAt": 1798000252313
+            },
+            {
+              "id": "AiUFLDROCahw",
+              "text": "통과한 검사 (2026-12-29) : 시험 26개",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "T0n3zjeJsc1N",
+              "text": "더한 것 : 탭 색(TabAccent) · 탭을 옮겨도 스크롤 자리 지키기(keepScroll)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "4zQCdk8iqzvd",
+              "text": "앱에 이음 : 작업 화면의 탭 · 분할 · 옆 막대. 레이아웃은 local-store에 저장",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "CNJ7pKujvpWD",
+              "text": "스토리북 9쪽",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
             }
           ],
           "isFolded": false,
@@ -879,6 +919,271 @@
           "isCompleted": false,
           "createdAt": 1798000252313,
           "updatedAt": 1798000252313
+        },
+        {
+          "id": "jeG9pQ1KGBiO",
+          "text": "10. 지금 코드 (main 기준, 2026-12-29)",
+          "children": [
+            {
+              "id": "oZAM3b2NjVMK",
+              "text": "출구 : `workspace-layout` · `workspace-layout/react`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "NnwIyJTnCxh2",
+              "text": "앱에서 쓰는 곳 : `apps/desktop/src/workbench/browser/workbench.tsx` · `layout.ts`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "1SNobhv31DJc",
+              "text": "쓰는 패키지 (dependencies)",
+              "children": [
+                {
+                  "id": "YGStk5zPHAP3",
+                  "text": "design-kit (workspace:*)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "s89qM1P3o71r",
+                  "text": "dockview-react (8.11.1, MIT)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "a3COnIt4a4dJ",
+                  "text": "lucide-react (1.95.0, ISC) — 아이콘",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "VfK4jaCvBWPK",
+                  "text": "tinykeys (4.0.1, MIT)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "0ZUsKivVogz3",
+              "text": "파일 (`src/`)",
+              "children": [
+                {
+                  "id": "sRYQct2wTonu",
+                  "text": "`browser/`",
+                  "children": [
+                    {
+                      "id": "GzvvC0jqZKHr",
+                      "text": "`ActivityBar.tsx` : `ActivityBar`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "iMHeD3gRek3j",
+                      "text": "`CustomTab.tsx` : `TabAccentContext` · `createCustomTab`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "q2aEvNZpsQ8z",
+                      "text": "`GroupHeaderActions.tsx` : `createGroupHeaderActions`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "mny2dQGpW3FV",
+                      "text": "`SidebarPane.tsx` : `SidebarPane`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "dKGBVFAZHx47",
+                      "text": "`WorkspaceShell.tsx` : `ddstudioTheme` · `WorkspaceShell`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "0TwdrkvLwb7N",
+                      "text": "`WorkspaceWatermark.tsx` : `createWorkspaceWatermark`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "R0zh7ixtSIDt",
+                      "text": "`icons.tsx` : `renderPanelIcon`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "33okZHSgDhni",
+                      "text": "`keepScroll.ts` : `keepScroll`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "pUCJa8kQbZCe",
+                  "text": "`common/`",
+                  "children": [
+                    {
+                      "id": "9pGbdsB5CVzN",
+                      "text": "`commands.ts` : `WORKSPACE_COMMANDS` · `canExecuteWorkspaceCommand` · `dispatchWorkspaceCommand`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "qcqd26X8tXuy",
+                      "text": "`layoutSerializer.ts` : `WORKSPACE_LAYOUT_SCHEMA_VERSION` · `DEFAULT_SIDEBAR_STATE` · `LAYOUT_PRESETS` · `serializeWorkspaceSnapshot` · `safeParseWorkspaceSnapshot`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "Y6xPLdkUH0Xf",
+                      "text": "`panelRegistry.ts` : `createPanelRegistry`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "pICkrcWQfF95",
+                      "text": "`tabModel.ts` : `ClosedTabsHistory` · `findTabByResource`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "9KgY5vb2bxTD",
+                      "text": "`workspaceServices.ts` : `WorkspaceServices`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "TVUk0rYOszvT",
+                  "text": "`index.ts` : 출구",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "QVj7S46TZmRh",
+                  "text": "`react.ts` : 출구",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1798477347347,
+          "updatedAt": 1798477347347
         }
       ],
       "isFolded": false,
@@ -890,5 +1195,5 @@
   ],
   "defaultView": "bullets",
   "createdAt": 1797953480182,
-  "updatedAt": 1798000252313
+  "updatedAt": 1798477347347
 }

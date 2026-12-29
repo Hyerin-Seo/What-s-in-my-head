@@ -1,0 +1,621 @@
+{
+  "version": "1.0.0",
+  "id": "svQUPGaW1YuI",
+  "title": "DDStudio 시퀀스 그림판",
+  "rootNodes": [
+    {
+      "id": "orCPyDRSvSGF",
+      "text": "DDStudio 시퀀스 그림판 (editor-sequence — type: headless + ui)",
+      "children": [
+        {
+          "id": "72OoeEcheTTH",
+          "text": "1. 설계 원칙과 경계",
+          "children": [
+            {
+              "id": "gtF4Wvv1eatg",
+              "text": "역할 경계 : 시퀀스 다이어그램을 손으로 고치는 그림판. 원본은 보통 아웃라인이라 그림과 글 어느 쪽에서 고쳐도 같은 파일",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "sXdVaVZSai1z",
+              "text": "층 구조 : core(읽기 · 자리 · 고치기 규칙) ↔ ui(React)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "T7oRb1xpTMf5",
+              "text": "다른 엔진을 import하지 않음. SequencePort(문서) · ReviewPort(버전 견주기) · LibraryPort(불러 쓸 그림)로 앱이 이음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1798477313570,
+          "updatedAt": 1798477313570
+        },
+        {
+          "id": "rmSqJOPSM82v",
+          "text": "2. 설치할 패키지 목록",
+          "children": [
+            {
+              "id": "rthX6PBUtG1a",
+              "text": "1단계 (선택 확정)",
+              "children": [
+                {
+                  "id": "JGPNKKOFJRuw",
+                  "text": "design-kit (workspace:*)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "7JJUlVuTEWvC",
+                  "text": "lucide-react (1.95.0, ISC) — 아이콘",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "veV6saA0EKFr",
+              "text": "개발 · 검증 도구 (devDependencies)",
+              "children": [
+                {
+                  "id": "kOKQPwuMhLLp",
+                  "text": "필수 : typescript, vitest, eslint, eslint-plugin-boundaries, typescript-eslint, @types/node",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "Nn0OEX4Tek3c",
+                  "text": "dev:page · 화면 테스트 : vite, @vitejs/plugin-react, react, react-dom, playwright, @vitest/browser-playwright, dev-book · design-kit (workspace:*)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "DtT1UlEh08Ou",
+                  "text": "시험용 : editor-outline · version-control (workspace:*)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1798477313570,
+          "updatedAt": 1798477313570
+        },
+        {
+          "id": "PliTPc0RFX1q",
+          "text": "3. 코어 기능 (src)",
+          "children": [
+            {
+              "id": "UCkAUALPBwXM",
+              "text": "파일 모양 : 「세로줄」과 「순서」 불릿. 화살표가 아닌 줄은 메모",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "UYyrwnqyHu12",
+              "text": "core/read : 아웃라인에서 그림으로, 그림에서 줄로",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "6HagwAZW6CxA",
+              "text": "core/layout · edit : 자리 계산 · 끼우기 · 옮기기 · 뒤집기 · 세로줄 이름",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "cocfuP52g1la",
+              "text": "core/calls : 다른 파일에 적은 흐름 부르기. 주는 것 · 받는 것이 원문과 다르면 표시",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "sazEjt3SaXYD",
+              "text": "core/versions : 버전 올리기와 history. 되돌리는 데 드는 것은 undo · base 칸",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "4duSxes72KET",
+              "text": "core/compare : 앞 버전과 달라진 곳을 id로 견주기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "zROidjBNdiM4",
+              "text": "묶음 : 반복 · 고르기 · 빼고 보기(완료로 표시)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "nGKnfFJv3NpH",
+              "text": "ui : SequenceEditor · Canvas · Inspector · CallPicker",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1798477313570,
+          "updatedAt": 1798477313570
+        },
+        {
+          "id": "kvdGjcIq2KG7",
+          "text": "4. 테스트 자동화",
+          "children": [
+            {
+              "id": "bjZiBcVDS2gD",
+              "text": "Node : 읽기 · 자리 · 고치기 · 부르기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "uBmkg3knXFHK",
+              "text": "Chromium : 그림판을 실제로 눌러 고치기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1798477313570,
+          "updatedAt": 1798477313570
+        },
+        {
+          "id": "EAUsXzvByA9A",
+          "text": "5. Storybook (dev:page)",
+          "children": [
+            {
+              "id": "jGACJW9xdLw2",
+              "text": "자기 스토리북은 없음 (package.json에 dev:page가 있으나 dev 폴더가 없어 열리지 않음)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "MNLf0SczEY2B",
+              "text": "직접 써 보는 곳 : 도구 상자 (apps/toolbox)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1798477313570,
+          "updatedAt": 1798477313570
+        },
+        {
+          "id": "XGQF9lhgjgNX",
+          "text": "6. 구현 결과",
+          "children": [
+            {
+              "id": "bCSbMzdaBMkm",
+              "text": "코드 : packages/editor-sequence/ · 사용법은 README.md",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "WewKboFAQTn5",
+              "text": "통과한 검사 (2026-12-29) : 시험 65개",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "XYuXuri3tx8c",
+              "text": "쓰는 곳 : 도구 상자에서 이 볼트의 시퀀스 그림을 고침",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "rV5qq9mDOmdG",
+              "text": "남은 일 : 데스크톱 앱에 잇기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1798477313570,
+          "updatedAt": 1798477313570
+        },
+        {
+          "id": "3dkuQQ7ivKfm",
+          "text": "7. 지금 코드 (main 기준, 2026-12-29)",
+          "children": [
+            {
+              "id": "gdPVvG4tGkqV",
+              "text": "출구 : `editor-sequence` · `editor-sequence/react`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "zuuz5EhBgEOx",
+              "text": "앱에서 쓰는 곳 : `apps/toolbox`. 데스크톱 앱에는 아직 잇지 않음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "4O98Thie94xR",
+              "text": "쓰는 패키지 (dependencies)",
+              "children": [
+                {
+                  "id": "2I56KMv3GJoA",
+                  "text": "design-kit (workspace:*)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "neihaCnnDTAL",
+                  "text": "lucide-react (1.95.0, ISC) — 아이콘",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "uCzGCR9dFyDR",
+              "text": "파일 (`src/`)",
+              "children": [
+                {
+                  "id": "8XLhGFC4WI9n",
+                  "text": "`core/`",
+                  "children": [
+                    {
+                      "id": "SN6HdM2Hu5lq",
+                      "text": "`calls.ts` : `isCallable` · `findSource` · `driftOf` · `readCalls` · `withBorrowedLanes` · `isLaneNeeded` · `callersOf` · `newCall` · `pointCall` · `writeLines` · `linkCalls` · `toLibraryFile`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477313570,
+                      "updatedAt": 1798477313570
+                    },
+                    {
+                      "id": "hu16gijRWWst",
+                      "text": "`compare.ts` : `compareVersions` · `rewrite` · `toOrigins`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477313570,
+                      "updatedAt": 1798477313570
+                    },
+                    {
+                      "id": "43gRDOUmIqQp",
+                      "text": "`edit.ts` : `insertAt` · `moveTo` · `gapsFor` · `topmost` · `reverse` · `renameLane` · `appendLane` · `isLaneUsed`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477313570,
+                      "updatedAt": 1798477313570
+                    },
+                    {
+                      "id": "Krb0JVBRsukr",
+                      "text": "`layout.ts` : `ROW` · `callHeight` · `layoutItems` · `nearestGap` · `settle`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477313570,
+                      "updatedAt": 1798477313570
+                    },
+                    {
+                      "id": "6FUjbzFgH2xs",
+                      "text": "`read.ts` : `USES` · `partsOf` · `readSequence` · `parseCall` · `formatCall` · `readLines` · `formatLine` · `parseArrow` · `formatArrow` · `formatGroup` · `frameOf` · `laneName` · `oneLine` · `newSequence` 외 1개",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477313570,
+                      "updatedAt": 1798477313570
+                    },
+                    {
+                      "id": "E3Q0LXZotuJZ",
+                      "text": "`types.ts` : `SequenceNode` · `Undo` · `NewNode` · `SequenceRequest` · `SequencePort` · `Decision` · `Review` · `ReviewPort` · `Lane` · `Arrow` · `Group` · `Comment` · `Line` · `Call` 외 4개",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477313570,
+                      "updatedAt": 1798477313570
+                    },
+                    {
+                      "id": "lElNhI2BvQvT",
+                      "text": "`versions.ts` : `readVersions` · `formatVersion` · `sequenceOf` · `startVersion` · `tidyHistory` · `makeUndo` · `revert`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477313570,
+                      "updatedAt": 1798477313570
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "Yu5FFzWLZ24r",
+                  "text": "`ui/`",
+                  "children": [
+                    {
+                      "id": "UU8wFNOuDVFy",
+                      "text": "`CallPicker.tsx` : `CallPicker`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477313570,
+                      "updatedAt": 1798477313570
+                    },
+                    {
+                      "id": "NepkHuHW5y2V",
+                      "text": "`CallView.tsx` : `troubleOf` · `CallView`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477313570,
+                      "updatedAt": 1798477313570
+                    },
+                    {
+                      "id": "5WwhwxCxQCaI",
+                      "text": "`Canvas.tsx` : `Canvas` · `describeChange` · `isUnknown` · `withLabel`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477313570,
+                      "updatedAt": 1798477313570
+                    },
+                    {
+                      "id": "3geR1wG9ul3l",
+                      "text": "`InlineEdit.tsx` : `InlineEdit`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477313570,
+                      "updatedAt": 1798477313570
+                    },
+                    {
+                      "id": "94Hkb5xe0Zhj",
+                      "text": "`Inspector.tsx` : `Inspector`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477313570,
+                      "updatedAt": 1798477313570
+                    },
+                    {
+                      "id": "GDwHujiaWdbp",
+                      "text": "`Menu.tsx` : `SequenceMenu`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477313570,
+                      "updatedAt": 1798477313570
+                    },
+                    {
+                      "id": "WsdNZTsYjPun",
+                      "text": "`Placer.tsx` : `Placer`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477313570,
+                      "updatedAt": 1798477313570
+                    },
+                    {
+                      "id": "GKJKiVd00pbf",
+                      "text": "`SequenceEditor.tsx` : `SequenceEditor`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477313570,
+                      "updatedAt": 1798477313570
+                    },
+                    {
+                      "id": "jqsACyK3fF23",
+                      "text": "`drag.ts` : `trackPointer`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477313570,
+                      "updatedAt": 1798477313570
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "JOITa7kTu6Zh",
+                  "text": "`index.ts` : 출구",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "FWO0eNAe076H",
+                  "text": "`react.ts` : 출구",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1798477313570,
+          "updatedAt": 1798477313570
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "bullet",
+      "isCompleted": false,
+      "createdAt": 1798477313570,
+      "updatedAt": 1798477313570
+    }
+  ]
+}

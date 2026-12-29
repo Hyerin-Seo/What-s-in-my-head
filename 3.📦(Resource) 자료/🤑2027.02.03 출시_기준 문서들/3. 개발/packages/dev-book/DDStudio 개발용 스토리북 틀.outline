@@ -1,0 +1,619 @@
+{
+  "version": "1.0.0",
+  "id": "pjOL5iRXoTeY",
+  "title": "DDStudio 개발용 스토리북 틀",
+  "rootNodes": [
+    {
+      "id": "u6hYIvT3gBUm",
+      "text": "DDStudio 개발용 스토리북 틀 (dev-book — type: kit (개발 전용))",
+      "children": [
+        {
+          "id": "H7zW64pkkinY",
+          "text": "1. 설계 원칙과 경계",
+          "children": [
+            {
+              "id": "NlSsELDgKwzF",
+              "text": "역할 경계 : 패키지들이 함께 쓰는 스토리북 · 시험 · 층 규칙의 틀. 앱에는 들어가지 않음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "KiMeca8nb1Wm",
+              "text": "각 패키지는 devDependencies로만 가져옴",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "xekkgC44MBUj",
+              "text": "같은 시험을 스토리북(천천히 · 한 단계씩 · 빠르게)과 자동 테스트에서 함께 씀",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1798477313570,
+          "updatedAt": 1798477313570
+        },
+        {
+          "id": "kdCyzA7mGkLi",
+          "text": "2. 설치할 패키지 목록",
+          "children": [
+            {
+              "id": "3k4CMET3FR6N",
+              "text": "1단계 (선택 확정)",
+              "children": [
+                {
+                  "id": "GO5v89rc9jTp",
+                  "text": "@vitejs/plugin-react (6.3.1, MIT)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "9JaUQYPoDoTr",
+                  "text": "@vitest/browser-playwright (5.1.2, MIT)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "2pu9piGPfuz2",
+                  "text": "design-kit (workspace:*)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "24LjI3c2BFQR",
+                  "text": "eslint (10.17.0, MIT)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "8bEufI7aGDY1",
+                  "text": "eslint-plugin-boundaries (7.4.5, MIT)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "IUuNNk7EtRLQ",
+                  "text": "typescript-eslint (8.77.0, MIT)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "B9QmeM6neDKx",
+                  "text": "vite (8.4.5, MIT)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "G7X0t5LtwdOO",
+                  "text": "vitest (5.1.2, MIT)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1798477313570,
+          "updatedAt": 1798477313570
+        },
+        {
+          "id": "wOI1TFTwCM6P",
+          "text": "3. 코어 기능 (src)",
+          "children": [
+            {
+              "id": "YvCN9UW134dq",
+              "text": "`.` : createBook — dev/pages/*.page.tsx를 모아 화면을 만듦. callApi — 개발 서버의 Node 기능 부르기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "byEX329OBAGP",
+              "text": "./server : devApi — 스토리북에서 Node 기능을 쓰게 Vite에 붙이기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "o7iKF0MrHyUg",
+              "text": "./vitest : bookTests — *.test.ts는 Node, *.browser.test.tsx는 Chromium",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "QOsPiJBxrOnh",
+              "text": "./testing : openBook · runChecks — 스토리북 화면과 시험을 테스트에서 열기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "qKG06hFeGGuU",
+              "text": "./checks : featurePages — 기능 소개 · 직접 써 보기 · 시험이 있는 쪽",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "SUjP8DCQc5zL",
+              "text": "./eslint · ./eslint-probe : packageBoundaries — 층 규칙과 그 규칙이 실제로 막는지 확인",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "tPkPKEU4DMTy",
+              "text": "./css-rules : 디자인 토큰을 쓰지 않은 CSS 찾기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1798477313570,
+          "updatedAt": 1798477313570
+        },
+        {
+          "id": "1Us8vZUgJlmE",
+          "text": "4. 테스트 자동화",
+          "children": [
+            {
+              "id": "Zz1cBNYRjFdz",
+              "text": "이 패키지에는 시험이 없음. 쓰는 패키지들의 시험이 함께 확인",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1798477313570,
+          "updatedAt": 1798477313570
+        },
+        {
+          "id": "SQ9XL0mENZxX",
+          "text": "5. Storybook (dev:page)",
+          "children": [
+            {
+              "id": "N6EsWOQawVhh",
+              "text": "다른 패키지의 스토리북이 이 틀로 만들어짐",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1798477313570,
+          "updatedAt": 1798477313570
+        },
+        {
+          "id": "5OSZfbfTBFQM",
+          "text": "6. 구현 결과",
+          "children": [
+            {
+              "id": "fad9vhF5am8e",
+              "text": "코드 : packages/dev-book/ · 사용법은 README.md",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "OtPohDKYJfAW",
+              "text": "쓰지 않는 곳 : design-kit · editor-markdown · editor-blocknote · filesystem · local-store · workspace-layout은 먼저 만들어져 자기 스토리북 틀을 씀",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "QnHC2iobl2Tr",
+              "text": "주의 : 늦게 불러오는 라이브러리는 bookTests의 optimizeDeps에 적어야 첫 실행에서 실패하지 않음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1798477313570,
+          "updatedAt": 1798477313570
+        },
+        {
+          "id": "cMGSQQvZeTZu",
+          "text": "7. 지금 코드 (main 기준, 2026-12-29)",
+          "children": [
+            {
+              "id": "BWbT3SUOZQO8",
+              "text": "출구 : `dev-book` · `dev-book/styles.css` · `dev-book/server` · `dev-book/vitest` · `dev-book/eslint` · `dev-book/testing` · `dev-book/checks` · `dev-book/css-rules` · `dev-book/eslint-probe`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "I5q129HLD44k",
+              "text": "앱에서 쓰는 곳 : 쓰지 않음 (개발 전용)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "743fLBgJsAqP",
+              "text": "쓰는 패키지 (dependencies)",
+              "children": [
+                {
+                  "id": "rbbusW8al0H6",
+                  "text": "@vitejs/plugin-react (6.3.1, MIT)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "pJAqxXBkrl0x",
+                  "text": "@vitest/browser-playwright (5.1.2, MIT)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "0QZPVNJbnrAS",
+                  "text": "design-kit (workspace:*)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "wuBt4MvPvEac",
+                  "text": "eslint (10.17.0, MIT)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "e3rxZEI5jyPS",
+                  "text": "eslint-plugin-boundaries (7.4.5, MIT)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "wRFyGduXDgmR",
+                  "text": "typescript-eslint (8.77.0, MIT)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "Yk3dJ1Zk3Mbc",
+                  "text": "vite (8.4.5, MIT)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "KJntT7ddwGIB",
+                  "text": "vitest (5.1.2, MIT)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "EQhZG72AqxUj",
+              "text": "파일 (`src/`)",
+              "children": [
+                {
+                  "id": "mqrSS7SeHBmb",
+                  "text": "`checks/`",
+                  "children": [
+                    {
+                      "id": "lszfCMqFl2rG",
+                      "text": "`NowBar.tsx` : `PaceButtons` · `NowBar`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477313570,
+                      "updatedAt": 1798477313570
+                    },
+                    {
+                      "id": "n6g116zcr5S3",
+                      "text": "`featurePages.tsx` : `featurePages`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477313570,
+                      "updatedAt": 1798477313570
+                    },
+                    {
+                      "id": "SkVOFnkvqv9G",
+                      "text": "`index.ts`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477313570,
+                      "updatedAt": 1798477313570
+                    },
+                    {
+                      "id": "MttXp3z7HszM",
+                      "text": "`pacer.ts` : `PACES` · `Stopped` · `Pacer`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477313570,
+                      "updatedAt": 1798477313570
+                    },
+                    {
+                      "id": "YWxqfFkYkas6",
+                      "text": "`tester.ts` : `Tester`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477313570,
+                      "updatedAt": 1798477313570
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "1SABcT83fc0u",
+                  "text": "`Book.tsx` : `createBook`",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "CnUyFtiwmxCO",
+                  "text": "`client.ts` : `callApi`",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "RYy9l1Yj2bLm",
+                  "text": "`cssRules.ts` : `findCssViolations`",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "BYiI2fe2yW6W",
+                  "text": "`eslint.js` : `packageBoundaries`",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "ttKDwUNwvSEc",
+                  "text": "`eslintProbe.js` : `probeBoundaries`",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "RMKoRB06GI1a",
+                  "text": "`index.ts` : 출구",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "CueUfI2CXgS7",
+                  "text": "`page.ts` : `SpecRow` · `BookPage`",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "dXWmE33yCBPZ",
+                  "text": "`server.ts` : `devApi`",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "gW20tFyyr2yH",
+                  "text": "`testing.tsx` : `openBook` · `runChecks`",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "eB2rFqfpVFOC",
+                  "text": "`vitest.ts` : `bookTests`",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1798477313570,
+          "updatedAt": 1798477313570
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "bullet",
+      "isCompleted": false,
+      "createdAt": 1798477313570,
+      "updatedAt": 1798477313570
+    }
+  ]
+}

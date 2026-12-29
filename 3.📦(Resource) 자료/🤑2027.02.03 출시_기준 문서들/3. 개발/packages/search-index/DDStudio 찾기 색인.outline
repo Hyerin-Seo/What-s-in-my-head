@@ -1,0 +1,491 @@
+{
+  "version": "1.0.0",
+  "id": "2Ud2QqfNNaK1",
+  "title": "DDStudio 찾기 색인",
+  "rootNodes": [
+    {
+      "id": "0lSR8LajwYLv",
+      "text": "DDStudio 찾기 색인 (search-index — type: engine)",
+      "children": [
+        {
+          "id": "zjvk9lLDIogS",
+          "text": "1. 설계 원칙과 경계",
+          "children": [
+            {
+              "id": "K44c5eW1yyid",
+              "text": "역할 경계 : 폴더 안의 글을 한 번만 읽어 찾는 말 · 링크 · 제목 · 태그를 뽑아 두기. 본문 찾기 · 백링크 · 링크 고치기가 이 색인 하나를 씀",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "lWgPBx8LhgLs",
+              "text": "원본은 언제나 파일. 색인은 지워도 다시 만듦",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "M9e6bEA3i7wR",
+              "text": "파일 읽기 · 담는 곳 · 링크 정하는 규칙은 밖에서 넣어 줌. 기대는 패키지가 없음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "9Xa3kI4e1oWm",
+              "text": "빠뜨리지 않음 : 색인은 파일을 좁히기만 하고 줄은 파일을 읽어 찾음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1798477313570,
+          "updatedAt": 1798477313570
+        },
+        {
+          "id": "81KZHSgy3812",
+          "text": "2. 설치할 패키지 목록",
+          "children": [
+            {
+              "id": "97Ten013QCEU",
+              "text": "1단계 (선택 확정)",
+              "children": [
+                {
+                  "id": "ahOMEkUJwXNP",
+                  "text": "없음 (다른 패키지에 기대지 않음)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "nKdDbBRq8R3E",
+              "text": "개발 · 검증 도구 (devDependencies)",
+              "children": [
+                {
+                  "id": "urv699gGoOuk",
+                  "text": "필수 : typescript, vitest, eslint, eslint-plugin-boundaries, typescript-eslint, @types/node",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "a4sZONzp9MbS",
+                  "text": "dev:page · 화면 테스트 : vite, @vitejs/plugin-react, react, react-dom, playwright, @vitest/browser-playwright, dev-book · design-kit (workspace:*)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1798477313570,
+          "updatedAt": 1798477313570
+        },
+        {
+          "id": "JptlS77eNfVb",
+          "text": "3. 코어 기능 (src)",
+          "children": [
+            {
+              "id": "xodexdRG6JTJ",
+              "text": "core/searchIndex : open · refresh · search · backlinks · links · brokenLinks · tagged · planMove",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "yHoEUypx9eHZ",
+              "text": "core/extract : 글에서 링크 · 제목 · 태그 뽑기. 새 문법은 createTextExtractor로 더함",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "wsOrCFaUfLZI",
+              "text": "core/terms : 찾는 말의 조각. 한글은 두 글자부터",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "DmV8qrq1Qu8l",
+              "text": "core/linkGraph : 누가 누구를 이었는지",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "opO8JjrF7rpX",
+              "text": "core/rewrite : 이름을 바꿀 때 링크 고치기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "M6vhTH0RyAVf",
+              "text": "core/memoryStore : 시험용. 앱은 local-store의 색인 파일에 담음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1798477313570,
+          "updatedAt": 1798477313570
+        },
+        {
+          "id": "fYn6X374Atef",
+          "text": "4. 테스트 자동화",
+          "children": [
+            {
+              "id": "Koamkk8tXkKP",
+              "text": "Node : 뽑기 · 찾기 · 링크 고치기 · 경계 규칙",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "q4CsE7o8ylA8",
+              "text": "Chromium : 스토리북",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1798477313570,
+          "updatedAt": 1798477313570
+        },
+        {
+          "id": "hYSmaoxcjqFf",
+          "text": "5. Storybook (dev:page)",
+          "children": [
+            {
+              "id": "eYqZQkfzJsvl",
+              "text": "써 보기 : 찾기와 백링크",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "GZ1VqomQjZMU",
+              "text": "전체 1쪽 (5191)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1798477313570,
+          "updatedAt": 1798477313570
+        },
+        {
+          "id": "w3PQbm55aNR1",
+          "text": "6. 구현 결과",
+          "children": [
+            {
+              "id": "8rZ1i9xQBffh",
+              "text": "코드 : packages/search-index/ · 사용법은 README.md",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "86NEpPM3tq2f",
+              "text": "통과한 검사 (2026-12-29) : 시험 26개",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "KIjfHmUOtLaC",
+              "text": "앱에 이음 : 본문 찾기 · 백링크 · 이름 바꿀 때 링크 고치기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "sk2DHytzntPr",
+              "text": "남은 일 : 뜻으로 찾기 (출시 뒤)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1798477313570,
+          "updatedAt": 1798477313570
+        },
+        {
+          "id": "qDTz1lE6OQdU",
+          "text": "7. 지금 코드 (main 기준, 2026-12-29)",
+          "children": [
+            {
+              "id": "HomNWOneIxPK",
+              "text": "출구 : `search-index`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "1YIc1vMKatvr",
+              "text": "앱에서 쓰는 곳 : `apps/desktop/src/workbench/services/searchIndex` · `editor/common/linkResolver.ts` · `textExtractors.ts`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "abIrLdb11jJZ",
+              "text": "쓰는 패키지 (dependencies)",
+              "children": [
+                {
+                  "id": "Vk2Bh1s7o2Zd",
+                  "text": "없음 (다른 패키지에 기대지 않음)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            },
+            {
+              "id": "q5S6vgMruPkP",
+              "text": "파일 (`src/`)",
+              "children": [
+                {
+                  "id": "7AUIgw80GHih",
+                  "text": "`contract/`",
+                  "children": [
+                    {
+                      "id": "eU8sP7ujS3Q3",
+                      "text": "`types.ts` : `FoundLink` · `FoundHeading` · `Extracted` · `Extractor` · `IndexedFile` · `IndexRecord` · `IndexFiles` · `IndexStore` · `LinkResolver` · `CreateLinkResolver` · `SearchIndexOptions` · `IndexStatus` · `TextQuery` · `LineMatch` 외 7개",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477313570,
+                      "updatedAt": 1798477313570
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "VBmdAh8nxdBX",
+                  "text": "`core/`",
+                  "children": [
+                    {
+                      "id": "c7WQR5ocOUwG",
+                      "text": "`extract.ts` : `WIKI_LINK` · `MARKDOWN_LINK` · `MARKDOWN_LINK_IN_BRACKETS` · `createTextExtractor` · `plainTextExtractor` · `markdownExtractor`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477313570,
+                      "updatedAt": 1798477313570
+                    },
+                    {
+                      "id": "WrKeOMqQhIey",
+                      "text": "`lines.ts` : `shorten` · `findLines` · `placesOf`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477313570,
+                      "updatedAt": 1798477313570
+                    },
+                    {
+                      "id": "FWPRv4gl188H",
+                      "text": "`linkGraph.ts` : `LinkGraph`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477313570,
+                      "updatedAt": 1798477313570
+                    },
+                    {
+                      "id": "8VjYYP6FNUjp",
+                      "text": "`memoryStore.ts` : `createMemoryStore`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477313570,
+                      "updatedAt": 1798477313570
+                    },
+                    {
+                      "id": "WoS4iIWvZ2iG",
+                      "text": "`rewrite.ts` : `rewriteLinks`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477313570,
+                      "updatedAt": 1798477313570
+                    },
+                    {
+                      "id": "faegB8cyEg8J",
+                      "text": "`searchIndex.ts` : `createSearchIndex`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477313570,
+                      "updatedAt": 1798477313570
+                    },
+                    {
+                      "id": "0wogxzASht4i",
+                      "text": "`terms.ts` : `termsOf` · `queryTerms`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477313570,
+                      "updatedAt": 1798477313570
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                },
+                {
+                  "id": "BCJtysyG9eeo",
+                  "text": "`index.ts` : 출구",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477313570,
+                  "updatedAt": 1798477313570
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477313570,
+              "updatedAt": 1798477313570
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1798477313570,
+          "updatedAt": 1798477313570
+        }
+      ],
+      "isFolded": false,
+      "nodeType": "bullet",
+      "isCompleted": false,
+      "createdAt": 1798477313570,
+      "updatedAt": 1798477313570
+    }
+  ]
+}

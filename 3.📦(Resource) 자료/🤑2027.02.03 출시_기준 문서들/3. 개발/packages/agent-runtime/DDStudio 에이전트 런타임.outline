@@ -13,13 +13,13 @@
           "children": [
             {
               "id": "YTsQRLy1e2b6",
-              "text": "역할 경계 : 에이전트 연결 · 세션 실행과 취소 · 스트리밍 · 도구 등록 틀만 담당 (규칙 · 스킬은 agent-harness, 화면은 agent-ui)",
+              "text": "역할 경계 : 에이전트 하나의 실행과 취소 · 스트리밍 · 도구 · 승인 · 맥락 줄이기. 화면(agent-ui)도 파일도 모르고, 규칙과 스킬의 글은 harness-packs에 둠",
               "children": [],
               "isFolded": false,
               "nodeType": "bullet",
               "isCompleted": false,
               "createdAt": 1797957159246,
-              "updatedAt": 1797957159246
+              "updatedAt": 1798477347347
             },
             {
               "id": "dC8O2AykOlro",
@@ -75,18 +75,28 @@
                   "isCompleted": false,
                   "createdAt": 1797957159246,
                   "updatedAt": 1797957159246
+                },
+                {
+                  "id": "8o4Bz7unpeWg",
+                  "text": "@agentclientprotocol/sdk (2.16.1, Apache-2.0) — ACP로 말하는 다른 에이전트 연결",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "XlPBEE70ON4a",
+                  "text": "zod (4.6.7, MIT) — 도구 입력 모양",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
                 }
               ],
-              "isFolded": false,
-              "nodeType": "bullet",
-              "isCompleted": false,
-              "createdAt": 1797957159246,
-              "updatedAt": 1797957159246
-            },
-            {
-              "id": "txHtrwvslshF",
-              "text": "함께 필요 : zod (도구 입력 스키마)",
-              "children": [],
               "isFolded": false,
               "nodeType": "bullet",
               "isCompleted": false,
@@ -147,13 +157,13 @@
           "children": [
             {
               "id": "os64U5Yp1ItV",
-              "text": "contract : AgentProvider · AgentEvent(text · tool_call · tool_result · done · error) · ToolDefinition",
+              "text": "contract : AgentProvider · AgentEvent(text · thought · tool_call · tool_result · usage · done · error) · ToolDefinition · 실행 · 세션 · 맥락 · 하네스 · 물음의 모양",
               "children": [],
               "isFolded": false,
               "nodeType": "bullet",
               "isCompleted": false,
               "createdAt": 1797957159246,
-              "updatedAt": 1797957159246
+              "updatedAt": 1798477347347
             },
             {
               "id": "Pgz2DtGgE7QN",
@@ -167,13 +177,13 @@
             },
             {
               "id": "vgmHqRJLCvwb",
-              "text": "core/runtime : run(스트림) · cancel · 동시 실행 제한(세션당 하나) · 예외를 error 이벤트로 변환",
+              "text": "core/runtime : run(스트림) · cancel · steer(도는 중에 더한 말) · 동시 실행 제한(세션당 하나) · 예외를 error 이벤트로 변환",
               "children": [],
               "isFolded": false,
               "nodeType": "bullet",
               "isCompleted": false,
               "createdAt": 1797957159246,
-              "updatedAt": 1797957159246
+              "updatedAt": 1798477347347
             },
             {
               "id": "4QKftI9O8h7y",
@@ -186,6 +196,66 @@
               "updatedAt": 1797957159246
             },
             {
+              "id": "1W82lrikHvRT",
+              "text": "core/approvalService · fallbackRouter · modelRouter · quotaTracker · retryPolicy · runLifecycle · sessionRegistry : 승인, 다른 모델로 넘기기, 모델 고르기, 남은 양, 다시 하기, 실행 단계, 세션 목록",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "bOw4QtRCURne",
+              "text": "context : 글자 예산 · 앞 대화 줄이기(compactHistory) · 맥락 모으기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "4NKY0EL1zRvz",
+              "text": "harness : 규칙 팩 읽기(packLoader) · 변경안 검사(gates)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "wmH4XtUTy4oX",
+              "text": "interactions : 승인 · 물음 · 표시 · 근거 같은 물음의 등록표",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "MxnUlei8sRJS",
+              "text": "orchestration : 여러 에이전트 나눠 돌리기 · 순서 그림 · 취소 나무 · ReAct 반복",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "PZszwqoAOrfa",
+              "text": "profiles : 에이전트 프로파일 · 규칙 · 스킬 등록 · 도구 좁히기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
               "id": "rBhiH4vEnDFE",
               "text": "providers/google-adk : ADK 이벤트를 AgentEvent로 변환, 모델은 이름 또는 직접 만든 LLM 객체",
               "children": [],
@@ -194,6 +264,46 @@
               "isCompleted": false,
               "createdAt": 1797957159246,
               "updatedAt": 1797957159246
+            },
+            {
+              "id": "0zLzZnQW0pSp",
+              "text": "providers/acp : 자기 계정으로 쓰는 다른 에이전트. 이름 · 모델 · 남은 양 읽기, 로그인과 로그아웃 부탁하기 (토큰은 우리에게 오지 않음)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "tazdGzpbnAiZ",
+              "text": "providers/direct-api : OpenAI 방식으로 답하는 서버. 받으면서 흘려보내고 도구를 되풀이해 부름",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "7fKF7XlU4M7y",
+              "text": "providers/managed : 우리 서버를 거치는 방식의 자리",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "RRaZwuGGWDSV",
+              "text": "node : 에이전트를 프로그램으로 띄우기 · 우리 도구를 MCP로 내놓기 · 명령으로 남은 양 읽기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
             },
             {
               "id": "r90b2o57a9Co",
@@ -218,13 +328,13 @@
           "children": [
             {
               "id": "5zZqU2JDP66o",
-              "text": "testkit : 스트리밍 순서 · 도구 호출 · 취소 · 에러를 두 provider에 똑같이 적용",
+              "text": "testkit : 새 provider가 지켜야 할 동작을 모든 provider에 똑같이 적용",
               "children": [],
               "isFolded": false,
               "nodeType": "bullet",
               "isCompleted": false,
               "createdAt": 1797957159246,
-              "updatedAt": 1797957159246
+              "updatedAt": 1798477347347
             },
             {
               "id": "egj7O5gV2lUd",
@@ -266,6 +376,56 @@
               "isCompleted": false,
               "createdAt": 1797957159246,
               "updatedAt": 1797957159246
+            },
+            {
+              "id": "9YwCKF9hp1ee",
+              "text": "내 AI 계정 잇기 (ACP) · 연결 방식과 남은 양",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "lp3OLaiahp8L",
+              "text": "기능별 보기 : 맥락 관리 · 프로파일과 스킬 · 여러 에이전트 나란히 돌리기 · 물음의 종류",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "WQ9hdS7RmDow",
+              "text": "코어 모듈 : 규칙 팩과 변경안 검사 · ReAct, 넘기기, 복구, 기록",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "lwa9hEOkcw0e",
+              "text": "종합 Playground : 입력창까지 이은 화면",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "PDg8QD9Fla5v",
+              "text": "전체 11쪽 (5179)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
             }
           ],
           "isFolded": false,
@@ -290,13 +450,13 @@
             },
             {
               "id": "hMpmwqQHzEXY",
-              "text": "통과한 검사 (2026-12-23) : 테스트 22개 (1개 건너뜀) · typecheck · lint · 스토리북 화면과 콘솔 오류 확인",
+              "text": "통과한 검사 (2026-12-29) : 시험 66개 (1개는 GEMINI_API_KEY가 없어 건너뜀)",
               "children": [],
               "isFolded": false,
               "nodeType": "bullet",
               "isCompleted": false,
               "createdAt": 1797959257432,
-              "updatedAt": 1797959257432
+              "updatedAt": 1798477347347
             },
             {
               "id": "zbZ3IcBKCAl4",
@@ -317,6 +477,26 @@
               "isCompleted": false,
               "createdAt": 1797959257432,
               "updatedAt": 1797959257432
+            },
+            {
+              "id": "DjXCCvlfhE88",
+              "text": "바뀐 점 : 처음의 provider 2개(ADK · 가짜)에서 5개로 늘고, 맥락 · 하네스 · 물음 · 여러 에이전트 묶음이 더해짐",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "0DMQC3fpCPg6",
+              "text": "앱이 쓰는 것 : ACP · direct-api · google-adk. managed는 아직 잇지 않음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
             }
           ],
           "isFolded": false,
@@ -324,6 +504,854 @@
           "isCompleted": false,
           "createdAt": 1797959257432,
           "updatedAt": 1797959257432
+        },
+        {
+          "id": "v9l6NMdtQuZf",
+          "text": "7. 지금 코드 (main 기준, 2026-12-29)",
+          "children": [
+            {
+              "id": "ZEWjTSbDfQMF",
+              "text": "출구 : `agent-runtime` · `agent-runtime/node` · `agent-runtime/providers/acp` · `agent-runtime/providers/direct-api` · `agent-runtime/providers/google-adk` · `agent-runtime/providers/managed` · `agent-runtime/providers/scripted` · `agent-runtime/testkit`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "kdvooIOHiIiQ",
+              "text": "앱에서 쓰는 곳 : `apps/desktop/src/sessions/contrib/providers` · `platform/agentHost`에서 실행",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "v9Derp9VfkAz",
+              "text": "쓰는 패키지 (dependencies)",
+              "children": [
+                {
+                  "id": "VI05Ivq4Kkts",
+                  "text": "@agentclientprotocol/sdk (2.16.1, Apache-2.0) — ACP로 말하는 에이전트와 잇기",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "hhYtwsHDLdSZ",
+                  "text": "@google/adk (2.7.0, Apache-2.0) — 에이전트 실행 · 도구 호출 · 스트리밍",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "XbDEEJtvoFvR",
+                  "text": "zod (4.6.7, MIT) — 모양 확인",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "HlVBd6rJbg5x",
+              "text": "파일 (`src/`)",
+              "children": [
+                {
+                  "id": "eyocG7Lhb4gh",
+                  "text": "`context/`",
+                  "children": [
+                    {
+                      "id": "si3Uc8Qh6GvI",
+                      "text": "`budgetManager.ts` : `estimateTokens` · `truncateToTokenBudget` · `allocateContextBudget`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "1YYhPVdhVpJ4",
+                      "text": "`cachePlanner.ts` : `planPromptCache`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "ociVxqeRwMhC",
+                      "text": "`compaction.ts` : `compactHistory`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "uc7sJIaj0VRS",
+                      "text": "`contextAssembler.ts` : `createContextManager`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "N4p2BIQ149iF",
+                      "text": "`contextRegistry.ts` : `createContextRegistry`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "PL7kJj8MKhnS",
+                  "text": "`contract/`",
+                  "children": [
+                    {
+                      "id": "IKtqUZLeUscE",
+                      "text": "`backend.ts` : `BackendModeSchema`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "G1JhOgVWqvqC",
+                      "text": "`context.ts` : `ContextRole` · `ContextItem` · `ContextBudget` · `ContextResolverResult` · `ContextResolver` · `ResolvedContextEntry` · `ContextCachePlan` · `ContextPack` · `HistoryTurn`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "oAWx2n5pVBdL",
+                      "text": "`harness.ts` : `PackBundle` · `PackToolDeclaration` · `PackManifest` · `ToolRiskLevel` · `PackToolSpec` · `RegexSpec` · `SandboxPolicy` · `ProposalConfig` · `InlineActionSpec` · `GateTargetState` · `GateCandidateInput` · `GateContext` · `GateReport`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "OpYC86cNfSIK",
+                      "text": "`interaction.ts` : `ApprovalScope` · `InteractionExtension` · `PendingInteraction` · `InteractionResponder`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "CyHRYdZDInFS",
+                      "text": "`profile.ts` : `RuleDefinition` · `SkillDefinition` · `McpServerRef` · `ToolScopePolicy` · `AgentProfile` · `SkillUpRunRecord` · `ProfilePatch`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "ABkY7vKOSJrq",
+                      "text": "`run.ts` : `FailureCode` · `RetryDecision` · `AgreementKind` · `AgreementStatus` · `Agreement` · `ManagedRunStatus` · `ManagedRunInput` · `ManagedRunCost` · `ManagedRunEvent` · `ManagedRun` · `ProviderBlockEntry` · `ProviderAvailability` · `RunLedgerEntry` · `ReActStepRecord` 외 3개",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "mGTGVl5i6bfM",
+                      "text": "`session.ts` : `PermissionMode` · `AnchorSurfaceKind` · `SessionAnchor` · `SessionKind` · `SessionLifecycle` · `SessionStatus` · `RevealHint` · `SessionEngineSelection` · `WarmPoolSlot` · `EngineStatusSnapshot` · `SessionView` · `SessionTabsState` · `SessionStatusChangeEvent`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "9QwD5unMRSF6",
+                      "text": "`task.ts` : `TokenUsage` · `TaskLifecycleState` · `SessionConflictPolicy` · `SteerMessage` · `TaskLimits` · `TaskUsage`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "mTurDfigdxbi",
+                      "text": "`telemetry.ts` : `RuntimeObserver`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "13tmf2hrFc7e",
+                      "text": "`trace.ts` : `Exchange` · `OnExchange`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "ysjB35KBlvjG",
+                      "text": "`types.ts` : `AgentErrorCode` · `AgentEvent` · `ToolResult` · `ToolDefinition` · `BoundTool` · `ProviderRequest` · `ProviderEvent` · `AgentProvider` · `ApprovalRequest` · `Approve`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "a3Er7V9m07cu",
+                  "text": "`core/`",
+                  "children": [
+                    {
+                      "id": "zOJNSktLjHej",
+                      "text": "`approvalService.ts` : `createMemoryAgreementRepository` · `createApprovalService`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "CzCjHaAKufBQ",
+                      "text": "`fallbackRouter.ts` : `classifyFailureCode` · `createPolicyHarness` · `createFallbackRouter`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "ApH0ovWXIMmi",
+                      "text": "`hooks.ts` : `createHookRunner`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "6ro5BHduRK5l",
+                      "text": "`modelRouter.ts` : `DEFAULT_MODEL_CATALOG` · `createModelRouter`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "9Fiz4cbSsfFx",
+                      "text": "`providerState.ts` : `parseResetAfterMs` · `formatRemainingTime` · `createProviderStateStore`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "wSDqsphcE0zx",
+                      "text": "`quotaTracker.ts` : `parseRateLimitHeaders` · `createQuotaTracker`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "Kzb5Q8fiyI9s",
+                      "text": "`registry.ts` : `createProviderRegistry`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "NbgQsOu71vRj",
+                      "text": "`retryPolicy.ts` : `createRetryPolicy` · `DEFAULT_RETRY_POLICY`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "mOwaKRd5cEWq",
+                      "text": "`runLifecycle.ts` : `INTERRUPTED_CODE` · `UNRECORDABLE_RESULT_CODE` · `isRunTerminal` · `isRunWaiting` · `createMemoryRunRepository` · `createRunLifecycleManager`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "2j6zyF5xfIkG",
+                      "text": "`runtime.ts` : `createAgentRuntime`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "uNZFaAPgmkpe",
+                      "text": "`sessionRegistry.ts` : `formatAnchorLabel` · `createSessionRegistry`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "3PaFDvtSAWAE",
+                      "text": "`tools.ts` : `defineTool` · `bindTools`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "aNtSyTG5SLO2",
+                  "text": "`harness/`",
+                  "children": [
+                    {
+                      "id": "EOnsy3DgOeSN",
+                      "text": "`gates.ts` : `trigramJaccard` · `runProposalGates`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "VIeOSmrVjYFd",
+                      "text": "`packLoader.ts` : `createPackLoader`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "npMHQCd9yDoy",
+                  "text": "`interactions/`",
+                  "children": [
+                    {
+                      "id": "480jtwRf4W8v",
+                      "text": "`bridge.ts` : `createInteractionBridge`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "Rqtg6lvMEWNd",
+                      "text": "`builtin.ts` : `ApprovalInteraction` · `AskInteraction` · `MarkInteraction` · `EvidenceInteraction` · `BUILTIN_INTERACTIONS`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "6Cn4sXre5fJr",
+                      "text": "`interactionRegistry.ts` : `defineInteraction` · `createInteractionRegistry`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "DIhgpzPED8fo",
+                  "text": "`node/`",
+                  "children": [
+                    {
+                      "id": "mnZFAFVyQBn1",
+                      "text": "`acpProcess.ts` : `launchAcpProcess`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "vIkEULdbv9rV",
+                      "text": "`program.ts` : `splitCommand` · `startProgram`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "l7xZBRvKBw8g",
+                      "text": "`toolServer.ts` : `toMcpToolName` · `serveTools`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "60NTgQPABErm",
+                      "text": "`usageCommand.ts` : `readUsageByCommand`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "xi88HL3iYSYb",
+                  "text": "`orchestration/`",
+                  "children": [
+                    {
+                      "id": "ln5j0vOdEHxZ",
+                      "text": "`cancellationTree.ts` : `createCancellationTree`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "V5llA4M3hxeK",
+                      "text": "`graphRunner.ts` : `runOrchestrationGraph`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "thQWoADRltl1",
+                      "text": "`orchestrator.ts` : `createOrchestrator`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "1RPwZqaIkxYF",
+                      "text": "`reactLoop.ts` : `compactJson` · `runReActLoop`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "aoCFDESwOEse",
+                      "text": "`scheduler.ts` : `createSubagentScheduler`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "ooaLuaIq62rw",
+                      "text": "`workerPort.ts` : `createInProcessWorkerExecutor` · `createWorkerPoolExecutor` · `validateSubagentLimits`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "Aq1in2ja77EJ",
+                  "text": "`profiles/`",
+                  "children": [
+                    {
+                      "id": "5R6ZsKm8FMLC",
+                      "text": "`profileRegistry.ts` : `createProfileRegistry`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "OPdBYWqPqUHe",
+                      "text": "`ruleRegistry.ts` : `createRuleRegistry`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "unShHzdqk04N",
+                      "text": "`skillRegistry.ts` : `parseSkillMarkdown` · `formatSkillAsPrompt` · `createSkillRegistry`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "9LxTCrcOO5Pj",
+                      "text": "`skillUp.ts` : `createSkillUpManager`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "4dVMlB18BHLL",
+                      "text": "`toolScoping.ts` : `scopeToolsForProfile`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "CFVzwVRLp7AF",
+                  "text": "`providers/`",
+                  "children": [
+                    {
+                      "id": "dmx6uCCg2kj6",
+                      "text": "`acp/`",
+                      "children": [
+                        {
+                          "id": "XeyyZByMnJKM",
+                          "text": "`account.ts` : `inspectAcpAccount` · `signInAcpAccount` · `signOutAcpAccount`",
+                          "children": [],
+                          "isFolded": false,
+                          "nodeType": "bullet",
+                          "isCompleted": false,
+                          "createdAt": 1798477347347,
+                          "updatedAt": 1798477347347
+                        },
+                        {
+                          "id": "GLoSRB0Sd5Bc",
+                          "text": "`connection.ts` : `open` · `isAuthRequired`",
+                          "children": [],
+                          "isFolded": false,
+                          "nodeType": "bullet",
+                          "isCompleted": false,
+                          "createdAt": 1798477347347,
+                          "updatedAt": 1798477347347
+                        },
+                        {
+                          "id": "uk3iJM1L5iKY",
+                          "text": "`index.ts` : `inspectAcpAgent` · `createAcpProvider` · `createMockAcpAgent`",
+                          "children": [],
+                          "isFolded": false,
+                          "nodeType": "bullet",
+                          "isCompleted": false,
+                          "createdAt": 1798477347347,
+                          "updatedAt": 1798477347347
+                        },
+                        {
+                          "id": "4si9YSzy5RIt",
+                          "text": "`quota.ts` : `readQuota`",
+                          "children": [],
+                          "isFolded": false,
+                          "nodeType": "bullet",
+                          "isCompleted": false,
+                          "createdAt": 1798477347347,
+                          "updatedAt": 1798477347347
+                        }
+                      ],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "KIgKaP1dyEQl",
+                      "text": "`direct-api/`",
+                      "children": [
+                        {
+                          "id": "2LKhmPd6mQxp",
+                          "text": "`index.ts` : `createDirectApiProvider`",
+                          "children": [],
+                          "isFolded": false,
+                          "nodeType": "bullet",
+                          "isCompleted": false,
+                          "createdAt": 1798477347347,
+                          "updatedAt": 1798477347347
+                        },
+                        {
+                          "id": "k5yhBNnnTx8l",
+                          "text": "`serverEvents.ts` : `readServerEvents`",
+                          "children": [],
+                          "isFolded": false,
+                          "nodeType": "bullet",
+                          "isCompleted": false,
+                          "createdAt": 1798477347347,
+                          "updatedAt": 1798477347347
+                        }
+                      ],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "U14HrgghNvL6",
+                      "text": "`google-adk/`",
+                      "children": [
+                        {
+                          "id": "S9mNBQ1Cn3VU",
+                          "text": "`index.ts` : `createGoogleAdkProvider`",
+                          "children": [],
+                          "isFolded": false,
+                          "nodeType": "bullet",
+                          "isCompleted": false,
+                          "createdAt": 1798477347347,
+                          "updatedAt": 1798477347347
+                        }
+                      ],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "bxuKP5AhpIGK",
+                      "text": "`managed/`",
+                      "children": [
+                        {
+                          "id": "AEOcVEysHIee",
+                          "text": "`index.ts` : `createManagedProvider`",
+                          "children": [],
+                          "isFolded": false,
+                          "nodeType": "bullet",
+                          "isCompleted": false,
+                          "createdAt": 1798477347347,
+                          "updatedAt": 1798477347347
+                        }
+                      ],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "4toqJmOmAlgM",
+                      "text": "`scripted/`",
+                      "children": [
+                        {
+                          "id": "roR6p6M3DzC9",
+                          "text": "`index.ts` : `createScriptedProvider` · `createDynamicScriptedProvider`",
+                          "children": [],
+                          "isFolded": false,
+                          "nodeType": "bullet",
+                          "isCompleted": false,
+                          "createdAt": 1798477347347,
+                          "updatedAt": 1798477347347
+                        }
+                      ],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "JHAfCFrTVi7p",
+                  "text": "`testkit/`",
+                  "children": [
+                    {
+                      "id": "04OiInvuiLoC",
+                      "text": "`index.ts` : `PROVIDER_CASES`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "dsNSOXok9KXU",
+                  "text": "`index.ts` : 출구",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "NL3us7ZN9MJs",
+                  "text": "`node.ts` : 출구",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1798477347347,
+          "updatedAt": 1798477347347
         }
       ],
       "isFolded": false,
@@ -332,5 +1360,6 @@
       "createdAt": 1797957159246,
       "updatedAt": 1797957159246
     }
-  ]
+  ],
+  "updatedAt": null
 }

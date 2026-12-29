@@ -13,13 +13,13 @@
           "children": [
             {
               "id": "gvSHZ33mVwYR",
-              "text": "역할 경계 : SQLite 영속 저장(대화·승인 기록·작업 목록·대기열·레이아웃), 설정(KV), 스키마 마이그레이션(데이터 이전), 백업만 담당",
+              "text": "역할 경계 : SQLite 영속 저장(대화·승인 기록·작업 목록·대기열·레이아웃), 설정, 작업 폴더별 색인 파일, 스키마 마이그레이션(데이터 이전), 백업만 담당",
               "children": [],
               "isFolded": false,
               "nodeType": "bullet",
               "isCompleted": false,
               "createdAt": 1797954751547,
-              "updatedAt": 1797954751547
+              "updatedAt": 1798477347347
             },
             {
               "id": "VPXw86xYS5sC",
@@ -210,7 +210,7 @@
                 },
                 {
                   "id": "G0cfASXbmNGK",
-                  "text": "conf (16.0.0, MIT) — 스키마 검증 기반 KV 설정 저장소 (electron-store 대신 순수 Node/테스트 환경 독립 실행 가능, 저장 경로만 호스트 주입)",
+                  "text": "conf (16.0.0, MIT) — [설치만 되어 있고 지금 코드에서는 쓰지 않음. 설정은 settings 표에 담음] 스키마 검증 기반 KV 설정 저장소 (electron-store 대신 순수 Node/테스트 환경 독립 실행 가능, 저장 경로만 호스트 주입)",
                   "children": [
                     {
                       "id": "nATGZTUAUimp",
@@ -227,7 +227,7 @@
                   "nodeType": "bullet",
                   "isCompleted": false,
                   "createdAt": 1797954751547,
-                  "updatedAt": 1797955100786
+                  "updatedAt": 1798477347347
                 },
                 {
                   "id": "73hh4ZyXKc2o",
@@ -446,6 +446,57 @@
                   "updatedAt": 1797955100786
                 },
                 {
+                  "id": "zdR2GUnvOeV3",
+                  "text": "기록 표 16개 (v002) : 번호 하나에 내용 하나(JSON). store.records.<표>로 다루고, 찾을 때 쓰는 칸만 RECORD_TABLES에 적음",
+                  "children": [
+                    {
+                      "id": "HmDwn1C3d4VX",
+                      "text": "에이전트 : runs · asks · activities · evaluations · snapshots · reviews",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "nUKFRj9neio2",
+                      "text": "자료 : sources · searches · viewings · mark_sets · marks · links · cards",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "BtJpCIOCk3le",
+                      "text": "근거와 설정 : claims · verdicts · settings",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "U01NEyqBhLzU",
+                  "text": "pieces (v002) : 자료의 글 조각과 찾기 색인. store.pieces가 맡음",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
                   "id": "6dBKAc5UnQKr",
                   "text": "meta_migrations : 적용 완료된 스키마 마이그레이션 버전 추적 (Kysely Migrator의 migrationTableName으로 지정, 잠금 테이블은 meta_migrations_lock)",
                   "children": [],
@@ -473,8 +524,39 @@
               "updatedAt": 1797955100786
             },
             {
+              "id": "eNYgXMB3NwQC",
+              "text": "색인 파일 (작업 폴더마다 하나)",
+              "children": [
+                {
+                  "id": "ww8ZycGFG5Ys",
+                  "text": "openIndexStore(path) : search-index가 여기에 담음. v003에서 함께 두었다가 v004에서 본 DB와 나눔",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "wD7FUKnWNAcZ",
+                  "text": "지워도 파일에서 다시 만드는 것이라, 깨졌거나 표의 모양이 다르면 묻지 않고 새로 만듦",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
               "id": "zW82U9w6TjW4",
-              "text": "설정 KV (conf 기반 typed store)",
+              "text": "설정 KV (처음 계획. 지금은 settings 표에 담고 conf는 쓰지 않음)",
               "children": [
                 {
                   "id": "7yUPdTZq6Tb8",
@@ -501,11 +583,11 @@
               "nodeType": "bullet",
               "isCompleted": false,
               "createdAt": 1797954751547,
-              "updatedAt": 1797955100786
+              "updatedAt": 1798477347347
             },
             {
               "id": "jIms76lYo773",
-              "text": "SecretHost 포트 (암호화 비밀값 격리)",
+              "text": "SecretHost 포트 (처음 계획. 지금은 앱의 `platform/secrets`가 맡음)",
               "children": [
                 {
                   "id": "BoSd4GQRTIp5",
@@ -542,7 +624,7 @@
               "nodeType": "bullet",
               "isCompleted": false,
               "createdAt": 1797954751547,
-              "updatedAt": 1797955100786
+              "updatedAt": 1798477347347
             },
             {
               "id": "laEdRH4plcsq",
@@ -571,13 +653,13 @@
                 },
                 {
                   "id": "qbBWEjqrHkB0",
-                  "text": "openLocalStore({ dbPath, settingsDir, backupDir, appVersion, secretHost, pragmaWal?: true }) → in-memory(\":memory:\") 지원",
+                  "text": "openLocalStore({ dbPath, backupDir?, pragmaWal?: true }) → in-memory(\":memory:\") 지원",
                   "children": [],
                   "isFolded": false,
                   "nodeType": "bullet",
                   "isCompleted": false,
                   "createdAt": 1797954751547,
-                  "updatedAt": 1797955100786
+                  "updatedAt": 1798477347347
                 }
               ],
               "isFolded": false,
@@ -613,43 +695,23 @@
                 },
                 {
                   "id": "NW7fzbzTf7Na",
-                  "text": "migrations/ : v001_initial, v002_... 버전별 up/down 명세. 앱이 번들되므로 폴더를 읽지 않고 index.ts의 정적 목록으로 등록",
+                  "text": "migrations/ : v001_initial · v002_workbench · v003_index · v004_split_index. 앱이 번들되므로 폴더를 읽지 않고 index.ts의 정적 목록으로 등록",
                   "children": [],
                   "isFolded": false,
                   "nodeType": "bullet",
                   "isCompleted": false,
                   "createdAt": 1797954751547,
-                  "updatedAt": 1797955100786
+                  "updatedAt": 1798477347347
                 },
                 {
                   "id": "lRE1AuukrkzM",
-                  "text": "repositories/ : conversationRepo, approvalRepo, taskRepo, layoutRepo (계약/쿼리 헬퍼)",
+                  "text": "repositories/ : conversationRepo · taskRepo · workspaceRepo · recordRepo(기록 표 모두) · pieceRepo(글 조각)",
                   "children": [],
                   "isFolded": false,
                   "nodeType": "bullet",
                   "isCompleted": false,
                   "createdAt": 1797954751547,
-                  "updatedAt": 1797954751547
-                },
-                {
-                  "id": "bjopNBHY8Veu",
-                  "text": "settingsSchema.ts : 설정 기본값, 버전별 설정 키 이전 규칙",
-                  "children": [],
-                  "isFolded": false,
-                  "nodeType": "bullet",
-                  "isCompleted": false,
-                  "createdAt": 1797954751547,
-                  "updatedAt": 1797954751547
-                },
-                {
-                  "id": "c7OKJc2vsUew",
-                  "text": "backupPolicy.ts : 백업 파일명 규약, 보존 개수(rotation), 무결성 체크(PRAGMA integrity_check)",
-                  "children": [],
-                  "isFolded": false,
-                  "nodeType": "bullet",
-                  "isCompleted": false,
-                  "createdAt": 1797954751547,
-                  "updatedAt": 1797954751547
+                  "updatedAt": 1798477347347
                 }
               ],
               "isFolded": false,
@@ -664,13 +726,13 @@
               "children": [
                 {
                   "id": "p4B3Tb3PbuEo",
-                  "text": "sqliteAdapter.ts : better-sqlite3 초기화(WAL, foreign_keys=ON, busy_timeout) + Kysely SqliteDialect 바인딩",
+                  "text": "sqliteDialect.ts · openStore.ts : better-sqlite3 초기화(WAL, foreign_keys=ON, busy_timeout) + 트랜잭션으로 마이그레이션하는 Kysely Dialect",
                   "children": [],
                   "isFolded": false,
                   "nodeType": "bullet",
                   "isCompleted": false,
                   "createdAt": 1797954751547,
-                  "updatedAt": 1797954751547
+                  "updatedAt": 1798477347347
                 },
                 {
                   "id": "z7edYgEKi17G",
@@ -714,16 +776,6 @@
                   "updatedAt": 1797956293552
                 },
                 {
-                  "id": "vw50P72KjeQA",
-                  "text": "confSettingsAdapter.ts : conf 래퍼 (테스트용 memorySettingsAdapter 병행)",
-                  "children": [],
-                  "isFolded": false,
-                  "nodeType": "bullet",
-                  "isCompleted": false,
-                  "createdAt": 1797954751547,
-                  "updatedAt": 1797954751547
-                },
-                {
                   "id": "18J3ICH22ZtT",
                   "text": "backupAdapter.ts : better-sqlite3 db.backup() 실행, 체크섬/무결성 검사, 복원",
                   "children": [
@@ -745,8 +797,99 @@
                   "updatedAt": 1797955100786
                 },
                 {
+                  "id": "OzzpffXvJOyU",
+                  "text": "indexStore.ts : 색인 파일 열기 · 지우기",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1797954751547,
+              "updatedAt": 1797954751547
+            },
+            {
+              "id": "dA6KyKYIiXxp",
+              "text": "계획했지만 아직 없는 것",
+              "children": [
+                {
+                  "id": "bjopNBHY8Veu",
+                  "text": "settingsSchema.ts : 설정 기본값, 버전별 설정 키 이전 규칙",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954751547,
+                  "updatedAt": 1797954751547
+                },
+                {
+                  "id": "c7OKJc2vsUew",
+                  "text": "backupPolicy.ts : 백업 파일명 규약, 보존 개수(rotation), 무결성 체크(PRAGMA integrity_check)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954751547,
+                  "updatedAt": 1797954751547
+                },
+                {
+                  "id": "vw50P72KjeQA",
+                  "text": "confSettingsAdapter.ts : conf 래퍼 (테스트용 memorySettingsAdapter 병행)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954751547,
+                  "updatedAt": 1797954751547
+                },
+                {
                   "id": "UkYnGvwMhlyM",
                   "text": "sqliteVecAdapter.ts (2단계) : sqlite-vec 동적 로드 및 벡터 테이블 헬퍼",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954751547,
+                  "updatedAt": 1797954751547
+                },
+                {
+                  "id": "wmMi2CiiUguk",
+                  "text": "백업에서 되살리기(복원) · SecretHost 포트 · 설정 KV : 비밀값은 앱의 `platform/secrets`가 맡음",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "fJ3ThYtjzVAR",
+                  "text": "approvals 표는 있으나 쓰는 리포지토리가 없음. 승인 기록은 asks 표에 담음",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "c8rKiDXKGXdy",
+                  "text": "backupRestore.test.ts : db.backup()으로 스냅샷 생성 후 원본 손상 가정 → 백업 복원 및 integrity_check 통과 검증",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1797954751547,
+                  "updatedAt": 1797954751547
+                },
+                {
+                  "id": "HIuOLmAZs7FS",
+                  "text": "settingsAndSecrets.test.ts : conf 설정 저장/기본값 복원 + mock SecretHost 암호화 라운드트립 검증",
                   "children": [],
                   "isFolded": false,
                   "nodeType": "bullet",
@@ -758,8 +901,8 @@
               "isFolded": false,
               "nodeType": "bullet",
               "isCompleted": false,
-              "createdAt": 1797954751547,
-              "updatedAt": 1797954751547
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
             }
           ],
           "isFolded": false,
@@ -788,63 +931,33 @@
                 },
                 {
                   "id": "IyqFCklJ4ZSb",
-                  "text": "migrationRoundtrip.test.ts : 빈 DB → 최신 스키마, 그리고 v1 시드 DB → 테스트 전용 v2 데이터 무손실 검증 (출시한 v1 DB 파일은 보관해 이후 버전 테스트에 사용)",
+                  "text": "migration.test.ts : 빈 DB → 최신 스키마, 이전 DB → 새 스키마 무손실, 실패하면 그대로 되돌림, 새 버전 DB를 열면 SCHEMA_MISMATCH",
                   "children": [],
                   "isFolded": false,
                   "nodeType": "bullet",
                   "isCompleted": false,
                   "createdAt": 1797954751547,
-                  "updatedAt": 1797955100786
+                  "updatedAt": 1798477347347
                 },
                 {
                   "id": "Z9HtMUbavne1",
-                  "text": "repositories.test.ts : :memory: 및 os.tmpdir() 실파일에서 대화·승인·작업 대기열 CRUD · 트랜잭션 롤백 검증",
+                  "text": "conversations · records · workspaces · indexStore.test.ts : 대화 · 기록 표 · 작업 화면 · 색인 파일 읽고 쓰기",
                   "children": [],
                   "isFolded": false,
                   "nodeType": "bullet",
                   "isCompleted": false,
                   "createdAt": 1797954751547,
-                  "updatedAt": 1797954751547
-                },
-                {
-                  "id": "c8rKiDXKGXdy",
-                  "text": "backupRestore.test.ts : db.backup()으로 스냅샷 생성 후 원본 손상 가정 → 백업 복원 및 integrity_check 통과 검증",
-                  "children": [],
-                  "isFolded": false,
-                  "nodeType": "bullet",
-                  "isCompleted": false,
-                  "createdAt": 1797954751547,
-                  "updatedAt": 1797954751547
-                },
-                {
-                  "id": "HIuOLmAZs7FS",
-                  "text": "settingsAndSecrets.test.ts : conf 설정 저장/기본값 복원 + mock SecretHost 암호화 라운드트립 검증",
-                  "children": [],
-                  "isFolded": false,
-                  "nodeType": "bullet",
-                  "isCompleted": false,
-                  "createdAt": 1797954751547,
-                  "updatedAt": 1797954751547
-                },
-                {
-                  "id": "nShzumyC63jD",
-                  "text": "migrationFailure.test.ts : 중간에 실패하는 마이그레이션 → 스키마 · 데이터가 실행 전과 같은지, 새 버전 DB를 열면 SCHEMA_MISMATCH가 나는지 검증",
-                  "children": [],
-                  "isFolded": false,
-                  "nodeType": "bullet",
-                  "isCompleted": false,
-                  "createdAt": 1797955100786,
-                  "updatedAt": 1797955100786
+                  "updatedAt": 1798477347347
                 },
                 {
                   "id": "GJk296t1HsBt",
-                  "text": "taskRecovery.test.ts : 작업 중복 선점 방지, running 상태로 강제 종료된 작업의 재시작 복구 검증",
+                  "text": "tasks.test.ts : 작업 중복 선점 방지, running 상태로 강제 종료된 작업의 재시작 복구 검증",
                   "children": [],
                   "isFolded": false,
                   "nodeType": "bullet",
                   "isCompleted": false,
                   "createdAt": 1797955100786,
-                  "updatedAt": 1797955100786
+                  "updatedAt": 1798477347347
                 },
                 {
                   "id": "9zs2K2AhlgMt",
@@ -954,6 +1067,36 @@
               "isCompleted": false,
               "createdAt": 1798000252313,
               "updatedAt": 1798000252313
+            },
+            {
+              "id": "ncVT8B1flZi3",
+              "text": "통과한 검사 (2026-12-29) : 시험 47개",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "tTnnr3A7WNoZ",
+              "text": "앱에 이음 : 대화 · 기록 · 작업 대기열 · 레이아웃 · 색인",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "iD5jrjW2K1Sz",
+              "text": "스토리북 4쪽 (5176) : DB Inspector · Migration Simulator · Conversations · Task Queue",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
             }
           ],
           "isFolded": false,
@@ -961,6 +1104,343 @@
           "isCompleted": false,
           "createdAt": 1798000252313,
           "updatedAt": 1798000252313
+        },
+        {
+          "id": "gYlnr9UEHETe",
+          "text": "7. 지금 코드 (main 기준, 2026-12-29)",
+          "children": [
+            {
+              "id": "PCoHSe5qFpqC",
+              "text": "출구 : `local-store` · `local-store/node`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "MTod6fQ7O0Eb",
+              "text": "앱에서 쓰는 곳 : `apps/desktop/src/platform/storage` (열기) · `platform/jobs` (작업 대기열) · `workbench/services/searchIndex` (색인 파일)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "6CTgrCVpN5ll",
+              "text": "쓰는 패키지 (dependencies)",
+              "children": [
+                {
+                  "id": "WtTaU3MaZO5E",
+                  "text": "better-sqlite3 (13.2.0, MIT)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "p1HjkIkoYTMZ",
+                  "text": "conf (16.0.0, MIT) — 설치만 되어 있고 지금 코드에서는 쓰지 않음",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "rUJlb5nW9ylr",
+                  "text": "kysely (0.29.10, MIT)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "CKnZGMzEUlTO",
+              "text": "파일 (`src/`)",
+              "children": [
+                {
+                  "id": "oOckzVW4hIqK",
+                  "text": "`adapter/`",
+                  "children": [
+                    {
+                      "id": "FmUWb6qYRHG8",
+                      "text": "`backupAdapter.ts` : `checkIntegrity` · `createBackup`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "IBZlydRwFSxJ",
+                      "text": "`indexStore.ts` : `deleteIndexStore` · `openIndexStore`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "Uic9CfJfqgmB",
+                      "text": "`migrationAdapter.ts` : `readAppliedMigrations` · `assertKnownSchema` · `migrateToLatest`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "5UJrmDSJxqJB",
+                      "text": "`openStore.ts` : `openStoreWithMigrations`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "STN0shSm1frb",
+                      "text": "`sqliteDialect.ts` : `TransactionalSqliteDialect` · `toStoreError`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "KBQk5AM9fbHO",
+                  "text": "`core/`",
+                  "children": [
+                    {
+                      "id": "33AiBT28UsjU",
+                      "text": "`contracts.ts` : `Session` · `Message` · `ConversationRepo` · `Task` · `TaskRun` · `TaskClaim` · `TaskRepo` · `WorkspaceSnapshot` · `WorkspaceRepo` · `RecordFilter` · `RecordInput` · `RecordRepo` · `RecordRepos` · `PieceInput` 외 7개",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "ushINo42kdjR",
+                      "text": "`errors.ts` : `LocalStoreError`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "j8cKb1Lo9Rrm",
+                      "text": "`migrations/`",
+                      "children": [
+                        {
+                          "id": "n6jclPzesu0h",
+                          "text": "`index.ts` : `MIGRATIONS`",
+                          "children": [],
+                          "isFolded": false,
+                          "nodeType": "bullet",
+                          "isCompleted": false,
+                          "createdAt": 1798477347347,
+                          "updatedAt": 1798477347347
+                        },
+                        {
+                          "id": "jhh7aKqf8Xez",
+                          "text": "`types.ts` : `StoreMigration` · `StoreMigrations`",
+                          "children": [],
+                          "isFolded": false,
+                          "nodeType": "bullet",
+                          "isCompleted": false,
+                          "createdAt": 1798477347347,
+                          "updatedAt": 1798477347347
+                        },
+                        {
+                          "id": "fgOY4N67PDBq",
+                          "text": "`v001_initial.ts` : `v001Initial`",
+                          "children": [],
+                          "isFolded": false,
+                          "nodeType": "bullet",
+                          "isCompleted": false,
+                          "createdAt": 1798477347347,
+                          "updatedAt": 1798477347347
+                        },
+                        {
+                          "id": "ehJIuq4w7tOg",
+                          "text": "`v002_workbench.ts` : `v002Workbench`",
+                          "children": [],
+                          "isFolded": false,
+                          "nodeType": "bullet",
+                          "isCompleted": false,
+                          "createdAt": 1798477347347,
+                          "updatedAt": 1798477347347
+                        },
+                        {
+                          "id": "BDvCXEqp08fC",
+                          "text": "`v003_index.ts` : `v003Index`",
+                          "children": [],
+                          "isFolded": false,
+                          "nodeType": "bullet",
+                          "isCompleted": false,
+                          "createdAt": 1798477347347,
+                          "updatedAt": 1798477347347
+                        },
+                        {
+                          "id": "HFUknvQlCULV",
+                          "text": "`v004_split_index.ts` : `v004SplitIndex`",
+                          "children": [],
+                          "isFolded": false,
+                          "nodeType": "bullet",
+                          "isCompleted": false,
+                          "createdAt": 1798477347347,
+                          "updatedAt": 1798477347347
+                        }
+                      ],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "qAaKqLOYZGNl",
+                      "text": "`repositories/`",
+                      "children": [
+                        {
+                          "id": "S6e42StwkSp9",
+                          "text": "`conversationRepo.ts` : `createConversationRepo`",
+                          "children": [],
+                          "isFolded": false,
+                          "nodeType": "bullet",
+                          "isCompleted": false,
+                          "createdAt": 1798477347347,
+                          "updatedAt": 1798477347347
+                        },
+                        {
+                          "id": "Rz1T4yGGfzEg",
+                          "text": "`pieceRepo.ts` : `createPieceRepo`",
+                          "children": [],
+                          "isFolded": false,
+                          "nodeType": "bullet",
+                          "isCompleted": false,
+                          "createdAt": 1798477347347,
+                          "updatedAt": 1798477347347
+                        },
+                        {
+                          "id": "iQo3wiPtGH5B",
+                          "text": "`recordRepo.ts` : `createRecordRepo`",
+                          "children": [],
+                          "isFolded": false,
+                          "nodeType": "bullet",
+                          "isCompleted": false,
+                          "createdAt": 1798477347347,
+                          "updatedAt": 1798477347347
+                        },
+                        {
+                          "id": "7MjC7P4XaKxK",
+                          "text": "`taskRepo.ts` : `retryDelayMs` · `createTaskRepo`",
+                          "children": [],
+                          "isFolded": false,
+                          "nodeType": "bullet",
+                          "isCompleted": false,
+                          "createdAt": 1798477347347,
+                          "updatedAt": 1798477347347
+                        },
+                        {
+                          "id": "vxxkFSa98GJl",
+                          "text": "`workspaceRepo.ts` : `createWorkspaceRepo`",
+                          "children": [],
+                          "isFolded": false,
+                          "nodeType": "bullet",
+                          "isCompleted": false,
+                          "createdAt": 1798477347347,
+                          "updatedAt": 1798477347347
+                        }
+                      ],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "MpyoaZ2nK83z",
+                      "text": "`schemaTypes.ts` : `RECORD_TABLES` · `STORE_TABLES` · `MIGRATION_TABLE` · `MIGRATION_LOCK_TABLE`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "W6q1RvxVKAqT",
+                  "text": "`index.ts` : 출구",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "qbW30vc4Zgkv",
+                  "text": "`node.ts` : `openLocalStore`",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1798477347347,
+          "updatedAt": 1798477347347
         }
       ],
       "isFolded": false,
@@ -972,5 +1452,5 @@
   ],
   "defaultView": "bullets",
   "createdAt": 1797954751547,
-  "updatedAt": 1798000252313
+  "updatedAt": 1798477347347
 }

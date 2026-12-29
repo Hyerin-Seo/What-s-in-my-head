@@ -83,6 +83,16 @@
               "nodeType": "bullet",
               "createdAt": 1798035942794,
               "updatedAt": 1798035942794
+            },
+            {
+              "id": "bIb3H0leKHek",
+              "text": "lucide-react (1.95.0, ISC) — 아이콘",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
             }
           ],
           "nodeType": "bullet",
@@ -168,15 +178,6 @@
           "text": "5. 다음에 넣을 것",
           "children": [
             {
-              "id": "ug1xAwCEcGqb",
-              "text": "앱에 연결 : 폴더 트리에서 열기 → 저장 → 문서 링크",
-              "children": [],
-              "nodeType": "todo",
-              "isCompleted": false,
-              "createdAt": 1798035942794,
-              "updatedAt": 1798035942794
-            },
-            {
               "id": "LQZ7d2tBpVZn",
               "text": "단계별 접기 · 걸러 보기 · 정렬",
               "children": [],
@@ -188,15 +189,6 @@
             {
               "id": "ZNmilWEVyY0u",
               "text": "불릿을 문서로 빼기",
-              "children": [],
-              "nodeType": "todo",
-              "isCompleted": false,
-              "createdAt": 1798035942794,
-              "updatedAt": 1798035942794
-            },
-            {
-              "id": "650py5jA8ukz",
-              "text": "에이전트 도구로 연결 (applyPatch)",
               "children": [],
               "nodeType": "todo",
               "isCompleted": false,
@@ -216,6 +208,695 @@
           "nodeType": "bullet",
           "createdAt": 1798035942794,
           "updatedAt": 1798035942794
+        },
+        {
+          "id": "HwsC0kZQVBBx",
+          "text": "5-1. 구현 결과",
+          "children": [
+            {
+              "id": "nIVSAXedJIjy",
+              "text": "앱에 이음 : 폴더 트리에서 열기 · 저장 · 문서 링크 · 새 아웃라인 만들기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "zI3LnESHhdmI",
+              "text": "에이전트가 고치기 : 앱의 editOperations가 applyPatch로 고침",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "VcIRDKPDxaJM",
+              "text": "검사 (2026-12-29) : 시험 96개 중 95개 통과",
+              "children": [
+                {
+                  "id": "OnQ5R0sZp0Zd",
+                  "text": "실패 1개 : 스토리북 「여러 개 고르기와 붙여 넣기」의 삭제 시험. 따로 돌려도 실패하며 원인은 아직 찾지 않음",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "3K3wsP6YYid7",
+              "text": "스토리북 12쪽 (5184)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1798477347347,
+          "updatedAt": 1798477347347
+        },
+        {
+          "id": "4XnKtvIB6wZ7",
+          "text": "6. 지금 코드 (main 기준, 2026-12-29)",
+          "children": [
+            {
+              "id": "TPkUqFuNXyyb",
+              "text": "출구 : `editor-outline` · `editor-outline/react`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "vyEoRQrAT1ky",
+              "text": "앱에서 쓰는 곳 : `apps/desktop/src/editor/browser/editors/outlineEditor.tsx` · `editor/common/editOperations.ts` · `workbench/contrib/files`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "OM17Vy7Sblwz",
+              "text": "쓰는 패키지 (dependencies)",
+              "children": [
+                {
+                  "id": "FCZhLGFi6VM9",
+                  "text": "@tanstack/react-virtual (3.15.4, MIT)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "NmZL1XTCvzuN",
+                  "text": "design-kit (workspace:*)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "tg19RgHTkHcY",
+                  "text": "lucide-react (1.95.0, ISC) — 아이콘",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "3f1v2GPQYSde",
+                  "text": "zod (4.6.7, MIT) — 모양 확인",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "wlUbRFnH0Oav",
+                  "text": "zustand (5.1.1, MIT)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "Dh9tV9KQ3NY7",
+              "text": "파일 (`src/`)",
+              "children": [
+                {
+                  "id": "2K0fbksV8cmu",
+                  "text": "`core/`",
+                  "children": [
+                    {
+                      "id": "CbQSnJmyrSfF",
+                      "text": "`fileTarget.ts` : `isWebTarget` · `getTargetPath` · `getTargetExtension` · `getTargetName`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "IJbXVv35usvQ",
+                      "text": "`find.ts` : `findNode` · `getNextFocusId`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "LYhlScT4ZBy6",
+                      "text": "`flatTree.ts` : `ROOT_ID` · `importTree` · `treeToFlat` · `projectTree` · `flatToTree` · `getFlatNode` · `isInSubtree` · `collectSubtreeIds` · `getTopmostIds` · `withFoldStateOf` · `checkTreeIntegrity`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "0SCms7AwsWFZ",
+                      "text": "`flatten.ts` : `flattenTree`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "wkitoktvV3Qd",
+                      "text": "`id.ts` : `generateNodeId`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "5u1TrCTvvKaB",
+                      "text": "`index.ts`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "bwgaMzcCuSvA",
+                      "text": "`parseInline.ts` : `parseInline` · `wikilinkQueryAt`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "0W4AtbPzCfSp",
+                      "text": "`parseOutlineToNodes.ts` : `cloneTreeWithNewIds` · `parseOutlineToNodes`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "BnvAo88jqG5c",
+                      "text": "`patch.ts` : `applyPatch`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "bEQe4MdTLwgH",
+                      "text": "`path.ts` : `getPath`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "8lYwzbh3ytui",
+                      "text": "`requests.ts` : `moveRequests` · `insertRequests` · `indentRequests` · `outdentRequests` · `stepMoveRequests` · `toNodeInputs` · `subtreeInput`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "urenwxQqKwSf",
+                      "text": "`subtree.ts` : `getTopmostNodeIds` · `isFullyExpanded`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "43dTFDW5bypF",
+                      "text": "`text.ts` : `splitTextAtCaret` · `mergeTextAtCaret`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "bxn0Vwq44BoK",
+                      "text": "`toBoardViewModel.ts` : `toBoardViewModel`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "ppEuKcTLjWNa",
+                      "text": "`toOutlineText.ts` : `toOutlineText`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "dYMau4biE8gR",
+                      "text": "`types.ts` : `NodeId` · `ViewMode` · `OutlineNodeType` · `FileDisplay` · `OutlineNodeFile` · `OutlineNode` · `OutlineDocument` · `FlattenedNode` · `DropPosition` · `FlatNode` · `FlatOutlineTree` · `FlatNodeInput` · `TreePatchRequest` · `TreePatchResult` 외 1개",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "9PoWHWIUbPY9",
+                      "text": "`version.ts` : `OUTLINE_FORMAT_VERSION`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "5rJB4cRV82hJ",
+                  "text": "`file/`",
+                  "children": [
+                    {
+                      "id": "bkLVElRuRAr8",
+                      "text": "`index.ts`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "Kw2qcuBqiVT7",
+                      "text": "`outlineFile.ts` : `createEmptyOutline` · `parseOutline` · `serializeOutline`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "vyqJrgIDL5vF",
+                      "text": "`outlineSchema.ts` : `outlineNodeSchema` · `outlineDocumentSchema`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "mfPDgegg6pwm",
+                  "text": "`session/`",
+                  "children": [
+                    {
+                      "id": "RalWBrdnKkTf",
+                      "text": "`editorStore.ts` : `createOutlineEditorStore`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "rczruNp5PjKf",
+                      "text": "`index.ts`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "UrexBFb73PwV",
+                      "text": "`outlineModel.ts` : `createOutlineModel`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "rCIHGuLTUX5c",
+                  "text": "`ui/`",
+                  "children": [
+                    {
+                      "id": "T4fKJDxwgG34",
+                      "text": "`FileBlock.tsx` : `FileBlock`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "84EFPnEJkZj9",
+                      "text": "`InlineText.tsx` : `InlineText` · `sourceOffsetAt`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "gkEltRRAqHLZ",
+                      "text": "`MoveDialog.tsx` : `MoveDialog`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "nw4PjjgzQABi",
+                      "text": "`OutlineBoard.tsx` : `OutlineBoard`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "7cPLJwGc5yzB",
+                      "text": "`OutlineEditor.tsx` : `OutlineEditor`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "5Xu0bsWU2PhV",
+                      "text": "`OutlineHeader.tsx` : `useLocation` · `OutlineHeader`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "wia8gRP8FKsx",
+                      "text": "`OutlineInput.tsx` : `OutlineInput`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "nWapFYPRVXdw",
+                      "text": "`OutlineMenu.tsx` : `OutlineMenu`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "ccmtewyyo2dE",
+                      "text": "`OutlineNote.tsx` : `OutlineNote`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "loOa1XqPHkxw",
+                      "text": "`OutlineRow.tsx` : `INDENT_PX` · `OutlineRow`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "Yy3a1QeMnJ4K",
+                      "text": "`OutlineTree.tsx` : `OutlineTree`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "mCYp21FuqRPc",
+                      "text": "`SelectionBar.tsx` : `SelectionBar`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "5SCZXfWyRcqZ",
+                      "text": "`context.tsx` : `useOutline` · `useEditorState` · `useOutlineDocument` · `useRoots` · `EditorProvider`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "fovOmoWjKr2k",
+                      "text": "`dom.ts` : `caretOffsetIn` · `placeCaret` · `rowIdOf` · `isOverlay` · `isTextField` · `hasFiles` · `filesIn`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "Rk4kz6Q3MRFu",
+                      "text": "`host.ts` : `LinkSuggestion` · `FileKindId` · `OutlineFileHost` · `OutlineDropHost` · `OutlineMenuItem` · `OutlineHost`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "fQ4UEyNfWWeW",
+                      "text": "`index.ts`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "9PBHzsiEJQIW",
+                      "text": "`messages.ts` : `translateFor`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "1wivDHq1TGVD",
+                      "text": "`rowKeys.ts` : `handleHistoryKey` · `handleRowKey`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "tpYsQqL3gfz3",
+                      "text": "`useActions.ts` : `TURN_INTO` · `CLIPBOARD_TYPE` · `useActions`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "smvDt2VC14UI",
+                      "text": "`useBoardDrag.ts` : `useBoardDrag`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "X4XrQ05Gq90V",
+                      "text": "`useLinkSuggest.tsx` : `useLinkSuggest`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "0EPTbCHcKpYx",
+                      "text": "`useRowDrag.ts` : `useRowDrag`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "Nv3obBNWhbhz",
+                      "text": "`useRowSelection.ts` : `useRowSelection`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "jsUuPYhX181h",
+                  "text": "`index.ts` : 출구",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "UaxUq1cSNr5O",
+                  "text": "`react.ts` : 출구",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1798477347347,
+          "updatedAt": 1798477347347
         }
       ],
       "nodeType": "bullet",
@@ -224,5 +905,5 @@
     }
   ],
   "createdAt": 1798035942790,
-  "updatedAt": 1798035942795
+  "updatedAt": 1798477347347
 }

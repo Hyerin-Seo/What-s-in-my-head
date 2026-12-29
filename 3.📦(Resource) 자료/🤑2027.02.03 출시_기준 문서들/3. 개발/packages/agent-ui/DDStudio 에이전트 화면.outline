@@ -216,6 +216,16 @@
               "updatedAt": 1798024948526
             },
             {
+              "id": "9HUpg8T4gr0I",
+              "text": "대기 줄의 「지금 보내기」 : AgentPort에 steer가 있으면 일을 멈추지 않고 전함",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
               "id": "MMYF9cdm0R1S",
               "text": "ui/AgentThread : 메시지 목록 · 스트리밍 · 도구 카드 · 생각 접기 · 인용 · 추천 질문 · 복사/고치기/다시 만들기/평가/읽기/내보내기 · 답변 오가기",
               "children": [],
@@ -294,6 +304,56 @@
               "isCompleted": false,
               "createdAt": 1798025379935,
               "updatedAt": 1798025379935
+            },
+            {
+              "id": "rikLtZc5DOjA",
+              "text": "ui/FullComposerPanel · ComposerHeader · ComposerSettingsBar · ContextChipsBar : 맥락 칩과 설정이 붙은 입력창",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "QEOecXeRLIdg",
+              "text": "ui/BackendCard · QuotaMeters : AI 연결 카드와 남은 양",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "WBpdsatUEwtE",
+              "text": "ui/SessionTabs · SessionDashboard · SessionOverlays : 여러 세션을 함께 보기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "SVk7MBwLSo17",
+              "text": "ui/SkillStrip · RichToolCard · InlineSelectionBar : 스킬 줄 · 자세한 도구 카드 · 고른 글에 시키는 막대",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "IvK65QhJrCOZ",
+              "text": "앱이 끼우는 자리 : renderTool · takeExtra/renderExtra · renderReplyFooter · empty · aboveComposer · top · tools · onFiles",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
             }
           ],
           "isFolded": false,
@@ -338,13 +398,13 @@
             },
             {
               "id": "i3q2etcByJbC",
-              "text": "스토리북 시험 : 화면의 시험 37개를 Chromium 테스트가 그대로 실행",
+              "text": "스토리북 시험 : 화면에 있는 시험을 Chromium 테스트가 그대로 실행",
               "children": [],
               "isFolded": false,
               "nodeType": "bullet",
               "isCompleted": false,
               "createdAt": 1798024948526,
-              "updatedAt": 1798025379935
+              "updatedAt": 1798477347347
             }
           ],
           "isFolded": false,
@@ -376,6 +436,16 @@
               "isCompleted": false,
               "createdAt": 1798024948526,
               "updatedAt": 1798024948526
+            },
+            {
+              "id": "pO74d8jGMmLZ",
+              "text": "연결 : 연결 카드 (AI 연결과 남은 양)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
             },
             {
               "id": "O5lnDsSwOJk7",
@@ -420,33 +490,43 @@
             },
             {
               "id": "UJpo5PEjTDHD",
-              "text": "통과한 검사 (2026-12-23) : 테스트 34개 · typecheck · lint · 저장소 규칙 · 스토리북 화면과 콘솔 오류 확인",
+              "text": "통과한 검사 (2026-12-29) : 시험 47개",
               "children": [],
               "isFolded": false,
               "nodeType": "bullet",
               "isCompleted": false,
               "createdAt": 1797959257432,
-              "updatedAt": 1798025379935
+              "updatedAt": 1798477347347
             },
             {
               "id": "Y8VCWWWFuslP",
-              "text": "스토리북 : 17쪽",
+              "text": "스토리북 : 18쪽 (5180)",
               "children": [],
               "isFolded": false,
               "nodeType": "bullet",
               "isCompleted": false,
               "createdAt": 1797959257432,
-              "updatedAt": 1798025379935
+              "updatedAt": 1798477347347
             },
             {
               "id": "pCIM84bQR17a",
-              "text": "남은 일 : agent-runtime이 첨부 · 인용 · 생각 · 되돌리기(rewound)를 받도록 넓히기, 앱에서 저장 연결, 승인에 \"항상 허용\", inline AI, agent-voice",
+              "text": "남은 일 : agent-runtime이 첨부와 인용을 받도록 넓히기, inline AI를 문서에 잇기, agent-voice",
               "children": [],
               "isFolded": false,
               "nodeType": "bullet",
               "isCompleted": false,
               "createdAt": 1798024948526,
-              "updatedAt": 1798024948526
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "FED8Uo8I3pRZ",
+              "text": "앱에 이은 것 : 대화 화면 · 대화 목록 · 대화 저장(createConversation의 saved) · 연결 카드와 남은 양",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
             }
           ],
           "isFolded": false,
@@ -454,6 +534,481 @@
           "isCompleted": false,
           "createdAt": 1797959257432,
           "updatedAt": 1797959257432
+        },
+        {
+          "id": "y7veZiguF8h9",
+          "text": "7. 지금 코드 (main 기준, 2026-12-29)",
+          "children": [
+            {
+              "id": "fRuqqt2RNXsc",
+              "text": "출구 : `agent-ui` · `agent-ui/react`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "Bb0cyY2iTGx2",
+              "text": "앱에서 쓰는 곳 : `apps/desktop/src/sessions/contrib/chat` · `agentSettings`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "aZsgJFC3Lj94",
+              "text": "쓰는 패키지 (dependencies)",
+              "children": [
+                {
+                  "id": "PTr9lfjUsb7t",
+                  "text": "@assistant-ui/react (0.15.45, MIT)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "12IqwZn3zSuW",
+                  "text": "@assistant-ui/react-streamdown (0.3.26, MIT)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "GkcIfR8eEl78",
+                  "text": "@streamdown/cjk (1.0.8, Apache-2.0)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "Lgaa6mN2TzIo",
+                  "text": "design-kit (workspace:*)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "abKfuEFu8JTo",
+                  "text": "lucide-react (1.95.0, ISC) — 아이콘",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "jQIPVTCFWkdO",
+              "text": "파일 (`src/`)",
+              "children": [
+                {
+                  "id": "Y283YLuY5bnF",
+                  "text": "`headless/`",
+                  "children": [
+                    {
+                      "id": "DcbHgzb9kRCT",
+                      "text": "`composerTypes.ts` : `DEFAULT_INLINE_QUICK_ACTIONS`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "zxRTi3WaLt77",
+                      "text": "`conversation.ts` : `createConversation`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "55XFsRTCAUhd",
+                      "text": "`conversationList.ts` : `createConversationList`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "UjLCwyPKSWZG",
+                      "text": "`mentions.ts` : `MAX_MENTION_RESULTS` · `indexMentions` · `searchMentions`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "69i550o4SeJt",
+                      "text": "`types.ts` : `AgentUiEvent` · `ChatAttachment` · `Quote` · `Draft` · `RunContext` · `AgentPort` · `ToolRecord` · `MessagePart` · `ChatMessage` · `PendingApproval` · `QueuedDraft` · `Phase` · `SavedConversation` · `ConversationState`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "lK3AE7c5wvcq",
+                  "text": "`ui/`",
+                  "children": [
+                    {
+                      "id": "D8uV8CPzRGjW",
+                      "text": "`AgentModal.tsx` : `AgentModal`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "hsQohCxZ4QLe",
+                      "text": "`AgentThread.tsx` : `AgentThread`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "fLnWMLSSVC3c",
+                      "text": "`AgentUiProvider.tsx` : `AgentUiProvider`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "DwkO4ZHx8O8F",
+                      "text": "`ApprovalBar.tsx` : `ApprovalBar`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "0IEflk7coKTH",
+                      "text": "`Attachments.tsx` : `ComposerAttachments` · `MessageAttachments`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "XSzNJtEDxi54",
+                      "text": "`BackendCard.tsx` : `BackendCard`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "8siKUKvJgSIM",
+                      "text": "`Composer.tsx` : `Composer`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "ynDY09GsnueG",
+                      "text": "`ComposerHeader.tsx` : `ComposerHeader`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "lVlXztYqFpjn",
+                      "text": "`ComposerSettingsBar.tsx` : `ComposerSettingsBar`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "hN2ZHunq5S9J",
+                      "text": "`ContextChipsBar.tsx` : `ContextChipsBar` · `ComposerDropOverlay`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "iQaHahqTP6No",
+                      "text": "`ConversationListPanel.tsx` : `ConversationListPanel`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "PkNEZkHDkwwH",
+                      "text": "`FullComposerPanel.tsx` : `FullComposerPanel`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "63oYNUknbR8x",
+                      "text": "`IconButton.tsx` : `IconButton`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "gHO0cD01GxMy",
+                      "text": "`InlineSelectionBar.tsx` : `InlineSelectionBar`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "6vsrKnxOEACJ",
+                      "text": "`Markdown.tsx` : `Markdown`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "LjHL0V2AtFLR",
+                      "text": "`Message.tsx` : `UserMessage` · `AssistantMessage`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "Iqk93YTqLdPk",
+                      "text": "`MessageActions.tsx` : `UserActions` · `AssistantActions`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "9SntVseNCA7t",
+                      "text": "`QuotaMeters.tsx` : `describeQuota` · `QuotaMeters`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "7GGWjFa6ggjy",
+                      "text": "`RichToolCard.tsx` : `RichToolCard` · `TurnMetaLine`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "XaGbUAs1CfGT",
+                      "text": "`SessionDashboard.tsx` : `SessionDashboard`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "RTkIuCzApbqb",
+                      "text": "`SessionOverlays.tsx` : `SessionToasts` · `CompletionConfirm` · `DirectivePromptDialog`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "ydwlR3uypzNO",
+                      "text": "`SessionTabs.tsx` : `SESSION_STATUS_LABEL` · `SessionStatusDot` · `SessionTabs`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "bSfuwfJ1ko5M",
+                      "text": "`SkillStrip.tsx` : `SkillStrip`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "ddcBHhTr9IH2",
+                      "text": "`TaskPanel.tsx` : `TaskPanel`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "PznLLiXKdGV9",
+                      "text": "`ToolStatus.tsx` : `ToolStatus`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "T51Y5R1NKCzO",
+                      "text": "`adapters.ts` : `toDictationAdapter` · `createAttachmentAdapter` · `fromChatAttachment` · `toDraft`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "9d9o3GEmfJFr",
+                      "text": "`context.ts` : `ConversationContext` · `SlotsContext` · `ConversationListContext` · `useConversation` · `useConversationState`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "IhG2OhuLYb6q",
+                      "text": "`messages.ts` : `MESSAGES` · `LanguageContext` · `useMessages`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "Rq9fo445a09r",
+                  "text": "`index.ts` : 출구",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "i0seqTYmIZMl",
+                  "text": "`react.ts` : 출구",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1798477347347,
+          "updatedAt": 1798477347347
         }
       ],
       "isFolded": false,
@@ -462,5 +1017,6 @@
       "createdAt": 1797957159246,
       "updatedAt": 1797957159246
     }
-  ]
+  ],
+  "updatedAt": null
 }

@@ -311,13 +311,13 @@
             },
             {
               "id": "DgXS82s8OQj2",
-              "text": "통과한 검사 (2026-12-23) : 테스트 9개 · typecheck · lint · 스토리북 화면과 콘솔 오류 확인",
+              "text": "통과한 검사 (2026-12-29) : 시험 9개",
               "children": [],
               "isFolded": false,
               "nodeType": "bullet",
               "isCompleted": false,
               "createdAt": 1797959257432,
-              "updatedAt": 1797959257432
+              "updatedAt": 1798477347347
             },
             {
               "id": "IqoS9pOdiJ0J",
@@ -338,6 +338,36 @@
               "isCompleted": false,
               "createdAt": 1797959257432,
               "updatedAt": 1797959257432
+            },
+            {
+              "id": "eF56gg7yGHve",
+              "text": "이번에 다시 돌리지 않은 것 : test:pack (마지막 확인 2026-12-23)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "EzI7UnVwNdPv",
+              "text": "남은 일 : 앱에 잇기 (platform/update)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "L0VPGOYL8v1C",
+              "text": "스토리북 2쪽 (5182)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
             }
           ],
           "isFolded": false,
@@ -345,6 +375,173 @@
           "isCompleted": false,
           "createdAt": 1797959257432,
           "updatedAt": 1797959257432
+        },
+        {
+          "id": "kGSgKpytBzSX",
+          "text": "8. 지금 코드 (main 기준, 2026-12-29)",
+          "children": [
+            {
+              "id": "iNjwhaJ9SnPO",
+              "text": "출구 : `release-kit/build` · `release-kit/update` · `release-kit/update/electron`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "CIMh8EgMQYjC",
+              "text": "앱에서 쓰는 곳 : 아직 잇지 않음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "yEicA6XIpTCX",
+              "text": "쓰는 패키지 (dependencies)",
+              "children": [
+                {
+                  "id": "rEkilXGu1exA",
+                  "text": "electron-updater (6.8.11, MIT) — 새 버전 확인 · 내려받기",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "awAERZc9Z4NI",
+              "text": "파일 (`src/`)",
+              "children": [
+                {
+                  "id": "0SXmg1qSS7K8",
+                  "text": "`build/`",
+                  "children": [
+                    {
+                      "id": "UwpbLslOars9",
+                      "text": "`index.ts` : `BuildConfigError` · `createBuilderConfig`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "ZWOyPwSNqpQy",
+                  "text": "`update/`",
+                  "children": [
+                    {
+                      "id": "AM5SjB8aJygo",
+                      "text": "`adapter/`",
+                      "children": [
+                        {
+                          "id": "tJS4bwxGdwXs",
+                          "text": "`electronUpdatePort.ts` : `createElectronUpdatePort`",
+                          "children": [],
+                          "isFolded": false,
+                          "nodeType": "bullet",
+                          "isCompleted": false,
+                          "createdAt": 1798477347347,
+                          "updatedAt": 1798477347347
+                        }
+                      ],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "DhJxEygwr9PF",
+                      "text": "`core/`",
+                      "children": [
+                        {
+                          "id": "5cZR8toVwaMy",
+                          "text": "`controller.ts` : `createUpdateController`",
+                          "children": [],
+                          "isFolded": false,
+                          "nodeType": "bullet",
+                          "isCompleted": false,
+                          "createdAt": 1798477347347,
+                          "updatedAt": 1798477347347
+                        },
+                        {
+                          "id": "UzGaSGzCncft",
+                          "text": "`types.ts` : `UpdateChannel` · `UpdateState` · `UpdatePort` · `UpdateController`",
+                          "children": [],
+                          "isFolded": false,
+                          "nodeType": "bullet",
+                          "isCompleted": false,
+                          "createdAt": 1798477347347,
+                          "updatedAt": 1798477347347
+                        }
+                      ],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "SpNcVH658xdq",
+                      "text": "`electron.ts`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "Y4a0T3sAOn2M",
+                      "text": "`index.ts`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1798477347347,
+          "updatedAt": 1798477347347
         }
       ],
       "isFolded": false,
@@ -353,5 +550,6 @@
       "createdAt": 1797957159246,
       "updatedAt": 1797957159246
     }
-  ]
+  ],
+  "updatedAt": null
 }

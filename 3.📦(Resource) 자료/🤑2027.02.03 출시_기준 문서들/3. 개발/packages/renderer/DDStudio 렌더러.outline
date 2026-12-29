@@ -276,14 +276,24 @@
               "updatedAt": 1798013964088
             },
             {
+              "id": "zZvWfnlZ6oLd",
+              "text": "core/pieces : 쪽의 글을 근거로 쓸 조각으로 나누기",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
               "id": "inJIHGC2tr5M",
-              "text": "providers/pdf/session : 명령 27개 (읽기 · 근거 · 표시 · 양식 · 쪽 · 가리기 · 기록)",
+              "text": "providers/pdf/session : 명령 28개 (읽기 · 근거 · 표시 · 양식 · 쪽 · 가리기 · 기록)",
               "children": [],
               "isFolded": false,
               "nodeType": "bullet",
               "isCompleted": false,
               "createdAt": 1798013964088,
-              "updatedAt": 1798013964088
+              "updatedAt": 1798477347347
             },
             {
               "id": "h5YZJE0enIMM",
@@ -318,13 +328,13 @@
             },
             {
               "id": "GlDKyvhYdPpa",
-              "text": "Chromium : 픽셀 위치 · 인용 이동 · 에이전트 표시 검토 · 양식과 가리기 승인 · 쪽 편집 · 저장 뒤 다시 열기 · 비밀번호 · 명령 27개",
+              "text": "Chromium : 픽셀 위치 · 인용 이동 · 에이전트 표시 검토 · 양식과 가리기 승인 · 쪽 편집 · 저장 뒤 다시 열기 · 비밀번호 · 명령 28개",
               "children": [],
               "isFolded": false,
               "nodeType": "bullet",
               "isCompleted": false,
               "createdAt": 1797957159246,
-              "updatedAt": 1798013964088
+              "updatedAt": 1798477347347
             }
           ],
           "isFolded": false,
@@ -421,13 +431,13 @@
             },
             {
               "id": "ywNHqmlBB6QT",
-              "text": "통과한 검사 (2026-12-23) : Node 18개 · Chromium 11개 · 저장소 전체 typecheck · lint · 의존성 규칙",
+              "text": "통과한 검사 (2026-12-29) : 시험 30개 (Node와 Chromium)",
               "children": [],
               "isFolded": false,
               "nodeType": "bullet",
               "isCompleted": false,
               "createdAt": 1797959257432,
-              "updatedAt": 1798013964088
+              "updatedAt": 1798477347347
             },
             {
               "id": "vCC6aH80MhZM",
@@ -461,13 +471,13 @@
             },
             {
               "id": "9fcjdVKKrPIe",
-              "text": "남은 일 : 앱에 한글 글꼴 싣기(없으면 메모와 양식의 한글이 네모) · 진짜 에이전트 연결 · 저작권 고지 화면",
+              "text": "앱에 이음 : 문서 화면과 자료 읽기. 남은 일 : 앱에 한글 글꼴 싣기(없으면 메모와 양식의 한글이 네모) · 저작권 고지 화면",
               "children": [],
               "isFolded": false,
               "nodeType": "bullet",
               "isCompleted": false,
               "createdAt": 1797959257432,
-              "updatedAt": 1798013964088
+              "updatedAt": 1798477347347
             },
             {
               "id": "RTa07UJOCtHA",
@@ -485,6 +495,578 @@
           "isCompleted": false,
           "createdAt": 1797959257432,
           "updatedAt": 1797959257432
+        },
+        {
+          "id": "ICCcThn8UIL5",
+          "text": "8. 지금 코드 (main 기준, 2026-12-29)",
+          "children": [
+            {
+              "id": "1wDoZLFOWkFZ",
+              "text": "출구 : `renderer` · `renderer/react` · `renderer/node`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "YWtTIk2PxwFa",
+              "text": "앱에서 쓰는 곳 : `apps/desktop/src/editor/browser/editors` (보기) · `platform/documentReader/node` (화면 없이 읽기)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "Vlbx4pVIqdrF",
+              "text": "쓰는 패키지 (dependencies)",
+              "children": [
+                {
+                  "id": "TrQSxZISF8I7",
+                  "text": "@embedpdf/core (3.9.0, Apache-2.0)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "xZcsQtMDzRkt",
+                  "text": "@embedpdf/engine (3.9.0, Apache-2.0)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "tQS7aE5kzsOo",
+                  "text": "@embedpdf/engine-core (3.9.0, Apache-2.0)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "kvsB1a81HzKz",
+                  "text": "@embedpdf/react (3.9.0, Apache-2.0)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "VofBOkocUqkP",
+                  "text": "design-kit (workspace:*)",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "dxU2MMfZGdRv",
+                  "text": "lucide-react (1.95.0, ISC) — 아이콘",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "Hslq36HCzhQj",
+                  "text": "zod (4.6.7, MIT) — 모양 확인",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "yOKdPem7zeSV",
+              "text": "파일 (`src/`)",
+              "children": [
+                {
+                  "id": "KkVyAXH6UAr5",
+                  "text": "`contract/`",
+                  "children": [
+                    {
+                      "id": "KmuuLhkjl4XI",
+                      "text": "`pdf.ts` : `PageRegion` · `Evidence` · `MarkKind` · `NewMarkKind` · `MarkStatus` · `MarkReply` · `Mark` · `NewMark` · `PdfInfo` · `PdfOutlineItem` · `PdfSearchMatch` · `PdfField` · `EvidenceCheck` · `PdfPiece` 외 7개",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "Hj527fuQyqpD",
+                      "text": "`region.ts` : `Region`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "UJ6Ysk9tVpoi",
+                      "text": "`types.ts` : `RenderSource` · `RenderMarker` · `PickedText` · `ProviderInfo` · `RendererTarget` · `ViewProps`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "aJUaoDqKL8Nf",
+                  "text": "`core/`",
+                  "children": [
+                    {
+                      "id": "sC9rILz7FfU1",
+                      "text": "`evidence.ts` : `firstPlace` · `evidenceMarkers` · `overlap` · `toEvidenceTag` · `parseEvidenceTag`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "sacgrXYdeWvB",
+                      "text": "`pickProvider.ts` : `pickProvider`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "KFDTOnkMmZdH",
+                      "text": "`pieces.ts` : `splitPieces`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "tRp8A7eoxYp3",
+                      "text": "`quote.ts` : `findQuote`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "CRHgOxw1J259",
+                      "text": "`region.ts` : `toRegion` · `groupByPage`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "sKmn0VtFATv0",
+                  "text": "`parts/`",
+                  "children": [
+                    {
+                      "id": "TKr41pQp7cbv",
+                      "text": "`MarkerLayer.tsx` : `MarkerLayer`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "KKjK4ZxM8HyJ",
+                      "text": "`messages.ts` : `LanguageContext` · `useMessages`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "mDnNRwpgnYVN",
+                  "text": "`providers/`",
+                  "children": [
+                    {
+                      "id": "gE2N0mtM56KE",
+                      "text": "`image/`",
+                      "children": [
+                        {
+                          "id": "ABrFUtN8kUHz",
+                          "text": "`ImageView.tsx` : `ImageView`",
+                          "children": [],
+                          "isFolded": false,
+                          "nodeType": "bullet",
+                          "isCompleted": false,
+                          "createdAt": 1798477347347,
+                          "updatedAt": 1798477347347
+                        },
+                        {
+                          "id": "mDFAqCZPWZw4",
+                          "text": "`index.ts` : `imageProvider`",
+                          "children": [],
+                          "isFolded": false,
+                          "nodeType": "bullet",
+                          "isCompleted": false,
+                          "createdAt": 1798477347347,
+                          "updatedAt": 1798477347347
+                        }
+                      ],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "eq6HOe3bnJ0z",
+                      "text": "`pdf/`",
+                      "children": [
+                        {
+                          "id": "aPeFUnPhN5TA",
+                          "text": "`PdfView.tsx` : `PdfView`",
+                          "children": [],
+                          "isFolded": false,
+                          "nodeType": "bullet",
+                          "isCompleted": false,
+                          "createdAt": 1798477347347,
+                          "updatedAt": 1798477347347
+                        },
+                        {
+                          "id": "pqR8XOxGMNk7",
+                          "text": "`Toolbar.tsx` : `Toolbar`",
+                          "children": [],
+                          "isFolded": false,
+                          "nodeType": "bullet",
+                          "isCompleted": false,
+                          "createdAt": 1798477347347,
+                          "updatedAt": 1798477347347
+                        },
+                        {
+                          "id": "7a0Z9uBpe4Ek",
+                          "text": "`Unlock.tsx` : `Unlock`",
+                          "children": [],
+                          "isFolded": false,
+                          "nodeType": "bullet",
+                          "isCompleted": false,
+                          "createdAt": 1798477347347,
+                          "updatedAt": 1798477347347
+                        },
+                        {
+                          "id": "ztwNHTk3Y4LN",
+                          "text": "`engine.ts` : `engine` · `plugins` · `addPdfFonts`",
+                          "children": [],
+                          "isFolded": false,
+                          "nodeType": "bullet",
+                          "isCompleted": false,
+                          "createdAt": 1798477347347,
+                          "updatedAt": 1798477347347
+                        },
+                        {
+                          "id": "l8fYfGChG5Qj",
+                          "text": "`index.ts` : `pdfProvider` · `addPdfFonts`",
+                          "children": [],
+                          "isFolded": false,
+                          "nodeType": "bullet",
+                          "isCompleted": false,
+                          "createdAt": 1798477347347,
+                          "updatedAt": 1798477347347
+                        },
+                        {
+                          "id": "N0hRBuNm6FTm",
+                          "text": "`panels/`",
+                          "children": [
+                            {
+                              "id": "4QogAAxTqjMO",
+                              "text": "`MarksPanel.tsx` : `MarksPanel`",
+                              "children": [],
+                              "isFolded": false,
+                              "nodeType": "bullet",
+                              "isCompleted": false,
+                              "createdAt": 1798477347347,
+                              "updatedAt": 1798477347347
+                            },
+                            {
+                              "id": "OCiuREB8PdMo",
+                              "text": "`OutlinePanel.tsx` : `OutlinePanel`",
+                              "children": [],
+                              "isFolded": false,
+                              "nodeType": "bullet",
+                              "isCompleted": false,
+                              "createdAt": 1798477347347,
+                              "updatedAt": 1798477347347
+                            },
+                            {
+                              "id": "v2MgiB4tZ47C",
+                              "text": "`PagesPanel.tsx` : `PagesPanel`",
+                              "children": [],
+                              "isFolded": false,
+                              "nodeType": "bullet",
+                              "isCompleted": false,
+                              "createdAt": 1798477347347,
+                              "updatedAt": 1798477347347
+                            },
+                            {
+                              "id": "sjaEe3w9QwI6",
+                              "text": "`SearchPanel.tsx` : `EMPTY_SEARCH` · `SearchPanel`",
+                              "children": [],
+                              "isFolded": false,
+                              "nodeType": "bullet",
+                              "isCompleted": false,
+                              "createdAt": 1798477347347,
+                              "updatedAt": 1798477347347
+                            }
+                          ],
+                          "isFolded": false,
+                          "nodeType": "bullet",
+                          "isCompleted": false,
+                          "createdAt": 1798477347347,
+                          "updatedAt": 1798477347347
+                        },
+                        {
+                          "id": "Ah1HwG4Kvgak",
+                          "text": "`session/`",
+                          "children": [
+                            {
+                              "id": "hUCYiq3UR5ai",
+                              "text": "`bundle.ts` : `encodeMarks` · `decodeMarks`",
+                              "children": [],
+                              "isFolded": false,
+                              "nodeType": "bullet",
+                              "isCompleted": false,
+                              "createdAt": 1798477347347,
+                              "updatedAt": 1798477347347
+                            },
+                            {
+                              "id": "s7YwCgFYpIOd",
+                              "text": "`commands.ts` : `createPdfSession`",
+                              "children": [],
+                              "isFolded": false,
+                              "nodeType": "bullet",
+                              "isCompleted": false,
+                              "createdAt": 1798477347347,
+                              "updatedAt": 1798477347347
+                            },
+                            {
+                              "id": "bAtUV8qDsF1f",
+                              "text": "`error.ts` : `PdfError`",
+                              "children": [],
+                              "isFolded": false,
+                              "nodeType": "bullet",
+                              "isCompleted": false,
+                              "createdAt": 1798477347347,
+                              "updatedAt": 1798477347347
+                            },
+                            {
+                              "id": "K4kMXOTOapL2",
+                              "text": "`fonts.ts` : `addFonts`",
+                              "children": [],
+                              "isFolded": false,
+                              "nodeType": "bullet",
+                              "isCompleted": false,
+                              "createdAt": 1798477347347,
+                              "updatedAt": 1798477347347
+                            },
+                            {
+                              "id": "YqC02bSV8P24",
+                              "text": "`marks.ts` : `DEFAULT_COLORS` · `markId` · `readMarks` · `draftMark` · `draftReply` · `draftStatus`",
+                              "children": [],
+                              "isFolded": false,
+                              "nodeType": "bullet",
+                              "isCompleted": false,
+                              "createdAt": 1798477347347,
+                              "updatedAt": 1798477347347
+                            },
+                            {
+                              "id": "We5NLr2ODA6K",
+                              "text": "`plugin.ts` : `SessionToken` · `sessionPlugin`",
+                              "children": [],
+                              "isFolded": false,
+                              "nodeType": "bullet",
+                              "isCompleted": false,
+                              "createdAt": 1798477347347,
+                              "updatedAt": 1798477347347
+                            },
+                            {
+                              "id": "sJ6oRb5ghcab",
+                              "text": "`schemas.ts` : `COMMANDS`",
+                              "children": [],
+                              "isFolded": false,
+                              "nodeType": "bullet",
+                              "isCompleted": false,
+                              "createdAt": 1798477347347,
+                              "updatedAt": 1798477347347
+                            },
+                            {
+                              "id": "8zGXGoI0THKb",
+                              "text": "`tools.ts` : `pdfTools`",
+                              "children": [],
+                              "isFolded": false,
+                              "nodeType": "bullet",
+                              "isCompleted": false,
+                              "createdAt": 1798477347347,
+                              "updatedAt": 1798477347347
+                            },
+                            {
+                              "id": "Hl3SqLgFD40T",
+                              "text": "`writer.ts` : `createDirectWriter`",
+                              "children": [],
+                              "isFolded": false,
+                              "nodeType": "bullet",
+                              "isCompleted": false,
+                              "createdAt": 1798477347347,
+                              "updatedAt": 1798477347347
+                            }
+                          ],
+                          "isFolded": false,
+                          "nodeType": "bullet",
+                          "isCompleted": false,
+                          "createdAt": 1798477347347,
+                          "updatedAt": 1798477347347
+                        },
+                        {
+                          "id": "mgtVTugxg38c",
+                          "text": "`useSession.ts` : `useSession` · `useCommand` · `useRun`",
+                          "children": [],
+                          "isFolded": false,
+                          "nodeType": "bullet",
+                          "isCompleted": false,
+                          "createdAt": 1798477347347,
+                          "updatedAt": 1798477347347
+                        }
+                      ],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "h6tR73vu7lpm",
+                  "text": "`ui/`",
+                  "children": [
+                    {
+                      "id": "j1o6ZdwgkzPc",
+                      "text": "`RendererView.tsx` : `RendererView`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "6APOO9BDXvl5",
+                  "text": "`index.ts` : 출구",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "DpCnYE7GDdYO",
+                  "text": "`node.ts` : `addPdfFonts` · `openPdf`",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "pLKS3IoQqjFb",
+                  "text": "`react.ts` : `DEFAULT_PROVIDERS`",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1798477347347,
+          "updatedAt": 1798477347347
         }
       ],
       "isFolded": false,
@@ -493,5 +1075,6 @@
       "createdAt": 1797957159246,
       "updatedAt": 1797957159246
     }
-  ]
+  ],
+  "updatedAt": null
 }

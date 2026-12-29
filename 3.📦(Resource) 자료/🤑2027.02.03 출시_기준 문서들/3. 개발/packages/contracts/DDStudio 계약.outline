@@ -13,13 +13,13 @@
           "children": [
             {
               "id": "s4hFEwxnEOUF",
-              "text": "역할 경계 : 앱과 패키지가 주고받는 데이터 모양 · 포트 · 에러 코드만 정의, 실행 로직 없음",
+              "text": "역할 경계 : 프로세스와 패키지 사이를 오가는 데이터(dto)의 모양과 실행 중 검사만. 어느 길(contract)로 오가는지는 앱의 기능 폴더(common/)가 정함",
               "children": [],
               "isFolded": false,
               "nodeType": "bullet",
               "isCompleted": false,
               "createdAt": 1797957159246,
-              "updatedAt": 1797957159246
+              "updatedAt": 1798477347347
             },
             {
               "id": "OQb8C5SO5NV9",
@@ -43,13 +43,13 @@
             },
             {
               "id": "FShRl3vXsbeH",
-              "text": "호환 규칙 : 선택 항목 추가는 허용, 항목 삭제 · 필수 전환은 프로토콜 버전 올림",
+              "text": "호환 규칙 : 선택 항목 추가는 허용. 밖에서 들어온 값은 parseContract로 검사한 뒤 씀",
               "children": [],
               "isFolded": false,
               "nodeType": "bullet",
               "isCompleted": false,
               "createdAt": 1797957159246,
-              "updatedAt": 1797957159246
+              "updatedAt": 1798477347347
             }
           ],
           "isFolded": false,
@@ -136,84 +136,145 @@
           "text": "3. 코어 기능 (src)",
           "children": [
             {
-              "id": "tvKJbpmht5bm",
-              "text": "errors : ErrorCode(not_found, conflict, read_only, denied, cancelled, auth_required) + 직렬화 가능한 에러 모양",
+              "id": "MJFJIVfxhqfW",
+              "text": "schema/ids : 대화 · 할 일 · 에이전트 · 자료 · 표시 · 근거 등의 번호",
               "children": [],
               "isFolded": false,
               "nodeType": "bullet",
               "isCompleted": false,
-              "createdAt": 1797957159246,
-              "updatedAt": 1797957159246
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
             },
             {
-              "id": "2dDWoqH6sYX9",
-              "text": "anchor : text · node · page · cell · quote · time 위치 표현",
+              "id": "QME3HmY7vl1j",
+              "text": "schema/places : 가리키기 — Uri · Version · Region · PageRegion · TextRange · Anchor · Target · Ref",
               "children": [],
               "isFolded": false,
               "nodeType": "bullet",
               "isCompleted": false,
-              "createdAt": 1797957159246,
-              "updatedAt": 1797957159246
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
             },
             {
-              "id": "E4FG3om7PBoi",
-              "text": "marker : evidence · search · change · warning · highlight",
+              "id": "ei417W3VT3tW",
+              "text": "schema/task : 시킨 일 — TaskRequest · Scope · Limits · Permission · Usage · AgentInfo · RunRecord · JobInfo",
               "children": [],
               "isFolded": false,
               "nodeType": "bullet",
               "isCompleted": false,
-              "createdAt": 1797957159246,
-              "updatedAt": 1797957159246
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
             },
             {
-              "id": "tMMe3BiH6Hz8",
-              "text": "annotation : attention · comment · reply · suggestion · tag",
+              "id": "RwLi4fBcmyUS",
+              "text": "schema/activity : 화면에 보이기 — Activity · Ask · Answer · Progress · ScreenMark · FileMark",
               "children": [],
               "isFolded": false,
               "nodeType": "bullet",
               "isCompleted": false,
-              "createdAt": 1797957159246,
-              "updatedAt": 1797957159246
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
             },
             {
-              "id": "eIpqmPJ56qpA",
-              "text": "command : id · title · description · inputSchema · when",
+              "id": "Hn0THBUKVx37",
+              "text": "schema/document : 읽고 고치기 — Snapshot · DocumentContent · EditOperation · EditRequest · Hunk · EditResult · ReviewFile",
               "children": [],
               "isFolded": false,
               "nodeType": "bullet",
               "isCompleted": false,
-              "createdAt": 1797957159246,
-              "updatedAt": 1797957159246
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
             },
             {
-              "id": "bitQZlZItREz",
-              "text": "agent : TaskRequest · Progress(12종) · ApprovalRequest / ApprovalDecision",
+              "id": "lqHyXHnTKtAZ",
+              "text": "schema/source : 자료와 근거 — SourceInfo · Piece · MarkSet · Mark · Link · ExcerptCard · Claim · Verdict",
               "children": [],
               "isFolded": false,
               "nodeType": "bullet",
               "isCompleted": false,
-              "createdAt": 1797957159246,
-              "updatedAt": 1797957159246
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
             },
             {
-              "id": "XhgdcoITDtPa",
-              "text": "ports : IAgentClientPort($invoke · $cancel · $acceptAction) · IAgentHostPort($handleProgress · $requestApproval · $readFile …) 메서드별 입력/출력 스키마",
+              "id": "AjHklUXFKeyx",
+              "text": "schema/evaluation : 스스로 평가하기 — Criterion · Gap · Round · Evaluation · CompareItem",
               "children": [],
               "isFolded": false,
               "nodeType": "bullet",
               "isCompleted": false,
-              "createdAt": 1797957159246,
-              "updatedAt": 1797957159246
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
             },
             {
-              "id": "8w8ZJGqzgRNQ",
-              "text": "protocol : 버전 상수, parse 도우미(실패 위치를 알려 주는 에러)",
+              "id": "g4dSuZyNRdHe",
+              "text": "schema/workspace : 폴더와 대화 — WorkspaceInfo · FileEntry · FileChange · ConversationInfo · UserFix",
               "children": [],
               "isFolded": false,
               "nodeType": "bullet",
               "isCompleted": false,
-              "createdAt": 1797957159246,
-              "updatedAt": 1797957159246
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "cf3LUC5gDDBK",
+              "text": "schema/registry : 등록표 — CommandInfo · EditorInfo · FormatInfo · CompareMethod · BundleInfo",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "xy0gLVi6YUFs",
+              "text": "schema/errors : ErrorCode 14가지와 ErrorShape(code · message · retryable · index · hint)",
+              "children": [
+                {
+                  "id": "J5yBR0es2ox4",
+                  "text": "not_found · denied · locked · too_large · outside · conflict · io_error · invalid · text_changed · cancelled · timeout · needs_login · needs_sign_in · needs_plan",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "l2zYidFeotOW",
+                  "text": "needs_login은 바깥 것(AI 계정 · 키), needs_sign_in은 우리 제품, needs_plan은 요금제",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "SoARPLsH7k8F",
+              "text": "schema/parse : parseContract와 ContractError (어디가 틀렸는지 알려 줌)",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "cKsvbEbeCLmg",
+              "text": "CONTRACTS : 이름으로 찾는 dto 목록. 문서와 도구가 씀",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
             }
           ],
           "isFolded": false,
@@ -239,16 +300,6 @@
             {
               "id": "6IloRXX0lcBf",
               "text": "모든 스키마가 JSON Schema로 변환되는지",
-              "children": [],
-              "isFolded": false,
-              "nodeType": "bullet",
-              "isCompleted": false,
-              "createdAt": 1797957159246,
-              "updatedAt": 1797957159246
-            },
-            {
-              "id": "DSDy3Sv0we0V",
-              "text": "포트의 모든 메서드에 입력/출력 스키마가 있는지",
               "children": [],
               "isFolded": false,
               "nodeType": "bullet",
@@ -310,23 +361,23 @@
             },
             {
               "id": "lSk0IPDImyTr",
-              "text": "통과한 검사 (2026-12-23) : 테스트 16개 · typecheck · lint · 스토리북 화면과 콘솔 오류 확인",
+              "text": "통과한 검사 (2026-12-29) : 시험 13개",
               "children": [],
               "isFolded": false,
               "nodeType": "bullet",
               "isCompleted": false,
               "createdAt": 1797959257432,
-              "updatedAt": 1797959257432
+              "updatedAt": 1798477347347
             },
             {
               "id": "bA0xdPYHr1Kp",
-              "text": "바뀐 점 : Progress는 13종이 아니라 12종 (done · failed 포함)",
+              "text": "바뀐 점 : 처음의 anchor · marker · annotation · command · agent · ports · protocol은 없어지고 위 구성으로 바뀜. 포트(부르는 길)는 앱의 `platform/ipc`와 기능 폴더로 옮김",
               "children": [],
               "isFolded": false,
               "nodeType": "bullet",
               "isCompleted": false,
               "createdAt": 1797959257432,
-              "updatedAt": 1797959257432
+              "updatedAt": 1798477347347
             }
           ],
           "isFolded": false,
@@ -334,6 +385,200 @@
           "isCompleted": false,
           "createdAt": 1797959257432,
           "updatedAt": 1797959257432
+        },
+        {
+          "id": "vSKyn4fTF1zz",
+          "text": "7. 지금 코드 (main 기준, 2026-12-29)",
+          "children": [
+            {
+              "id": "Bl4LtM1Px8I3",
+              "text": "출구 : `contracts`",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "fmTiz733GjFD",
+              "text": "앱에서 쓰는 곳 : `apps/desktop/src/`의 거의 모든 층. 다른 패키지는 가져오지 않음",
+              "children": [],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "Ew17hTe8yl4w",
+              "text": "쓰는 패키지 (dependencies)",
+              "children": [
+                {
+                  "id": "BSlQ4BcBkw1h",
+                  "text": "zod (4.6.7, MIT) — 모양 확인",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                }
+              ],
+              "isFolded": false,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            },
+            {
+              "id": "OpIORhNjfgeB",
+              "text": "파일 (`src/`)",
+              "children": [
+                {
+                  "id": "XeFafc1XzGPn",
+                  "text": "`schema/`",
+                  "children": [
+                    {
+                      "id": "lEAFYbpIm3KX",
+                      "text": "`activity.ts` : `ActivityStatus` · `ActivityItem` · `AskChoice` · `Ask` · `Activity` · `Progress` · `Answer` · `Field` · `MarkShape` · `ScreenMark` · `MarkAnswer` · `FileMark`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "reEOSfWvOfy9",
+                      "text": "`document.ts` : `SnapshotInput` · `Snapshot` · `DocumentBlock` · `DocumentContent` · `FindHit` · `EditOperation` · `EditRequest` · `Hunk` · `EditResult` · `ReviewFile` · `ReviewSummary` · `Shot` · `GuideItem`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "PmWn8fgrm629",
+                      "text": "`errors.ts` : `ErrorCode` · `ErrorShape`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "CRdiB8Q3VIpm",
+                      "text": "`evaluation.ts` : `Criterion` · `Gap` · `Round` · `Evaluation` · `CompareItem` · `CompareResult`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "6Tph7MJNF2Ij",
+                      "text": "`ids.ts` : `ConversationId` · `TaskId` · `AgentId` · `CallId` · `RequestId` · `JobId` · `AskId` · `SnapshotId` · `SourceId` · `PieceId` · `MarkSetId` · `MarkId` · `CardId` · `ClaimId` 외 6개",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "WmLsoWlzaWnN",
+                      "text": "`parse.ts` : `ContractError` · `parseContract`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "TfxWIrZLSfZv",
+                      "text": "`places.ts` : `Uri` · `Version` · `Region` · `PageRegion` · `TextRange` · `Anchor` · `Target` · `Ref`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "EhPJOsPyBjgG",
+                      "text": "`registry.ts` : `CommandInfo` · `EditorInfo` · `FormatInfo` · `CompareMethod` · `BundleInfo`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "wdMiNNop6abZ",
+                      "text": "`source.ts` : `SourceInfo` · `OutlineItem` · `SourceCard` · `Piece` · `SourceHit` · `SourceText` · `MarkLabel` · `MarkSet` · `Mark` · `Link` · `ExcerptCard` · `Claim` · `Comparison` · `Verdict`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "3pf1dMsQUex1",
+                      "text": "`task.ts` : `FindOptions` · `SourceStats` · `ContextItem` · `Limits` · `Permission` · `Scope` · `TaskRequest` · `Usage` · `Addition` · `Brief` · `AgentInfo` · `TodoItem` · `RunRecord` · `JobInfo`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    },
+                    {
+                      "id": "ojCm0q34YUuC",
+                      "text": "`workspace.ts` : `WorkspaceInfo` · `FileEntry` · `FileChange` · `ConversationMessage` · `ConversationInfo` · `UserFix`",
+                      "children": [],
+                      "isFolded": false,
+                      "nodeType": "bullet",
+                      "isCompleted": false,
+                      "createdAt": 1798477347347,
+                      "updatedAt": 1798477347347
+                    }
+                  ],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                },
+                {
+                  "id": "hg9yujtGzQLi",
+                  "text": "`index.ts` : `CONTRACTS`",
+                  "children": [],
+                  "isFolded": false,
+                  "nodeType": "bullet",
+                  "isCompleted": false,
+                  "createdAt": 1798477347347,
+                  "updatedAt": 1798477347347
+                }
+              ],
+              "isFolded": true,
+              "nodeType": "bullet",
+              "isCompleted": false,
+              "createdAt": 1798477347347,
+              "updatedAt": 1798477347347
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "bullet",
+          "isCompleted": false,
+          "createdAt": 1798477347347,
+          "updatedAt": 1798477347347
         }
       ],
       "isFolded": false,
@@ -342,5 +587,6 @@
       "createdAt": 1797957159246,
       "updatedAt": 1797957159246
     }
-  ]
+  ],
+  "updatedAt": null
 }

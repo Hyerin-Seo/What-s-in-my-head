@@ -1,0 +1,1736 @@
+{
+  "version": "1.0.0",
+  "id": "Rt9kM2pX7vQa",
+  "title": "runtime 제어요소",
+  "rootNodes": [
+    {
+      "id": "mN4vK8pL2xQa",
+      "text": "1. 메모리 관리",
+      "children": [
+        {
+          "id": "sE1aQ9wR3tYb",
+          "text": "a. Session (단기 대화 · 상태)",
+          "children": [
+            {
+              "id": "sE2bW8eT4uZc",
+              "text": "세션 생성 · 조회 · 목록 · 삭제 및 영속 저장소 연결",
+              "children": [
+                {
+                  "id": "r1A000000001",
+                  "text": "[ADK 단독] BaseSessionService (구현체 택1 → RunnerConfig.sessionService에 주입)",
+                  "children": [
+                    {
+                      "id": "r1A000000002",
+                      "text": "InMemorySessionService (현재 적용 — 메모리, 재시작 시 휘발)",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    },
+                    {
+                      "id": "r1A000000003",
+                      "text": "SqliteSessionService (node:sqlite 기반, 로컬 단일 프로세스/저경합용)",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    },
+                    {
+                      "id": "r1A000000004",
+                      "text": "DatabaseSessionService (외부 DB용)",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    },
+                    {
+                      "id": "r1A000000005",
+                      "text": "또는 BaseSessionService 상속 커스텀 구현체 (우리 local-store 연동)",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    }
+                  ],
+                  "nodeType": "bullet",
+                  "createdAt": 1798178614000,
+                  "updatedAt": 1798178614000
+                }
+              ],
+              "nodeType": "bullet",
+              "createdAt": 1798177935000,
+              "updatedAt": 1798178614000
+            },
+            {
+              "id": "sE3cE7rY5iAd",
+              "text": "세션 상태(State) 스코프 관리",
+              "children": [
+                {
+                  "id": "r1A000000006",
+                  "text": "[ADK 단독] State (app: · user: · temp: 접두사 구분 및 State.schema 타입 검증)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1798178614000,
+                  "updatedAt": 1798178614000
+                },
+                {
+                  "id": "r1A000000007",
+                  "text": "[ADK 단독] BaseSessionService.appendEvent (저장 시 trimTempState로 임시 상태 제거)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1798178614000,
+                  "updatedAt": 1798178614000
+                }
+              ],
+              "nodeType": "bullet",
+              "createdAt": 1798177935000,
+              "updatedAt": 1798178614000
+            },
+            {
+              "id": "sE4dR6tU6oBe",
+              "text": "외부 히스토리 주입 및 재시작 복원",
+              "children": [
+                {
+                  "id": "r1A000000008",
+                  "text": "[ADK + Runtime 복합]",
+                  "children": [
+                    {
+                      "id": "r1A000000009",
+                      "text": "ADK: Runner(autoCreateSession, resumabilityConfig) + BaseSessionService(getSession, StaleSessionError)",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    },
+                    {
+                      "id": "r1A000000010",
+                      "text": "Runtime: TaskRequest.history → ADK 세션 이벤트 변환 및 초기 주입 브리지",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    }
+                  ],
+                  "nodeType": "bullet",
+                  "createdAt": 1798178614000,
+                  "updatedAt": 1798178614000
+                }
+              ],
+              "nodeType": "bullet",
+              "createdAt": 1798177935000,
+              "updatedAt": 1798178614000
+            }
+          ],
+          "nodeType": "bullet",
+          "createdAt": 1798177935000,
+          "updatedAt": 1798178614000
+        },
+        {
+          "id": "mE1fT5yI7pCf",
+          "text": "b. Long-term Memory (장기 기억)",
+          "children": [
+            {
+              "id": "mE2gY4uO8aDg",
+              "text": "장기 메모리 저장소 (세션 종료 · 체크포인트 시 적재)",
+              "children": [
+                {
+                  "id": "r1B000000001",
+                  "text": "[ADK 단독] BaseMemoryService (구현체 택1 → RunnerConfig.memoryService에 주입)",
+                  "children": [
+                    {
+                      "id": "r1B000000002",
+                      "text": "InMemoryMemoryService (개발/테스트용)",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    },
+                    {
+                      "id": "r1B000000003",
+                      "text": "VertexAiMemoryBankService / VertexAiRagMemoryService (클라우드)",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    },
+                    {
+                      "id": "r1B000000004",
+                      "text": "또는 BaseMemoryService 커스텀 구현체 (로컬 워크스페이스/사용자 단위 저장)",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    }
+                  ],
+                  "nodeType": "bullet",
+                  "createdAt": 1798178614000,
+                  "updatedAt": 1798178614000
+                }
+              ],
+              "nodeType": "bullet",
+              "createdAt": 1798177935000,
+              "updatedAt": 1798178614000
+            },
+            {
+              "id": "mE3hU3iP9sEh",
+              "text": "메모리 검색 · 프롬프트 주입 방식",
+              "children": [
+                {
+                  "id": "r1B000000005",
+                  "text": "[ADK 단독] PreloadMemoryTool (매 턴 모델 호출 전 자동 검색·주입)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1798178614000,
+                  "updatedAt": 1798178614000
+                },
+                {
+                  "id": "r1B000000006",
+                  "text": "[ADK 단독] LoadMemoryTool (모델이 필요할 때 도구 호출로 검색)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1798178614000,
+                  "updatedAt": 1798178614000
+                }
+              ],
+              "nodeType": "bullet",
+              "createdAt": 1798177935000,
+              "updatedAt": 1798178614000
+            }
+          ],
+          "nodeType": "bullet",
+          "createdAt": 1798177935000,
+          "updatedAt": 1798178614000
+        },
+        {
+          "id": "cX1jI2oA0dFi",
+          "text": "c. Context & Compaction (컨텍스트 압축 · 캐시)",
+          "children": [
+            {
+              "id": "cX2kO1pS1fGj",
+              "text": "오래된 대화 이벤트 자동 요약 · 압축",
+              "children": [
+                {
+                  "id": "r1C000000001",
+                  "text": "[ADK 단독] RunnerConfig.eventsCompactionConfig (createEventsCompactionConfig + LlmEventSummarizer)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1798178614000,
+                  "updatedAt": 1798178614000
+                },
+                {
+                  "id": "r1C000000002",
+                  "text": "[ADK 단독] BaseContextCompactor + ContextCompactorRequestProcessor (전략 택1)",
+                  "children": [
+                    {
+                      "id": "r1C000000003",
+                      "text": "TokenBasedContextCompactor (토큰 임계치 기준 요약)",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    },
+                    {
+                      "id": "r1C000000004",
+                      "text": "AnchoredContextCompactor (핵심 앵커 유지 압축)",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    },
+                    {
+                      "id": "r1C000000005",
+                      "text": "TruncatingContextCompactor (단순 절단) / AgentControlledContextCompactor (ConsolidateContextTool)",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    }
+                  ],
+                  "nodeType": "bullet",
+                  "createdAt": 1798178614000,
+                  "updatedAt": 1798178614000
+                }
+              ],
+              "nodeType": "bullet",
+              "createdAt": 1798177935000,
+              "updatedAt": 1798178614000
+            },
+            {
+              "id": "cX3lP0aD2gHk",
+              "text": "과거 추론(thought) · 불필요한 컨텍스트 필터링",
+              "children": [
+                {
+                  "id": "r1C000000006",
+                  "text": "[ADK 단독] TrajectoryThoughtPruningCompactor (이전 턴의 추론 텍스트 정리)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1798178614000,
+                  "updatedAt": 1798178614000
+                },
+                {
+                  "id": "r1C000000007",
+                  "text": "[ADK 단독] ContextFilterPlugin (RunnerConfig.plugins에 주입해 전달 이벤트 필터링)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1798178614000,
+                  "updatedAt": 1798178614000
+                }
+              ],
+              "nodeType": "bullet",
+              "createdAt": 1798177935000,
+              "updatedAt": 1798178614000
+            },
+            {
+              "id": "cX4mA9sF3hJl",
+              "text": "프롬프트 컨텍스트 캐싱 및 TTL 관리",
+              "children": [
+                {
+                  "id": "r1C000000008",
+                  "text": "[ADK 단독] RunnerConfig.contextCacheConfig (createContextCacheConfig → GeminiContextCacheManager)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1798178614000,
+                  "updatedAt": 1798178614000
+                }
+              ],
+              "nodeType": "bullet",
+              "createdAt": 1798177935000,
+              "updatedAt": 1798178614000
+            }
+          ],
+          "nodeType": "bullet",
+          "createdAt": 1798177935000,
+          "updatedAt": 1798178614000
+        },
+        {
+          "id": "aR1nS8dG4jKm",
+          "text": "d. Artifact (파일 · 바이너리 산출물)",
+          "children": [
+            {
+              "id": "aR2oD7fH5kLn",
+              "text": "이미지 · PDF · 대용량 출력 분리 저장 및 버전 관리",
+              "children": [
+                {
+                  "id": "r1D000000001",
+                  "text": "[ADK 단독] BaseArtifactService (구현체 택1 → RunnerConfig.artifactService에 주입)",
+                  "children": [
+                    {
+                      "id": "r1D000000002",
+                      "text": "InMemoryArtifactService / FileArtifactService (로컬 파일) / GcsArtifactService",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    },
+                    {
+                      "id": "r1D000000003",
+                      "text": "ScopedArtifactService (세션/사용자 범위 격리) + LoadArtifactsTool (모델 조회용)",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    }
+                  ],
+                  "nodeType": "bullet",
+                  "createdAt": 1798178614000,
+                  "updatedAt": 1798178614000
+                }
+              ],
+              "nodeType": "bullet",
+              "createdAt": 1798177935000,
+              "updatedAt": 1798178614000
+            },
+            {
+              "id": "aR3pF6gJ6lMo",
+              "text": "멀티모달 도구 결과 자동 Artifact화",
+              "children": [
+                {
+                  "id": "r1D000000004",
+                  "text": "[ADK 단독] SaveFilesAsArtifactsPlugin / MultimodalToolResultsPlugin (RunnerConfig.plugins)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1798178614000,
+                  "updatedAt": 1798178614000
+                }
+              ],
+              "nodeType": "bullet",
+              "createdAt": 1798177935000,
+              "updatedAt": 1798178614000
+            }
+          ],
+          "nodeType": "bullet",
+          "createdAt": 1798177935000,
+          "updatedAt": 1798178614000
+        }
+      ],
+      "nodeType": "h2",
+      "note": "대화 이력, 장기 기억, 컨텍스트 압축·캐시, 바이너리 산출물별 ADK 담당자 매핑",
+      "createdAt": 1798177935000,
+      "updatedAt": 1798178614000
+    },
+    {
+      "id": "tK1qG5hK7mNp",
+      "text": "2. 실행 · Task 제어",
+      "children": [
+        {
+          "id": "tK2rH4jL8nPq",
+          "text": "a. Cancel / Stop (강제 중단 · 안전 정지)",
+          "children": [
+            {
+              "id": "tK3sJ3kM9pQr",
+              "text": "Cancel (즉시 강제 중단)",
+              "children": [
+                {
+                  "id": "r2A000000001",
+                  "text": "[ADK + Runtime 복합]",
+                  "children": [
+                    {
+                      "id": "r2A000000002",
+                      "text": "ADK: Runner.runAsync({ abortSignal })로 스트림·모델 호출 중단",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    },
+                    {
+                      "id": "r2A000000003",
+                      "text": "Runtime: run.cancel() / cancelAll()에서 Promise.race 즉시 탈출 + 실행 중 도구·하위 서브에이전트 AbortSignal 전파",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    }
+                  ],
+                  "nodeType": "bullet",
+                  "createdAt": 1798178614000,
+                  "updatedAt": 1798178614000
+                }
+              ],
+              "nodeType": "bullet",
+              "createdAt": 1798177935000,
+              "updatedAt": 1798178614000
+            },
+            {
+              "id": "tK4tK2lN0qRs",
+              "text": "Stop (안전 정지 / Graceful Stop)",
+              "children": [
+                {
+                  "id": "r2A000000004",
+                  "text": "[ADK + Runtime 복합]",
+                  "children": [
+                    {
+                      "id": "r2A000000005",
+                      "text": "ADK: BeforeModelCallback / BasePlugin(beforeModelCallback)에서 다음 모델 호출 차단 + FinishTaskTool / ExitLoopTool",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    },
+                    {
+                      "id": "r2A000000006",
+                      "text": "Runtime: run.stop() 플래그 관리 → 현재 실행 중 도구만 끝낸 뒤 다음 턴 진입 전 정상 종료 처리",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    }
+                  ],
+                  "nodeType": "bullet",
+                  "createdAt": 1798178614000,
+                  "updatedAt": 1798178614000
+                }
+              ],
+              "nodeType": "bullet",
+              "createdAt": 1798177935000,
+              "updatedAt": 1798178614000
+            }
+          ],
+          "nodeType": "bullet",
+          "createdAt": 1798177935000,
+          "updatedAt": 1798178614000
+        },
+        {
+          "id": "iN1uL1mP1rSt",
+          "text": "b. Interrupt / Steer (실행 중 개입 · 방향 수정)",
+          "children": [
+            {
+              "id": "iN2vM0nQ2sTu",
+              "text": "즉시 개입 (when: 'now') 및 턴 경계 개입 (when: 'after')",
+              "children": [
+                {
+                  "id": "r2B000000001",
+                  "text": "[ADK + Runtime 복합]",
+                  "children": [
+                    {
+                      "id": "r2B000000002",
+                      "text": "ADK: LiveRequestQueue는 실시간(Live/Bidi) 전용 — 일반 SSE 턴제에서는 BeforeModelCallback / abortSignal만 제공",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    },
+                    {
+                      "id": "r2B000000003",
+                      "text": "Runtime + agentHost: AddMessage(when: 'now' | 'after') · takeAdditions() · takeMarkAnswers() 큐를 두고, 'now'는 현재 턴 abort 후 재실행 / 'after'는 도구 종료 시 다음 요청에 주입",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    }
+                  ],
+                  "nodeType": "bullet",
+                  "createdAt": 1798178614000,
+                  "updatedAt": 1798178614000
+                }
+              ],
+              "nodeType": "bullet",
+              "createdAt": 1798177935000,
+              "updatedAt": 1798178614000
+            }
+          ],
+          "nodeType": "bullet",
+          "createdAt": 1798177935000,
+          "updatedAt": 1798178614000
+        },
+        {
+          "id": "pR1xP8qS4uVw",
+          "text": "c. Pause / Resume / Rewind (일시정지 · 재개 · 되감기)",
+          "children": [
+            {
+              "id": "pR2yQ7rT5vWx",
+              "text": "일시정지(Pause) 및 비동기 장기 작업 완료 재개",
+              "children": [
+                {
+                  "id": "r2C000000001",
+                  "text": "[ADK + Runtime 복합]",
+                  "children": [
+                    {
+                      "id": "r2C000000002",
+                      "text": "ADK: LongRunningFunctionTool + RunnerConfig.resumabilityConfig (createResumabilityConfig) + ResumeInputs",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    },
+                    {
+                      "id": "r2C000000003",
+                      "text": "Runtime + agentHost: 외부 백그라운드 작업 완료 신호(nextWake)로 중단된 invocation 재호출",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    }
+                  ],
+                  "nodeType": "bullet",
+                  "createdAt": 1798178614000,
+                  "updatedAt": 1798178614000
+                }
+              ],
+              "nodeType": "bullet",
+              "createdAt": 1798177935000,
+              "updatedAt": 1798178614000
+            },
+            {
+              "id": "pR3zR6sU6wXy",
+              "text": "체크포인트 기반 이어하기 (cut / stopped 이후 resume)",
+              "children": [
+                {
+                  "id": "r2C000000004",
+                  "text": "[ADK 단독] RunnerConfig.resumabilityConfig + determineAgentForResumption (영속 SessionService 전제)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1798178614000,
+                  "updatedAt": 1798178614000
+                }
+              ],
+              "nodeType": "bullet",
+              "createdAt": 1798177935000,
+              "updatedAt": 1798178614000
+            },
+            {
+              "id": "pR4aS5tV7xYz",
+              "text": "특정 호출 시점으로 세션/상태 되감기 (Rewind)",
+              "children": [
+                {
+                  "id": "r2C000000005",
+                  "text": "[ADK 단독] Runner.rewindAsync({ userId, sessionId, rewindBeforeInvocationId })",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1798178614000,
+                  "updatedAt": 1798178614000
+                }
+              ],
+              "nodeType": "bullet",
+              "createdAt": 1798177935000,
+              "updatedAt": 1798178614000
+            }
+          ],
+          "nodeType": "bullet",
+          "createdAt": 1798177935000,
+          "updatedAt": 1798178614000
+        },
+        {
+          "id": "hL1bT4uW8yZa",
+          "text": "d. Human-in-the-Loop (승인 · 확인 · 추가 입력)",
+          "children": [
+            {
+              "id": "hL2cU3vX9zAb",
+              "text": "도구 실행 전 승인 게이트",
+              "children": [
+                {
+                  "id": "r2D000000001",
+                  "text": "[ADK + Runtime 복합] 방식 택1 또는 병행",
+                  "children": [
+                    {
+                      "id": "r2D000000002",
+                      "text": "ADK 방식: FunctionTool.requireConfirmation + ToolConfirmation + SecurityPlugin (실행 일시중단 후 재개)",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    },
+                    {
+                      "id": "r2D000000003",
+                      "text": "Runtime 방식(현재): bindTools의 approve 콜백에서 await → 앱 IApprovalHostService(once · task · always · deny)",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    }
+                  ],
+                  "nodeType": "bullet",
+                  "createdAt": 1798178614000,
+                  "updatedAt": 1798178614000
+                }
+              ],
+              "nodeType": "bullet",
+              "createdAt": 1798177935000,
+              "updatedAt": 1798178614000
+            },
+            {
+              "id": "hL3dV2wY0aBc",
+              "text": "질문 · 선택지 요청(Ask) 응답 대기",
+              "children": [
+                {
+                  "id": "r2D000000004",
+                  "text": "[ADK 단독] requestInputTool · getUserChoiceTool · getPendingUserInputRequests (또는 앱 RequestApproval IPC)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1798178614000,
+                  "updatedAt": 1798178614000
+                }
+              ],
+              "nodeType": "bullet",
+              "createdAt": 1798177935000,
+              "updatedAt": 1798178614000
+            }
+          ],
+          "nodeType": "bullet",
+          "createdAt": 1798177935000,
+          "updatedAt": 1798178614000
+        },
+        {
+          "id": "sM1eW1xZ1bCd",
+          "text": "e. Task 상태 머신 · 동시성 큐",
+          "children": [
+            {
+              "id": "sM2fX0yA2cDe",
+              "text": "명시적 Task 상태 전이 및 동일 세션 후속 요청 정책",
+              "children": [
+                {
+                  "id": "r2E000000001",
+                  "text": "[ADK 밖 · agent-runtime 전담] ADK는 단일 invocation 실행기이며 태스크 큐/상태 머신을 갖지 않음",
+                  "children": [
+                    {
+                      "id": "r2E000000002",
+                      "text": "상태 전이 : queued → running → waiting_approval / waiting_job / paused → done / stopped / cancelled / failed / cut",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    },
+                    {
+                      "id": "r2E000000003",
+                      "text": "동일 세션 충돌 정책 : busy 거부(현재) / 대기열(queue) / 실행 중 개입(steer) 선택",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    }
+                  ],
+                  "nodeType": "bullet",
+                  "createdAt": 1798178614000,
+                  "updatedAt": 1798178614000
+                }
+              ],
+              "nodeType": "bullet",
+              "createdAt": 1798177935000,
+              "updatedAt": 1798178614000
+            }
+          ],
+          "nodeType": "bullet",
+          "createdAt": 1798177935000,
+          "updatedAt": 1798178614000
+        }
+      ],
+      "nodeType": "h2",
+      "note": "ADK의 기본 신호·재개 기능과 우리 agent-runtime이 직접 조합해야 하는 제어 흐름의 구분",
+      "createdAt": 1798177935000,
+      "updatedAt": 1798178614000
+    },
+    {
+      "id": "mP1hZ8aC4eFg",
+      "text": "3. 멀티 · 병렬 실행 및 프로세스",
+      "children": [
+        {
+          "id": "mP2iA7bD5fGh",
+          "text": "a. 단일 프로세스 내 멀티에이전트 · 워크플로우",
+          "children": [
+            {
+              "id": "mP3jB6cE6gHi",
+              "text": "정적/선언형 에이전트 조합",
+              "children": [
+                {
+                  "id": "r3A000000001",
+                  "text": "[ADK 단독] 워크플로우 에이전트 (목적별 선택)",
+                  "children": [
+                    {
+                      "id": "r3A000000002",
+                      "text": "ParallelAgent (동시 병렬 실행) · SequentialAgent (순차) · LoopAgent (반복) · RoutedAgent (조건 분기)",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    },
+                    {
+                      "id": "r3A000000003",
+                      "text": "Workflow / Graph / ParallelWorker / JoinNode (그래프 기반 DAG 병렬 분기·합류)",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    }
+                  ],
+                  "nodeType": "bullet",
+                  "createdAt": 1798178614000,
+                  "updatedAt": 1798178614000
+                }
+              ],
+              "nodeType": "bullet",
+              "createdAt": 1798177935000,
+              "updatedAt": 1798178614000
+            },
+            {
+              "id": "mP4kC5dF7hIj",
+              "text": "LLM 주도 에이전트 협업 방식",
+              "children": [
+                {
+                  "id": "r3A000000004",
+                  "text": "[ADK 단독] LlmAgent.subAgents (제어권 위임 transfer) vs AgentTool (도구처럼 호출 후 결과만 반환)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1798178614000,
+                  "updatedAt": 1798178614000
+                }
+              ],
+              "nodeType": "bullet",
+              "createdAt": 1798177935000,
+              "updatedAt": 1798178614000
+            }
+          ],
+          "nodeType": "bullet",
+          "createdAt": 1798177935000,
+          "updatedAt": 1798178614000
+        },
+        {
+          "id": "sB1lD4eG8iJk",
+          "text": "b. 동적 서브에이전트 병렬 스케줄링 (agent.spawn)",
+          "children": [
+            {
+              "id": "sB2mE3fH9jKl",
+              "text": "태스크 내 agentId별 동적 생성 · 병렬 실행 · 한도 분할",
+              "children": [
+                {
+                  "id": "r3B000000001",
+                  "text": "[ADK + Runtime + 앱 복합]",
+                  "children": [
+                    {
+                      "id": "r3B000000002",
+                      "text": "앱(subagentTools.ts): agent.spawn / agent.finish 계약 (동시 최대 5명, 읽기 전용, 중첩 금지, Brief·한도 검증)",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    },
+                    {
+                      "id": "r3B000000003",
+                      "text": "Runtime: agentId별 독립 세션(Brief 컨텍스트)으로 병렬 run() 실행 및 부모 취소 시 AbortSignal.any 일괄 취소",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    },
+                    {
+                      "id": "r3B000000004",
+                      "text": "ADK: 각 서브에이전트 실행 단위(LlmAgent + Runner) 역할만 수행",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    }
+                  ],
+                  "nodeType": "bullet",
+                  "createdAt": 1798178614000,
+                  "updatedAt": 1798178614000
+                }
+              ],
+              "nodeType": "bullet",
+              "createdAt": 1798177935000,
+              "updatedAt": 1798178614000
+            }
+          ],
+          "nodeType": "bullet",
+          "createdAt": 1798177935000,
+          "updatedAt": 1798178614000
+        },
+        {
+          "id": "pH1oG1hJ1lMn",
+          "text": "c. OS 프로세스 격리 · 워커 풀 · 장애 복구",
+          "children": [
+            {
+              "id": "pH2pH0iK2mNo",
+              "text": "단일 워커 vs 멀티 워커 풀 격리 및 크래시 복구",
+              "children": [
+                {
+                  "id": "r3C000000001",
+                  "text": "[ADK 밖 · packages/process-host + apps/desktop 전담] ADK는 OS 프로세스 관리 기능 없음",
+                  "children": [
+                    {
+                      "id": "r3C000000002",
+                      "text": "process-host: createProcessHost(현재 agentHostStarter) vs createProcessPool(다중 태스크/워커 병렬 격리)",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    },
+                    {
+                      "id": "r3C000000003",
+                      "text": "process-host: electronProcess(utilityProcess) · health check · restartPolicy / 앱: cutAll() 후 재개 연결",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    }
+                  ],
+                  "nodeType": "bullet",
+                  "createdAt": 1798178614000,
+                  "updatedAt": 1798178614000
+                }
+              ],
+              "nodeType": "bullet",
+              "createdAt": 1798177935000,
+              "updatedAt": 1798178614000
+            }
+          ],
+          "nodeType": "bullet",
+          "createdAt": 1798177935000,
+          "updatedAt": 1798178614000
+        },
+        {
+          "id": "cL1rJ8kM4oPq",
+          "text": "d. 외부 CLI 자식 프로세스 관리",
+          "children": [
+            {
+              "id": "cL2sK7lN5pQr",
+              "text": "ACP CLI · 로컬 추론 서버 · 스크립트 실행 및 프로세스 트리 정리",
+              "children": [
+                {
+                  "id": "r3D000000001",
+                  "text": "[ADK 밖 · process-host/node 전담] findCommand · runCommand · killTree · inspectTree (cancelGraceMs 후 강제 종료)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1798178614000,
+                  "updatedAt": 1798178614000
+                }
+              ],
+              "nodeType": "bullet",
+              "createdAt": 1798177935000,
+              "updatedAt": 1798178614000
+            }
+          ],
+          "nodeType": "bullet",
+          "createdAt": 1798177935000,
+          "updatedAt": 1798178614000
+        }
+      ],
+      "nodeType": "h2",
+      "note": "단일 프로세스 내 에이전트 오케스트레이션(ADK)과 OS 프로세스 격리·풀(process-host)의 명확한 분리",
+      "createdAt": 1798177935000,
+      "updatedAt": 1798178614000
+    },
+    {
+      "id": "pV1tL6mO6qRs",
+      "text": "4. 프로바이더 · 모델 · API · ACP",
+      "children": [
+        {
+          "id": "pV2uM5nP7rSt",
+          "text": "a. Google ADK / Gemini · Gemma API 세팅",
+          "children": [
+            {
+              "id": "pV3vN4oQ8sTu",
+              "text": "주력 모델 구성",
+              "children": [
+                {
+                  "id": "r4A000000001",
+                  "text": "[ADK 단독] Gemini · Gemma 클래스 (Gemma4 31b · Gemini-3.8-flash · Gemini-3.1-pro · Gemini-3.5-flash-lite)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1798178614000,
+                  "updatedAt": 1798178614000
+                }
+              ],
+              "nodeType": "bullet",
+              "createdAt": 1798177935000,
+              "updatedAt": 1798178614000
+            },
+            {
+              "id": "pV4wO3pR9tUv",
+              "text": "스트리밍 이벤트 정규화 및 멀티모달 입력",
+              "children": [
+                {
+                  "id": "r4A000000002",
+                  "text": "[ADK + Runtime 복합]",
+                  "children": [
+                    {
+                      "id": "r4A000000003",
+                      "text": "ADK: RunConfig(StreamingMode.SSE) · Event · toStructuredEvents · LlmAgent.generateContentConfig",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    },
+                    {
+                      "id": "r4A000000004",
+                      "text": "Runtime(providers/google-adk): text · thought · tool_call · tool_result · usage · finishReason으로 AgentEvent 변환 + 이미지/PDF 파트 전달",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    }
+                  ],
+                  "nodeType": "bullet",
+                  "createdAt": 1798178614000,
+                  "updatedAt": 1798178614000
+                }
+              ],
+              "nodeType": "bullet",
+              "createdAt": 1798177935000,
+              "updatedAt": 1798178614000
+            }
+          ],
+          "nodeType": "bullet",
+          "createdAt": 1798177935000,
+          "updatedAt": 1798178614000
+        },
+        {
+          "id": "dA1yQ1rT1vWx",
+          "text": "b. 타 모델 · Direct API 어댑터",
+          "children": [
+            {
+              "id": "dA2zR0sU2wXy",
+              "text": "OpenAI · Anthropic · OpenAI-compatible 로컬(Ollama/vLLM) · 커스텀 baseUrl 연결",
+              "children": [
+                {
+                  "id": "r4B000000001",
+                  "text": "[ADK 확장 또는 별도 Provider 택1]",
+                  "children": [
+                    {
+                      "id": "r4B000000002",
+                      "text": "ADK 확장: BaseLlm 서브클래스 구현 + LLMRegistry 등록 (ADK의 Session/Plugin/Skill/Compactor 그대로 재사용)",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    },
+                    {
+                      "id": "r4B000000003",
+                      "text": "또는 Runtime 직접 구현: agent-runtime/providers/*에 독립 AgentProvider 추가",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    }
+                  ],
+                  "nodeType": "bullet",
+                  "createdAt": 1798178614000,
+                  "updatedAt": 1798178614000
+                }
+              ],
+              "nodeType": "bullet",
+              "createdAt": 1798177935000,
+              "updatedAt": 1798178614000
+            },
+            {
+              "id": "dA3aS9tV3xYz",
+              "text": "네트워크 복원력 · 에러 코드 표준화",
+              "children": [
+                {
+                  "id": "r4B000000004",
+                  "text": "[ADK + Runtime 복합] ADK OnModelErrorCallback / ReflectAndRetryModelPlugin + Runtime 에러 코드(auth · rate_limited · quota · context_overflow · timeout) 및 429 Retry-After 재시도",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1798178614000,
+                  "updatedAt": 1798178614000
+                }
+              ],
+              "nodeType": "bullet",
+              "createdAt": 1798177935000,
+              "updatedAt": 1798178614000
+            }
+          ],
+          "nodeType": "bullet",
+          "createdAt": 1798177935000,
+          "updatedAt": 1798178614000
+        },
+        {
+          "id": "aC1bT8uW4yZa",
+          "text": "c. ACP (Agent Client Protocol — Antigravity · 타 에이전트)",
+          "children": [
+            {
+              "id": "aC2cU7vX5zAb",
+              "text": "ACP 클라이언트 Provider 및 프로토콜 매핑",
+              "children": [
+                {
+                  "id": "r4C000000001",
+                  "text": "[ADK 밖 · agent-runtime/providers/acp 직접 구현] ADK에는 A2A만 있고 ACP는 없음",
+                  "children": [
+                    {
+                      "id": "r4C000000002",
+                      "text": "전송 추상화 : stdio 자식 프로세스(앱이 process-host/node로 주입) · WebSocket · HTTP JSON-RPC",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    },
+                    {
+                      "id": "r4C000000003",
+                      "text": "세션 매핑 : initialize(Capability 협상) · session/new · session/load · session/prompt · session/update · session/cancel",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    },
+                    {
+                      "id": "r4C000000004",
+                      "text": "권한·도구 브리지 : session/request_permission ↔ Approve 게이트, 클라이언트 측 파일/MCP 도구 위임",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    },
+                    {
+                      "id": "r4C000000005",
+                      "text": "외부 에이전트 프로파일 : Antigravity · Claude Code · Codex · Gemini CLI 탐지(findCommand) · 인증 확인 + testkit(PROVIDER_CASES) 통과",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    }
+                  ],
+                  "nodeType": "bullet",
+                  "createdAt": 1798178614000,
+                  "updatedAt": 1798178614000
+                }
+              ],
+              "nodeType": "bullet",
+              "createdAt": 1798177935000,
+              "updatedAt": 1798178614000
+            }
+          ],
+          "nodeType": "bullet",
+          "createdAt": 1798177935000,
+          "updatedAt": 1798178614000
+        },
+        {
+          "id": "cR1gY3zB9dEf",
+          "text": "d. 자격 증명 · 인증 (Credentials)",
+          "children": [
+            {
+              "id": "cR2hZ2aC0eFg",
+              "text": "동적 API Key · OAuth 토큰 발급/갱신 및 안전 저장",
+              "children": [
+                {
+                  "id": "r4D000000001",
+                  "text": "[ADK + 앱 복합]",
+                  "children": [
+                    {
+                      "id": "r4D000000002",
+                      "text": "ADK: BaseCredentialService(RunnerConfig.credentialService) · CredentialManager · OAuth2CredentialExchanger / Refresher (도구·OAuth 인증용)",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    },
+                    {
+                      "id": "r4D000000003",
+                      "text": "앱 + Runtime: OS Keychain / Electron safeStorage 암호화 저장, 호출 시점 동적 apiKey 조회, 로그·텔레메트리 마스킹",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    }
+                  ],
+                  "nodeType": "bullet",
+                  "createdAt": 1798178614000,
+                  "updatedAt": 1798178614000
+                }
+              ],
+              "nodeType": "bullet",
+              "createdAt": 1798177935000,
+              "updatedAt": 1798178614000
+            }
+          ],
+          "nodeType": "bullet",
+          "createdAt": 1798177935000,
+          "updatedAt": 1798178614000
+        },
+        {
+          "id": "mR1jB0cE2gHi",
+          "text": "e. 모델 런타임 전환 · 라우팅 · Fallback",
+          "children": [
+            {
+              "id": "mR2kC9dF3hIj",
+              "text": "세션 중간 모델 Hot-switch · 역할별 라우팅 · Fallback 체인",
+              "children": [
+                {
+                  "id": "r4E000000001",
+                  "text": "[ADK + Runtime 복합]",
+                  "children": [
+                    {
+                      "id": "r4E000000002",
+                      "text": "ADK: RoutedLlm (요청 조건에 따라 모델 동적 선택) · ModelConsultTool (타 모델 자문 호출)",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    },
+                    {
+                      "id": "r4E000000003",
+                      "text": "Runtime: RunRequest에 model/providerId 턴 단위 지정, 모델 카탈로그(컨텍스트·단가·capability), 장애/429 시 Fallback 체인",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    }
+                  ],
+                  "nodeType": "bullet",
+                  "createdAt": 1798178614000,
+                  "updatedAt": 1798178614000
+                }
+              ],
+              "nodeType": "bullet",
+              "createdAt": 1798177935000,
+              "updatedAt": 1798178614000
+            }
+          ],
+          "nodeType": "bullet",
+          "createdAt": 1798177935000,
+          "updatedAt": 1798178614000
+        }
+      ],
+      "nodeType": "h2",
+      "note": "ADK 내장 모델/인증 계층과 ADK 밖의 타 모델·ACP(Antigravity) 어댑터 구분",
+      "createdAt": 1798177935000,
+      "updatedAt": 1798178614000
+    },
+    {
+      "id": "hN1nF6gI6kLm",
+      "text": "5. 하네스 세팅 (Tool · Skill · Prompt · Guardrail)",
+      "children": [
+        {
+          "id": "tL1oG5hJ7lMn",
+          "text": "a. Tool & Toolset (동적 바인딩 · MCP · 앱 커맨드 브리지)",
+          "children": [
+            {
+              "id": "tL2pH4iK8mNo",
+              "text": "도구 정의 · 동적 필터링 · 외부 MCP 연동",
+              "children": [
+                {
+                  "id": "r5A000000001",
+                  "text": "[ADK 단독] FunctionTool · BaseToolset · ToolPredicate(동적 필터링) · MCPToolset · WebMCPToolset · OpenAPIToolset",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1798178614000,
+                  "updatedAt": 1798178614000
+                }
+              ],
+              "nodeType": "bullet",
+              "createdAt": 1798177935000,
+              "updatedAt": 1798178614000
+            },
+            {
+              "id": "tL3qI3jL9nOp",
+              "text": "앱 CommandGate 브리지 및 실행 가드(타임아웃 · truncation)",
+              "children": [
+                {
+                  "id": "r5A000000002",
+                  "text": "[ADK 밖 · Runtime + 앱 전담]",
+                  "children": [
+                    {
+                      "id": "r5A000000003",
+                      "text": "Runtime: RunRequest 단위 동적 tools 전달, bindTools에서 도구 타임아웃 · 출력 크기 제한 · 진행률 보고",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    },
+                    {
+                      "id": "r5A000000004",
+                      "text": "앱: AgentTask.commands() / execute() ↔ ToolDefinition 자동 변환 (Permission · Scope 검증 포함)",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    }
+                  ],
+                  "nodeType": "bullet",
+                  "createdAt": 1798178614000,
+                  "updatedAt": 1798178614000
+                }
+              ],
+              "nodeType": "bullet",
+              "createdAt": 1798177935000,
+              "updatedAt": 1798178614000
+            }
+          ],
+          "nodeType": "bullet",
+          "createdAt": 1798177935000,
+          "updatedAt": 1798178614000
+        },
+        {
+          "id": "sK1sK1lN1pQr",
+          "text": "b. Skill 시스템 (스킬 로딩 · 트리거 · 스코프)",
+          "children": [
+            {
+              "id": "sK2tL0mO2qRs",
+              "text": "SKILL.md 탐색 · 검증 · 온디맨드 로드 · 스크립트 실행",
+              "children": [
+                {
+                  "id": "r5B000000001",
+                  "text": "[ADK 단독] ADK 2.7.0 내장 스킬 모듈 그대로 활용 가능",
+                  "children": [
+                    {
+                      "id": "r5B000000002",
+                      "text": "로더/검증 : loadSkillFromDir · loadAllSkillsInDir · loadSkillFromZipBuffer · validateSkillDir · SkillRegistry",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    },
+                    {
+                      "id": "r5B000000003",
+                      "text": "도구 세트 : SkillToolset (ListSkillsTool · SearchSkillsTool · LoadSkillTool · LoadSkillResourceTool · RunSkillScriptTool)",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    }
+                  ],
+                  "nodeType": "bullet",
+                  "createdAt": 1798178614000,
+                  "updatedAt": 1798178614000
+                },
+                {
+                  "id": "r5B000000004",
+                  "text": "[Runtime 보완] RunSkillScriptTool 실행 권한 통제 및 비-ADK Provider(ACP/Direct)용 공통 스킬 인터페이스",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1798178614000,
+                  "updatedAt": 1798178614000
+                }
+              ],
+              "nodeType": "bullet",
+              "createdAt": 1798177935000,
+              "updatedAt": 1798178614000
+            }
+          ],
+          "nodeType": "bullet",
+          "createdAt": 1798177935000,
+          "updatedAt": 1798178614000
+        },
+        {
+          "id": "pM1vN8oQ4sTu",
+          "text": "c. Prompt · Context 조립 · Planner",
+          "children": [
+            {
+              "id": "pM2wO7pR5tUv",
+              "text": "동적 시스템 지시문 · 전역 규칙 · 플래너",
+              "children": [
+                {
+                  "id": "r5C000000001",
+                  "text": "[ADK 단독] InstructionProvider · injectSessionState · GlobalInstructionPlugin · McpInstructionProvider",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1798178614000,
+                  "updatedAt": 1798178614000
+                },
+                {
+                  "id": "r5C000000002",
+                  "text": "[ADK 단독] BuiltInPlanner (네이티브 추론) vs PlanReActPlanner (명시적 계획 단계) · BaseExampleProvider",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1798178614000,
+                  "updatedAt": 1798178614000
+                }
+              ],
+              "nodeType": "bullet",
+              "createdAt": 1798177935000,
+              "updatedAt": 1798178614000
+            },
+            {
+              "id": "pM3xP6qS6uVw",
+              "text": "앱 TaskRequest 컨텍스트 어셈블리",
+              "children": [
+                {
+                  "id": "r5C000000003",
+                  "text": "[ADK 밖 · 앱/Runtime 전담] edit · verify · reference · material · rule · activeDocument · openDocuments · previousReview를 프롬프트/상태로 조립",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1798178614000,
+                  "updatedAt": 1798178614000
+                }
+              ],
+              "nodeType": "bullet",
+              "createdAt": 1798177935000,
+              "updatedAt": 1798178614000
+            }
+          ],
+          "nodeType": "bullet",
+          "createdAt": 1798177935000,
+          "updatedAt": 1798178614000
+        },
+        {
+          "id": "gR1zR4sU8wXy",
+          "text": "d. Guardrails · Plugin · Callback 훅",
+          "children": [
+            {
+              "id": "gR2aS3tV9xYz",
+              "text": "라이프사이클 훅 · 보안 정책 · 자가 수정 재시도",
+              "children": [
+                {
+                  "id": "r5D000000001",
+                  "text": "[ADK 단독] LlmAgent Callbacks + RunnerConfig.plugins (BasePlugin / PluginManager)",
+                  "children": [
+                    {
+                      "id": "r5D000000002",
+                      "text": "콜백 : beforeAgent · afterAgent · beforeModel · afterModel · onModelError · beforeTool · afterTool · onToolError",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    },
+                    {
+                      "id": "r5D000000003",
+                      "text": "보안/무결성 : SecurityPlugin(BasePolicyEngine) · file_uri_policy · ToolCallIntegrityPlugin",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    },
+                    {
+                      "id": "r5D000000004",
+                      "text": "자가 수정 재시도 : ReflectAndRetryModelPlugin · ReflectAndRetryToolPlugin",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    }
+                  ],
+                  "nodeType": "bullet",
+                  "createdAt": 1798178614000,
+                  "updatedAt": 1798178614000
+                }
+              ],
+              "nodeType": "bullet",
+              "createdAt": 1798177935000,
+              "updatedAt": 1798178614000
+            }
+          ],
+          "nodeType": "bullet",
+          "createdAt": 1798177935000,
+          "updatedAt": 1798178614000
+        }
+      ],
+      "nodeType": "h2",
+      "note": "도구·스킬·프롬프트·보안 훅에서 ADK 내장 기능과 우리 앱 브리지의 역할 분담",
+      "createdAt": 1798177935000,
+      "updatedAt": 1798178614000
+    },
+    {
+      "id": "qT1dV0wY2aBc",
+      "text": "6. 할당량 · 사용량 · 한도 제어",
+      "children": [
+        {
+          "id": "qT2eW9xZ3bCd",
+          "text": "a. 실시간 Usage 집계",
+          "children": [
+            {
+              "id": "qT3fX8yA4cDe",
+              "text": "턴 · 태스크 · 세션별 토큰 및 환산 비용 스트리밍",
+              "children": [
+                {
+                  "id": "r6A000000001",
+                  "text": "[ADK + Runtime 복합]",
+                  "children": [
+                    {
+                      "id": "r6A000000002",
+                      "text": "ADK: 응답 Event의 usageMetadata(input · output · cached · reasoning) + CachePerformanceAnalyzer(캐시 절감 분석)",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    },
+                    {
+                      "id": "r6A000000003",
+                      "text": "Runtime: 단가표 기반 cost 환산, contracts.Usage(minutes · rounds · cost) 누적 및 usage 이벤트 방출",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    }
+                  ],
+                  "nodeType": "bullet",
+                  "createdAt": 1798178614000,
+                  "updatedAt": 1798178614000
+                }
+              ],
+              "nodeType": "bullet",
+              "createdAt": 1798177935000,
+              "updatedAt": 1798178614000
+            }
+          ],
+          "nodeType": "bullet",
+          "createdAt": 1798177935000,
+          "updatedAt": 1798178614000
+        },
+        {
+          "id": "qT5hZ6aC6eFg",
+          "text": "b. Quota & 남은 사용량 (Remaining)",
+          "children": [
+            {
+              "id": "qT6iA5bD7fGh",
+              "text": "Rate Limit 잔량 및 예산 대비 남은 사용량 조회",
+              "children": [
+                {
+                  "id": "r6B000000001",
+                  "text": "[ADK 밖 · Runtime + 앱 전담] ADK는 잔여 할당량(Quota) 추적 기능 없음",
+                  "children": [
+                    {
+                      "id": "r6B000000002",
+                      "text": "프로바이더 Rate Limit 헤더(RPM · TPM · RPD, x-ratelimit-*, Retry-After) 파싱",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    },
+                    {
+                      "id": "r6B000000003",
+                      "text": "로컬/계정 일·월 예산 및 TaskRequest.limits 대비 남은 사용량(remaining) 계산 · UI 조회 API",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    }
+                  ],
+                  "nodeType": "bullet",
+                  "createdAt": 1798178614000,
+                  "updatedAt": 1798178614000
+                }
+              ],
+              "nodeType": "bullet",
+              "createdAt": 1798177935000,
+              "updatedAt": 1798178614000
+            }
+          ],
+          "nodeType": "bullet",
+          "createdAt": 1798177935000,
+          "updatedAt": 1798178614000
+        },
+        {
+          "id": "qT8kC3dF9hIj",
+          "text": "c. 한도 제어 · 거버넌스",
+          "children": [
+            {
+              "id": "qT9lD2eG0iJk",
+              "text": "사전 검사 · 실행 중 예약 · 한도 도달 시 대응",
+              "children": [
+                {
+                  "id": "r6C000000001",
+                  "text": "[ADK + pipeline 복합]",
+                  "children": [
+                    {
+                      "id": "r6C000000002",
+                      "text": "ADK: RunConfig.maxLlmCalls (단일 실행의 모델 호출 횟수 상한, LlmCallsLimitExceededError)",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    },
+                    {
+                      "id": "r6C000000003",
+                      "text": "packages/pipeline: required(사전 deny) · wrap(한도 예약) · tapStream(스트림 종료 정산)",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    },
+                    {
+                      "id": "r6C000000004",
+                      "text": "앱 + Runtime: 한도 임박 경고 → requestApproval(연장 승인) / 경량 모델 Fallback / 안전 정지",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    }
+                  ],
+                  "nodeType": "bullet",
+                  "createdAt": 1798178614000,
+                  "updatedAt": 1798178614000
+                }
+              ],
+              "nodeType": "bullet",
+              "createdAt": 1798177935000,
+              "updatedAt": 1798178614000
+            }
+          ],
+          "nodeType": "bullet",
+          "createdAt": 1798177935000,
+          "updatedAt": 1798178614000
+        }
+      ],
+      "nodeType": "h2",
+      "note": "ADK는 원시 토큰 메타데이터·호출 횟수 제한만 제공 — 비용·할당량·예산 거버넌스는 Runtime과 pipeline이 담당",
+      "createdAt": 1798177935000,
+      "updatedAt": 1798178614000
+    },
+    {
+      "id": "tM1nF0gI2kLm",
+      "text": "7. Telemetry · 관측성 · 평가",
+      "children": [
+        {
+          "id": "tM2oG9hJ3lMn",
+          "text": "a. OpenTelemetry & ADK 트레이싱 연결",
+          "children": [
+            {
+              "id": "tM3pH8iK4mNo",
+              "text": "ADK 자동 스팬 수집 및 콘텐츠 캡처 정책",
+              "children": [
+                {
+                  "id": "r7A000000001",
+                  "text": "[ADK + telemetry 복합]",
+                  "children": [
+                    {
+                      "id": "r7A000000002",
+                      "text": "ADK: OTel GenAI 규약으로 모델 · 도구 · 토큰 스팬 자동 방출 + TelemetryConfig(ContentCapturingMode) · agentRuntimeRequestHooks",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    },
+                    {
+                      "id": "r7A000000003",
+                      "text": "packages/telemetry(node): 워커 부팅 시 ADK 동적 import 전에 installGlobalTracing(telemetry) + asyncContext() 1회 등록",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    }
+                  ],
+                  "nodeType": "bullet",
+                  "createdAt": 1798178614000,
+                  "updatedAt": 1798178614000
+                }
+              ],
+              "nodeType": "bullet",
+              "createdAt": 1798177935000,
+              "updatedAt": 1798178614000
+            }
+          ],
+          "nodeType": "bullet",
+          "createdAt": 1798177935000,
+          "updatedAt": 1798178614000
+        },
+        {
+          "id": "tM5rJ6kM6oPq",
+          "text": "b. 비-ADK Provider · 하네스 단계 계측 · 디버그 로그",
+          "children": [
+            {
+              "id": "tM6sK5lN7pQr",
+              "text": "ACP · Direct API 모델 계측 및 하네스 단계 스팬",
+              "children": [
+                {
+                  "id": "r7B000000001",
+                  "text": "[ADK 밖 · telemetry/agent + Runtime observer 훅]",
+                  "children": [
+                    {
+                      "id": "r7B000000002",
+                      "text": "measureAgent(agent · model · tool): firstChunk · usage · finishReason 계측",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    },
+                    {
+                      "id": "r7B000000003",
+                      "text": "measureAgent.step: context · rules · plan · retrieval · approval · queue · evaluation · compaction · checkpoint",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    }
+                  ],
+                  "nodeType": "bullet",
+                  "createdAt": 1798178614000,
+                  "updatedAt": 1798178614000
+                }
+              ],
+              "nodeType": "bullet",
+              "createdAt": 1798177935000,
+              "updatedAt": 1798178614000
+            },
+            {
+              "id": "tM8uM3nP9rSt",
+              "text": "개발/디버그 로깅 플러그인",
+              "children": [
+                {
+                  "id": "r7B000000004",
+                  "text": "[ADK 단독] LoggingPlugin · DebugLoggingPlugin (RunnerConfig.plugins)",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1798178614000,
+                  "updatedAt": 1798178614000
+                }
+              ],
+              "nodeType": "bullet",
+              "createdAt": 1798177935000,
+              "updatedAt": 1798178614000
+            }
+          ],
+          "nodeType": "bullet",
+          "createdAt": 1798177935000,
+          "updatedAt": 1798178614000
+        },
+        {
+          "id": "tM9vN2oQ0sTu",
+          "text": "c. 프로세스 간 Trace 전파 · 마스킹 · Sink",
+          "children": [
+            {
+              "id": "tM0wO1pR1tUv",
+              "text": "IPC 경계 Trace 연결 · 민감정보 가리기 · 저장 Sink",
+              "children": [
+                {
+                  "id": "r7C000000001",
+                  "text": "[ADK 밖 · packages/telemetry 전담]",
+                  "children": [
+                    {
+                      "id": "r7C000000002",
+                      "text": "전파 : Renderer → Main(agentHostStarter) → Worker(agentHostWorker) → Subagent/ACP 간 carrier 전달 및 receive(records)",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    },
+                    {
+                      "id": "r7C000000003",
+                      "text": "보호/출력 : redact(API 키 · 경로 · 메시지 정책) · createFileSink · 동의 기반 createOtlpSink · processSampler(CPU/메모리)",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    }
+                  ],
+                  "nodeType": "bullet",
+                  "createdAt": 1798178614000,
+                  "updatedAt": 1798178614000
+                }
+              ],
+              "nodeType": "bullet",
+              "createdAt": 1798177935000,
+              "updatedAt": 1798178614000
+            }
+          ],
+          "nodeType": "bullet",
+          "createdAt": 1798177935000,
+          "updatedAt": 1798178614000
+        },
+        {
+          "id": "tM2yQ9rT3vWx",
+          "text": "d. 실행 요약 · 평가 (Evaluation)",
+          "children": [
+            {
+              "id": "tM3zR8sU4wXy",
+              "text": "실행 요약 및 UI 시각화",
+              "children": [
+                {
+                  "id": "r7D000000001",
+                  "text": "[ADK 밖 · packages/telemetry 전담] summarizeAgentRun (모델 · 도구 · 사람 대기 시간/토큰 합계) → TraceView · SummaryTable",
+                  "children": [],
+                  "nodeType": "bullet",
+                  "createdAt": 1798178614000,
+                  "updatedAt": 1798178614000
+                }
+              ],
+              "nodeType": "bullet",
+              "createdAt": 1798177935000,
+              "updatedAt": 1798178614000
+            },
+            {
+              "id": "tM4aS7tV5xYz",
+              "text": "자동 품질 평가 및 회귀 테스트",
+              "children": [
+                {
+                  "id": "r7D000000002",
+                  "text": "[ADK + telemetry 복합]",
+                  "children": [
+                    {
+                      "id": "r7D000000003",
+                      "text": "ADK: runEvals · EvalSet (TOOL_TRAJECTORY_SCORE_KEY · RESPONSE_MATCH_SCORE_KEY 등 회귀 평가)",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    },
+                    {
+                      "id": "r7D000000004",
+                      "text": "telemetry: recordEvaluation으로 런타임 중 평가 점수를 트레이스 이벤트에 기록",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798178614000,
+                      "updatedAt": 1798178614000
+                    }
+                  ],
+                  "nodeType": "bullet",
+                  "createdAt": 1798178614000,
+                  "updatedAt": 1798178614000
+                }
+              ],
+              "nodeType": "bullet",
+              "createdAt": 1798177935000,
+              "updatedAt": 1798178614000
+            }
+          ],
+          "nodeType": "bullet",
+          "createdAt": 1798177935000,
+          "updatedAt": 1798178614000
+        }
+      ],
+      "nodeType": "h2",
+      "note": "ADK가 OpenTelemetry로 내보내는 스팬을 packages/telemetry가 받아 하네스·프로세스 전체와 합치는 구조",
+      "createdAt": 1798177935000,
+      "updatedAt": 1798178614000
+    }
+  ],
+  "defaultView": "bullets",
+  "createdAt": 1798177935000,
+  "updatedAt": 1798178614000
+}
