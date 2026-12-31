@@ -1038,10 +1038,10 @@
               ],
               "isFolded": true,
               "nodeType": "todo",
-              "createdAt": 1797316179568,
-              "updatedAt": 1798515297692,
               "isCompleted": true,
-              "completedAt": 1798515297692
+              "completedAt": 1798515297692,
+              "createdAt": 1797316179568,
+              "updatedAt": 1798515297692
             },
             {
               "id": "6Moolnd5aFZu",
@@ -1139,11 +1139,11 @@
                 }
               ],
               "isFolded": true,
-              "createdAt": 1797315482187,
-              "updatedAt": 1798515298069,
               "nodeType": "todo",
               "isCompleted": true,
-              "completedAt": 1798515298069
+              "completedAt": 1798515298069,
+              "createdAt": 1797315482187,
+              "updatedAt": 1798515298069
             }
           ],
           "isFolded": false,
@@ -1217,11 +1217,11 @@
                               "updatedAt": 1797927587349
                             }
                           ],
-                          "createdAt": 1797915379246,
-                          "updatedAt": 1797927588476,
+                          "isFolded": true,
                           "isCompleted": true,
                           "completedAt": 1797927588476,
-                          "isFolded": true
+                          "createdAt": 1797915379246,
+                          "updatedAt": 1797927588476
                         },
                         {
                           "id": "c1IMjWj1zb3H",
@@ -1249,10 +1249,10 @@
                           "id": "q4qTKQQqvZnd",
                           "text": "Editor 구현",
                           "children": [],
-                          "createdAt": 1797908565587,
-                          "updatedAt": 1797917755821,
                           "isCompleted": true,
-                          "completedAt": 1797917755821
+                          "completedAt": 1797917755821,
+                          "createdAt": 1797908565587,
+                          "updatedAt": 1797917755821
                         },
                         {
                           "id": "l4Qdasa0k6cV",
@@ -1359,10 +1359,10 @@
                           "id": "qlq4Av6fPQNe",
                           "text": "성능 로그 - Performence 측정 세팅",
                           "children": [],
-                          "createdAt": 1797908808684,
-                          "updatedAt": 1797927604071,
                           "isCompleted": true,
-                          "completedAt": 1797927604071
+                          "completedAt": 1797927604071,
+                          "createdAt": 1797908808684,
+                          "updatedAt": 1797927604071
                         },
                         {
                           "id": "U2EFK3RujDDT",
@@ -1405,17 +1405,17 @@
                       "updatedAt": 1797908565458
                     }
                   ],
+                  "isFolded": true,
                   "createdAt": 1797878911482,
-                  "updatedAt": 1797878931507,
-                  "isFolded": true
+                  "updatedAt": 1797878931507
                 }
               ],
-              "createdAt": 1797878907842,
-              "updatedAt": 1798515287629,
               "isFolded": true,
               "nodeType": "todo",
               "isCompleted": true,
-              "completedAt": 1798515287629
+              "completedAt": 1798515287629,
+              "createdAt": 1797878907842,
+              "updatedAt": 1798515287629
             }
           ],
           "isFolded": false,
@@ -1439,11 +1439,11 @@
                 }
               ],
               "isFolded": false,
-              "createdAt": 1797315835833,
-              "updatedAt": 1798515278472,
               "nodeType": "todo",
               "isCompleted": true,
-              "completedAt": 1798515278472
+              "completedAt": 1798515278472,
+              "createdAt": 1797315835833,
+              "updatedAt": 1798515278472
             },
             {
               "id": "4EtWDl0Z4dWS",
@@ -1483,11 +1483,11 @@
                 }
               ],
               "isFolded": true,
-              "createdAt": 1797315835833,
-              "updatedAt": 1798515236265,
               "nodeType": "todo",
               "isCompleted": true,
-              "completedAt": 1798515236265
+              "completedAt": 1798515236265,
+              "createdAt": 1797315835833,
+              "updatedAt": 1798515236265
             },
             {
               "id": "d5hHePnYfjzm",
@@ -1509,6 +1509,36 @@
           "isFolded": false,
           "createdAt": 1797315835833,
           "updatedAt": 1797315967130
+        },
+        {
+          "id": "8TlF7Tk0V26a",
+          "text": "12.31",
+          "children": [
+            {
+              "id": "HJfNbGHX2K34",
+              "text": "Rin 기획 범위 다 포함시키기",
+              "children": [
+                {
+                  "id": "FeqoQN54q7kh",
+                  "text": "기획에서 에이전트 기능은 포함 안된거 달아놓기",
+                  "children": [],
+                  "createdAt": 1798726733567,
+                  "updatedAt": 1798726802585
+                }
+              ],
+              "createdAt": 1798726714686,
+              "updatedAt": 1798726726986
+            },
+            {
+              "id": "T1eergzfQHnE",
+              "text": "",
+              "children": [],
+              "createdAt": 1798726727331,
+              "updatedAt": 1798726727331
+            }
+          ],
+          "createdAt": 1798726707074,
+          "updatedAt": 1798726713779
         },
         {
           "id": "6ST9PgTytR4q",
@@ -6344,5 +6374,5 @@
   ],
   "defaultView": "bullets",
   "createdAt": 1796968209703,
-  "updatedAt": 1798519116170
+  "updatedAt": 1798726802585
 }

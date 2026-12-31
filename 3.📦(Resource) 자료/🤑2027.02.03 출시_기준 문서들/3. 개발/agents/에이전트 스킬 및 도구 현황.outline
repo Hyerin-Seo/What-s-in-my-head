@@ -1,0 +1,710 @@
+{
+  "version": "1.0.0",
+  "id": "gv7LuBClP5kF",
+  "title": "에이전트 스킬 및 도구 현황",
+  "rootNodes": [
+    {
+      "id": "cBMDnsVbyBDl",
+      "text": "마지막 수정일",
+      "children": [
+        {
+          "id": "LHzMaQhiL5DK",
+          "text": "26.12.31",
+          "children": [],
+          "isFolded": false,
+          "createdAt": 1798690327771,
+          "updatedAt": 1798690356547
+        }
+      ],
+      "isFolded": true,
+      "createdAt": 1798690327771,
+      "updatedAt": 1798690336007
+    },
+    {
+      "id": "1ydLjVDZpP68",
+      "text": "브랜치명",
+      "children": [
+        {
+          "id": "iT11jXXHMTr4",
+          "text": "version-control-develop",
+          "children": [],
+          "createdAt": 1798690402424,
+          "updatedAt": 1798690485591
+        }
+      ],
+      "isFolded": true,
+      "createdAt": 1798690336246,
+      "updatedAt": 1798690401963
+    },
+    {
+      "id": "Dwm5NO6GZHSG",
+      "text": "agent-harness",
+      "children": [
+        {
+          "id": "SrDsUaswERxC",
+          "text": "blocknote-markdown (7)",
+          "children": [
+            {
+              "id": "4SuQDYphov4S",
+              "text": "tools",
+              "children": [
+                {
+                  "id": "yqmF9cslyF3k",
+                  "text": "document.describe",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1798691339990,
+                  "updatedAt": 1798691339990
+                },
+                {
+                  "id": "LmjiFVpGvuJu",
+                  "text": "document.read",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1798691339990,
+                  "updatedAt": 1798691339990
+                },
+                {
+                  "id": "HaDR8WETjCI0",
+                  "text": "document.inspectBlocks",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1798691339990,
+                  "updatedAt": 1798691339990
+                },
+                {
+                  "id": "Ub3Ong53bTI0",
+                  "text": "document.find",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1798691339990,
+                  "updatedAt": 1798691339990
+                },
+                {
+                  "id": "qcPfOcQTexE5",
+                  "text": "document.applyBlocks(8 ops)",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1798691339990,
+                  "updatedAt": 1798691339990
+                },
+                {
+                  "id": "6X1wt2XY0xHs",
+                  "text": "document.capture",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1798691339990,
+                  "updatedAt": 1798691339990
+                },
+                {
+                  "id": "0LaaiiOGuWAz",
+                  "text": "document.mark",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1798691339990,
+                  "updatedAt": 1798691339990
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1798691339990,
+              "updatedAt": 1798691339990
+            },
+            {
+              "id": "6z645Spw1ter",
+              "text": "skills",
+              "children": [
+                {
+                  "id": "hH4ph6kCImMz",
+                  "text": "pinpoint_reading",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1798691339990,
+                  "updatedAt": 1798691339990
+                },
+                {
+                  "id": "gChT7D2QedX6",
+                  "text": "markdown_editor",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1798691339990,
+                  "updatedAt": 1798691339990
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1798691339990,
+              "updatedAt": 1798691339990
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1798691339990,
+          "updatedAt": 1798691394486
+        },
+        {
+          "id": "aRpu5Sv3AcPk",
+          "text": "outline (1)",
+          "children": [
+            {
+              "id": "EuwTXj6f9PBb",
+              "text": "tools",
+              "children": [
+                {
+                  "id": "308YxZaXs5bA",
+                  "text": "document.applyNodes",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1798691339990,
+                  "updatedAt": 1798691339990
+                },
+                {
+                  "id": "3lFM21lfcNRJ",
+                  "text": "document.getTree",
+                  "children": [],
+                  "nodeType": "choice",
+                  "createdAt": 1798691681335,
+                  "updatedAt": 1798691727025
+                },
+                {
+                  "id": "i8alUvy1l14b",
+                  "text": "",
+                  "children": [],
+                  "createdAt": 1798691695783,
+                  "updatedAt": 1798691714897
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1798691623545,
+              "updatedAt": 1798691623545
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1798691339990,
+          "updatedAt": 1798691623545
+        },
+        {
+          "id": "ofPjaHuyS4O8",
+          "text": "source (8) -> StoryBook",
+          "children": [
+            {
+              "id": "SmKLhU4np2CD",
+              "text": "tools",
+              "children": [
+                {
+                  "id": "fSCzktruUFie",
+                  "text": "source.list",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1798691339990,
+                  "updatedAt": 1798691339990
+                },
+                {
+                  "id": "HVR2yTK0z9PY",
+                  "text": "source.read",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1798691339990,
+                  "updatedAt": 1798691339990
+                },
+                {
+                  "id": "rnCIJTsubPFF",
+                  "text": "source.search",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1798691339990,
+                  "updatedAt": 1798691339990
+                },
+                {
+                  "id": "EK09svwVR0BX",
+                  "text": "source.capture",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1798691339990,
+                  "updatedAt": 1798691339990
+                },
+                {
+                  "id": "YjTZzy1k8MdR",
+                  "text": "source.inspect",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1798691339990,
+                  "updatedAt": 1798691339990
+                },
+                {
+                  "id": "ux2E8Xp1gozw",
+                  "text": "source.split",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1798691339990,
+                  "updatedAt": 1798691339990
+                },
+                {
+                  "id": "91Dg9WhAVyo9",
+                  "text": "source.saveCard",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1798691339990,
+                  "updatedAt": 1798691339990
+                },
+                {
+                  "id": "acSOCH3mamin",
+                  "text": "source.saveText",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1798691339990,
+                  "updatedAt": 1798691339990
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1798691623545,
+              "updatedAt": 1798691623545
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "todo",
+          "createdAt": 1798691339990,
+          "updatedAt": 1798704249121
+        },
+        {
+          "id": "BilBICGxabva",
+          "text": "marks (5) -> StoryBook",
+          "children": [
+            {
+              "id": "Sm4sFgVd1LgJ",
+              "text": "tools",
+              "children": [
+                {
+                  "id": "GaOsgD45tJ83",
+                  "text": "marks.listSets",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1798691339990,
+                  "updatedAt": 1798691339990
+                },
+                {
+                  "id": "BAhYqwjASxSX",
+                  "text": "marks.createSet",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1798691339990,
+                  "updatedAt": 1798691339990
+                },
+                {
+                  "id": "a6sxBTIconfp",
+                  "text": "marks.updateSet",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1798691339990,
+                  "updatedAt": 1798691339990
+                },
+                {
+                  "id": "VK6ra3zxEOgw",
+                  "text": "marks.add",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1798691339990,
+                  "updatedAt": 1798691339990
+                },
+                {
+                  "id": "iKxKdedR8waM",
+                  "text": "marks.link",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1798691339990,
+                  "updatedAt": 1798691339990
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1798691623545,
+              "updatedAt": 1798691623545
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1798691339990,
+          "updatedAt": 1798693869326
+        },
+        {
+          "id": "dc2AxpkI5r2v",
+          "text": "screenMarks -> StoryBook",
+          "children": [],
+          "nodeType": "choice",
+          "createdAt": 1798691754475,
+          "updatedAt": 1798693870822
+        },
+        {
+          "id": "aewoGuuGZvsz",
+          "text": "agent (3)",
+          "children": [
+            {
+              "id": "VD2qhCGDW3Bo",
+              "text": "tools",
+              "children": [
+                {
+                  "id": "aK8sWVL5heDb",
+                  "text": "agent.askUser",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1798691339990,
+                  "updatedAt": 1798691339990
+                },
+                {
+                  "id": "f7yCtVYaQSuN",
+                  "text": "agent.spawn",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1798691339990,
+                  "updatedAt": 1798691339990
+                },
+                {
+                  "id": "IwjOrBquDuaN",
+                  "text": "agent.wait",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1798691339990,
+                  "updatedAt": 1798691339990
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1798691623545,
+              "updatedAt": 1798691623545
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1798691339990,
+          "updatedAt": 1798691623545
+        },
+        {
+          "id": "lkCxTKik4KXA",
+          "text": "template (3)",
+          "children": [
+            {
+              "id": "w2ZLiX6sdWuj",
+              "text": "tools",
+              "children": [
+                {
+                  "id": "bLYTVPUCrP0Z",
+                  "text": "template.list",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1798691339990,
+                  "updatedAt": 1798691339990
+                },
+                {
+                  "id": "ho66Jj7o7vux",
+                  "text": "template.guide",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1798691339990,
+                  "updatedAt": 1798691339990
+                },
+                {
+                  "id": "UzCEcTSJE3ut",
+                  "text": "template.create",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1798691339990,
+                  "updatedAt": 1798691339990
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1798691623545,
+              "updatedAt": 1798691623545
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1798691339990,
+          "updatedAt": 1798691623545
+        },
+        {
+          "id": "tUf9XVfG0MU9",
+          "text": "compare · evaluation (3)",
+          "children": [
+            {
+              "id": "vjcUjt80NpCD",
+              "text": "tools",
+              "children": [
+                {
+                  "id": "oJiMqdAKO7fw",
+                  "text": "compare.list",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1798691339990,
+                  "updatedAt": 1798691339990
+                },
+                {
+                  "id": "Vvd80febaanQ",
+                  "text": "compare.run",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1798691339990,
+                  "updatedAt": 1798691339990
+                },
+                {
+                  "id": "h9oalCY3tDH9",
+                  "text": "evaluation.save",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1798691339990,
+                  "updatedAt": 1798691339990
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1798691623545,
+              "updatedAt": 1798691623545
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1798691339990,
+          "updatedAt": 1798691623545
+        },
+        {
+          "id": "HPZXH8nC0WmM",
+          "text": "evidence (3)",
+          "children": [
+            {
+              "id": "2uMwWhc9FzDA",
+              "text": "tools",
+              "children": [
+                {
+                  "id": "WE0sNvdqkia6",
+                  "text": "cards.save",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1798691339990,
+                  "updatedAt": 1798691339990
+                },
+                {
+                  "id": "qdYwWvHLXOea",
+                  "text": "claims.save",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1798691339990,
+                  "updatedAt": 1798691339990
+                },
+                {
+                  "id": "lpfBEvcrkRgX",
+                  "text": "verdict.save",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1798691339990,
+                  "updatedAt": 1798691339990
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1798691623545,
+              "updatedAt": 1798691623545
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1798691339990,
+          "updatedAt": 1798691623545
+        },
+        {
+          "id": "7Pwf3BugxUky",
+          "text": "task · job (4)",
+          "children": [
+            {
+              "id": "Yoxjle9i8uma",
+              "text": "tools",
+              "children": [
+                {
+                  "id": "bFIyT4Y5HPCi",
+                  "text": "task.save",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1798691339990,
+                  "updatedAt": 1798691339990
+                },
+                {
+                  "id": "zLfemd2QVXaJ",
+                  "text": "task.finish",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1798691339990,
+                  "updatedAt": 1798691339990
+                },
+                {
+                  "id": "p8HsTOe8FUWn",
+                  "text": "job.control",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1798691339990,
+                  "updatedAt": 1798691339990
+                },
+                {
+                  "id": "Rkaz9acasyOr",
+                  "text": "job.read",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1798691339990,
+                  "updatedAt": 1798691339990
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1798691623545,
+              "updatedAt": 1798691623545
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1798691339990,
+          "updatedAt": 1798691623545
+        },
+        {
+          "id": "iiie1iLyYOO9",
+          "text": "reference (2)",
+          "children": [
+            {
+              "id": "J7QowpwjGW2Z",
+              "text": "tools",
+              "children": [
+                {
+                  "id": "HCMQb1sMAzE7",
+                  "text": "reference.look",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1798691339990,
+                  "updatedAt": 1798691339990
+                },
+                {
+                  "id": "cJxoOpMIIPuI",
+                  "text": "reference.saveSummary",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1798691339990,
+                  "updatedAt": 1798691339990
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1798691623545,
+              "updatedAt": 1798691623545
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1798691339990,
+          "updatedAt": 1798691623545
+        },
+        {
+          "id": "vVTa1CEPBMeF",
+          "text": "files · citation (2)",
+          "children": [
+            {
+              "id": "oehUDMcyUHMW",
+              "text": "tools",
+              "children": [
+                {
+                  "id": "696A52CFXbu7",
+                  "text": "files.find",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1798691339990,
+                  "updatedAt": 1798691339990
+                },
+                {
+                  "id": "yUbZxBSE2Sou",
+                  "text": "citation.attach",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1798691339990,
+                  "updatedAt": 1798691339990
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1798691623545,
+              "updatedAt": 1798691623545
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1798691339990,
+          "updatedAt": 1798691623545
+        },
+        {
+          "id": "MmgwVZBYuTuV",
+          "text": "web — 웹 켜짐 시 추가 (5)",
+          "children": [
+            {
+              "id": "kHaCa17UpZO6",
+              "text": "tools",
+              "children": [
+                {
+                  "id": "hVFaq2TuAMr3",
+                  "text": "web.search",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1798691339990,
+                  "updatedAt": 1798691339990
+                },
+                {
+                  "id": "tnvM1MmfbRUA",
+                  "text": "web.read",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1798691339990,
+                  "updatedAt": 1798691339990
+                },
+                {
+                  "id": "4zQ837TNmiqY",
+                  "text": "web.crawl",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1798691339990,
+                  "updatedAt": 1798691339990
+                },
+                {
+                  "id": "JVAyvTxJs2Hy",
+                  "text": "web.readTab",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1798691339990,
+                  "updatedAt": 1798691339990
+                },
+                {
+                  "id": "QR4TDVVDZmLf",
+                  "text": "citation.search",
+                  "children": [],
+                  "isFolded": false,
+                  "createdAt": 1798691339990,
+                  "updatedAt": 1798691339990
+                }
+              ],
+              "isFolded": false,
+              "createdAt": 1798691623545,
+              "updatedAt": 1798691623545
+            }
+          ],
+          "isFolded": false,
+          "nodeType": "todo",
+          "createdAt": 1798691339990,
+          "updatedAt": 1798704257303
+        },
+        {
+          "id": "fYQl1Hy3TYbG",
+          "text": "git(버전 관리)",
+          "children": [
+            {
+              "id": "rlXqJuOuTuo5",
+              "text": "여러가지 케이스 (거의 claude-code git 관리하는 급) + 문서 개별 관리",
+              "children": [],
+              "createdAt": 1798704261890,
+              "updatedAt": 1798704285397
+            }
+          ],
+          "nodeType": "choice",
+          "createdAt": 1798691792308,
+          "updatedAt": 1798692271076
+        },
+        {
+          "id": "iPIe7lBGIwfD",
+          "text": "file explorer",
+          "children": [],
+          "nodeType": "choice",
+          "createdAt": 1798691883599,
+          "updatedAt": 1798691898735
+        }
+      ],
+      "isFolded": false,
+      "createdAt": 1798690485891,
+      "updatedAt": 1798691523831
+    }
+  ],
+  "defaultView": "bullets",
+  "createdAt": 1798690327771,
+  "updatedAt": 1798710281145
+}

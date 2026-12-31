@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "id": "DjBmejC5pOPj",
-  "title": "표로 정리",
+  "title": "표로 정리.seq",
   "rootNodes": [
     {
       "id": "2f6990Tirwjj",
@@ -53,45 +53,45 @@
           "text": "사람 → 화면 : 고른 블록을 붙이기 `command.composer.addContext`",
           "children": [],
           "nodeType": "bullet",
+          "note": "회의록.md에서 블록 세 개를 고른 상황",
           "createdAt": 1798085384758,
-          "updatedAt": 1798085384758,
-          "note": "회의록.md에서 블록 세 개를 고른 상황"
+          "updatedAt": 1798085384758
         },
         {
           "id": "JgHcFxhhTyo8",
           "text": "사람 → 화면 : \"표로 정리해 줘\" 보내기 `command.agent.send`",
           "children": [],
           "nodeType": "bullet",
+          "note": "맡기고 바로 끝난다. 뒤의 일은 작업 번호(taskId)로 이어진다",
           "createdAt": 1798085384758,
-          "updatedAt": 1798085384758,
-          "note": "맡기고 바로 끝난다. 뒤의 일은 작업 번호(taskId)로 이어진다"
+          "updatedAt": 1798085384758
         },
         {
           "id": "GZUeXe2CzxSW",
           "text": "화면 → agent 본체 : 일 맡기기 `contract.agent.invoke`",
           "children": [],
           "nodeType": "bullet",
+          "note": "맡기지 못하면 : 쓴 말과 붙인 자리를 composer에 그대로 돌려놓고 까닭을 보인다",
           "createdAt": 1798085384758,
-          "updatedAt": 1798085384758,
-          "note": "맡기지 못하면 : 쓴 말과 붙인 자리를 composer에 그대로 돌려놓고 까닭을 보인다"
+          "updatedAt": 1798085384758
         },
         {
           "id": "Gu7tSfw9hps4",
           "text": "agent 본체 → workbench 본체 : 블록 안내서 받기 `contract.host.executeCommand`",
           "children": [],
           "nodeType": "bullet",
+          "note": "command.document.describe",
           "createdAt": 1798085384758,
-          "updatedAt": 1798085384758,
-          "note": "command.document.describe"
+          "updatedAt": 1798085384758
         },
         {
           "id": "noZP9yvJQscU",
           "text": "agent 본체 → 화면 : 고른 곳 읽기 `contract.agent.edit.read`",
           "children": [],
           "nodeType": "bullet",
+          "note": "command.document.read. 저장하지 않은 글까지 읽는다",
           "createdAt": 1798085384758,
-          "updatedAt": 1798085384758,
-          "note": "command.document.read. 저장하지 않은 글까지 읽는다"
+          "updatedAt": 1798085384758
         },
         {
           "id": "mZsuVvAwMzSp",
@@ -110,18 +110,18 @@
               "text": "agent 본체 → 화면 : 주목 : 중요한 곳과 까닭 `contract.agent.view.mark`",
               "children": [],
               "nodeType": "bullet",
+              "note": "command.document.focus",
               "createdAt": 1798085384758,
-              "updatedAt": 1798085384758,
-              "note": "command.document.focus"
+              "updatedAt": 1798085384758
             },
             {
               "id": "XbqINykNPBNR",
               "text": "agent 본체 → 화면 : 예정 : 고칠 곳과 할 일 `contract.agent.view.mark`",
               "children": [],
               "nodeType": "bullet",
+              "note": "command.document.plan. 새 내용을 쓰는 동안이 사람이 끼어들 시간이다",
               "createdAt": 1798085384758,
-              "updatedAt": 1798085384758,
-              "note": "command.document.plan. 새 내용을 쓰는 동안이 사람이 끼어들 시간이다"
+              "updatedAt": 1798085384758
             },
             {
               "id": "rCAW2LX9OpZ0",
@@ -136,33 +136,33 @@
               "text": "화면 → agent 본체 : 사람의 답 `contract.agent.view.answerMark`",
               "children": [],
               "nodeType": "bullet",
+              "note": "빼기 : 앱이 반드시 지킨다\n한마디 : 다음 단계에서 전해진다",
               "createdAt": 1798085384758,
-              "updatedAt": 1798085384758,
-              "note": "빼기 : 앱이 반드시 지킨다\n한마디 : 다음 단계에서 전해진다"
+              "updatedAt": 1798085384758
             }
           ],
           "nodeType": "bullet",
+          "note": "빼도 앞뒤가 그대로 이어져야 한다",
           "createdAt": 1798085384758,
-          "updatedAt": 1798085384758,
-          "note": "빼도 앞뒤가 그대로 이어져야 한다"
+          "updatedAt": 1798085384758
         },
         {
           "id": "mIjy906ZqTlo",
           "text": "agent 본체 → 화면 : 임시로 고치기 `contract.agent.edit.apply`",
           "children": [],
           "nodeType": "bullet",
+          "note": "command.document.applyBlocks\n읽은 뒤에 사람이 고쳤으면 conflict. 다시 읽는다",
           "createdAt": 1798085384758,
-          "updatedAt": 1798085384758,
-          "note": "command.document.applyBlocks\n읽은 뒤에 사람이 고쳤으면 conflict. 다시 읽는다"
+          "updatedAt": 1798085384758
         },
         {
           "id": "xAj2MWPjHhzn",
           "text": "화면 → workbench 본체 : 승인 대기인 것 보관 `contract.workbench.review.save`",
           "children": [],
           "nodeType": "bullet",
+          "note": "문서 파일은 그대로다. 앱이 꺼져도 남기려는 것",
           "createdAt": 1798085384758,
-          "updatedAt": 1798085384758,
-          "note": "문서 파일은 그대로다. 앱이 꺼져도 남기려는 것"
+          "updatedAt": 1798085384758
         },
         {
           "id": "2ZnT5cDJkE5T",
@@ -185,18 +185,18 @@
           "text": "사람 → 화면 : 승인 `command.edit.keep`",
           "children": [],
           "nodeType": "bullet",
+          "note": "거절이면 command.edit.revert. 문서 파일은 처음부터 그대로다",
           "createdAt": 1798085384758,
-          "updatedAt": 1798085384758,
-          "note": "거절이면 command.edit.revert. 문서 파일은 처음부터 그대로다"
+          "updatedAt": 1798085384758
         },
         {
           "id": "cUPO6RrBHUQ4",
           "text": "화면 → workbench 본체 : 문서에 저장 `contract.workbench.files.write`",
           "children": [],
           "nodeType": "bullet",
+          "note": "이때 처음으로 문서 파일이 바뀐다",
           "createdAt": 1798085384758,
-          "updatedAt": 1798085384758,
-          "note": "이때 처음으로 문서 파일이 바뀐다"
+          "updatedAt": 1798085384758
         }
       ],
       "nodeType": "bullet",

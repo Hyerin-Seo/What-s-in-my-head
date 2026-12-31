@@ -1,0 +1,533 @@
+{
+  "version": "1.0.0",
+  "id": "rb7VxIQng2t7",
+  "title": "left-panel",
+  "rootNodes": [
+    {
+      "id": "b2F9tariUg9g",
+      "text": "http://localhost:5190/",
+      "children": [],
+      "createdAt": 1798702375233,
+      "updatedAt": 1798702422812
+    },
+    {
+      "id": "eDu7lecz11Mh",
+      "text": "left-panel 개요",
+      "children": [
+        {
+          "id": "zyeGZOfyFac0",
+          "text": "파일 트리",
+          "children": [
+            {
+              "id": "eSE1YCnKfyU4",
+              "text": "zoom 기능",
+              "children": [],
+              "createdAt": 1798702224088,
+              "updatedAt": 1798702228616
+            },
+            {
+              "id": "khLRWhat4A9H",
+              "text": "구성들...",
+              "children": [],
+              "createdAt": 1798702475661,
+              "updatedAt": 1798702480392
+            }
+          ],
+          "createdAt": 1798697758065,
+          "updatedAt": 1798697767190
+        },
+        {
+          "id": "5onpDlJWsR31",
+          "text": "Reminder",
+          "children": [
+            {
+              "id": "kK6aAmKfteYF",
+              "text": "quick-ask - 에이전트 기능",
+              "children": [],
+              "createdAt": 1798697410678,
+              "updatedAt": 1798697723211
+            },
+            {
+              "id": "NzQ9UZcTp9vr",
+              "text": "마지막으로 작업하던 파일 보기",
+              "children": [],
+              "createdAt": 1798703787119,
+              "updatedAt": 1798703793059
+            },
+            {
+              "id": "eT4qNxciO3iA",
+              "text": "할 일, 코멘트 남기기",
+              "children": [],
+              "createdAt": 1798703772032,
+              "updatedAt": 1798703780918
+            },
+            {
+              "id": "7fQfeu2MTGBI",
+              "text": "리마인드 남기기",
+              "children": [
+                {
+                  "id": "wFmUXwrA61Rr",
+                  "text": "종 표시",
+                  "children": [],
+                  "createdAt": 1798703104095,
+                  "updatedAt": 1798703109459,
+                  "file": {
+                    "target": "3.📦(Resource) 자료/🤑2027.02.03 출시_기준 문서들/3. 개발/rin-demo/contribs/이미지/image 3.png"
+                  }
+                },
+                {
+                  "id": "4J3h5P7XpEwx",
+                  "text": "정체성과 목적",
+                  "children": [
+                    {
+                      "id": "8vIYgJEhMHKO",
+                      "text": "문서의 현재 위치(문서·섹션)에 \"다음에 이어할 메모\"를 한 줄로 꽂아 두고, 나중에 좌측 파일 트리의 작업 리마인더 가이드에서 모아 찾아 원래 위치로 복귀하게 해 주는 개인용 작업 북마크·리마인드 기능",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798720112462,
+                      "updatedAt": 1798720112462
+                    }
+                  ],
+                  "nodeType": "bullet",
+                  "createdAt": 1798720112462,
+                  "updatedAt": 1798720112462
+                },
+                {
+                  "id": "32G02oOz6L53",
+                  "text": "화면 구조와 진입점",
+                  "children": [
+                    {
+                      "id": "PdLCgl3C6yl1",
+                      "text": "작성·확인 입구 — 문서 상단 액션바(`.jenni-top-header-actions`)",
+                      "children": [
+                        {
+                          "id": "CiVh498SqUBC",
+                          "text": "트리거 버튼: `.vds-doc-remind-btn` (`30×30px`, Lucide `bell` `15×15`)",
+                          "children": [],
+                          "nodeType": "bullet",
+                          "file": {
+                            "target": "3.📦(Resource) 자료/🤑2027.02.03 출시_기준 문서들/3. 개발/rin-demo/contribs/이미지/remind-01-popover-entry.png"
+                          },
+                          "createdAt": 1798720112462,
+                          "updatedAt": 1798720112462
+                        },
+                        {
+                          "id": "cZNaWt5uwn8X",
+                          "text": "미등록 상태: `aria-label=\"리마인드 남기기\"`",
+                          "children": [],
+                          "nodeType": "bullet",
+                          "createdAt": 1798720112462,
+                          "updatedAt": 1798720112462
+                        },
+                        {
+                          "id": "vheXa0L29jww",
+                          "text": "저장 후 상태: `.has-remind`(`rgb(138, 92, 245)`) + `.vds-doc-remind-dot` 점등, `aria-label=\"리마인드 보기 / 수정\"`, `title=\"리마인드: <메모>\"` 호버 프리뷰",
+                          "children": [],
+                          "nodeType": "bullet",
+                          "file": {
+                            "target": "3.📦(Resource) 자료/🤑2027.02.03 출시_기준 문서들/3. 개발/rin-demo/contribs/이미지/remind-03-saved-dot-toast.png"
+                          },
+                          "createdAt": 1798720112462,
+                          "updatedAt": 1798720112462
+                        }
+                      ],
+                      "nodeType": "bullet",
+                      "createdAt": 1798720112462,
+                      "updatedAt": 1798720112462
+                    },
+                    {
+                      "id": "CEVirWqn0DTn",
+                      "text": "리마인드 팝오버(`.vds-doc-remind-pop`)",
+                      "children": [
+                        {
+                          "id": "eO3byRMKT78h",
+                          "text": "배치·카드 스타일: `position: fixed; right: 504px; top: 80.5px; width: 288px; z-index: 10030`, 다크 반투명(`rgba(30, 32, 40, 0.92)`), `border-radius: 14px`, `padding: 12px 14px 14px`, `gap: 10px`",
+                          "children": [],
+                          "nodeType": "bullet",
+                          "createdAt": 1798720112462,
+                          "updatedAt": 1798720112462
+                        },
+                        {
+                          "id": "q8UFYYoEJdqa",
+                          "text": "헤더(`.vds-doc-remind-head`): `리마인드` 타이틀 + 현재 위치(`.vds-doc-remind-loc`, `· 노트북LM 각주 · 출처 테스트 페이지`)",
+                          "children": [],
+                          "nodeType": "bullet",
+                          "createdAt": 1798720112462,
+                          "updatedAt": 1798720112462
+                        },
+                        {
+                          "id": "92Dyg8w4oPMz",
+                          "text": "입력 모드(`height: 93px`): `.vds-doc-remind-pill-input` 안에 `<input class=\"vds-doc-remind-field\" placeholder=\"다음에 이어할 메모...\">` + 원형 저장 버튼(`.vds-doc-remind-submit`, `24×24px`, `title=\"저장 (Enter)\"`)",
+                          "children": [],
+                          "nodeType": "bullet",
+                          "file": {
+                            "target": "3.📦(Resource) 자료/🤑2027.02.03 출시_기준 문서들/3. 개발/rin-demo/contribs/이미지/remind-02a-input-empty.png"
+                          },
+                          "createdAt": 1798720112462,
+                          "updatedAt": 1798720112462
+                        },
+                        {
+                          "id": "rJbGsQJFntRo",
+                          "text": "조회 모드(`height: 123.844px`): `.vds-probe-remind-comment` 카드(`You` `.fg-avatar.is-sm.mod-user` · `방금 전` · 수정(`.vds-probe-remind-edit-btn`) · 해결 완료(`.vds-probe-remind-resolve`) · 위치 이동 버튼(`.vds-probe-remind-body`))",
+                          "children": [],
+                          "nodeType": "bullet",
+                          "file": {
+                            "target": "3.📦(Resource) 자료/🤑2027.02.03 출시_기준 문서들/3. 개발/rin-demo/contribs/이미지/remind-04-view-card.png"
+                          },
+                          "createdAt": 1798720112462,
+                          "updatedAt": 1798720112462
+                        }
+                      ],
+                      "nodeType": "bullet",
+                      "createdAt": 1798720112462,
+                      "updatedAt": 1798720112462
+                    },
+                    {
+                      "id": "SaSV4rhggZA3",
+                      "text": "회수·탐색 출구 — 좌측 파일 트리 툴바(`.vds-mascot-tab-btn`)",
+                      "children": [
+                        {
+                          "id": "IwFZl4ydgqx3",
+                          "text": "\"작업 리마인더 가이드 (`)\" 클릭 시 파일 트리 검색창(`\"전에 그 자료 어딨지?\"`)과 `.vds-guide-bubble`(`width: 312px; height: 282.219px; left: 353px; top: 44px; z-index: 10020`) 열림",
+                          "children": [],
+                          "nodeType": "bullet",
+                          "createdAt": 1798720112462,
+                          "updatedAt": 1798720128744
+                        },
+                        {
+                          "id": "QwBEjTnMG6kK",
+                          "text": "퀵 메뉴 `내가 리마인드해 둔 파일 (N)` 카운트와 즉시 동기화",
+                          "children": [],
+                          "nodeType": "bullet",
+                          "file": {
+                            "target": "3.📦(Resource) 자료/🤑2027.02.03 출시_기준 문서들/3. 개발/rin-demo/contribs/이미지/remind-05-guide-sync.png"
+                          },
+                          "createdAt": 1798720112462,
+                          "updatedAt": 1798720112462
+                        },
+                        {
+                          "id": "EIhlRZYWN0ty",
+                          "text": "항목 선택 시 `.vds-guide-bubble.is-tour`(`left: 355px; top: 489.305px; height: 236.797px`)로 전환되어 `.vds-probe-arrow`가 대상 파일 행을 가리키며, `#<섹션명>` 태그(`.vds-probe-remind-sec-tag`)·메타(`.vds-probe-meta-line`)·`열기`(`.vds-probe-open-pill`) 제공",
+                          "children": [],
+                          "nodeType": "bullet",
+                          "file": {
+                            "target": "3.📦(Resource) 자료/🤑2027.02.03 출시_기준 문서들/3. 개발/rin-demo/contribs/이미지/remind-06-guide-tour-wrap.png"
+                          },
+                          "createdAt": 1798720112462,
+                          "updatedAt": 1798720112462
+                        }
+                      ],
+                      "nodeType": "bullet",
+                      "createdAt": 1798720112462,
+                      "updatedAt": 1798720112462
+                    }
+                  ],
+                  "nodeType": "bullet",
+                  "createdAt": 1798720112462,
+                  "updatedAt": 1798720112462
+                },
+                {
+                  "id": "sv6naChv9etL",
+                  "text": "동작과 상태 흐름 (1280×900 · 390px 실측)",
+                  "children": [
+                    {
+                      "id": "rkuveOP4n2jn",
+                      "text": "입력 점등: 텍스트를 입력하면 `.vds-doc-remind-submit`에 `.is-ready`가 붙어 `rgba(15, 23, 42, 0.08)` / `rgb(102, 102, 102)`에서 강조색 `rgb(138, 92, 245)` / `rgb(255, 255, 255)`로 전환",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "file": {
+                        "target": "3.📦(Resource) 자료/🤑2027.02.03 출시_기준 문서들/3. 개발/rin-demo/contribs/이미지/remind-02b-input-ready.png"
+                      },
+                      "createdAt": 1798720112462,
+                      "updatedAt": 1798720112462
+                    },
+                    {
+                      "id": "TeUJmNqR05Ra",
+                      "text": "저장 및 양방향 동기화: 저장 클릭 시 팝오버가 닫히고 우측 상단 토스트(`\"<섹션명>\" 위치로 리마인드를 저장했습니다`), 벨 보라색 점등(`.has-remind` + `.vds-doc-remind-dot`), 좌측 가이드 카운트(`(1)`)가 즉시 갱신됨",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798720112462,
+                      "updatedAt": 1798720112462
+                    },
+                    {
+                      "id": "3wfxeNdFKdz6",
+                      "text": "`Esc` 닫기: `.vds-doc-remind-pop` 및 `.vds-guide-bubble` 모두 `Esc` 키로 닫힘",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798720112462,
+                      "updatedAt": 1798720112462
+                    },
+                    {
+                      "id": "XUILTeBPoJzl",
+                      "text": "가이드 인라인 수정: 투어 버블의 `.vds-probe-remind-edit-btn` 클릭 시 `.vds-probe-remind-edit`(`input.vds-probe-remind-input` + 텍스트 `저장` 버튼 `.vds-probe-remind-save`, `height: 177.234px`)로 전환",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "file": {
+                        "target": "3.📦(Resource) 자료/🤑2027.02.03 출시_기준 문서들/3. 개발/rin-demo/contribs/이미지/remind-07-guide-inline-edit.png"
+                      },
+                      "createdAt": 1798720112462,
+                      "updatedAt": 1798720112462
+                    },
+                    {
+                      "id": "2DVXbBX5Zw5b",
+                      "text": "해결 완료: `.vds-probe-remind-resolve` 클릭 시 벨의 `.has-remind`/점이 사라지고 가이드 버블이 빈 상태(`찾은 항목이 없어요`, `다시 묻기`)로 즉시 전환",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "file": {
+                        "target": "3.📦(Resource) 자료/🤑2027.02.03 출시_기준 문서들/3. 개발/rin-demo/contribs/이미지/remind-08-resolved-empty.png"
+                      },
+                      "createdAt": 1798720112462,
+                      "updatedAt": 1798720112462
+                    },
+                    {
+                      "id": "BB3qDsOu3LBG",
+                      "text": "390px 반응형 한계: 3단 레이아웃(`좌측 44px + 파일 트리 300px + 우측 AI 패널 419px`)이 접히지 않아 390px 폭에서는 중앙 문서 헤더가 화면 밖으로 밀려 `.vds-doc-remind-btn`에 접근할 수 없음",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "file": {
+                        "target": "3.📦(Resource) 자료/🤑2027.02.03 출시_기준 문서들/3. 개발/rin-demo/contribs/이미지/remind-09-mobile-390-hidden.png"
+                      },
+                      "createdAt": 1798720112462,
+                      "updatedAt": 1798720112462
+                    },
+                    {
+                      "id": "rlHS2RFN3x9x",
+                      "text": "미검증 항목 (데모 후속 확인 필요)",
+                      "children": [
+                        {
+                          "id": "RqpHiMitJrmh",
+                          "text": "빈 입력 상태에서 `.vds-doc-remind-submit` 클릭 동작",
+                          "children": [],
+                          "nodeType": "bullet",
+                          "createdAt": 1798720112462,
+                          "updatedAt": 1798720112462
+                        },
+                        {
+                          "id": "3nViDs2YhFN4",
+                          "text": "본문 스크롤 시 `.vds-doc-remind-loc`가 하위 헤딩으로 동적 추적되는지 여부",
+                          "children": [],
+                          "nodeType": "bullet",
+                          "createdAt": 1798720112462,
+                          "updatedAt": 1798720112462
+                        },
+                        {
+                          "id": "LvJOtfMW7NM1",
+                          "text": "새로고침 후 영속 저장 여부 및 문서당 복수 리마인드 지원 여부",
+                          "children": [],
+                          "nodeType": "bullet",
+                          "createdAt": 1798720112462,
+                          "updatedAt": 1798720112462
+                        },
+                        {
+                          "id": "ZMpQ9pZqBCEI",
+                          "text": "`.vds-probe-remind-body` 및 `열기` 클릭 시 실제 스크롤/탭 점프 동작",
+                          "children": [],
+                          "nodeType": "bullet",
+                          "createdAt": 1798720112462,
+                          "updatedAt": 1798720112462
+                        }
+                      ],
+                      "nodeType": "bullet",
+                      "createdAt": 1798720112462,
+                      "updatedAt": 1798720112462
+                    }
+                  ],
+                  "nodeType": "bullet",
+                  "createdAt": 1798720112462,
+                  "updatedAt": 1798720112462
+                },
+                {
+                  "id": "1WfM7g2sECLc",
+                  "text": "UX 분석 (잘한 점과 고칠 점)",
+                  "children": [
+                    {
+                      "id": "iDgDldIqTXld",
+                      "text": "잘한 점",
+                      "children": [
+                        {
+                          "id": "NK1h5nqldN2U",
+                          "text": "남기기(상단 벨) ↔ 찾기(좌측 가이드) 양방향 순환 구조가 즉각 동기화로 연결됨",
+                          "children": [],
+                          "nodeType": "bullet",
+                          "createdAt": 1798720112462,
+                          "updatedAt": 1798720112462
+                        },
+                        {
+                          "id": "Ydno1PXuW0IE",
+                          "text": "제목·기한·우선순위 없이 288px 팝오버 한 줄 입력 + Enter로 끝나는 낮은 진입 마찰과 `title` 호버 프리뷰",
+                          "children": [],
+                          "nodeType": "bullet",
+                          "createdAt": 1798720112462,
+                          "updatedAt": 1798720112462
+                        },
+                        {
+                          "id": "SF376O7mjZ5b",
+                          "text": "조회 카드를 코멘트 카드 패턴(`.vds-probe-remind-comment`)으로 통일해 학습 비용 절감",
+                          "children": [],
+                          "nodeType": "bullet",
+                          "createdAt": 1798720112462,
+                          "updatedAt": 1798720112462
+                        }
+                      ],
+                      "nodeType": "bullet",
+                      "createdAt": 1798720112462,
+                      "updatedAt": 1798720112462
+                    },
+                    {
+                      "id": "j1CmV5srBsem",
+                      "text": "고칠 점 (실측 근거)",
+                      "children": [
+                        {
+                          "id": "e3TIIMdTXCnM",
+                          "text": "입력창 폰트 상속 누락: `.vds-doc-remind-field`의 계산된 `font-family`가 `\"Arial\"`로 떨어져 부모(`ui-sans-serif, ... \"Noto Sans KR\"`)와 어긋남 → `font-family: inherit` 필요",
+                          "children": [],
+                          "nodeType": "bullet",
+                          "createdAt": 1798720112462,
+                          "updatedAt": 1798720112462
+                        },
+                        {
+                          "id": "q1sxEpJRXkan",
+                          "text": "비활성 저장 버튼 대비 저하 및 시맨틱 누락: 빈 입력 시 `disabled` 없이 `cursor: pointer`가 유지되며, 다크 배경(`rgba(30, 32, 40, 0.92)`) 위에 `rgba(15, 23, 42, 0.08)`이 올라가 버튼 윤곽이 거의 보이지 않음 (위 빈 입력 캡처 참고)",
+                          "children": [],
+                          "nodeType": "bullet",
+                          "createdAt": 1798720112462,
+                          "updatedAt": 1798720112462
+                        },
+                        {
+                          "id": "yA9EOybjTH9S",
+                          "text": "수정 UI 파편화: 벨 팝오버(`.vds-doc-remind-pill-input`, placeholder `\"다음에 이어할 메모...\"`, 화살표 버튼)와 가이드 버블(`.vds-probe-remind-edit`, placeholder `\"예: 점심 먹고 3장 결론 다시 보기\"`, 텍스트 `\"저장\"` 버튼)이 서로 다른 입력 컴포넌트를 사용함 (위 인라인 수정 캡처 참고)",
+                          "children": [],
+                          "nodeType": "bullet",
+                          "createdAt": 1798720112462,
+                          "updatedAt": 1798720112462
+                        },
+                        {
+                          "id": "9qs37Br2lMAc",
+                          "text": "가이드 카드 내 태그·본문 줄바꿈 충돌: 312px 카드의 `.vds-probe-remind-body`에서 `#섹션명` 태그(`.vds-probe-remind-sec-tag`)와 본문 `<span>`이 한 줄에 인라인 배치되어 본문 첫 어절이 태그 옆에 잘려 붙음 → 태그를 윗줄 블록으로 분리하고 말줄임 처리 필요 (위 가이드 투어 캡처 참고)",
+                          "children": [],
+                          "nodeType": "bullet",
+                          "createdAt": 1798720112462,
+                          "updatedAt": 1798720112462
+                        },
+                        {
+                          "id": "dt6H0haOhnmn",
+                          "text": "팝오버 고정 픽셀 좌표: `.vds-doc-remind-pop`이 `right: 504px; top: 80.5px` 고정 좌표로 배치되어 패널 폭 변경이나 좁은 뷰포트에서 앵커 벨 버튼과 어긋날 위험 → 앵커 기준 상대 배치 및 뷰포트 클램핑 필요",
+                          "children": [],
+                          "nodeType": "bullet",
+                          "createdAt": 1798720112462,
+                          "updatedAt": 1798720112462
+                        }
+                      ],
+                      "nodeType": "bullet",
+                      "createdAt": 1798720112462,
+                      "updatedAt": 1798720112462
+                    }
+                  ],
+                  "nodeType": "bullet",
+                  "createdAt": 1798720112462,
+                  "updatedAt": 1798720112462
+                },
+                {
+                  "id": "dWhFZ7d56oKM",
+                  "text": "프로덕션 이관 시 챙길 것",
+                  "children": [
+                    {
+                      "id": "6VxU1MLTv8hW",
+                      "text": "낙관적 UI 동기화 유지 + 실제 저장/수정/해결 API 실패 시 롤백 및 재시도 토스트",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798720112462,
+                      "updatedAt": 1798720112462
+                    },
+                    {
+                      "id": "8SgsxC1eey96",
+                      "text": "개인 전용 북마크 vs 협업 코멘트 권한 모델(읽기 전용 문서 허용 여부) 및 시각적 구분 명확화",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798720112462,
+                      "updatedAt": 1798720112462
+                    },
+                    {
+                      "id": "VjjuxcKKcUES",
+                      "text": "헤딩·섹션 삭제/파일 이동 시 앵커 유실 fallback(문서 상단 이동 + 안내 배너)",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798720112462,
+                      "updatedAt": 1798720112462
+                    },
+                    {
+                      "id": "N746MWlEGFxj",
+                      "text": "한글 조합 중 Enter 중복 제출 방지(`isComposing` 가드), 공백-only 문자열 차단, 수정 중 `Esc`는 팝오버 전체 닫기가 아닌 수정 취소로 단계 분리",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798720112462,
+                      "updatedAt": 1798720112462
+                    },
+                    {
+                      "id": "W1UY0OdLxTuR",
+                      "text": "문서당 단일 슬롯(덮어쓰기) vs 섹션별 다중 리마인드 허용 정책 확정",
+                      "children": [],
+                      "nodeType": "bullet",
+                      "createdAt": 1798720112462,
+                      "updatedAt": 1798720112462
+                    }
+                  ],
+                  "nodeType": "bullet",
+                  "createdAt": 1798720112462,
+                  "updatedAt": 1798720112462
+                }
+              ],
+              "createdAt": 1798702574345,
+              "updatedAt": 1798702578322,
+              "isFolded": true
+            },
+            {
+              "id": "iq0toRr4Qkni",
+              "text": "다음 act",
+              "children": [
+                {
+                  "id": "Qjhh6ymkgqCe",
+                  "text": "가이드라고 해야하나?",
+                  "children": [],
+                  "createdAt": 1798697723788,
+                  "updatedAt": 1798703834244,
+                  "file": {
+                    "target": "3.📦(Resource) 자료/🤑2027.02.03 출시_기준 문서들/3. 개발/rin-demo/contribs/이미지/image 2.png"
+                  }
+                },
+                {
+                  "id": "bSbPRWJ8aUzj",
+                  "text": "Explorer 인디케이팅 및 흐림 처리",
+                  "children": [],
+                  "createdAt": 1798703838011,
+                  "updatedAt": 1798703854795
+                }
+              ],
+              "createdAt": 1798703809639,
+              "updatedAt": 1798703819393
+            }
+          ],
+          "isFolded": false,
+          "createdAt": 1798697328708,
+          "updatedAt": 1798697409732,
+          "file": {
+            "target": "3.📦(Resource) 자료/🤑2027.02.03 출시_기준 문서들/3. 개발/rin-demo/contribs/이미지/image.png"
+          }
+        }
+      ],
+      "isFolded": false,
+      "createdAt": 1798697328708,
+      "updatedAt": 1798697328708
+    },
+    {
+      "id": "nHrwr4h5DRMz",
+      "text": "",
+      "children": [],
+      "createdAt": 1798702380709,
+      "updatedAt": 1798702382231
+    }
+  ],
+  "defaultView": "bullets",
+  "createdAt": 1798697328708,
+  "updatedAt": 1798720713130
+}
